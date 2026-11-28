@@ -1465,115 +1465,13 @@
       "formule": "Défi",
       "id": "20261128-2100",
       "legende": "Personne ne m'a expliqué ça, et ça a sauvé mon argent.\n\nQuand on te fait une première demande énorme, c'est souvent pour te faire accepter la seconde. Par effet de contraste, la deuxième option te paraît tout de suite très raisonnable.\n\nPour éviter de te faire avoir, sépare les deux propositions. Évalue toujours la seconde option de manière isolée, sans tenir compte du premier prix proposé.\n\nAs-tu déjà cédé à ce genre de remise ?\n\n#psychologie #persuasion #astuces #negociation #influence",
+      "media_id": "18108738616994575",
+      "publie_le": "2026-11-28T20:02:08+00:00",
       "quand": "2026-11-28T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Défi",
-            "texte": "Personne ne m'a expliqué ça, et ça a sauvé mon argent."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe d'achat te coûte plus cher que tu penses."
-          },
-          {
-            "formule": "Démasquer",
-            "texte": "Les vendeurs utilisent ce piège sur toi tous les jours."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "persuasion",
-          "astuces",
-          "negociation",
-          "influence"
-        ],
-        "legende": "Personne ne m'a expliqué ça, et ça a sauvé mon argent.\n\nQuand on te fait une première demande énorme, c'est souvent pour te faire accepter la seconde. Par effet de contraste, la deuxième option te paraît tout de suite très raisonnable.\n\nPour éviter de te faire avoir, sépare les deux propositions. Évalue toujours la seconde option de manière isolée, sans tenir compte du premier prix proposé.\n\nAs-tu déjà cédé à ce genre de remise ?",
-        "question": "As-tu déjà cédé à ce genre de remise ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Personne ne m'a expliqué ça, et ça a sauvé mon argent.",
-            "ecran": "Ça a *sauvé* mon argent",
-            "emoji": "😱",
-            "recherche": "man shocked money",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "On appelle ce piège la technique de la porte au nez.",
-            "ecran": "La *porte* au nez",
-            "emoji": "🧠",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un vendeur te propose un prix exorbitant que tu refuses direct.",
-            "ecran": "Une offre *exagérée*",
-            "emoji": "🛒",
-            "recherche": "store seller talking client",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Juste après, il baisse son prix et tu acceptes tout de suite.",
-            "ecran": "La baisse *piège*",
-            "emoji": "📉",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Par contraste avec l'excès, la seconde offre paraît raisonnable.",
-            "ecran": "L'effet de *contraste*",
-            "emoji": "🎭",
-            "recherche": "thinking student desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un, isole la deuxième offre. Deux, juge-la seule, sans la comparer.",
-            "ecran": "Astuce : Isoler l'offre | Évaluer le besoin",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Une offre s'évalue seule, jamais par rapport à un excès.",
-            "ecran": "Une offre s'évalue *seule*",
-            "emoji": "🎯",
-            "recherche": "confident businessman smiling",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La technique de la porte au nez"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "porte_au_nez",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgTELEEs98l/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-22/20261128-2100.mp4"
     },
     {
@@ -5627,6 +5525,13 @@
       "media_id": "18137896327675596",
       "sujet": "contagion_emotionnelle",
       "url": "https://www.instagram.com/reel/DgSzDi1pU6M/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-11-28",
+      "media_id": "18108738616994575",
+      "sujet": "porte_au_nez",
+      "url": "https://www.instagram.com/reel/DgTELEEs98l/"
     }
   ]
 }
