@@ -1449,224 +1449,13 @@
       "formule": "Révélation",
       "id": "20261128-1830",
       "legende": "Ce petit réflexe au bureau te coûte plus d'énergie que tu ne le crois.\n\nSans t'en rendre compte, ton cerveau capture et imite les émotions des gens qui t'entourent. C'est la contagion émotionnelle. Quand un collègue arrive très stressé ou énervé, tu peux te retrouver épuisé en quelques minutes sans avoir rien fait.\n\nPour préserver ton énergie au travail, fais attention aux personnes avec qui tu passes le plus de temps et prends du recul face à leur tension. N'oublie pas non plus que ta propre attitude impacte l'humeur de toute l'équipe.\n\nAs-tu déjà remarqué un collègue qui plombe l'ambiance de tout le bureau ?\n\n#psychologie #travail #bienetreaubureau #relations",
+      "media_id": "18137896327675596",
+      "publie_le": "2026-11-28T17:32:34+00:00",
       "quand": "2026-11-28T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe au bureau te coûte plus d'énergie que tu crois."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Absorber l'humeur de tes collègues peut totalement détruire ta journée."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de parler aux collègues toxiques tant que tu n'as pas vu ça."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "bienetreaubureau",
-          "relations"
-        ],
-        "legende": "Ce petit réflexe au bureau te coûte plus d'énergie que tu ne le crois.\n\nSans t'en rendre compte, ton cerveau capture et imite les émotions des gens qui t'entourent. C'est la contagion émotionnelle. Quand un collègue arrive très stressé ou énervé, tu peux te retrouver épuisé en quelques minutes sans avoir rien fait.\n\nPour préserver ton énergie au travail, fais attention aux personnes avec qui tu passes le plus de temps et prends du recul face à leur tension. N'oublie pas non plus que ta propre attitude impacte l'humeur de toute l'équipe.\n\nAs-tu déjà remarqué un collègue qui plombe l'ambiance de tout le bureau ?",
-        "question": "As-tu déjà remarqué un collègue qui plombe l'ambiance de tout le bureau ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce petit réflexe au bureau te coûte plus d'énergie que tu ne le crois !",
-            "ecran": "Ce *réflexe* épuise toute ton énergie",
-            "emoji": "🔋",
-            "recherche": "tired worker office desk",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est ce qui se passe dans ton cerveau juste après la pause café.",
-            "ecran": "Et le *pire* arrive après",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce phénomène a un nom direct : la contagion émotionnelle.",
-            "ecran": "La *contagion* émotionnelle",
-            "emoji": "🧠",
-            "recherche": "people talking office coffee",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu arrives en forme le matin, super motivé pour attaquer tes projets.",
-            "ecran": "Le collègue toujours *stressé*",
-            "emoji": "☕",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un collègue vient râler cinq minutes sur son dossier ou le transport.",
-            "ecran": "Il *râle* pendant 5 minutes",
-            "emoji": "😤",
-            "recherche": "stressed colleague complaining",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Sans raison apparente, tu te sens soudainement lourd, tendu et démotivé.",
-            "ecran": "Ton *humeur* chute brusquement",
-            "emoji": "📉",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau imite automatiquement les expressions et tensions de tes proches.",
-            "ecran": "Ton cerveau les *imite*",
-            "emoji": "🪞",
-            "recherche": "man looking reflective window",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Négatif",
-            "b": "Positif",
-            "dit": "Les émotions négatives des autres t'impactent bien plus que leurs discours.",
-            "ecran": "L'impact des *émotions*",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 3,
-            "valeur_b": 1
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Regarde en réunion : un seul manager anxieux peut tendre toute une salle.",
-            "ecran": "En *réunion* d'équipe",
-            "emoji": "💬",
-            "recherche": "tense business meeting room",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais attention, ce mécanisme fonctionne aussi exactement dans l'autre sens !",
-            "ecran": "Dans les *deux* sens",
-            "emoji": "🔄",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton calme ou ton enthousiasme contaminent directement ton open-space.",
-            "ecran": "Ta propre *énergie*",
-            "emoji": "✨",
-            "recherche": "smiling employee office laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Alors, comment éviter de subir la négativité ambiante chaque jour ?",
-            "ecran": "Comment te *protéger* ?",
-            "emoji": "🛡️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici trois étapes simples à mettre en place dès aujourd'hui.",
-            "ecran": "Astuces : Sélectionner | Observer | Diffuser",
-            "emoji": "📋",
-            "recherche": "person writing notebook desk",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Fais attention à l'humeur des gens que tu fréquente le plus au travail.",
-            "ecran": "Un. *Observe* ton entourage",
-            "emoji": "1️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Prends conscience que ce stress ne t'appartient pas directement.",
-            "ecran": "Deux. *Filtre* ce que tu absorbes",
-            "emoji": "2️⃣",
-            "recherche": "deep breath professional man",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Choisis d'apporter une énergie plus sereine et constructive aux autres.",
-            "ecran": "Trois. *Diffuse* du positif",
-            "emoji": "3️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu choisis l'humeur que tu diffuses au bureau.",
-            "ecran": "Tu choisis l'humeur que tu *diffuses* au bureau.",
-            "emoji": "💡",
-            "recherche": "confident worker walking office",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La contagion émotionnelle"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "contagion_emotionnelle",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgSzDi1pU6M/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-22/20261128-1830.mp4"
     },
     {
@@ -5414,6 +5203,13 @@
       "media_id": "18134222362691227",
       "sujet": "ikea",
       "url": "https://www.instagram.com/reel/DgSJyWlqyG4/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-11-28",
+      "media_id": "18137896327675596",
+      "sujet": "contagion_emotionnelle",
+      "url": "https://www.instagram.com/reel/DgSzDi1pU6M/"
     }
   ]
 }
