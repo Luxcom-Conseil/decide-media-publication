@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "Des financements de 50 000 à 50 millions de FCFA sont disponibles sur la PNIF.",
+    "La Plateforme nationale d'inclusion financière est ouverte au Bénin depuis le 24 novembre 2026.",
+    "Quatorze institutions financières partenaires sont accessibles sur la nouvelle plateforme du Bénin."
+  ],
+  "titre": "Microcrédit au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Des *financements* de 50 000 à 50 millions de FCFA.",
+      "dit": "Des financements de 50 000 à 50 millions de FCFA sont disponibles sur la PNIF."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "En service depuis le *24* novembre 2026.",
+      "dit": "La Plateforme nationale d'inclusion financière est en service depuis le mardi 24 novembre 2026, selon Banouto."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Quatorze *institutions* financières sont accessibles.",
+      "dit": "Pour l'heure, quatorze institutions financières partenaires y sont accessibles."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "36 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des durées de *remboursement* variables.",
+      "dit": "Les durées de remboursement vont de trois à trente-six mois, d'après les informations du lancement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Quarante-huit heures pour *verser* les fonds.",
+      "dit": "Après la signature du contrat, l'institution dispose de quarante-huit heures pour verser les fonds."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un accès avec le *NPI*.",
+      "dit": "L'emprunteur se connecte sur le site pnif.bj avec son numéro personnel d'identification, le NPI."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Placée sous la *tutelle* du ministère.",
+      "dit": "La plateforme est placée sous la tutelle du ministère de l'Économie et des Finances."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une stratégie pour l'accès aux *services* financiers.",
+      "dit": "Elle s'inscrit dans la Stratégie nationale d'inclusion financière visant quatre-vingt-cinq pour cent d'accès."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun *frais* de dossier PNIF.",
+      "dit": "Les coûts sont affichés avant la signature du contrat, et aucun frais de dossier n'est facturé."
+    }
+  ]
+}

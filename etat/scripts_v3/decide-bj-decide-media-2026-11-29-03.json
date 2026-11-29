@@ -1,0 +1,195 @@
+{
+  "accroches": [
+    "Une carte virtuelle MoMo Mastercard coûte 500 FCFA à l'émission au Bénin.",
+    "MTN a émis 200 000 cartes virtuelles pendant sa phase pilote au Bénin.",
+    "Le solde de la nouvelle carte MoMo Mastercard est plafonné à 2 millions de FCFA."
+  ],
+  "titre": "Une carte MoMo à 500 francs",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Une carte *MoMo* à 500 francs",
+      "dit": "Une carte virtuelle MoMo Mastercard coûte 500 FCFA à l'émission au Bénin."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "MTN Group",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "MTN lance la carte au *Bénin*",
+      "dit": "MTN Mobile Money a présenté jeudi 26 novembre 2026 à Cotonou sa carte virtuelle MoMo Mastercard, selon Banouto."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 500",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un coût de *500* FCFA",
+      "dit": "Son émission coûte 500 FCFA pour servir à payer en ligne avec l'argent du portefeuille MoMo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réservée aux abonnés *conformes*",
+      "dit": "La carte est réservée aux abonnés MTN qui ont un compte MoMo actif et conforme aux exigences."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Création directe depuis le *téléphone*",
+      "dit": "Elle se crée depuis l'application MoMo ou avec le code USSD étoile 880 dièse, sans passer par une agence."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un numéro de *16* chiffres",
+      "dit": "Son numéro compte 16 chiffres et elle fonctionne uniquement avec les fonds disponibles sur le portefeuille."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une commission de *1,5* pourcent",
+      "dit": "Les frais comprennent une commission de 0,5 pourcent sur les rechargements et de 1,5 pourcent par transaction."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "12 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une validité de *12* mois",
+      "dit": "La carte est valable 12 mois et son solde est plafonné à 2 millions de FCFA selon les règles."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "10 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un cumul de *10* millions",
+      "dit": "Le cumul mensuel des transactions et des rechargements est limité à 10 millions de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "200 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Déjà *200 000* cartes émises",
+      "dit": "Selon Serge Soglo de MTN Mobile Money Bénin, plus de 200 000 cartes ont été émises en phase pilote."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un objectif de *un* million",
+      "dit": "MTN Mobile Money vise plus d'un million de cartes et ouvre l'accès à plus de 200 pays et territoires."
+    }
+  ]
+}

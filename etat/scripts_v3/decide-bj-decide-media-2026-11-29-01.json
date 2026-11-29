@@ -1,0 +1,166 @@
+{
+  "accroches": [
+    "Le Bénin prépare un budget de 4 757 milliards pour 2027.",
+    "Les dépenses sociales pourraient atteindre 1 597,5 milliards au Bénin.",
+    "L'achat en ligne jusqu'à 300 000 FCFA serait sans TVA au Bénin."
+  ],
+  "titre": "Un projet de budget à 4 757 milliards",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Porto-Novo",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un budget de *4 757 milliards*",
+      "dit": "Le Bénin prépare un projet de budget de 4 757 milliards de FCFA pour l'année 2027."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Assemblée nationale (Bénin)",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Présenté à *l'Assemblée*",
+      "dit": "Le 16 novembre, le ministre de l'Économie a présenté ce projet devant la commission de l'Assemblée nationale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "8 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vote prévu le *8 décembre*",
+      "dit": "Selon La Nouvelle Tribune, le vote des députés sur ce texte est prévu pour le 8 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une hausse de *14,7 %*",
+      "dit": "Selon Bénin Web TV, ce montant augmente de 14,7 % par rapport au budget rectifié de 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 828 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*80 %* de ressources propres",
+      "dit": "Le gouvernement veut financer 80 % du budget sur ses propres ressources, ayant déjà réuni 1 828 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 597 500 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*1 597,5 milliards* de social",
+      "dit": "Pour les ménages, le texte prévoit 1 597,5 milliards de FCFA de dépenses à sensibilité sociale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*1,9 million* d'écoliers visés",
+      "dit": "Sur le terrain, le programme des cantines scolaires vise la couverture de 1,9 million d'écoliers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "300 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Achats en ligne *sans TVA*",
+      "dit": "Pour les achats en ligne locaux agréés, le projet exonère de TVA les transactions jusqu'à 300 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Objectif *7,5 %* de croissance",
+      "dit": "Le gouvernement fonde son projet sur une prévision de croissance économique de 7,5 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Bénin",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*6 pôles* de développement",
+      "dit": "Enfin, ce budget 2027 s'organise autour de l'essor de six pôles territoriaux de développement au Bénin."
+    }
+  ]
+}

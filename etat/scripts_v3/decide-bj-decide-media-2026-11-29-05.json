@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "40 % des besoins en électricité sont couverts par la production nationale.",
+    "60 % de l'électricité doit provenir de l'étranger selon le gouvernement.",
+    "Les difficultés d'un fournisseur nigérian provoquent des coupures d'électricité."
+  ],
+  "titre": "Coupures d'électricité au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "40 % de production *nationale*",
+      "dit": "40 % des besoins en électricité sont couverts par la production nationale au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "60 % de l'électricité vient de *l'étranger*",
+      "dit": "Les 60 % restants doivent provenir de l'étranger selon le gouvernement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des difficultés d'un *fournisseur*",
+      "dit": "Le porte-parole du gouvernement a mis en cause les difficultés techniques d'un fournisseur nigérian."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des restrictions signalées en *novembre*",
+      "dit": "Le 3 novembre, la Société béninoise de production d'électricité avait déjà signalé des restrictions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Du courant du Nigeria et du *Ghana*",
+      "dit": "Un communiqué commun attribue les difficultés aux importations en provenance du Ghana et du Nigeria."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La remise en état des *installations*",
+      "dit": "La remise en état des installations du fournisseur nigérian pourrait prendre un petit paquet de mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune date précise *donnée*",
+      "dit": "Aucune date précise n'a été donnée pour le retour à un fonctionnement optimal."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le ministre cherche des *solutions*",
+      "dit": "Le ministre de l'Énergie cherche des solutions alternatives sur instruction du chef de l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des pertes sur le *réseau*",
+      "dit": "Les pertes sur le réseau atteignaient 24,7 % en 2024 selon la Banque mondiale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un numéro d'assistance *gratuit*",
+      "dit": "La SBEE maintient un numéro d'assistance gratuit, le 7302, pour signaler les incidents."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "8 000 FCFA par jour maximum pour les transferts gratuits.",
+    "La gratuité des envois d'argent est limitée à 8 000 FCFA.",
+    "Un plafond de 8 000 FCFA s'applique aux transferts gratuits."
+  ],
+  "titre": "Plafond pour le transfert gratuit",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Maxi *8 000 FCFA* par jour",
+      "dit": "Depuis le 2 novembre 2026, les envois d'argent par PI-SPI sont gratuits jusqu'à 8 000 FCFA par jour."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La règle porte sur le *cumul* quotidien",
+      "dit": "C'est la Banque centrale des États de l'Afrique de l'Ouest qui l'a décidé dans un communiqué."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Deux envois de suite *dépassent* le seuil",
+      "dit": "La règle porte sur le montant cumulé de la journée, et non pas sur chaque envoi individuel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "le lendemain",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le compteur *repart* le lendemain",
+      "dit": "Découper une grosse somme en plusieurs petits envois ne permet donc pas de contourner ce plafond."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "0,8",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les frais ne dépassent pas *0,8 %*",
+      "dit": "Au-dessus de 8 000 FCFA, les frais appliqués par les opérateurs ne peuvent pas dépasser 0,8 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "25000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Jusqu'à *200 FCFA* pour 25 000 FCFA",
+      "dit": "Selon le journal La Nouvelle Tribune, cela représente au plus 200 FCFA hors taxes pour un tel envoi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La gratuité couvre *75 %* des transactions",
+      "dit": "À ce seuil, la banque centrale estime que la gratuité couvre 75 % des transactions de monnaie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "À la réception, c'est *gratuit*",
+      "dit": "À la réception, les transferts restent entièrement gratuits, sans aucune limite de montant ou de nombre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er juin 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Entre deux pays dès le *1er juin 2027*",
+      "dit": "Entre deux pays de l'Union, ces mêmes conditions ne s'appliqueront qu'à partir du 1er juin 2027."
+    }
+  ]
+}
