@@ -1,0 +1,167 @@
+{
+  "accroches": [
+    "1 000 entreprises de jeunes visées en une semaine au Cameroun.",
+    "Le ministre des PME a lancé la Semaine de l'entrepreneuriat.",
+    "Dix régions sont mobilisées du 16 au 22 novembre 2026."
+  ],
+  "titre": "Semaine de l'entrepreneuriat au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "1 000 entreprises *visées* en une semaine",
+      "dit": "1 000 entreprises de jeunes sont visées en une semaine au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "16 au 22 novembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Du 16 au 22 *novembre*",
+      "dit": "Du 16 au 22 novembre 2026, les dix régions du pays sont mobilisées."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Lancé à *Yaoundé* par le ministre",
+      "dit": "À Yaoundé, le ministre des PME Achille Bassilekin III a lancé cette huitième édition."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "35 nouveaux *clubs* d'entrepreneuriat",
+      "dit": "Le programme prévoit aussi de créer 35 nouveaux clubs d'entrepreneuriat et d'en relancer 70."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "58 foires et *expositions*",
+      "dit": "Il est prévu d'organiser 58 foires et expositions à travers le territoire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "68 campagnes de *sensibilisation*",
+      "dit": "L'événement comprend également 68 campagnes de sensibilisation et 30 histoires de réussite."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des conférences et des *formations*",
+      "dit": "Au programme figurent des conférences, des formations et des rencontres d'affaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *objectifs* affichés",
+      "dit": "Ces chiffres correspondent à des objectifs selon Journal du Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun *budget* précisé",
+      "dit": "Le texte publié le 17 novembre ne donne ni budget ni condition d'inscription."
+    }
+  ]
+}

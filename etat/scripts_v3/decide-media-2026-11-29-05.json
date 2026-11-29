@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "854 225 cartes SIM ont été commandées par Camtel.",
+    "Camtel attribue 499,29 millions FCFA pour des cartes SIM.",
+    "Bridge Corporation fournira les cartes SIM à Camtel."
+  ],
+  "titre": "Camtel : 854 225 cartes SIM commandées",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Camtel",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "854 225 cartes *SIM* commandées par Camtel",
+      "dit": "854 225 cartes SIM ont été commandées par Camtel pour 499,29 millions FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "499 290 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un contrat de *499,29* millions FCFA",
+      "dit": "Ce montant TTC a été attribué à l'entreprise Bridge Corporation selon Investir au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une seule *offre* déposée au total",
+      "dit": "Bridge Corporation était la seule entreprise à avoir déposé une offre à l'appel d'offres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "700 000 cartes *numérotées* et 154 225 vierges",
+      "dit": "La commande se divise en 700 000 cartes numérotées et 154 225 cartes vierges."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Quatre mois pour *livrer* les cartes",
+      "dit": "L'entreprise dispose de quatre mois pour livrer l'ensemble des cartes SIM commandées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un premier appel d'offres *déclaré* infructueux",
+      "dit": "Un premier appel d'offres lancé le 24 mars a été déclaré infructueux le 8 juin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "10 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Faute de la *caution* de soumission",
+      "dit": "Cet échec était dû à l'absence de la caution de soumission de 10 millions FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "2,09 millions *d'abonnements* mobiles actifs",
+      "dit": "Fin 2024, Camtel comptait 2,09 millions d'abonnements mobiles actifs selon l'ART."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "585",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un montant moyen de *585* FCFA",
+      "dit": "Investir au Cameroun calcule un montant moyen théorique de 585 FCFA par carte."
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "accroches": [
+    "Les anciennes pièces de la zone Cemac sont retirées de la circulation.",
+    "L'échange des anciennes pièces de monnaie est totalement gratuit en banque.",
+    "La BEAC retire progressivement les pièces des gammes de 1958 à 1985."
+  ],
+  "titre": "Vieilles pièces : l'échange gratuit court",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Les vieilles *pièces* ne sont plus valables",
+      "dit": "Les anciennes pièces de la zone Cemac sont retirées de la circulation depuis le 1er novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 juillet 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un échange *gratuit* jusqu'en juillet",
+      "dit": "L'échange est gratuit jusqu'au 31 juillet 2027 auprès des banques et microfinances, selon RFI."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 octobre 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Fin définitive des *échanges* en octobre",
+      "dit": "Passé le 31 octobre 2027, il ne sera plus possible de convertir ces anciennes pièces."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *BEAC* gère le retrait",
+      "dit": "La BEAC annonce un retrait progressif sur une année pour les six États de la zone."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er août 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Guichets uniques de la *banque*",
+      "dit": "Du 1er août au 31 octobre 2027, l'échange se fait exclusivement aux guichets de la banque centrale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des pièces *remplacées* par les gammes récentes",
+      "dit": "Elles sont échangées contre des pièces des gammes 2006 ou 2024 dans les réseaux agréés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les *commerçants* peuvent refuser",
+      "dit": "À partir du lundi 2 novembre, les commerçants peuvent refuser ces anciennes pièces de monnaie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une note de la *BEAC*",
+      "dit": "Cameroon Tribune cite une note de la BEAC publiée le 9 octobre pour préciser les guichets."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Rappel officiel à *Yaoundé*",
+      "dit": "Cho Emmanuel Asafor, directeur adjoint de la BEAC à Yaoundé, a rappelé ce retrait progressif."
+    }
+  ]
+}
