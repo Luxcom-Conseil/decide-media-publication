@@ -1481,114 +1481,13 @@
       "formule": "Enjeu",
       "id": "20261129-1230",
       "legende": "Ta façon de parler détruit tes chances de convaincre au quotidien.\n\nOn se sent naturellement plus à l'aise avec quelqu'un qui partage notre débit de parole ou notre posture. C'est l'effet miroir.\n\nPour créer du lien rapidement, observe le ton de ton interlocuteur et adapte doucement ton rythme, sans le singer.\n\nAs-tu déjà remarqué que tu parlais comme tes amis ?\n\n#psychologie #communication #relations #developpementpersonnel",
+      "media_id": "18133188883887009",
+      "publie_le": "2026-11-29T11:32:32+00:00",
       "quand": "2026-11-29T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Enjeu",
-            "texte": "Ta façon de parler détruit tes chances de convaincre au quotidien."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de parler vite tant que tu n'as pas vu ça."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe dans tes conversations te coûte tes meilleures opportunités."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "communication",
-          "relations",
-          "developpementpersonnel"
-        ],
-        "legende": "Ta façon de parler détruit tes chances de convaincre au quotidien.\n\nOn se sent naturellement plus à l'aise avec quelqu'un qui partage notre débit de parole ou notre posture. C'est l'effet miroir.\n\nPour créer du lien rapidement, observe le ton de ton interlocuteur et adapte doucement ton rythme, sans le singer.\n\nAs-tu déjà remarqué que tu parlais comme tes amis ?",
-        "question": "As-tu déjà remarqué que tu parlais comme tes amis ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ta façon de parler détruit tes chances de convaincre au quotidien.",
-            "ecran": "Ta voix *détruit* tes chances",
-            "emoji": "😱",
-            "recherche": "man talking stressed desk",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce blocage a un nom très précis : l'effet miroir.",
-            "ecran": "Voici *l'effet miroir*",
-            "emoji": "🧠",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au bureau, face à un collègue calme, tu parles trop vite et il se ferme.",
-            "ecran": "Tu *stresses* ton interlocuteur",
-            "emoji": "👔",
-            "recherche": "office meeting tension",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau accorde d'instinct sa confiance aux gens qui lui ressemblent.",
-            "ecran": "Le cerveau cherche le *semblable*",
-            "emoji": "🤝",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Observe d'abord le débit de la personne. Deux. Ajuste ton ton sans la singer.",
-            "ecran": "Méthode : Écoute le ton | Aligne ton rythme",
-            "emoji": "💡",
-            "recherche": "two people speaking listening",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Adapte ton rythme pour créer la confiance.",
-            "ecran": "Adapte ton *rythme* pour créer la confiance",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "As-tu déjà remarqué que tu parlais comme tes amis ?",
-            "ecran": "Et *toi* ?",
-            "emoji": "🤔",
-            "recherche": "friends talking smiling",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'effet miroir"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "miroir",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgUuqIZhlOR/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-22/20261129-1230.mp4"
     },
     {
@@ -5532,6 +5431,13 @@
       "media_id": "18108738616994575",
       "sujet": "porte_au_nez",
       "url": "https://www.instagram.com/reel/DgTELEEs98l/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-11-29",
+      "media_id": "18133188883887009",
+      "sujet": "miroir",
+      "url": "https://www.instagram.com/reel/DgUuqIZhlOR/"
     }
   ]
 }
