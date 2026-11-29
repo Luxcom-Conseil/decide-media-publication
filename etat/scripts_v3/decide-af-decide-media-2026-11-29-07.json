@@ -1,0 +1,144 @@
+{
+  "accroches": [
+    "Au Nigeria, la raffinerie Dangote entre en Bourse le 1er décembre.",
+    "L'offre en Bourse de la raffinerie Dangote atteint 5 850 milliards de nairas.",
+    "La raffinerie Dangote propose 4,1 milliards d'actions sur le marché financier."
+  ],
+  "titre": "Dangote entre en Bourse",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Nigerian Exchange Group",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La raffinerie Dangote entre en *Bourse*.",
+      "dit": "Au Nigeria, la raffinerie Dangote doit entrer en Bourse le 1er décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une annonce faite le *25 novembre*.",
+      "dit": "Devakumar Edwin, vice-président du groupe Dangote, l'a annoncé le 25 novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des demandes de *11,15 milliards* d'actions.",
+      "dit": "L'offre initiale porte sur 4,1 milliards d'actions à 525 nairas pièce selon Sikafinance."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2 590 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les demandes atteignent *5 850 milliards* de nairas.",
+      "dit": "Ces demandes représentent environ 2 590 milliards de francs CFA selon Arise TV."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Près de *3,8 millions* de souscripteurs.",
+      "dit": "Sikafinance compte près de 3,8 millions de souscripteurs pour cette opération."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "23 novembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La SEC valide le plan de *répartition*.",
+      "dit": "Le régulateur boursier, la SEC, a approuvé le plan le 23 novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un ticket minimum de *10 actions*.",
+      "dit": "Le ticket minimum est de 10 actions, soit environ 2 320 francs CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Priorité aux *petites* demandes.",
+      "dit": "Une priorité est prévue pour les demandes de 50 000 nairas ou moins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Jusqu'à *10 millions* de petits actionnaires.",
+      "dit": "Aliko Dangote espère atteindre jusqu'à 10 millions de petits actionnaires."
+    }
+  ]
+}

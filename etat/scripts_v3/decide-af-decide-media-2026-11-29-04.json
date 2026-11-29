@@ -1,0 +1,173 @@
+{
+  "accroches": [
+    "En Guinée, le FMI accorde 250 milliards FCFA pour 38 mois.",
+    "Le FMI approuve 250 milliards FCFA pour l'économie de la Guinée.",
+    "La Guinée décroche 250 milliards FCFA d'aide financière auprès du FMI."
+  ],
+  "titre": "FMI : 250 milliards FCFA pour la Guinée",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Conakry",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "250 milliards FCFA de prêts",
+      "dit": "En Guinée, le FMI a approuvé le 23 novembre deux accords de 38 mois pour un montant de 250 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une aide *financière* majeure",
+      "dit": "Ce financement combine la Facilité élargie de crédit et le Mécanisme élargi de crédit."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "38 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "38 milliards FCFA *versés* immédiatement",
+      "dit": "Une première somme de 38 milliards FCFA est versée tout de suite pour le budget de l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "6 parts égales",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le reste versé en *six* parts",
+      "dit": "Le reste sera versé en six parts égales, sous réserve de revues semestrielles."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "6,9 %",
+        "apres": "7,8 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une croissance *estimée* à 7,8 %",
+      "dit": "Selon le FMI, l'économie guinéenne a progressé de 6,9 % en 2025 et doit accélérer grâce à Simandou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des prévisions en *hausse* pour 2027",
+      "dit": "Les projections de l'institution financière donnent 7,2 % pour 2026 et 7,8 % pour 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réduire les *subventions* publiques",
+      "dit": "Le FMI recommande de réduire peu à peu les subventions aux carburants et à l'électricité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "D'ici 2029",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un objectif de réserves à *4,5 mois*",
+      "dit": "L'objectif est d'atteindre plus de 4,5 mois d'importations d'ici 2029, contre 2,6 mois pour 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des pénuries de *liquidités*",
+      "dit": "Le FMI note aussi que des pénuries de liquidités persistent et restent une préoccupation immédiate."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Mai 2024",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un précédent *financement* d'urgence",
+      "dit": "Cet appui financier fait suite à un précédent financement d'urgence accordé en mai 2024."
+    }
+  ]
+}

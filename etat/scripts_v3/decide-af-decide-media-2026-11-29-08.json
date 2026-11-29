@@ -1,0 +1,163 @@
+{
+  "accroches": [
+    "La Mauritanie inflige 6,19 milliards FCFA d'amendes aux opérateurs.",
+    "Six milliards d'amendes pour les télécoms en Mauritanie.",
+    "Trois opérateurs sanctionnés à hauteur de 6,19 milliards FCFA."
+  ],
+  "titre": "Amendes télécoms en Mauritanie",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Nouakchott",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Amendes de 6,19 *milliards* FCFA",
+      "dit": "La Mauritanie inflige 6,19 milliards FCFA d'amendes aux opérateurs de télécoms du pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Sanction de *l'Autorité* de régulation",
+      "dit": "Selon Ecofin Agency ce 27 novembre, l'Autorité de régulation sanctionne ainsi Mauritel, Mattel et Chinguitel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Qualité de *service* insuffisante",
+      "dit": "Le régulateur leur reproche de ne pas avoir respecté les exigences de qualité de réseau."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Évaluation dans *62* villes",
+      "dit": "Une évaluation a eu lieu en juillet et août 2025 dans 62 localités et sur 11 axes routiers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Mise en *demeure* en septembre",
+      "dit": "Une mise en demeure a suivi en septembre, avec quatre mois pour corriger les défauts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Mars 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Problèmes de *couverture* persistants",
+      "dit": "Des contrôles de suivi en février et mars 2026 ont trouvé de nombreux problèmes encore présents."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Nouveau *centre* de supervision",
+      "dit": "Mauritel a inauguré le 26 novembre un centre de supervision de son réseau pour réduire les pannes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Taxes et *électricité* rurale",
+      "dit": "La Banque mondiale soulignait en février 2025 des taxes élevées et un accès difficile à l'électricité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "34",
+        "apres": "40",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Surcoût de *34* à 40%",
+      "dit": "L'absence de raccordement électrique renchérit de 34 % à 40 % l'installation d'un site mobile."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Juin 2024",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Panne du câble *sous-marin*",
+      "dit": "Le câble sous-marin ACE est aussi tombé en panne en juin 2024, perturbant l'internet."
+    }
+  ]
+}

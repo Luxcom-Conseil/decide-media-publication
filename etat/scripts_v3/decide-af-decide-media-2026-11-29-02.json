@@ -1,0 +1,202 @@
+{
+  "accroches": [
+    "Les clients de Wave ont économisé plus d un milliard de dollars en frais.",
+    "Wave annonce un milliard d économies sur les frais de transaction.",
+    "Les utilisateurs de Wave ont économisé 599 milliards FCFA en frais."
+  ],
+  "titre": "Wave : un milliard d'économies ann.",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abidjan",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Plus d un *milliard* de dollars économisés",
+      "dit": "Les clients de Wave ont économisé plus d un milliard de dollars en frais de transaction."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "599000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Environ 599 *milliards* FCFA",
+      "dit": "Cela fait environ 599 milliards FCFA, au taux de référence de la BCE du 27 novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Annonce de *Coura* Sène à Abidjan",
+      "dit": "Ce chiffre vient de Coura Sène, le 23 novembre à Abidjan, lors de The Fintech Event, selon Sikafinance."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un chiffre non *contrôlé*",
+      "dit": "C est le chiffre de l entreprise elle même, et Sikafinance ne donne ni la période ni les pays comptés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *tarification* à 1 pourcent",
+      "dit": "Le site précise que ce montant résulte d une tarification à 1 pourcent pour les transferts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *retraits* gratuits",
+      "dit": "Les transferts coûtent donc 1 pourcent et les retraits sont gratuits selon le site Sikafinance."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Anciennes commissions de 6 à 10 *pourcent*",
+      "dit": "Avant cette offre, les travailleurs non bancarisés payaient des commissions de 6 à 10 pourcent."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "100000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Exemple sur 100 000 *FCFA*",
+      "dit": "Sur 100 000 FCFA envoyés, 1 pourcent font 1 000 FCFA, contre 6 000 à 10 000 FCFA avant."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "25 millions *d utilisateurs*",
+      "dit": "Wave compte 25 millions d utilisateurs actifs par mois dans 12 pays africains."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de 50 000 *agents*",
+      "dit": "L entreprise dispose de plus de 50 000 agents sur le continent, dont plus de 20 000 en Côte d Ivoire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "37,2",
+        "apres": "76",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Hausse de l *inclusion* financière",
+      "dit": "Katier Bamba cite une hausse de l inclusion financière dans l UEMOA, passant de 37,2 pourcent à 76 pourcent."
+    }
+  ]
+}

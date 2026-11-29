@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "Au Rwanda, le taux directeur monte à 9,5 % pour freiner l'inflation.",
+    "La banque centrale du Rwanda relève son taux directeur à 9,5 %.",
+    "Au Rwanda, le taux directeur atteint 9,5 % face à la hausse des prix."
+  ],
+  "titre": "Rwanda : l'argent coûte plus cher",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Kigali",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Au Rwanda, le taux directeur monte à 9,5 %",
+      "dit": "Au Rwanda, la banque centrale a relevé son taux directeur de 75 points de base, à 9,5 %, le 25 novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "8,75 %",
+        "apres": "9,5 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un taux en *hausse*",
+      "dit": "Il passe ainsi de 8,75 % à 9,5 %, selon les données publiées par Ecofin Agency et Financial Afrik."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'inflation atteint *19,5 %*",
+      "dit": "Cette décision répond à l'inflation, qui a atteint 19,5 % en octobre sur un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "7,3 %",
+        "apres": "21,7 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *hausse* des prix alimentaires",
+      "dit": "L'inflation alimentaire est en effet passée de 7,3 % au deuxième trimestre à 21,7 % au troisième."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "45,7 %",
+        "apres": "45 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'énergie recule *très* peu",
+      "dit": "De son côté, l'inflation de l'énergie a à peine reculé, passant de 45,7 % à 45 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "5 %",
+        "apres": "7 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *réserve* obligatoire monte",
+      "dit": "La banque a aussi relevé la réserve obligatoire des banques commerciales de 5 % à 7 % des dépôts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une météo *défavorable*",
+      "dit": "Elle explique la hausse des prix alimentaires par une météo défavorable qui a perturbé la production agricole."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "13,1 %",
+        "apres": "14,4 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prévision *révisée*",
+      "dit": "La banque révise par ailleurs sa prévision d'inflation moyenne pour 2026 de 13,1 % à 14,4 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "second semestre 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Retour *progressif*",
+      "dit": "Elle prévoit un retour progressif dans la fourchette cible à partir du second semestre 2027."
+    }
+  ]
+}
