@@ -1513,202 +1513,13 @@
       "formule": "Ordre",
       "id": "20261129-2100",
       "legende": "Arrête de chercher cette augmentation tant que tu n'as pas vu ça.\n\nAu travail, on imagine souvent qu'une promotion ou un meilleur salaire va régler tous nos soucis. Mais au bout de quelques semaines, l'effet s'estompe et la routine revient.\n\nCe phénomène s'appelle l'adaptation hédonique. Notre cerveau s'habitue très vite au confort et nous pousse à vouloir toujours plus, sans augmenter notre satisfaction réelle.\n\nPour trouver un bonheur plus durable au quotidien, privilégie les expériences partagées, les projets stimulants et les bons moments entre collègues. Les objets s'usent, mais les souvenirs restent.\n\nAs-tu déjà senti ce bonheur retomber après une hausse de salaire ?\n\n#psychologie #travail #bienetre #carriereprofessionnelle",
+      "media_id": "18130468774849537",
+      "publie_le": "2026-11-29T20:03:02+00:00",
       "quand": "2026-11-29T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de chercher cette augmentation tant que tu n'as pas vu ça."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Vouloir un meilleur salaire au travail peut détruire ton bonheur quotidien."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois qu'un nouveau poste va te rendre heureux ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "bienetre",
-          "carriereprofessionnelle"
-        ],
-        "legende": "Arrête de chercher cette augmentation tant que tu n'as pas vu ça.\n\nAu travail, on imagine souvent qu'une promotion ou un meilleur salaire va régler tous nos soucis. Mais au bout de quelques semaines, l'effet s'estompe et la routine revient.\n\nCe phénomène s'appelle l'adaptation hédonique. Notre cerveau s'habitue très vite au confort et nous pousse à vouloir toujours plus, sans augmenter notre satisfaction réelle.\n\nPour trouver un bonheur plus durable au quotidien, privilégie les expériences partagées, les projets stimulants et les bons moments entre collègues. Les objets s'usent, mais les souvenirs restent.\n\nAs-tu déjà senti ce bonheur retomber après une hausse de salaire ?",
-        "question": "As-tu déjà senti ce bonheur retomber après une hausse de salaire ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Arrête de chercher cette augmentation tant que tu n'as pas vu ça.",
-            "ecran": "Arrête de *viser* cette augmentation",
-            "emoji": "🛑",
-            "recherche": "office worker money desk",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu penses que l'argent va tout changer au bureau, mais le piège est ailleurs.",
-            "ecran": "La *troisième* erreur coûte très cher",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce mécanisme psychologique s'appelle simplement l'adaptation hédonique.",
-            "ecran": "L'*adaptation* hédonique",
-            "emoji": "🧠",
-            "recherche": "human brain animation concept",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Rappelle-toi ton dernier nouveau poste ou ta dernière hausse de salaire.",
-            "ecran": "Tu *obtiens* enfin ta promotion",
-            "emoji": "💼",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pendant une semaine, tu es au sommet. Tu te sens épanoui et très motivé.",
-            "ecran": "Au départ : la *joie* totale",
-            "emoji": "🥳",
-            "recherche": "happy worker office victory",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais un mois plus tard, la nouveauté disparaît complètement de ton esprit.",
-            "ecran": "Puis tout *retombe* très vite",
-            "emoji": "📉",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Le gros salaire devient ta nouvelle norme, et le stress du bureau revient.",
-            "ecran": "La routine *reprend* le dessus",
-            "emoji": "☕",
-            "recherche": "bored worker office coffee",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Objet/Salaire",
-            "b": "Expérience",
-            "dit": "Le plaisir d'un achat ou d'un salaire retombe vite, contrairement aux bons moments.",
-            "ecran": "Durée du *bonheur* perçu",
-            "emoji": "⚖️",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourquoi ton cerveau fait ça ? Parce qu'il s'habitue très vite aux bonnes choses.",
-            "ecran": "Ton cerveau s'*habitue* toujours",
-            "emoji": "🤷‍♂️",
-            "recherche": "confused employee looking phone",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Résultat : tu en veux toujours plus sans jamais être satisfait au quotidien.",
-            "ecran": "La course *sans* fin",
-            "emoji": "🏃‍♂️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici trois étapes concrètes pour casser ce cercle vicieux au travail.",
-            "ecran": "La méthode : 1. Moments | 2. Pauses | 3. Partage",
-            "emoji": "💡",
-            "recherche": "lightbulb idea business colleague",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Utilise ton argent pour offrir des sorties ou des activités, pas du matériel.",
-            "ecran": "Un. Investis dans des *expériences*",
-            "emoji": "🎟️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Organise des déjeuners ou des moments partagés avec tes collègues.",
-            "ecran": "Deux. Crée des *souvenirs* d'équipe",
-            "emoji": "🤝",
-            "recherche": "colleagues laughing lunch break",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Concentre ton esprit sur les relations, car leur impact dure plus longtemps.",
-            "ecran": "Trois. Nourris ta *mémoire*",
-            "emoji": "🧠",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Les souvenirs partagés durent plus longtemps que les augmentations.",
-            "ecran": "Les *souvenirs* partagés durent plus longtemps que les *augmentations*.",
-            "emoji": "📌",
-            "recherche": "thoughtful person looking window",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'adaptation hédonique au travail"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "hedonique",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgVpDdChfK2/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-24/20261129-2100.mp4"
     },
     {
@@ -5773,6 +5584,13 @@
       "media_id": "18134652463686548",
       "sujet": "sept",
       "url": "https://www.instagram.com/reel/DgVXxtNpJ67/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-11-29",
+      "media_id": "18130468774849537",
+      "sujet": "hedonique",
+      "url": "https://www.instagram.com/reel/DgVpDdChfK2/"
     }
   ]
 }
