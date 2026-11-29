@@ -1497,191 +1497,13 @@
       "formule": "Liste",
       "id": "20261129-1830",
       "legende": "3 raisons pour lesquelles tes prospects ne t'répondent jamais au premier message.\n\nUne seule démarche convainc rarement du premier coup. Le cerveau humain a besoin de temps et de plusieurs interactions avant de passer à l'action ou d'accorder sa confiance.\n\nNe te décourage pas au premier silence. La présence régulière et bienveillante finit toujours par payer.\n\nCombien de fois relances-tu un prospect avant d'abandonner ?\n\n#psychologie #entrepreneuriat #vente #conseilsvente",
+      "media_id": "18134652463686548",
+      "publie_le": "2026-11-29T17:31:53+00:00",
       "quand": "2026-11-29T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Liste",
-            "texte": "3 raisons pour lesquelles tes prospects ne t'répondent jamais au premier message."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce réflexe d'abandonner après un refus te coûte des milliers d'euros."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois qu'un prospect silencieux te rejette ? C'est tout l'inverse."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "entrepreneuriat",
-          "vente",
-          "conseilsvente"
-        ],
-        "legende": "3 raisons pour lesquelles tes prospects ne t'répondent jamais au premier message.\n\nUne seule démarche convainc rarement du premier coup. Le cerveau humain a besoin de temps et de plusieurs interactions avant de passer à l'action ou d'accorder sa confiance.\n\nNe te décourage pas au premier silence. La présence régulière et bienveillante finit toujours par payer.\n\nCombien de fois relances-tu un prospect avant d'abandonner ?",
-        "question": "Combien de fois relances-tu un prospect avant d'abandonner ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici trois raisons pour lesquelles tes prospects ne te répondent jamais au tout premier message.",
-            "ecran": "3 raisons pour lesquelles ils *ne répondent pas*",
-            "emoji": "📱",
-            "recherche": "man looking at phone stressed",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est ce que tu fais juste après avoir envoyé cette première proposition sans réponse.",
-            "ecran": "Le pire vient *après*",
-            "emoji": "🔥",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En psychologie, on observe ce phénomène grâce à la règle des 7 contacts.",
-            "ecran": "La règle des *7 contacts*",
-            "emoji": "🧠",
-            "recherche": "brain network psychology concept",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Une seule publicité ou un seul e-mail ne suffit presque jamais à convaincre quelqu'un de passer à l'action.",
-            "ecran": "Une fois ne *suffit jamais*",
-            "emoji": "📢",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "1 contact",
-            "b": "7 contacts",
-            "dit": "Le cerveau a besoin de plusieurs interactions répétées avant de faire confiance et d'acheter.",
-            "ecran": "L'impact sur *l'action*",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 7
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Imagine un client à Paris qui reçoit ton devis en plein milieu d'une journée de travail surchargée.",
-            "ecran": "Au bureau à *Paris*",
-            "emoji": "🏢",
-            "recherche": "office worker busy laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Il voit ton offre, la trouve intéressante, mais ferme son e-mail et oublie dans la minute.",
-            "ecran": "Il oublie *instantanément*",
-            "emoji": "🛒",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Toi, tu penses qu'il a refusé, alors qu'il n'a juste pas eu le temps de traiter ton message.",
-            "ecran": "Tu penses qu'il *refuse*",
-            "emoji": "❌",
-            "recherche": "sad entrepreneur desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Ne te décourage pas après un premier silence. Ce n'est pas un refus définitif.",
-            "ecran": "Un. Garde *le contact*",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Relance poliment avec des contenus utiles à intervalles réguliers.",
-            "ecran": "Deux. Reste *régulier*",
-            "emoji": "⏳",
-            "recherche": "calendar planning desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Multiplie les points de contact légitimes pour ancrer ta présence.",
-            "ecran": "Trois. Vise *7 étapes*",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici le plan : un premier envoi, puis une relance avec de la valeur, et un suivi régulier.",
-            "ecran": "Méthode : Premier envoi | Relance utile | Suivi régulier",
-            "emoji": "✅",
-            "recherche": "checklist execution business",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La présence régulière finit toujours par faire la différence auprès de tes clients.",
-            "ecran": "Ne baisse pas *les bras*",
-            "emoji": "🛡️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce n'est pas un refus, c'est juste le début.",
-            "ecran": "Ce n'est pas *un refus*, c'est juste *le début*.",
-            "emoji": "💎",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La règle des 7 contacts"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "sept",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgVXxtNpJ67/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-22/20261129-1830.mp4"
     },
     {
@@ -5438,6 +5260,13 @@
       "media_id": "18133188883887009",
       "sujet": "miroir",
       "url": "https://www.instagram.com/reel/DgUuqIZhlOR/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-11-29",
+      "media_id": "18134652463686548",
+      "sujet": "sept",
+      "url": "https://www.instagram.com/reel/DgVXxtNpJ67/"
     }
   ]
 }
