@@ -1,0 +1,176 @@
+{
+  "accroches": [
+    "Le principal taux directeur de la BCEAO s'établit à 3,00 %.",
+    "La BCEAO réunit son Comité de politique monétaire le 2 décembre 2026.",
+    "L'inflation dans la zone UEMOA est remontée à 0,4 %."
+  ],
+  "titre": "Prix de l'argent dans la zone BCEAO",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Taux directeur fixé à *3,00 %*",
+      "dit": "Le principal taux directeur de la BCEAO s'établit à 3,00 % depuis le 16 mars 2026."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Dakar",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Réunion prévue à *Dakar*",
+      "dit": "Selon le calendrier officiel de l'institution, le Comité de politique monétaire se réunit le 2 décembre 2026 à Dakar."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Burkina Faso",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Décision pour toute *l'Union*",
+      "dit": "Cette décision s'applique à l'ensemble des pays de l'Union, dont le Burkina Faso fait partie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le taux du *crédit bancaire*",
+      "dit": "Ce taux principal correspond au prix auquel la Banque centrale prête ses ressources aux banques commerciales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "3,25 %",
+        "apres": "3,00 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Taux réduit en *mars 2026*",
+      "dit": "Le 4 mars 2026, la banque centrale a baissé son taux de 3,25 % à 3,00 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "9 septembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Taux *maintenu* en septembre",
+      "dit": "De son côté, la réunion du 9 septembre 2026 a décidé de maintenir le taux au même niveau."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Inflation à *0,4 %*",
+      "dit": "D'après le communiqué du 9 septembre, l'inflation dans l'Union est remontée à 0,4 % au deuxième trimestre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prix de l'*alimentation* en hausse",
+      "dit": "La BCEAO explique cette remontée par la hausse des prix du transport, du logement, de la viande et des légumes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Risques sur le *Moyen-Orient*",
+      "dit": "L'institution prévient également que la crise au Moyen-Orient fait peser des risques de hausse des prix."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Taux client *non précisé*",
+      "dit": "Le communiqué ne donne aucun chiffre sur les taux que les banques appliquent directement à leurs clients."
+    }
+  ]
+}

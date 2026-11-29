@@ -1,0 +1,202 @@
+{
+  "accroches": [
+    "La SOSUCO vise près de 100 000 tonnes de sucre par an.",
+    "La production de sucre visée passe de 50 000 à 100 000 tonnes.",
+    "La Chambre de commerce a visité la SOSUCO le 16 novembre 2026."
+  ],
+  "titre": "Sucre : l'objectif change en route",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Burkina Faso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Près de *100 000* tonnes de sucre",
+      "dit": "La SOSUCO vise près de 100 000 tonnes de sucre par an au Burkina Faso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un objectif multiplié *par deux*",
+      "dit": "Cet objectif dépasse largement les 50 000 tonnes annoncées en février dernier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "16 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Visite officielle ce *16 novembre*",
+      "dit": "Ce nouveau chiffre a été donné le lundi 16 novembre 2026 par la direction."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une visite de la *Chambre* consulaire",
+      "dit": "C'était lors d'une visite de la Chambre de commerce et d'industrie du Burkina Faso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Deux unités industrielles *visitées*",
+      "dit": "La délégation s'est rendue à la SOSUCO et à la Minoterie du Faso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Dans la région des *Tannounyan*",
+      "dit": "Ces deux unités industrielles sont situées dans la région des Tannounyan."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des défis pour la *filière*",
+      "dit": "Parmi les défis, le directeur général de la SOSUCO a cité la rénovation de l'usine."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Trouver des *partenaires*",
+      "dit": "Il a demandé l'appui de la Chambre consulaire pour trouver des partenaires financiers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "À la Minoterie du *Faso*",
+      "dit": "À la MINOFA, le directeur général a présenté les investissements en cours."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "800",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le sucre en carreau à *800* francs",
+      "dit": "Le prix autorisé est de 800 francs pour le sucre en carreau à Ouagadougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "650",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le kilo de granulé à *650* francs",
+      "dit": "Le kilogramme de sucre granulé est fixé à 650 francs dans la même ville."
+    }
+  ]
+}

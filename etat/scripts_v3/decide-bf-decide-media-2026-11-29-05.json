@@ -1,0 +1,185 @@
+{
+  "accroches": [
+    "Un déficit de 4 700 mètres cubes d'eau par jour frappe Koudougou.",
+    "La production d'eau de Koudougou atteint 10 300 mètres cubes par jour.",
+    "Le ministre Ismaël Sombié a lancé les travaux d'eau à Koudougou."
+  ],
+  "titre": "Koudougou veut combler son déficit d'eau",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Koudougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un *déficit* de 4 700 mètres cubes par jour",
+      "dit": "Un déficit de 4 700 mètres cubes d'eau par jour frappe Koudougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La capacité est de *10 300* mètres cubes",
+      "dit": "La capacité de production actuelle de la ville est de 10 300 mètres cubes d'eau par jour."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les besoins sont de *15 000* mètres cubes",
+      "dit": "Les besoins sont quant à eux estimés à 15 000 mètres cubes, soit un tiers manquant."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Burkina Faso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le ministre Ismaël Sombié a *lancé* les travaux",
+      "dit": "Le mercredi 25 novembre 2026, le ministre Ismaël Sombié a lancé les travaux de renforcement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Quatre *électropompes* de 250 mètres cubes",
+      "dit": "Selon le quotidien Sidwaya, le chantier prévoit l'installation de quatre électropompes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le traitement doit aussi être *renforcé*",
+      "dit": "Le traitement de l'eau doit également être renforcé avec un décanteur plus grand."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Trois filtres sous *pression* seront installés",
+      "dit": "Trois filtres sous pression doivent être installés pour améliorer la qualité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une conduite sur *4 211* mètres de long",
+      "dit": "Pour la distribution, une conduite est prévue sur 4 211 mètres vers les zones à desservir."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La cuve de l'ancien *château* d'eau",
+      "dit": "Les travaux comprennent aussi la réhabilitation de la cuve de l'ancien château d'eau."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les habitants de la région du *Nando*",
+      "dit": "Les habitants de Koudougou, dans la région du Nando, sont les premiers concernés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le ministre a demandé de respecter les *délais*",
+      "dit": "Le journal ne précise pas le coût des travaux, mais le ministre a exigé le respect des délais."
+    }
+  ]
+}
