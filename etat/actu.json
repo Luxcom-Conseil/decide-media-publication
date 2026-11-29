@@ -47,7 +47,15 @@
   "https://www.bfmtv.com/economie/entreprises/transports/paris-dit-adieu-a-une-madeleine-de-proust-apres-126-ans-de-service-le-ticket-de-metro-en-carton-tirera-sa-reverence-mi-decembre_AD-202611280212.html",
   "https://www.lefigaro.fr/conso/il-y-a-eu-un-malentendu-la-loterie-belge-annonce-par-erreur-que-plus-de-350-000-joueurs-ont-gagne-a-l-euromillions-20261126",
   "https://www.franceinfo.fr/replay-magazine/france-2/envoye-special/video-elles-l-ont-depouille-quand-la-fille-d-une-victime-d-abus-de-faiblesse-constate-de-massifs-transferts-d-argent-au-benefice-de-ses-voisines_8297763.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D",
-  "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/s-p-maintient-la-note-de-la-france-mais-menace-de-la-degrader-la-faute-a-une-politique-economique-qui-soigne-le-mal-par-le-mal-selon-eric-coquerel_8304498.html#xtor=RSS-3-%5Beconomie%5D"
+  "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/s-p-maintient-la-note-de-la-france-mais-menace-de-la-degrader-la-faute-a-une-politique-economique-qui-soigne-le-mal-par-le-mal-selon-eric-coquerel_8304498.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/le-coup-de-pouce-au-smic-sera-d-au-moins-0-6-confirme-le-ministre-du-travail_8305569.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.20minutes.fr/economie/4266250-20261127-pib-recule-troisieme-trimestre-france-entre-legere-recession?at_medium=display&at_campaign=149",
+  "https://www.bfmtv.com/economie/video-black-friday-et-fetes-de-fin-d-annee-les-commercants-esperent-renouer-avec-une-activite-soutenue-apres-plusieurs-semaines-difficiles_VN-202611290114.html",
+  "https://www.bfmtv.com/economie/economie-social/france/ce-sera-le-premier-depuis-2012-jean-pierre-farandou-confirme-un-coup-de-pouce-au-smic-d-au-moins-0-6-et-presse-les-branches-de-negocier-pour-relever-leurs-minima_AD-202611290193.html",
+  "https://www.bfmtv.com/economie/economie-social/finances-publiques/la-copie-gouvernementale-nous-parait-absolument-insoutenable-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales-dans-le-budget-2027_AD-202611290259.html",
+  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/affaire-robert-boulin-tout-reprendre-a-zero-une-autopsie-ordonnee-47-ans-apres-sa-mort_8306124.html#xtor=RSS-3-%5Bfaits-divers%5D",
+  "https://www.franceinfo.fr/culture/jeux-video/gta-vi/un-jeune-homme-tres-talentueux-qui-est-arion-kurtaj-le-hackeur-a-l-origine-de-la-fuite-de-gta-vi-condamne-a-sept-ans-de-prison_8300019.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
+  "https://www.franceinfo.fr/economie/greve/la-mobilisation-sociale-du-1er-decembre-n-aura-pas-d-impact-sur-les-transports-selon-la-sncf-et-la-ratp_8305848.html#xtor=RSS-3-%5Beconomie%5D"
  ],
  "journal": [
   {
@@ -385,6 +393,62 @@
    "code": "2a",
    "nom": "actu-2026-11-29-7-2a",
    "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/s-p-maintient-la-note-de-la-france-mais-menace-de-la-degrader-la-faute-a-une-politique-economique-qui-soigne-le-mal-par-le-mal-selon-eric-coquerel_8304498.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-11-30",
+   "creneau": 0,
+   "code": "1a",
+   "nom": "actu-2026-11-30-0-1a",
+   "url": "https://www.franceinfo.fr/economie/le-coup-de-pouce-au-smic-sera-d-au-moins-0-6-confirme-le-ministre-du-travail_8305569.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-11-30",
+   "creneau": 1,
+   "code": "1b",
+   "nom": "actu-2026-11-30-1-1b",
+   "url": "https://www.20minutes.fr/economie/4266250-20261127-pib-recule-troisieme-trimestre-france-entre-legere-recession?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-11-30",
+   "creneau": 2,
+   "code": "5b",
+   "nom": "actu-2026-11-30-2-5b",
+   "url": "https://www.bfmtv.com/economie/video-black-friday-et-fetes-de-fin-d-annee-les-commercants-esperent-renouer-avec-une-activite-soutenue-apres-plusieurs-semaines-difficiles_VN-202611290114.html"
+  },
+  {
+   "jour": "2026-11-30",
+   "creneau": 3,
+   "code": "6a",
+   "nom": "actu-2026-11-30-3-6a",
+   "url": "https://www.bfmtv.com/economie/economie-social/france/ce-sera-le-premier-depuis-2012-jean-pierre-farandou-confirme-un-coup-de-pouce-au-smic-d-au-moins-0-6-et-presse-les-branches-de-negocier-pour-relever-leurs-minima_AD-202611290193.html"
+  },
+  {
+   "jour": "2026-11-30",
+   "creneau": 4,
+   "code": "2c",
+   "nom": "actu-2026-11-30-4-2c",
+   "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/la-copie-gouvernementale-nous-parait-absolument-insoutenable-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales-dans-le-budget-2027_AD-202611290259.html"
+  },
+  {
+   "jour": "2026-11-30",
+   "creneau": 5,
+   "code": "3b",
+   "nom": "actu-2026-11-30-5-3b",
+   "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/affaire-robert-boulin-tout-reprendre-a-zero-une-autopsie-ordonnee-47-ans-apres-sa-mort_8306124.html#xtor=RSS-3-%5Bfaits-divers%5D"
+  },
+  {
+   "jour": "2026-11-30",
+   "creneau": 6,
+   "code": "4a",
+   "nom": "actu-2026-11-30-6-4a",
+   "url": "https://www.franceinfo.fr/culture/jeux-video/gta-vi/un-jeune-homme-tres-talentueux-qui-est-arion-kurtaj-le-hackeur-a-l-origine-de-la-fuite-de-gta-vi-condamne-a-sept-ans-de-prison_8300019.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D"
+  },
+  {
+   "jour": "2026-11-30",
+   "creneau": 7,
+   "code": "2b",
+   "nom": "actu-2026-11-30-7-2b",
+   "url": "https://www.franceinfo.fr/economie/greve/la-mobilisation-sociale-du-1er-decembre-n-aura-pas-d-impact-sur-les-transports-selon-la-sncf-et-la-ratp_8305848.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ],
  "programmes": [
@@ -818,14 +882,16 @@
    "nom": "actu-2026-11-29-0-1b",
    "reseau": "tiktok",
    "buffer": "6b0b59531a50ad405072b80a",
-   "heure": "2026-11-29T07:30:00+01:00"
+   "heure": "2026-11-29T07:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-11-29",
    "nom": "actu-2026-11-29-1-1c",
    "reseau": "tiktok",
    "buffer": "6b0b595564285fb3374214df",
-   "heure": "2026-11-29T09:00:00+01:00"
+   "heure": "2026-11-29T09:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-11-29",
@@ -839,21 +905,24 @@
    "nom": "actu-2026-11-29-2-2b",
    "reseau": "tiktok",
    "buffer": "6b0b595b64285fb33742160c",
-   "heure": "2026-11-29T10:30:00+01:00"
+   "heure": "2026-11-29T10:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-11-29",
    "nom": "actu-2026-11-29-3-4c",
    "reseau": "tiktok",
    "buffer": "6b0b595e5e276ead9fdd0210",
-   "heure": "2026-11-29T14:00:00+01:00"
+   "heure": "2026-11-29T14:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-11-29",
    "nom": "actu-2026-11-29-4-5a",
    "reseau": "tiktok",
    "buffer": "6b0b59606deb644351e5e11b",
-   "heure": "2026-11-29T16:30:00+01:00"
+   "heure": "2026-11-29T16:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-11-29",
@@ -867,14 +936,16 @@
    "nom": "actu-2026-11-29-5-6c",
    "reseau": "tiktok",
    "buffer": "6b0b596664285fb337421885",
-   "heure": "2026-11-29T18:00:00+01:00"
+   "heure": "2026-11-29T18:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-11-29",
    "nom": "actu-2026-11-29-6-7a",
    "reseau": "tiktok",
    "buffer": "6b0b59681a50ad405072bed3",
-   "heure": "2026-11-29T19:30:00+01:00"
+   "heure": "2026-11-29T19:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-11-29",
@@ -888,7 +959,85 @@
    "nom": "actu-2026-11-29-7-2a",
    "reseau": "tiktok",
    "buffer": "6b0b596d1a50ad405072c2de",
-   "heure": "2026-11-29T22:00:00+01:00"
+   "heure": "2026-11-29T22:00:00+01:00",
+   "envoye": true
+  },
+  {
+   "jour": "2026-11-30",
+   "nom": "actu-2026-11-30-0-1a",
+   "reseau": "tiktok",
+   "buffer": "6b0cadf429c771e720e58b60",
+   "heure": "2026-11-30T07:30:00+01:00"
+  },
+  {
+   "jour": "2026-11-30",
+   "nom": "actu-2026-11-30-1-1b",
+   "reseau": "tiktok",
+   "buffer": "6b0cadf729c771e720e58c16",
+   "heure": "2026-11-30T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-11-30",
+   "nom": "actu-2026-11-30-1-1b",
+   "reseau": "youtube",
+   "youtube": "NexAuIkXk4U",
+   "heure": "2026-11-30T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-11-30",
+   "nom": "actu-2026-11-30-2-5b",
+   "reseau": "tiktok",
+   "buffer": "6b0cadfdfdca5b48940e9c6e",
+   "heure": "2026-11-30T10:30:00+01:00"
+  },
+  {
+   "jour": "2026-11-30",
+   "nom": "actu-2026-11-30-3-6a",
+   "reseau": "tiktok",
+   "buffer": "6b0cae0029c771e720e5910c",
+   "heure": "2026-11-30T14:00:00+01:00"
+  },
+  {
+   "jour": "2026-11-30",
+   "nom": "actu-2026-11-30-4-2c",
+   "reseau": "tiktok",
+   "buffer": "6b0cae02f3fb6202567500fd",
+   "heure": "2026-11-30T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-11-30",
+   "nom": "actu-2026-11-30-4-2c",
+   "reseau": "youtube",
+   "youtube": "Jc_G07MXQLI",
+   "heure": "2026-11-30T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-11-30",
+   "nom": "actu-2026-11-30-5-3b",
+   "reseau": "tiktok",
+   "buffer": "6b0cae0729c771e720e5934b",
+   "heure": "2026-11-30T18:00:00+01:00"
+  },
+  {
+   "jour": "2026-11-30",
+   "nom": "actu-2026-11-30-6-4a",
+   "reseau": "tiktok",
+   "buffer": "6b0cae093e3c740122f40130",
+   "heure": "2026-11-30T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-11-30",
+   "nom": "actu-2026-11-30-6-4a",
+   "reseau": "youtube",
+   "youtube": "i2Mb_OGyC6s",
+   "heure": "2026-11-30T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-11-30",
+   "nom": "actu-2026-11-30-7-2b",
+   "reseau": "tiktok",
+   "buffer": "6b0cae0f3e3c740122f40460",
+   "heure": "2026-11-30T22:00:00+01:00"
   }
  ]
 }
