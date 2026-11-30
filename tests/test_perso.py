@@ -239,9 +239,12 @@ def test_travail_et_foi_apres_les_sujets_travail(tmp_path, monkeypatch):
                     encoding="utf-8")
     plan = planifier(CFG, lambda _: None, datetime(2026, 11, 8, 7, 0, tzinfo=timezone.utc), tmp_path / "plan.json")
     foi = [x["sujet"] for x in plan if PAR_ID[x["sujet"]][1] == "foi"]
-    assert foi == [s[0] for s in SUJETS_FOI[:len(foi)]] and 6 <= len(foi) <= 8  # un Reel par jour, dans l'ordre
+    assert foi == [s[0] for s in SUJETS_FOI[:len(foi)]] and 12 <= len(foi) <= 16  # deux Reels par jour, dans l'ordre
     assert "Travail et foi" in fiche(PAR_ID[foi[0]]) and "3.23" in fiche(PAR_ID[foi[0]])
-    assert all(len({x["quand"][:10] for x in plan if x["sujet"] in foi}) == len(foi) for _ in [0])  # jamais deux le même jour
+    par_jour = {}
+    for x in plan:
+        par_jour.setdefault(x["quand"][:10], []).append(PAR_ID[x["sujet"]][1] == "foi")
+    assert all(sum(v) <= 2 for v in par_jour.values())  # le troisième Reel du jour reste ordinaire
 
 
 def test_avant_epuisement_du_travail_pas_de_foi(tmp_path, monkeypatch):
