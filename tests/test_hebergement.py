@@ -52,7 +52,7 @@ def test_depots_successifs_gardent_tout(depot, tmp_path, monkeypatch):
     assert not list((pc / ".medias").iterdir()) and not list((actions / ".medias").iterdir())
 
 
-def test_depot_concurrent_refuse_puis_refait_sans_rien_effacer(depot, tmp_path, monkeypatch):
+def test_depot_concurrent_refuse_puis_refait_sans_rien_effacer(depot, tmp_path, monkeypatch, capsys):
     """A lit la branche ; B dépose pendant que A prépare son commit ; la poussée de A est refusée, A relit et refait."""
     origine, (pc, actions) = depot
     jour = date(2026, 11, 24)
@@ -79,6 +79,9 @@ def test_depot_concurrent_refuse_puis_refait_sans_rien_effacer(depot, tmp_path, 
     assert urls == {"a.mp4": "https://exemple/2026-11-24/a.mp4"}
     assert {"2026-11-24/depart.mp4", "2026-11-24/a.mp4", "2026-11-24-discours/b.mp4"} <= contenu(origine)
     assert len(git(origine, "rev-list", "medias").splitlines()) == 1  # toujours un seul commit
+    sortie = capsys.readouterr().out  # la collision évitée se lit dans le journal
+    assert "hébergement : un autre dépôt est passé pendant celui de 2026-11-24 (1 fichier(s))" in sortie
+    assert "hébergement : 2026-11-24 déposé au 2e essai, après 1 collision(s) évitée(s)" in sortie
 
 
 def test_anciens_jours_toujours_retires(depot, tmp_path, monkeypatch):

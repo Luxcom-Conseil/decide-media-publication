@@ -114,9 +114,15 @@ def mettre_en_ligne(fichiers: list[Path], jour: date, attente_max: int = 300, no
     Plusieurs tâches peuvent déposer en même temps (antennes, lots, PC et GitHub Actions) : chaque dépôt repart du
     dernier état de la branche, et recommence si un autre est passé entre la lecture et la poussée."""
     _nettoyer_restes()
+    dossier_cible = nom_dossier or jour.isoformat()
     for n in range(essais):
         if _deposer(fichiers, jour, nom_dossier):
+            if n:  # « hébergement : » se retrouve dans les journaux GitHub Actions (bilan des collisions évitées)
+                print(f"    hébergement : {dossier_cible} déposé au {n + 1}e essai, après {n} collision(s) évitée(s)",
+                      flush=True)
             break
+        print(f"    hébergement : un autre dépôt est passé pendant celui de {dossier_cible} ({len(fichiers)} fichier(s))"
+              f" — refus sans rien effacer, essai {n + 2}/{essais}", flush=True)
         time.sleep(3 + random.uniform(0, 4) * (n + 1))  # un autre dépôt vient de passer : on relit et on refait
     else:
         raise RuntimeError(f"médias non déposés : la branche {BRANCHE} a changé à chacun des {essais} essais")
