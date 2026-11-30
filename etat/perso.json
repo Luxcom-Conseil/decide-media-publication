@@ -4298,12 +4298,13 @@
     },
     {
       "angle": "",
-      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-29/20261206-1830.jpg",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261206-1830-r.jpg",
       "format": "court",
       "formule": "Liste",
       "id": "20261206-1830",
       "legende": "3 choses que tu fais sans t'en rendre compte quand tu dois choisir. Trop d'options finissent par bloquer notre capacité à agir au quotidien.\n\nEn limitant les choix et en éliminant le superflu, tu gagnes un temps précieux pour avancer.\n\nQuel est le sujet sur lequel tu mets le plus de temps à te décider ?\n\n#psychologie #productivite #cerveau #developpementpersonnel",
       "quand": "2026-12-06T18:30:00+01:00",
+      "refait_le": "2026-11-30T23:29:48+00:00",
       "script": {
         "accroches": [
           {
@@ -4410,8 +4411,773 @@
       },
       "statut": "programme",
       "sujet": "paradoxe_choix",
-      "timbre": "habituelle",
-      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-29/20261206-1830.mp4"
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261206-1830-r.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261206-2100.jpg",
+      "format": "long",
+      "formule": "Ordre",
+      "id": "20261206-2100",
+      "legende": "Arrête d'acheter quoi que ce soit tant que tu n'as pas vu ça.\n\nUne chose nous paraît différente selon ce à quoi on la compare. C'est l'effet de contraste. Dans un magasin ou au travail, notre cerveau prend des repères immédiats qui faussent notre jugement.\n\nPour montrer la valeur de ton travail, montre toujours l'état initial. Et avant d'acheter, compare avec ce dont tu as réellement besoin, pas avec l'article voisin placé là exprès.\n\nAs-tu déjà acheté un objet juste parce qu'il semblait moins cher qu'un autre à côté ?\n\n#psychologie #influence #decisions",
+      "quand": "2026-12-06T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Ordre",
+            "texte": "Arrête d'acheter quoi que ce soit tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Comparer au mauvais endroit peut te faire perdre beaucoup d'argent."
+          },
+          {
+            "formule": "Démasquer",
+            "texte": "Les vendeurs utilisent ce piège visuel sur toi tous les jours."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "influence",
+          "decisions"
+        ],
+        "legende": "Arrête d'acheter quoi que ce soit tant que tu n'as pas vu ça.\n\nUne chose nous paraît différente selon ce à quoi on la compare. C'est l'effet de contraste. Dans un magasin ou au travail, notre cerveau prend des repères immédiats qui faussent notre jugement.\n\nPour montrer la valeur de ton travail, montre toujours l'état initial. Et avant d'acheter, compare avec ce dont tu as réellement besoin, pas avec l'article voisin placé là exprès.\n\nAs-tu déjà acheté un objet juste parce qu'il semblait moins cher qu'un autre à côté ?",
+        "question": "As-tu déjà acheté un objet juste parce qu'il semblait moins cher qu'un autre à côté ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Arrête d'acheter quoi que ce soit tant que tu n'as pas vu cette vidéo.",
+            "ecran": "Arrête d'acheter sans *savoir* ça",
+            "emoji": "🛑",
+            "recherche": "man shopping looking at price tag",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est la troisième astuce que je vais te donner juste après.",
+            "ecran": "Un piège *très* discret",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce phénomène mental a un nom bien précis : l'effet de contraste.",
+            "ecran": "L'effet de *contraste*",
+            "emoji": "🧠",
+            "recherche": "brain perception visual effect",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Une chose nous paraît tout à fait différente selon l'élément auquel on la compare.",
+            "ecran": "Tout est *question* de comparaison",
+            "emoji": "🛒",
+            "recherche": "supermarket shelves clothes store",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au magasin, un objet te semble bon marché juste parce qu'il est placé à côté d'un autre très cher.",
+            "ecran": "Le produit *très* cher",
+            "emoji": "🏷️",
+            "recherche": "expensive luxury item price label",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau ne juge jamais une valeur de manière absolue, il cherche toujours un repère proche.",
+            "ecran": "Ton cerveau se *trompe*",
+            "emoji": "📱",
+            "recherche": "thinking man looking at smartphone",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Objet isolé",
+            "b": "Avec repère",
+            "dit": "La même option paraît minuscule à côté d'une option géante, mais énorme si elle est isolée.",
+            "ecran": "La *perception* de la valeur",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au travail, tes efforts semblent faibles si tu ne montres pas le problème qu'il y avait avant.",
+            "ecran": "Aussi au *travail*",
+            "emoji": "💼",
+            "recherche": "office worker meeting room",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, tu peux utiliser ce mécanisme à ton avantage et éviter les pièges au quotidien.",
+            "ecran": "Comment *reprendre* le contrôle",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Pour faire valoir un progrès ou un travail, montre d'abord clairement la situation de départ.",
+            "ecran": "Un. *Montre* le point de départ",
+            "emoji": "1️⃣",
+            "recherche": "person presenting laptop screen",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Avant d'acheter un objet, ne le compare pas au produit d'à côté, mais à tes vrais besoins.",
+            "ecran": "Deux. *Change* de référence",
+            "emoji": "2️⃣",
+            "recherche": "thoughtful person choosing store",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Isole le produit de son contexte de vente pour évaluer sa vraie valeur pour toi.",
+            "ecran": "Repères : Vrai besoin | Isolation | Valeur réelle",
+            "emoji": "📋",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En gardant tes propres critères en tête, tu ne te feras plus influencer par les fausses affaires.",
+            "ecran": "Ne te laisse plus *avoir*",
+            "emoji": "🛡️",
+            "recherche": "confident person walking street",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ne compare que ce qui compte vraiment pour toi.",
+            "ecran": "Ne compare que ce qui *compte* vraiment pour toi.",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'effet de contraste"
+      },
+      "statut": "programme",
+      "sujet": "contraste",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261206-2100.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261207-1230.jpg",
+      "format": "long",
+      "formule": "Démasquer",
+      "id": "20261207-1230",
+      "legende": "Les entreprises utilisent ton environnement pour te faire craquer sans que tu le voies.\n\nNous pensons souvent que l'échec vient d'un manque de volonté. En réalité, notre cadre de vie décide pour nous.\n\nPour réussir, rends les bonnes habitudes visibles et faciles, et cache les mauvaises.\n\nQuelle habitude tu vas cacher dès ce soir dans ta maison ? ðŸ åŸº\n\n#psychologie #developpementpersonnel #habitudes #productivite",
+      "quand": "2026-12-07T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "DÃ©masquer",
+            "texte": "Les entreprises utilisent ton environnement pour te faire craquer."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Compter sur ta seule volontÃ© va ruiner tous tes efforts."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu penses que tu manques de discipline ? C'est faux."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "developpementpersonnel",
+          "habitudes",
+          "productivite"
+        ],
+        "legende": "Les entreprises utilisent ton environnement pour te faire craquer sans que tu le voies.\n\nNous pensons souvent que l'échec vient d'un manque de volonté. En réalité, notre cadre de vie décide pour nous.\n\nPour réussir, rends les bonnes habitudes visibles et faciles, et cache les mauvaises.\n\nQuelle habitude tu vas cacher dès ce soir dans ta maison ? ðŸ åŸº",
+        "question": "Quelle habitude tu vas cacher dès ce soir dans ta maison ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Les entreprises utilisent ton environnement pour te faire craquer sans que tu le voies.",
+            "ecran": "Les entreprises te *manipulent* chaque jour",
+            "emoji": "ðŸ”",
+            "recherche": "person looking at phone",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu penses que c'est de ta faute.",
+            "ecran": "Et le pire arrive *bientÃ´t*",
+            "emoji": "â°",
+            "recherche": "stressed person office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Notre environnement influence nos comportements beaucoup plus que notre simple volontÃ©.",
+            "ecran": "Ton cerveau choisit la *facilitÃ©*",
+            "emoji": "ðŸ§ ",
+            "recherche": "brain thinking digital",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Regarde au bureau ou dans ta cuisine. Le paquet de gÃ¢teaux est toujours sous tes yeux.",
+            "ecran": "Le paquet de gÃ¢teaux en *évidence*",
+            "emoji": "ðŸ¯",
+            "recherche": "woman kitchen cookies",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton tÃ©lÃ©phone est posÃ© juste Ã  cÃ´tÃ© de toi sur la table du salon.",
+            "ecran": "Le tÃ©lÃ©phone toujours Ã  *portÃ©e*",
+            "emoji": "ðŸ“±",
+            "recherche": "man smartphone sofa",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au supermarchÃ©, les produits les plus transformÃ©s sont placÃ©s exactement Ã  hauteur de tes yeux.",
+            "ecran": "Au supermarchÃ© tout est *calculÃ©*",
+            "emoji": "ðŸ›ï¸",
+            "recherche": "supermarket aisle shopping",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu te bats contre ton propre cerveau chaque jour et tu finis par t'épuiser pour rien.",
+            "ecran": "Ce n'est pas un manque de *discipline*",
+            "emoji": "ðŸš«",
+            "recherche": "tired worker desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La solution n'est pas de forcer, mais de modifier ton espace de vie pour gagner.",
+            "ecran": "Il faut changer ta *stratégie*",
+            "emoji": "💡",
+            "recherche": "light bulb idea",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Première étape. Rends la bonne habitude visible et facile à mettre en place.",
+            "ecran": "Rends la bonne habitude *visible*",
+            "emoji": "✅",
+            "recherche": "fresh fruit bowl kitchen",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pose une bouteille d'eau ou un bol de fruits directement sur ton bureau.",
+            "ecran": "Mets les fruits sur la *table*",
+            "emoji": "🍎",
+            "recherche": "water bottle desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deuxième étape. Rends la mauvaise habitude cachée et le plus difficile possible.",
+            "ecran": "Cache la mauvaise habitude *loin*",
+            "emoji": "❌",
+            "recherche": "hiding snacks cupboard",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Range les gÃ¢teaux au fond d'un placard haut et éteins tes notifications le soir.",
+            "ecran": "Range les tentations dans un *placard*",
+            "emoji": "📦",
+            "recherche": "closed wooden cabinet",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Modifie ton environnement pour que ton cerveau choisisse la bonne option sans effort.",
+            "ecran": "Modifie ton environnement pour *réussir*",
+            "emoji": "🎯",
+            "recherche": "target arrow success",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'environnement dÃ©cide"
+      },
+      "statut": "programme",
+      "sujet": "environnement",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261207-1230.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261207-1830.jpg",
+      "format": "long",
+      "formule": "Contre-pied",
+      "id": "20261207-1830",
+      "legende": "Tu crois travailler pour ton patron ? C'est tout l'inverse !\n\nTravailler uniquement pour la reconnaissance du chef ou des collègues mène souvent à la frustration et à l'épuisement. Quand le regard des autres devient notre seule motivation, on perd le sens de notre effort.\n\nEn appliquant le principe de Colossiens 3.23, nous choisissons de faire chaque tâche avec excellence, comme pour le Seigneur. Dédier sa journée dès le matin et soigner même les dossiers invisibles transforme notre quotidien au bureau.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #motivation #viechretienne #developpementpersonnel",
+      "quand": "2026-12-07T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois travailler pour ton patron ? C'est l'inverse."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Travailler juste pour plaire aux hommes détruit ta motivation."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de travailler pour ton chef tant que tu n'as pas vu ça."
+          }
+        ],
+        "hashtags": [
+          "foiettravail",
+          "motivation",
+          "viechretienne",
+          "developpementpersonnel"
+        ],
+        "legende": "Tu crois travailler pour ton patron ? C'est tout l'inverse !\n\nTravailler uniquement pour la reconnaissance du chef ou des collègues mène souvent à la frustration et à l'épuisement. Quand le regard des autres devient notre seule motivation, on perd le sens de notre effort.\n\nEn appliquant le principe de Colossiens 3.23, nous choisissons de faire chaque tâche avec excellence, comme pour le Seigneur. Dédier sa journée dès le matin et soigner même les dossiers invisibles transforme notre quotidien au bureau.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu crois travailler pour ton patron ? C'est tout l'inverse !",
+            "ecran": "Tu *crois* travailler pour ton patron ?",
+            "emoji": "🤯",
+            "recherche": "man stressed office desk",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand tu donnes tout uniquement pour qu'un chef te remarque ou te félicite, tu finis vite épuisé.",
+            "ecran": "Le piège du *regard* des autres",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le patron ne voit pas tes efforts, un collègue prend le crédit, et tu perds le goût de bien faire.",
+            "ecran": "La *frustration* s'installe au bureau",
+            "emoji": "😮‍💨",
+            "recherche": "corporate worker frustrated computer",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est qu'on finit par bâcler les tâches que personne ne surveille.",
+            "ecran": "Et le pire arrive *bientôt*...",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais si tu changes ton intention au travail, absolument tout ton quotidien prend une autre dimension.",
+            "ecran": "Un *changement* de perspective radical",
+            "emoji": "💡",
+            "recherche": "happy worker light bulb",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Colossiens 3:23 : « Tout ce que vous faites, faites-le de bon coeur, comme pour le Seigneur et non pour des hommes. »",
+            "ecran": "Colossiens 3:23 : « Tout ce que vous faites, faites-le de bon coeur, comme pour le Seigneur et non pour des hommes. »",
+            "emoji": "📖",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Colossiens chapitre 3 verset 23 nous rappelle que ton travail ne dépend plus seulement des hommes.",
+            "ecran": "Ton *vrai* destinataire change tout",
+            "emoji": "🕊️",
+            "recherche": "man looking peaceful window",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu ne remplis plus ce fichier Excel pour plaire au chef, mais comme une offrande pour Dieu.",
+            "ecran": "Même dans la tâche *ingrate*",
+            "emoji": "🧹",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Pour les hommes",
+            "b": "Pour Dieu",
+            "dit": "La motivation humaine s'éteint vite, alors que servir Dieu donne une énergie inépuisable.",
+            "ecran": "Pour qui *travailles*-tu ?",
+            "emoji": "⚖️",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La qualité de ce que tu accomplis devient une question d'intégrité personnelle et de foi.",
+            "ecran": "Retrouve ton *excellence* personnelle",
+            "emoji": "🚀",
+            "recherche": "confident businessman smiling",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici deux réflexes concrets à appliquer dès demain matin dans ton entreprise ou sur ton chantier.",
+            "ecran": "Mon plan d'action : 1. Dédier sa journée | 2. Faire le dur travail | 3. Soigner le caché",
+            "emoji": "📝",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Avant de commencer ta journée, dédie ton travail à Dieu dans une courte prière.",
+            "ecran": "Un : *dédie* ta journée",
+            "emoji": "1️⃣",
+            "recherche": "man morning coffee reflection",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Fais la tâche la plus ingrate avec le même soin que celle qui se voit de tous.",
+            "ecran": "Deux : soigne *l'invisible*",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si les critiques arrivent, tu restes serein parce que tu sais pour qui tu travailles vraiment.",
+            "ecran": "Protège ta *paix* intérieure",
+            "emoji": "🛡️",
+            "recherche": "walking in street calm",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton attitude exemplaire finira toujours par inspirer tes collègues autour de toi au quotidien.",
+            "ecran": "Sois une *lumière* exemplaire",
+            "emoji": "✨",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Travailler comme pour Dieu"
+      },
+      "statut": "programme",
+      "sujet": "foi_sens_travail",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261207-1830.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261207-2100.jpg",
+      "format": "long",
+      "formule": "Révélation",
+      "id": "20261207-2100",
+      "legende": "Ce petit réflexe te coûte plus cher que tu ne crois.\n\nL'inquiétude pour le lendemain finit toujours par nous voler l'énergie dont nous avons besoin aujourd'hui, que ce soit au bureau, sur un chantier ou dans un commerce.\n\nPour retrouver la paix, essaie cette astuce dès ce soir : pose par écrit tes trois prochaines tâches, confie-les simplement, puis passe à autre chose.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foietravail #developpementpersonnel #sagesse #entrepreneur #vieprofessionnelle",
+      "quand": "2026-12-07T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe te coûte plus cher que tu ne crois."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Travailler avec angoisse peut détruire ta paix intérieure."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu penses devoir t'inquiéter pour demain ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "foietravail",
+          "developpementpersonnel",
+          "sagesse",
+          "entrepreneur",
+          "vieprofessionnelle"
+        ],
+        "legende": "Ce petit réflexe te coûte plus cher que tu ne crois.\n\nL'inquiétude pour le lendemain finit toujours par nous voler l'énergie dont nous avons besoin aujourd'hui, que ce soit au bureau, sur un chantier ou dans un commerce.\n\nPour retrouver la paix, essaie cette astuce dès ce soir : pose par écrit tes trois prochaines tâches, confie-les simplement, puis passe à autre chose.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce petit réflexe te coûte plus cher que tu ne crois chaque jour.",
+            "ecran": "Ce réflexe te *coûte* cher",
+            "emoji": "💸",
+            "recherche": "man stressed phone",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu penses déjà aux dossiers du lendemain pendant ton week-end.",
+            "ecran": "Le piège de *demain*",
+            "emoji": "⏳",
+            "recherche": "worried worker desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "L'inquiétude pour demain vole l'énergie dont on a besoin aujourd'hui au travail.",
+            "ecran": "L'énergie *volée*",
+            "emoji": "📉",
+            "recherche": "tired employee office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu arrives fatigué en réunion avec ton patron parce que tu as trop gambergé la veille.",
+            "ecran": "Au *bureau*",
+            "emoji": "💼",
+            "recherche": "business meeting tense",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ou alors sur le chantier, tu n'arrives pas à te concentrer sur la tâche en cours.",
+            "ecran": "Sur le *chantier*",
+            "emoji": "🏗️",
+            "recherche": "construction worker thinking",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Même dans ton commerce, tu penses aux chiffres de la semaine prochaine au lieu de servir le client présent.",
+            "ecran": "Dans le *commerce*",
+            "emoji": "🏪",
+            "recherche": "shopkeeper worried",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La Bible nous invite à changer totalement cette mauvaise habitude dans notre vie professionnelle.",
+            "ecran": "Le principe *biblique*",
+            "emoji": "🧠",
+            "recherche": "open bible light",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Matthieu 6.34 : Ne vous inquiétez donc pas du lendemain; car le lendemain aura soin de lui-même.",
+            "ecran": "Matthieu 6.34",
+            "emoji": "📖",
+            "recherche": "reading bible closeup",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La suite est claire : à chaque jour suffit sa peine. C'est une vraie libération pour nous.",
+            "ecran": "A chaque jour *sa peine*",
+            "emoji": "✅",
+            "recherche": "peaceful worker smiling",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici l'astuce simple à tester dès ce soir pour appliquer cela concrètement.",
+            "ecran": "Écris tes *tâches*",
+            "emoji": "✍️",
+            "recherche": "writing notebook pen",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le soir, écris les trois tâches de demain, confie-les à Dieu dans une courte prière.",
+            "ecran": "Confie-les dans la *prière*",
+            "emoji": "🙏",
+            "recherche": "praying hands notebook",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Puis arrête d'y penser et profite de ta soirée pour te reposer en toute sérénité.",
+            "ecran": "Arrête d'y *penser*",
+            "emoji": "🛑",
+            "recherche": "relaxing home evening",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ne vous inquiétez donc pas du lendemain, chaque jour suffit sa peine pour avancer.",
+            "ecran": "La paix au *travail*",
+            "emoji": "💡",
+            "recherche": "sunset office window",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Travailler sans angoisse"
+      },
+      "statut": "programme",
+      "sujet": "foi_inquietude",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261207-2100.mp4"
     }
   ],
   "publications": [
