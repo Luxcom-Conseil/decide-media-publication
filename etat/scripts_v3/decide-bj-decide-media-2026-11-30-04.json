@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "Aucune augmentation des taux d'imposition n'est prévue dans le budget 2027 au Bénin.",
+    "Le projet de loi de finances 2027 au Bénin exclut toute hausse des impôts existants.",
+    "Les députés béninois doivent voter le projet de loi de finances le 8 décembre 2026."
+  ],
+  "titre": "Budget 2027 au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Aucune hausse des *impôts*",
+      "dit": "Aucune augmentation des taux d'imposition n'est prévue dans le projet de loi de finances 2027 au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "8 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vote prévu le *8 décembre*",
+      "dit": "Ce texte n'est pas encore une loi car les députés doivent le voter, et le vote est prévu le 8 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Trois *exonérations* reconduites",
+      "dit": "Trois exonérations fiscales importantes sont reconduites pour soutenir les ménages et les entreprises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Véhicules neufs *exonérés*",
+      "dit": "Les véhicules neufs importés, fabriqués ou vendus au Bénin restent ainsi totalement exonérés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Gaz comprimé à *moindre coût*",
+      "dit": "Les récipients pour gaz comprimé et leurs accessoires gardent le même régime pour maintenir un coût bas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Quatorze mesures *nouvelles*",
+      "dit": "De son côté, le gouvernement annonce quatorze mesures nouvelles dans ce projet de budget."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Dispense de *pénalités*",
+      "dit": "Les contribuables inconnus du fisc qui se déclarent spontanément seront dispensés de pénalités de retard."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "300000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Commandes en ligne jusqu'à *300 000 FCFA*",
+      "dit": "Les commandes en ligne auprès de commerçants locaux agréés jusqu'à 300 000 FCFA n'auront ni TVA ni douane."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er janvier",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Application du *1er janvier*",
+      "dit": "Comme les années précédentes, ces exonérations devraient couvrir la période du 1er janvier au 31 décembre."
+    }
+  ]
+}

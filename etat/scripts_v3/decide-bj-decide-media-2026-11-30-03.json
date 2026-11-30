@@ -1,0 +1,134 @@
+{
+  "accroches": [
+    "500 FCFA suffisent pour créer une carte virtuelle MoMo-Mastercard au Bénin.",
+    "MTN a lancé le 26 novembre 2026 une carte virtuelle pour payer en ligne.",
+    "Plus de 200 000 cartes ont été émises pendant la phase pilote au Bénin."
+  ],
+  "titre": "Payer en ligne sans banque",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "500 FCFA pour une *carte* virtuelle",
+      "dit": "500 FCFA suffisent pour créer une carte virtuelle MoMo-Mastercard lancée le 26 novembre 2026 à Cotonou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "12 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Valable *douze* mois sans crédit",
+      "dit": "Cette carte est valable douze mois et ne donne aucun crédit selon les précisions de l'opérateur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Solde plafonné à *deux* millions",
+      "dit": "Le solde est plafonné à deux millions de FCFA sur le compte de l'utilisateur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Cumul mensuel de *dix* millions",
+      "dit": "Le cumul mensuel des paiements et des rechargements atteint dix millions de FCFA au maximum."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Commission de *0,5 %* par rechargement",
+      "dit": "Chaque rechargement supporte une commission de 0,5 % d'après la grille tarifaire communiquée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 300",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Frais de *1,5 %* par paiement",
+      "dit": "Chaque achat entraîne des frais de 1,5 %, par exemple 300 FCFA pour un paiement de 20 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Trois acteurs se *partagent* le travail",
+      "dit": "MTN gère le programme, Orabank émet la carte et Mastercard fournit son réseau international."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Plus d'un *million* de cartes visées",
+      "dit": "Plus de 200 000 cartes ont déjà été émises en phase pilote et MTN vise plus d'un million."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Création via *application* ou code",
+      "dit": "La création se fait depuis l'application MoMo ou avec le code étoile 880 dièse selon l'opérateur."
+    }
+  ]
+}
