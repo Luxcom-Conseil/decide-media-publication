@@ -445,6 +445,8 @@ def planifier(cfg: dict, log, maintenant: datetime | None = None, chemin: Path =
     """Choisit sujet, angle, formule d'accroche et format pour chaque horaire libre des 7 prochains jours ; écrit le plan
     pour les tâches de rendu. Test décidé au bilan du 3/11 : sur 3 Reels, un sur le travail, un court (30 à 35 s), un
     ordinaire ; les rôles tournent d'un jour à l'autre pour que l'heure de publication ne fausse pas la comparaison.
+    Bilan du 30/11 (trois périodes concordantes) : le format court plafonne (médiane 128 vues, 4 enregistrements pour
+    12 Reels), le travail porte le compte. Depuis : deux Reels sur trois sur le travail, un ordinaire, tous longs.
     Le rôle et la formule dépendent du jour et de l'horaire (pas du rang dans le plan) : la production est quotidienne
     depuis le 8/11 et ne fabrique souvent que le 7ᵉ jour.
     S'y ajoutent, au plus perso.refaire_par_jour, les Reels programmés qui ont reçu la voix habituelle faute de quota de
@@ -459,11 +461,11 @@ def planifier(cfg: dict, log, maintenant: datetime | None = None, chemin: Path =
     for quand in creneaux_semaine(cfg, maintenant, etat.creneaux_pris()):
         local = quand.astimezone(tz)
         jour, k = local.date().toordinal(), horaires.index(local.strftime("%H:%M"))
-        role = (k - jour) % 3  # 0 = travail, 1 = court, 2 = ordinaire
-        sujet, angle = prochain_travail(publies) if role == 0 else prochain(publies)
+        role = (k - jour) % 3  # 0 et 1 = travail, 2 = ordinaire (bilan du 30/11) ; plus de format court
+        sujet, angle = prochain_travail(publies) if role < 2 else prochain(publies)
         publies.append(sujet[0])
         plan.append({"id": quand.strftime("%Y%m%d-%H%M"), "quand": quand.isoformat(), "sujet": sujet[0], "angle": angle,
-                     "format": "court" if role == 1 else "long", "formule": FORMULES[(3 * jour + k) % len(FORMULES)][0]})
+                     "format": "long", "formule": FORMULES[(3 * jour + k) % len(FORMULES)][0]})
     if p.get("voix_gemini"):
         limite = maintenant + timedelta(hours=12)
         for x in [x for x in etat.d["planning"] if x.get("statut") == "programme" and x.get("timbre") == "habituelle"

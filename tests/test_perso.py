@@ -90,10 +90,11 @@ def test_plan_un_tiers_de_chaque_role_sans_lien_avec_l_heure(tmp_path, monkeypat
     monkeypatch.setattr(perso.EtatPerso.__init__, "__defaults__", (tmp_path / "absent.json",))
     plan = planifier(CFG, lambda _: None, datetime(2026, 11, 8, 7, 0, tzinfo=timezone.utc), tmp_path / "plan.json")
     assert len(plan) == 21
-    courts = [x for x in plan if x["format"] == "court"]
-    assert len(courts) == 7
-    assert {x["quand"][11:16] for x in courts} == {"12:30", "18:30", "21:00"}
-    assert sum(PAR_ID[x["sujet"]][1] == "travail" or x["angle"] == ANGLES[1] for x in plan) >= 7
+    assert all(x["format"] == "long" for x in plan)  # plus de format court depuis le bilan du 30/11
+    travail = [x for x in plan if PAR_ID[x["sujet"]][1] == "travail" or x["angle"] == ANGLES[1]]
+    assert len(travail) >= 14
+    ordinaires = [x for x in plan if x not in travail]
+    assert {x["quand"][11:16] for x in ordinaires} == {"12:30", "18:30", "21:00"}
     assert len({x["formule"] for x in plan}) == 7
 
 
