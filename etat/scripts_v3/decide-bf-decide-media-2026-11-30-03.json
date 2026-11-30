@@ -1,0 +1,187 @@
+{
+  "accroches": [
+    "Dix-sept commerces ont été fermés après un contrôle de cent cinquante-deux boutiques.",
+    "Dix-sept commerces ont été fermés pour non-respect des prix et vente de produits périmés.",
+    "Un commerçant récidiviste a été condamné à des travaux d'intérêt général."
+  ],
+  "titre": "Prix : 17 commerces fermés après contrôles",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "17 *commerces* fermés au Burkina",
+      "dit": "Dix-sept commerces ont été fermés au Burkina Faso après le contrôle de cent cinquante-deux établissements."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "23 au 27 nov 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Contrôles du *23 au 27 novembre*",
+      "dit": "Ces inspections ont eu lieu du 23 au 27 novembre 2026 à Laba, Tita et Pouni."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prix *illicites* et périmés",
+      "dit": "Selon les autorités locales, des infractions concernent des prix illicites sur le gaz et le ciment."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Marchandises *prohibées* et périmées",
+      "dit": "Les agents ont aussi trouvé des produits périmés et des marchandises interdites à la vente."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Dans la province du *Passoré*",
+      "dit": "Dans la province du Passoré, les équipes ont contrôlé 90 commerçants entre le 25 et le 27 novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "5 *points de vente* fermés",
+      "dit": "Cinq points de vente ont été fermés dans les localités de Kinguia, Minissia et La-Toden."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Travaux d'intérêt *général*",
+      "dit": "De son côté, la brigade mobile de contrôle indique qu'un commerçant récidiviste a été sanctionné."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "2 *boutiques* scellées",
+      "dit": "Ses deux boutiques ont été fermées et il a été réquisitionné pour des travaux d'intérêt général."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Gaz 6 kg : *2 000 FCFA*",
+      "dit": "La brigade rappelle les prix officiels : 2 000 FCFA pour la bouteille de gaz butane de 6 kilos."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5 500",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Gaz 12 kg : *5 500 FCFA*",
+      "dit": "Le tarif réglementé est fixé à 5 500 FCFA pour la bouteille de 12 kilos."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Numéro vert *80 00 11 84*",
+      "dit": "Pour signaler une fraude, trois numéros verts existent, dont le 80 00 11 84, le 80 00 11 85 et le 80 00 11 86."
+    }
+  ]
+}

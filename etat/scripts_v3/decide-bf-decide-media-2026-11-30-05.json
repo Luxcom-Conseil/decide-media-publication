@@ -1,0 +1,171 @@
+{
+  "accroches": [
+    "Jinkasan demande 10 % d'acompte pour réserver un achat groupé.",
+    "Un produit de 15 000 FCFA nécessite 1 500 FCFA d'acompte.",
+    "Les frais de dossier d'assurance coûtent 2 000 FCFA chez Jinkasan."
+  ],
+  "titre": "Jinkasan : le fonctionnement des achats",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Un acompte de *10 %* requis",
+      "dit": "Jinkasan demande un acompte de 10 % pour réserver une place lors d'un achat groupé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 500",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un premier versement de *1 500 FCFA*",
+      "dit": "Selon Lefaso.net ce 23 novembre 2026, un article à 15 000 FCFA exige 1 500 FCFA d'acompte."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Se regrouper pour *payer moins*",
+      "dit": "Le principe repose sur le regroupement de plusieurs clients pour obtenir un prix réduit."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "13 500",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Règlement des *13 500 FCFA*",
+      "dit": "Le solde de 13 500 FCFA est réglé quand le groupe est formé et avant la livraison."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bobo-Dioulasso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Livraison offerte à *Bobo-Dioulasso*",
+      "dit": "La livraison est gratuite dans la ville de Bobo-Dioulasso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Frais d'expédition *ailleurs*",
+      "dit": "En dehors de cette ville, les frais de transport restent à la charge du client."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 2 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Dossier d'assurance à *2 000 FCFA*",
+      "dit": "Pour les assurances auto et moto, les frais de dossier s'élèvent à 2 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Quatre *univers* proposés",
+      "dit": "La plateforme regroupe les achats, les assurances, les cotisations et l'événementiel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prix de l'*innovation*",
+      "dit": "Jinkasan a reçu le prix ANPFI pour l'innovation financière inclusive."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Délai",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Délai de *remboursement*",
+      "dit": "L'article ne précise pas le délai de restitution de l'acompte si le groupe échoue."
+    }
+  ]
+}

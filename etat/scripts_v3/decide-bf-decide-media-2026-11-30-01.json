@@ -1,0 +1,163 @@
+{
+  "accroches": [
+    "La douane burkinabè a mobilisé 132 milliards FCFA en novembre 2026.",
+    "L'objectif de la douane était fixé à 122 milliards FCFA.",
+    "Octobre avait fait mieux avec plus de 141 milliards FCFA."
+  ],
+  "titre": "Douane au Burkina Faso",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "132 milliards FCFA en *novembre*.",
+      "dit": "La Douane burkinabè a mobilisé 132 milliards FCFA en novembre 2026, avant la clôture des comptes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un *dépassement* de 10 milliards.",
+      "dit": "La prévision du mois était de 122 milliards FCFA selon un message du directeur général Yves Kafando."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "141 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Octobre avait fait *mieux*.",
+      "dit": "Octobre avait fait mieux avec plus de 141 milliards FCFA mobilisés pour une prévision de 121 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un taux de *116* pour cent.",
+      "dit": "Ce mois d'octobre affichait ainsi un taux de réalisation de 116 pour cent selon Burkina24."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "20",
+        "apres": "10",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *marge* baisse en novembre.",
+      "dit": "Novembre arrive donc sous octobre et la marge sur l'objectif passe de plus de 20 milliards à 10 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'objectif de l'année a *changé*.",
+      "dit": "La loi de finances initiale fixait l'objectif annuel à 1 367 milliards FCFA pour l'ensemble de l'exercice."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 407 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Porté à *1 407* milliards.",
+      "dit": "La loi de finances rectificative le porte ensuite à 1 407 milliards FCFA selon les mêmes documents."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "29 novembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des chiffres publiés le *29* novembre.",
+      "dit": "Ces chiffres proviennent d'annonces de l'administration des douanes publiées le 29 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les comptes peuvent encore *bouger*.",
+      "dit": "Étant donnés avant la clôture des comptes, le chiffre de novembre peut encore évoluer d'ici la fin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Alimente le *budget* de l'État.",
+      "dit": "Ce qui est encaissé sur les marchandises qui entrent et sortent du pays alimente directement le budget."
+    }
+  ]
+}
