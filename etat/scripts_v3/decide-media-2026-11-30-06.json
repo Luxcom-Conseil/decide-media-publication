@@ -1,0 +1,123 @@
+{
+  "accroches": [
+    "3,4 % de croissance au premier trimestre 2026 au Cameroun.",
+    "La croissance du Cameroun atteint 3,4 % sur un an.",
+    "Le PIB réel du Cameroun progresse de 3,4 %."
+  ],
+  "titre": "Croissance au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La croissance atteint *3,4 %* au Cameroun.",
+      "dit": "La croissance du PIB réel au Cameroun s'établit à 3,4 % sur un an au premier trimestre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un chiffre proche de *2025*.",
+      "dit": "Selon l'Institut national de la statistique, ce taux est comparable aux 3,5 % de l'ensemble de l'année 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "5 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Hausse de *1,6 %* sur un trimestre.",
+      "dit": "L'institut a publié ce bilan le 5 novembre 2026 en signalant une hausse de 1,6 % par rapport au trimestre précédent."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les services progressent de *4,6 %*.",
+      "dit": "Dans le détail, les services affichent une progression de 4,6 % sur un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le secteur secondaire monte de *2,9 %*.",
+      "dit": "De son côté, le secteur secondaire qui regroupe les industries, les mines et la construction monte de 2,9 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le secteur primaire gagne *0,7 %*.",
+      "dit": "Pour sa part, le secteur primaire incluant l'agriculture et l'élevage progresse plus modestement de 0,7 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'investissement privé bondit de *12,3 %*.",
+      "dit": "Côté dépenses, l'investissement privé affiche une hausse marquée de 12,3 % sur un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'investissement public recule de *15,9 %*.",
+      "dit": "À l'inverse, l'investissement public recule de 15,9 % sur la même période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les importations montent de *22,8 %*.",
+      "dit": "Les importations croissent de 22,8 % sur un an et progressent ainsi plus vite que les exportations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Trois trimestres",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La suite attendue avec les *trois trimestres*.",
+      "dit": "L'institut précise que la croissance définitive de l'année 2026 ne sera connue qu'après les trois trimestres suivants."
+    }
+  ]
+}
