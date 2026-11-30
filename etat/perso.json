@@ -1545,115 +1545,13 @@
       "formule": "Contre-pied",
       "id": "20261130-1830",
       "legende": "Tu crois que toujours dire oui protège tes relations ? C'est tout l'inverse.\n\nDire oui à tout par peur de décevoir finit par t'épuiser et abîmer tes liens. Tu accumules de la rancœur sans oser l'exprimer.\n\nPour te protéger, sépare la demande de la relation. Refuse le service demandé tout en montrant ton affection à la personne.\n\nTu arrives à dire non sans culpabiliser ?\n\n#psychologie #relations #assertivite #développementpersonnel #conseil",
+      "media_id": "18135642502665710",
+      "publie_le": "2026-11-30T17:31:57+00:00",
       "quand": "2026-11-30T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que dire oui protège tes relations ? C'est l'inverse."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe de dire oui te coûte plus cher que tu ne crois."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de dire oui à tout tant que tu n'as pas vu ça."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "relations",
-          "assertivite",
-          "développementpersonnel",
-          "conseil"
-        ],
-        "legende": "Tu crois que toujours dire oui protège tes relations ? C'est tout l'inverse.\n\nDire oui à tout par peur de décevoir finit par t'épuiser et abîmer tes liens. Tu accumules de la rancœur sans oser l'exprimer.\n\nPour te protéger, sépare la demande de la relation. Refuse le service demandé tout en montrant ton affection à la personne.\n\nTu arrives à dire non sans culpabiliser ?",
-        "question": "Tu arrives à dire non sans culpabiliser ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu crois que toujours dire oui protège tes relations ? C'est tout l'inverse.",
-            "ecran": "Dire *oui* abîme tes relations ?",
-            "emoji": "😱",
-            "recherche": "stressed person smiling",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Savoir dire non est indispensable pour te préserver et garder des liens sains.",
-            "ecran": "Apprends à *dire non*",
-            "emoji": "🧠",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu acceptes un service le soir alors que tu es épuisé, juste par peur d'abîmer un lien.",
-            "ecran": "Accepter par *peur* de décevoir",
-            "emoji": "📱",
-            "recherche": "tired worker phone",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais dire oui à tout t'épuise et finit par créer de la rancœur envers les autres.",
-            "ecran": "L'épuisement *abîme* tout",
-            "emoji": "🔥",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici la méthode. Un : refuse la demande exacte. Deux : valorise la personne.",
-            "ecran": "Méthode : Refuser la demande | Valoriser le lien",
-            "emoji": "💡",
-            "recherche": "man talking friendly",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Dis simplement : Je ne peux pas cette fois, mais je pense fort à toi.",
-            "ecran": "« Pas cette *fois* »",
-            "emoji": "💬",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Dis non à la demande, pas à la personne.",
-            "ecran": "Dis non à la *demande*, pas à la personne.",
-            "emoji": "🎯",
-            "recherche": "confident person smiling",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Savoir dire non"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "dire_non",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgX8m8YoZV_/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-24/20261130-1830.mp4"
     },
     {
@@ -5419,6 +5317,13 @@
       "media_id": "17917555386470886",
       "sujet": "perte",
       "url": "https://www.instagram.com/reel/DgXTYuTBiXz/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-11-30",
+      "media_id": "18135642502665710",
+      "sujet": "dire_non",
+      "url": "https://www.instagram.com/reel/DgX8m8YoZV_/"
     }
   ]
 }
