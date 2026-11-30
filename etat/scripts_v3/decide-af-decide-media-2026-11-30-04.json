@@ -1,0 +1,157 @@
+{
+  "accroches": [
+    "La nouvelle mine d'or de Douta prévoit 919 milliards de FCFA de retombées.",
+    "Au Sénégal, 1 800 emplois sont annoncés pour le projet aurifère de Douta.",
+    "L'investissement global pour la mine d'or de Douta atteint 151 milliards de FCFA."
+  ],
+  "titre": "Nouvelle mine d'or au Sénégal",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Saraya",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La mine de Douta générera 919 *milliards* de FCFA.",
+      "dit": "Au Sénégal, la future mine d'or de Douta prévoit 919 milliards de FCFA de retombées pour l'État."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Sénégal",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le *Président* a posé la pierre.",
+      "dit": "Le président Bassirou Diomaye Faye a posé la première pierre de ce site vendredi dernier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La mine est située à *Saraya*.",
+      "dit": "L'exploitation minière est installée dans la commune de Khossanto, dans le département de Saraya."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "151 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un investissement de 151 *milliards*.",
+      "dit": "L'investissement global pour lancer le chantier est évalué à 151 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "1 800 *emplois* directs et indirects.",
+      "dit": "Le projet devrait créer environ 1 800 emplois directs et indirects pendant ses différentes phases."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des réserves de 1,2 *million* d'onces.",
+      "dit": "Le sous-sol renferme des réserves estimées à 1,2 million d'onces d'or au total."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "13 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La mine active pendant 13 *ans*.",
+      "dit": "La production devrait durer 13 ans, avec un rythme de 100 000 onces extraites chaque année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "660 *milliards* pour le contenu local.",
+      "dit": "Le projet prévoit 660 milliards de FCFA de contribution directe au contenu local sénégalais."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *partenariat* entre deux compagnies.",
+      "dit": "L'exploitation est portée par un partenariat entre International Mining Company et African Star Resources."
+    }
+  ]
+}

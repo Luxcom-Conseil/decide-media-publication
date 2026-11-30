@@ -1,0 +1,144 @@
+{
+  "accroches": [
+    "En Algérie, le dollar s'échange à 249 dinars sur le marché parallèle.",
+    "Le dollar atteint 249 dinars le 29 novembre 2026 à Alger.",
+    "Un dollar vaut 249 dinars sur le marché parallèle en Algérie."
+  ],
+  "titre": "Le dinar glisse face au dollar",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Alger",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "En Algérie, le dollar à *249 dinars*.",
+      "dit": "En Algérie, le dollar s'est échangé à 249 dinars sur le marché parallèle le 29 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un record au square *Port-Saïd*.",
+      "dit": "Ce nouveau record historique a été relevé au square Port-Saïd à Alger, selon le site TSA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "24900",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Cela fait *24 900 dinars* pour cent dollars.",
+      "dit": "Cette hausse représente une somme de 24 900 dinars pour 100 dollars sur ce marché."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le dollar a gagné *3 dinars*.",
+      "dit": "En moins d'un mois, le dollar a ainsi gagné 3 dinars, soit environ 1,2 % de hausse."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "27 novembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le taux officiel atteint *137,04 dinars*.",
+      "dit": "Au taux officiel fixé par la Banque d'Algérie, le dollar valait 137,04 dinars le 27 novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'écart reste *très large* entre les marchés.",
+      "dit": "L'écart entre les deux marchés reste très large pour la monnaie américaine."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un écart estimé à *81 pourcent*.",
+      "dit": "Selon Algérie 360, cet écart était estimé à environ 81 % pour le dollar au 4 novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'euro atteint *276,5 dinars*.",
+      "dit": "Pour l'euro, TSA relève 276,5 dinars sur le marché parallèle le 29 novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "28 novembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'euro officiel à *150,35 dinars*.",
+      "dit": "Au taux officiel, l'euro a atteint 150,35 dinars le 28 novembre dernier."
+    }
+  ]
+}

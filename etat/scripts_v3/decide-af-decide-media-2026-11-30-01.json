@@ -1,0 +1,190 @@
+{
+  "accroches": [
+    "L'Éthiopie veut effacer 12 % de son eurobond de 1 milliard de dollars.",
+    "L'Éthiopie propose de restructurer sa dette en défaut depuis décembre 2023.",
+    "L'Éthiopie offre de nouveaux titres pour régler 527 milliards FCFA de dette."
+  ],
+  "titre": "L'Éthiopie rogne sa dette",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "L'Éthiopie veut *effacer* 12 % de sa dette",
+      "dit": "L'Éthiopie veut effacer 12 % de son eurobond de 1 milliard de dollars."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "599 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Échange contre *527 milliards* FCFA",
+      "dit": "Le 25 novembre 2026, le pays a proposé d'échanger 599 milliards FCFA contre 527 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "décembre 2023",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un eurobond en *défaut* depuis 2023",
+      "dit": "Selon Ecofin Agency, cette offre vise à restructurer son unique eurobond, en défaut depuis décembre 2023."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Taux abaissé à *6,15 %*",
+      "dit": "Les nouvelles obligations ont une échéance au 15 juillet 2029, avec un taux annuel réduit à 6,15 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "59 500 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Paiement de *59,5 milliards* FCFA d'intérêts",
+      "dit": "Addis-Abeba prévoit aussi de régulariser 59,5 milliards FCFA d'intérêts restés impayés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 0,5 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prime de *0,5 %* pour les participants",
+      "dit": "Les créanciers qui acceptent avant le 11 décembre 2026 reçoivent une prime égale à 0,5 % du capital."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "45 %",
+        "apres": "75 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Accord requis de *75 %* du capital",
+      "dit": "L'opération exige l'accord de 75 % du capital, alors qu'un comité détenant 45 % a déjà donné son appui."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "octobre 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Refus d'une *décote* de 15 % en 2025",
+      "dit": "En octobre 2025, les créanciers avaient rejeté une première proposition avec une décote de 15 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5 030 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Dette publique *restructurée* en 2025",
+      "dit": "En juillet 2025, l'Éthiopie avait déjà restructuré 5 030 milliards FCFA auprès de ses créanciers publics."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Fonds monétaire international",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Le *FMI* vise une dette soutenable",
+      "dit": "Selon le FMI, le pays est en situation de surendettement mais vise un niveau soutenable d'ici juillet 2028."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "18 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Règlement prévu le *18 décembre* 2026",
+      "dit": "Si l'accord est validé, le règlement officiel de la transaction doit intervenir le 18 décembre 2026."
+    }
+  ]
+}

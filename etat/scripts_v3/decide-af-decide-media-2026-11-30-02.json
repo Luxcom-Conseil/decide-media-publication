@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "Au Cameroun, le budget prévisionnel atteint 9 761,7 milliards FCFA en 2027.",
+    "Le Cameroun prévoit un budget de 9 761,7 milliards FCFA pour 2027.",
+    "9 761,7 milliards FCFA : c'est le budget prévu au Cameroun pour 2027."
+  ],
+  "titre": "Le budget camerounais en 2027",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un budget de *9 761,7 milliards* FCFA",
+      "dit": "Au Cameroun, le budget prévisionnel atteint 9 761,7 milliards FCFA en 2027 selon Sika Finance."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "29 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un texte *déposé* au Parlement",
+      "dit": "Ce projet de loi de finances a été rapporté le 29 novembre 2026 et doit être examiné au Parlement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "9 576",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le budget général à *9 576 milliards*",
+      "dit": "Sur ce montant total, le budget général représente 9 576 milliards FCFA pour l'année prochaine."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "185,7",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des comptes d'affectation *spéciale*",
+      "dit": "Les comptes d'affectation spéciale, réservés à des dépenses précises, s'élèvent à 185,7 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "6 045,4",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des recettes de *6 045,4 milliards*",
+      "dit": "Les recettes et revenus propres de l'État sont projetés à 6 045,4 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une hausse de *17,8 %* des emprunts",
+      "dit": "Le complément provient des emprunts, qui affichent une hausse de 17,8 % par rapport à 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5 080,5",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des recettes fiscales en *hausse*",
+      "dit": "Les recettes fiscales sont attendues à 5 080,5 milliards FCFA, soit une progression de 5,2 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5 114,9",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des dépenses courantes de *5 114,9 milliards*",
+      "dit": "Côté dépenses, les charges courantes constituent la principale composante avec 5 114,9 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "64",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*64 milliards* pour la reconstruction",
+      "dit": "Le texte réserve 64 milliards FCFA pour reconstruire les régions de l'Extrême-Nord, du Nord-Ouest et du Sud-Ouest."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "50",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*50 milliards* pour l'emploi des jeunes",
+      "dit": "Il prévoit également 50 milliards FCFA pour l'autonomisation des femmes et l'emploi des jeunes."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "L'Algérie dispense de contrôle fiscal les fonds régularisés à 8 %.",
+    "L'Algérie exempte de contrôle fiscal certains contribuables jusqu'en 2030.",
+    "Un impôt libératoire de 8 % protège les contribuables algériens."
+  ],
+  "titre": "Algérie : le fisc tend la main",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Algeria",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "L'Algérie dispense de *contrôle* les fonds régularisés",
+      "dit": "L'Algérie dispense de contrôle fiscal les contribuables qui ont régularisé leurs fonds à 8 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2030",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *immunité* fiscale jusqu'en 2030",
+      "dit": "Selon le site TSA, ces personnes sont dispensées d'audits et de contrôles sur place pour 2028, 2029 et 2030."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les normes de *2027* précisées plus tard",
+      "dit": "Pour l'année 2027, les normes exactes seront précisées ultérieurement par une note d'orientation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "8 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un impôt *unique* fixé à 8 %",
+      "dit": "La mesure découle de la loi de finances pour 2026 qui a créé cette procédure exceptionnelle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Paiement unique avant le 31 *décembre*",
+      "dit": "Le paiement de l'impôt unique doit s'effectuer en un seul versement au plus tard le 31 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les contribuables *concernés* par la mesure",
+      "dit": "Sont concernées les personnes physiques domiciliées en Algérie et les personnes morales de droit algérien."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une déclaration sans *justificatif* initial",
+      "dit": "La déclaration se dépose en deux exemplaires à la recette des impôts sans exigence de justificatif."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plusieurs *secteurs* exclus du dispositif",
+      "dit": "Plusieurs catégories sont exclues, notamment le secteur pétrolier et les fabricants de tabac."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les sommes pénales *exclues* de la régularisation",
+      "dit": "De surcroît, les sommes issues d'infractions pénales ne peuvent pas faire l'objet de cette régularisation."
+    }
+  ]
+}
