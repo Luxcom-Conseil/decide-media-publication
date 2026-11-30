@@ -91,7 +91,7 @@ def test_plan_un_tiers_de_chaque_role_sans_lien_avec_l_heure(tmp_path, monkeypat
     plan = planifier(CFG, lambda _: None, datetime(2026, 11, 8, 7, 0, tzinfo=timezone.utc), tmp_path / "plan.json")
     assert len(plan) == 21
     assert all(x["format"] == "long" for x in plan)  # plus de format court depuis le bilan du 30/11
-    travail = [x for x in plan if PAR_ID[x["sujet"]][1] == "travail" or x["angle"] == ANGLES[1]]
+    travail = [x for x in plan if PAR_ID[x["sujet"]][1] in ("travail", "foi") or x["angle"] == ANGLES[1]]
     assert len(travail) >= 14
     ordinaires = [x for x in plan if x not in travail]
     assert {x["quand"][11:16] for x in ordinaires} == {"12:30", "18:30", "21:00"}
@@ -225,3 +225,27 @@ def test_publication_sans_doublon(tmp_path, monkeypatch):
                              datetime(2026, 11, 16, 20, 5, tzinfo=timezone.utc))
     x = json.loads(etat.read_text(encoding="utf-8"))["planning"][0]
     assert envois == [] and x["statut"] == "publie" and x["media_id"] == "42" and "script" not in x
+
+
+def test_travail_et_foi_apres_les_sujets_travail(tmp_path, monkeypatch):
+    import json
+
+    import agent.perso as perso
+    from agent.perso_sujets import SUJETS_FOI
+    etat = tmp_path / "etat.json"
+    monkeypatch.setattr(perso.EtatPerso.__init__, "__defaults__", (etat,))
+    travail = [s[0] for s in SUJETS if s[1] == "travail"]
+    etat.write_text(json.dumps({"planning": [], "publications": [{"jour": "2026-11-01", "sujet": s} for s in travail]}),
+                    encoding="utf-8")
+    plan = planifier(CFG, lambda _: None, datetime(2026, 11, 8, 7, 0, tzinfo=timezone.utc), tmp_path / "plan.json")
+    foi = [x["sujet"] for x in plan if PAR_ID[x["sujet"]][1] == "foi"]
+    assert foi == [s[0] for s in SUJETS_FOI[:len(foi)]] and 6 <= len(foi) <= 8  # un Reel par jour, dans l'ordre
+    assert "Travail et foi" in fiche(PAR_ID[foi[0]]) and "3.23" in fiche(PAR_ID[foi[0]])
+    assert all(len({x["quand"][:10] for x in plan if x["sujet"] in foi}) == len(foi) for _ in [0])  # jamais deux le même jour
+
+
+def test_avant_epuisement_du_travail_pas_de_foi(tmp_path, monkeypatch):
+    import agent.perso as perso
+    monkeypatch.setattr(perso.EtatPerso.__init__, "__defaults__", (tmp_path / "absent.json",))
+    plan = planifier(CFG, lambda _: None, datetime(2026, 11, 8, 7, 0, tzinfo=timezone.utc), tmp_path / "plan.json")
+    assert not any(PAR_ID[x["sujet"]][1] == "foi" for x in plan[:7])

@@ -24,6 +24,7 @@ CATEGORIES = {
     "corps": "Corps et esprit",
     "ecrans": "Écrans et réseaux sociaux",
     "reussir": "Réussir sur la durée",
+    "foi": "Travail et foi",  # hors rotation ordinaire : sujets dans SUJETS_FOI
 }
 
 # Un sujet déjà traité revient avec un angle différent : même mécanisme, autres situations, autre accroche.
@@ -568,7 +569,102 @@ SUJETS: list[tuple[str, str, str, str, str]] = [
      "Pendant un repas ou une discussion importante, range ton téléphone hors de vue."),
 ]
 
-PAR_ID = {s[0]: s for s in SUJETS}
+# Travail et foi (demande de Stéphane, 30/11/2026) : quand les sujets « travail » sont traités, les Reels sur le travail
+# passent à ces sujets, dans cet ordre : le travail et la foi, puis la foi en Dieu et en Jésus-Christ, puis le travail
+# dans la Bible. Hors de la rotation ordinaire (prochain) : seul prochain_foi les choisit. Versets : Louis Segond
+# (domaine public), relevés mot pour mot sur BibleGateway (version LSG) le 30/11/2026 ; le Reel les cite tels quels.
+SUJETS_FOI: list[tuple[str, str, str, str, str]] = [
+    # --- le travail et la foi
+    ("foi_sens_travail", "foi", "Travailler comme pour Dieu",
+     "Colossiens 3.23 : « Tout ce que vous faites, faites-le de bon coeur, comme pour le Seigneur et non pour des "
+     "hommes. » Un travail fait pour Dieu ne dépend plus seulement du regard du chef ou des collègues.",
+     "Avant de commencer ta journée, dédie ton travail à Dieu ; fais la tâche la plus ingrate avec le même soin que "
+     "celle qui se voit."),
+    ("foi_inquietude", "foi", "Travailler sans angoisse du lendemain",
+     "Matthieu 6.34 : « Ne vous inquiétez donc pas du lendemain; car le lendemain aura soin de lui-même. A chaque jour "
+     "suffit sa peine. » L'inquiétude pour demain vole l'énergie dont on a besoin aujourd'hui.",
+     "Le soir, écris les trois tâches de demain, confie-les à Dieu dans une courte prière, puis arrête d'y penser."),
+    ("foi_repos", "foi", "Le repos voulu par Dieu",
+     "Exode 20.9-10 : « Tu travailleras six jours, et tu feras tout ton ouvrage. Mais le septième jour est le jour du "
+     "repos de l'Éternel, ton Dieu: tu ne feras aucun ouvrage. » Le repos fait partie du commandement, pas de la paresse.",
+     "Garde chaque semaine un vrai jour sans travail ni mails professionnels, pour Dieu, ta famille et ton corps."),
+    ("foi_confier_projets", "foi", "Confier ses projets à Dieu",
+     "Proverbes 16.3 : « Recommande à l'Éternel tes oeuvres, Et tes projets réussiront. » Travailler avec sérieux et "
+     "remettre le résultat à Dieu libère de la peur d'échouer.",
+     "Avant un rendez-vous important, prépare-le à fond, puis prie pour le confier et y aller en paix."),
+    ("foi_integrite", "foi", "Fidèle dans les petites choses",
+     "Luc 16.10 : « Celui qui est fidèle dans les moindres choses l'est aussi dans les grandes, et celui qui est injuste "
+     "dans les moindres choses l'est aussi dans les grandes. » L'honnêteté se joue dans les détails : une note de frais, "
+     "une heure déclarée, une promesse.",
+     "Choisis un petit domaine où tu arrondis la vérité au travail et sois irréprochable là-dessus cette semaine."),
+    # --- la foi en Dieu et en Jésus-Christ
+    ("jesus_charpentier", "foi", "Jésus, un artisan",
+     "Marc 6.3 : « N'est-ce pas le charpentier, le fils de Marie, le frère de Jacques, de Joses, de Jude et de Simon? » "
+     "Avant d'enseigner, Jésus a travaillé de ses mains : aucun métier honnête n'est trop petit.",
+     "Regarde ton travail de tous les jours, même répétitif, comme un lieu où Dieu est présent."),
+    ("jesus_repos", "foi", "Venir à Jésus quand on est épuisé",
+     "Matthieu 11.28 : « Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. » La fatigue "
+     "du travail n'est pas une faiblesse à cacher : Jésus invite à la lui apporter.",
+     "Quand la pression monte, prends deux minutes à l'écart, respire et dis-lui simplement ce qui te pèse."),
+    ("jesus_serviteur", "foi", "Diriger en servant",
+     "Marc 10.43-44 : « quiconque veut être grand parmi vous, qu'il soit votre serviteur; et quiconque veut être le "
+     "premier parmi vous, qu'il soit l'esclave de tous. » Pour Jésus, l'autorité se mesure au service rendu.",
+     "Si tu encadres une équipe, demande chaque semaine à chacun : « De quoi as-tu besoin pour bien travailler ? »"),
+    ("foi_recommencer", "foi", "Recommencer sur sa parole",
+     "Luc 5.5 : « Simon lui répondit: Maître, nous avons travaillé toute la nuit sans rien prendre; mais, sur ta parole, "
+     "je jetterai le filet. » Pierre, épuisé et bredouille, accepte d'essayer encore une fois.",
+     "Après un échec, ne recommence pas par orgueil ni par peur : prie, écoute un bon conseil, puis relance une seule fois, "
+     "autrement."),
+    ("foi_force", "foi", "La force pour tenir",
+     "Philippiens 4.13 : « Je puis tout par celui qui me fortifie. » Paul l'écrit en prison : il ne parle pas de tout "
+     "réussir, mais de tenir dans l'abondance comme dans le manque.",
+     "Dans une période dure au travail, demande chaque matin la force pour la journée, pas pour toute l'année."),
+    # --- le travail dans la Bible
+    ("bible_eden", "foi", "Le travail avant la chute",
+     "Genèse 2.15 : « L'Éternel Dieu prit l'homme, et le plaça dans le jardin d'Éden pour le cultiver et pour le "
+     "garder. » Dans la Bible, le travail existe avant la faute : il fait partie de la vocation de l'homme.",
+     "Cultiver et garder : demande-toi ce que ton travail fait grandir et ce qu'il protège."),
+    ("bible_fourmi", "foi", "La leçon de la fourmi",
+     "Proverbes 6.6-8 : « Va vers la fourmi, paresseux; Considère ses voies, et deviens sage. Elle n'a ni chef, Ni "
+     "inspecteur, ni maître; Elle prépare en été sa nourriture, Elle amasse pendant la moisson de quoi manger. »",
+     "Travaille sans attendre qu'on te surveille, et mets de côté pendant les bonnes périodes pour les mois difficiles."),
+    ("bible_talents", "foi", "La parabole des talents",
+     "Matthieu 25.21 : « Son maître lui dit: C'est bien, bon et fidèle serviteur; tu as été fidèle en peu de chose, je te "
+     "confierai beaucoup; entre dans la joie de ton maître. » Dieu confie des capacités pour qu'on les fasse fructifier, "
+     "pas pour les enterrer par peur.",
+     "Note un don que tu n'utilises pas au travail et trouve une occasion concrète de t'en servir ce mois-ci."),
+    ("bible_diligence", "foi", "La main diligente",
+     "Proverbes 10.4 : « Celui qui agit d'une main lâche s'appauvrit, Mais la main des diligents enrichit. » La Bible "
+     "valorise le travail fait avec soin et constance.",
+     "Choisis une tâche que tu bâcles d'habitude et fais-la en entier, avec soin, sans la remettre à plus tard."),
+    ("bible_joseph", "foi", "Joseph, fidèle même en prison",
+     "Joseph, vendu par ses frères puis jeté en prison, y travaille avec sérieux au point qu'on lui confie la "
+     "responsabilité des autres prisonniers, Genèse 39.23 : « parce que l'Éternel était avec lui. »",
+     "Dans un poste que tu n'as pas choisi, fais ton travail comme si c'était déjà le bon : la fidélité se remarque."),
+    ("bible_nehemie", "foi", "Néhémie et le chantier de la muraille",
+     "Néhémie fait rebâtir la muraille de Jérusalem en confiant à chaque famille la portion devant sa maison, "
+     "Néhémie 4.6 : « Nous rebâtîmes la muraille, qui fut partout achevée jusqu'à la moitié de sa hauteur. »",
+     "Pour un grand projet, découpe-le en portions claires et donne à chacun la sienne, près de ce qui le concerne."),
+    ("bible_paul_tentes", "foi", "Paul, faiseur de tentes",
+     "Actes 18.3 : « et, comme il avait le même métier, il demeura chez eux et y travailla: ils étaient faiseurs de "
+     "tentes. » L'apôtre Paul gagnait sa vie de ses mains tout en annonçant l'Évangile.",
+     "Ton métier n'est pas un obstacle à ta foi : vis-la là où tu travailles, par ta manière de travailler."),
+    ("bible_salaire", "foi", "L'ouvrier mérite son salaire",
+     "Luc 10.7 : « car l'ouvrier mérite son salaire. » Être payé justement pour son travail n'a rien de honteux, et payer "
+     "justement les autres est un devoir.",
+     "Ose demander un prix juste pour ton travail, et paie toujours à temps ceux qui travaillent pour toi."),
+    ("bible_deux_valent_mieux", "foi", "Deux valent mieux qu'un",
+     "Ecclésiaste 4.9-10 : « Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail. Car, s'ils "
+     "tombent, l'un relève son compagnon; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le "
+     "relever! »",
+     "Trouve un collègue ou un ami de confiance avec qui faire le point chaque semaine sur ton travail."),
+    ("bible_travailler", "foi", "Travailler pour vivre dignement",
+     "2 Thessaloniciens 3.10 : « Si quelqu'un ne veut pas travailler, qu'il ne mange pas non plus. » Paul vise ceux qui "
+     "refusent de travailler en comptant sur les autres, pas ceux qui ne peuvent pas.",
+     "Fais ta part, et aide ceux qui cherchent du travail plutôt que de les juger."),
+]
+
+PAR_ID = {s[0]: s for s in SUJETS + SUJETS_FOI}
 
 
 def prochain(publies: list[str]) -> tuple[tuple[str, str, str, str, str], str]:
@@ -595,3 +691,12 @@ def prochain_travail(publies: list[str]) -> tuple[tuple[str, str, str, str, str]
         if s[1] == "travail" and s[0] not in publies:
             return s, ""
     return prochain(publies)[0], ANGLES[1]
+
+
+def prochain_foi(publies: list[str]) -> tuple[tuple[str, str, str, str, str], str] | None:
+    """Le premier sujet « travail et foi » jamais traité, dans l'ordre du catalogue (du plus général au plus biblique) ;
+    None quand ils sont tous traités."""
+    for s in SUJETS_FOI:
+        if s[0] not in publies:
+            return s, ""
+    return None

@@ -19,7 +19,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from .perso_sujets import CATEGORIES, PAR_ID, prochain, prochain_travail
+from .perso_sujets import CATEGORIES, PAR_ID, prochain, prochain_foi, prochain_travail
 
 RACINE = Path(__file__).resolve().parent.parent
 MOTION = RACINE / "motion"
@@ -309,6 +309,15 @@ def _demander(cfg: dict, parties: list[dict], remarques: list[str]) -> dict:
     raise RuntimeError(f"Gemini indisponible ({erreur})")
 
 
+FORMAT_FOI = """Ce Reel relie le travail à la foi chrétienne, à la demande de Stéphane. Adapte le déroulé :
+- au lieu du « nom du mécanisme » et de « pourquoi le cerveau fait ça » : le principe biblique de la fiche, puis le verset, cité mot pour mot tel qu'il est dans la fiche (traduction Louis Segond), avec sa référence dite à l'oral (« Colossiens, chapitre 3, verset 23 ») et affichée à l'écran dans une scène « citation » ;
+- ne cite aucun autre verset et n'attribue aucune parole à Jésus, à Paul ou à un personnage biblique hors de la fiche ;
+- ton : celui d'un frère dans la foi qui encourage, chaleureux et humble ; ni sermon, ni menace, ni promesse de richesse ;
+- les situations restent celles du travail d'aujourd'hui (bureau, chantier, commerce, réunion, patron, collègues) ;
+- la phrase à retenir peut être le verset lui-même ou une phrase simple tirée de la fiche ;
+- la question finale invite à témoigner (« Et toi, comment vis-tu ta foi au travail ? »)."""
+
+
 def ecrire_script(cfg: dict, sujet: tuple, journal=print, angle: str = "", court: bool = False, formule: str = "") -> dict:
     if not os.environ.get("GEMINI_API_KEY"):
         raise RuntimeError("clé GEMINI_API_KEY absente")
@@ -320,6 +329,8 @@ def ecrire_script(cfg: dict, sujet: tuple, journal=print, angle: str = "", court
         parties.append({"text": f"L'accroche retenue (la première scène) suit la formule « {formule} »."})
     if court:
         parties.append({"text": FORMAT_COURT})
+    if sujet[1] == "foi":
+        parties.append({"text": FORMAT_FOI})
     remarques: list[str] = []
     secours = None  # le plus long des scripts dont le seul défaut est d'être un peu court (8/11 : 2 Reels perdus à 942 et 912)
     for essai in range(5):
@@ -447,6 +458,7 @@ def planifier(cfg: dict, log, maintenant: datetime | None = None, chemin: Path =
     ordinaire ; les rôles tournent d'un jour à l'autre pour que l'heure de publication ne fausse pas la comparaison.
     Bilan du 30/11 (trois périodes concordantes) : le format court plafonne (médiane 128 vues, 4 enregistrements pour
     12 Reels), le travail porte le compte. Depuis : deux Reels sur trois sur le travail, un ordinaire, tous longs.
+    Le même jour, à la demande de Stéphane : l'un des deux devient « travail et foi » (perso_sujets.SUJETS_FOI).
     Le rôle et la formule dépendent du jour et de l'horaire (pas du rang dans le plan) : la production est quotidienne
     depuis le 8/11 et ne fabrique souvent que le 7ᵉ jour.
     S'y ajoutent, au plus perso.refaire_par_jour, les Reels programmés qui ont reçu la voix habituelle faute de quota de
@@ -462,7 +474,10 @@ def planifier(cfg: dict, log, maintenant: datetime | None = None, chemin: Path =
         local = quand.astimezone(tz)
         jour, k = local.date().toordinal(), horaires.index(local.strftime("%H:%M"))
         role = (k - jour) % 3  # 0 et 1 = travail, 2 = ordinaire (bilan du 30/11) ; plus de format court
-        sujet, angle = prochain_travail(publies) if role < 2 else prochain(publies)
+        # travail et foi (30/11) : une fois les sujets « travail » traités, un des deux Reels travail du jour passe aux
+        # sujets de SUJETS_FOI, dans leur ordre ; quand ils sont tous traités, il redevient un Reel sous l'angle travail
+        foi = prochain_foi(publies) if role == 0 and prochain_travail(publies)[1] else None
+        sujet, angle = foi or (prochain_travail(publies) if role < 2 else prochain(publies))
         publies.append(sujet[0])
         plan.append({"id": quand.strftime("%Y%m%d-%H%M"), "quand": quand.isoformat(), "sujet": sujet[0], "angle": angle,
                      "format": "long", "formule": FORMULES[(3 * jour + k) % len(FORMULES)][0]})
