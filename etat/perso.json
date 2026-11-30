@@ -1529,192 +1529,13 @@
       "formule": "Démasquer",
       "id": "20261130-1230",
       "legende": "Ton collègue utilise cette peur contre toi tous les jours.\n\nAu travail, nous faisons parfois des choix irrationnels par peur de perdre ce qu'on a déjà. C'est l'aversion à la perte. Une douleur de perte fait environ deux fois plus mal qu'un gain ne fait plaisir.\n\nPour motiver un collègue ou un client, présente tes idées en montrant ce qu'il risque de perdre en n'agissant pas. Et si tu hésites sur une décision, garde en tête que ta peur exagère le danger.\n\nAs-tu déjà accepté un projet difficile juste par peur de dire non ?\n\n#psychologie #travail #persuasion #entreprise #carriere",
+      "media_id": "17917555386470886",
+      "publie_le": "2026-11-30T11:31:58+00:00",
       "quand": "2026-11-30T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Démasquer",
-            "texte": "Ton collègue utilise cette peur contre toi tous les jours."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Refuser cette mission va détruire ta carrière au bureau."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois préserver tes projets ? Tu perds tout."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "persuasion",
-          "entreprise",
-          "carriere"
-        ],
-        "legende": "Ton collègue utilise cette peur contre toi tous les jours.\n\nAu travail, nous faisons parfois des choix irrationnels par peur de perdre ce qu'on a déjà. C'est l'aversion à la perte. Une douleur de perte fait environ deux fois plus mal qu'un gain ne fait plaisir.\n\nPour motiver un collègue ou un client, présente tes idées en montrant ce qu'il risque de perdre en n'agissant pas. Et si tu hésites sur une décision, garde en tête que ta peur exagère le danger.\n\nAs-tu déjà accepté un projet difficile juste par peur de dire non ?",
-        "question": "As-tu déjà accepté un projet difficile juste par peur de dire non ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton collègue utilise cette peur contre toi tous les jours au bureau.",
-            "ecran": "Ton collègue *manipule* ta peur",
-            "emoji": "😱",
-            "recherche": "office worker surprised phone",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est la façon dont tu réagis sans même t'en rendre compte.",
-            "ecran": "Et le *pire* arrive",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce réflexe naturel s'appelle l'aversion à la perte.",
-            "ecran": "L'*aversion* à la perte",
-            "emoji": "🧠",
-            "recherche": "brain diagram animation",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Douleur Perte",
-            "b": "Plaisir Gain",
-            "dit": "Une perte fait environ deux fois plus mal qu'un gain équivalent ne fait plaisir.",
-            "ecran": "La douleur est *double*",
-            "emoji": "⚖️",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 2,
-            "valeur_b": 1
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En réunion, tu gardes un projet épuisant juste pour ne pas abandonner tes efforts.",
-            "ecran": "Tu gardes ce *dossier*",
-            "emoji": "💼",
-            "recherche": "stressed man office meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu acceptes une tâche en plus par peur de perdre l'estime de ton manager.",
-            "ecran": "Tu acceptes cette *tâche*",
-            "emoji": "📧",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tes collègues te disent souvent ce que tu vas rater si tu ne signes pas.",
-            "ecran": "On te motive avec le *risque*",
-            "emoji": "🤝",
-            "recherche": "business people talking office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau cherche avant tout à protéger ce qu'il possède déjà.",
-            "ecran": "Protéger ses *acquis*",
-            "emoji": "🦁",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Cette peur exagère le danger réel et te bloque dans tes décisions.",
-            "ecran": "Le piège de la *peur*",
-            "emoji": "📊",
-            "recherche": "confused corporate woman screen",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici deux étapes concrètes pour déjouer ce piège et réussir tes échanges.",
-            "ecran": "Astuces : 1. Recadrer | 2. Inverser | 3. Relativiser",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Pour convaincre un collègue, montre-lui ce qu'il risque de perdre s'il n'agit pas.",
-            "ecran": "Un. Montre le *risque*",
-            "emoji": "1️⃣",
-            "recherche": "man showing presentation board",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Quand tu as peur d'échouer, rappelle-toi que ton cerveau grossit la menace.",
-            "ecran": "Deux. Calme ta *peur*",
-            "emoji": "2️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si un collègue te met la pression avec un risque, analyse le gain réel.",
-            "ecran": "Ne te laisse plus *avoir*",
-            "emoji": "🛡️",
-            "recherche": "focused man working laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La peur de perdre grossit toujours le danger.",
-            "ecran": "La peur de perdre *grossit* toujours le danger.",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'aversion à la perte au bureau"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "perte",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgXTYuTBiXz/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-24/20261130-1230.mp4"
     },
     {
@@ -5591,6 +5412,13 @@
       "media_id": "18130468774849537",
       "sujet": "hedonique",
       "url": "https://www.instagram.com/reel/DgVpDdChfK2/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-11-30",
+      "media_id": "17917555386470886",
+      "sujet": "perte",
+      "url": "https://www.instagram.com/reel/DgXTYuTBiXz/"
     }
   ]
 }
