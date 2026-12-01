@@ -204,6 +204,19 @@ const Calendrier: React.FC<{ il: Illustration }> = ({ il }) => {
 // montant sans l'unité : l'IA écrit parfois « 95 000 FCFA », le dessin ajoute lui-même « FCFA »
 const sansUnite = (m?: string) => (m || "").replace(/\s*(F\s?CFA|francs?( CFA)?)\s*$/i, "").trim();
 
+// lot test du 21/11/2026 : « 630 000 000 » et « 448 000 000 000 » sortaient du ticket et de la pastille. Une somme ronde
+// s'écrit en millions ou milliards (valeur exacte, rien n'est arrondi) ; sinon la taille baisse jusqu'à tenir la largeur.
+const enMots = (m: string) => {
+  const n = m.replace(/[\s  ]/g, "");
+  if (!/^\d+$/.test(n)) return m;
+  if (n.length > 9 && /000000000$/.test(n)) return `${Number(n.slice(0, -9)).toLocaleString("fr-FR")} milliard${n.length > 10 || n[0] !== "1" ? "s" : ""}`;
+  if (n.length > 6 && /000000$/.test(n)) return `${Number(n.slice(0, -6)).toLocaleString("fr-FR")} million${n.length > 7 || n[0] !== "1" ? "s" : ""}`;
+  return m;
+};
+const montant = (m?: string) => enMots(sansUnite(m));
+const largeurTexte = (t: string) => [...t].reduce((n, c) => n + (/\s/.test(c) ? 0.3 : /[A-Z0-9]/.test(c) ? 0.74 : 0.62), 0);
+const tient = (t: string, taille: number, largeur: number) => Math.min(taille, Math.floor(largeur / Math.max(1, largeurTexte(t))));
+
 const Pile: React.FC<{ il: Illustration }> = ({ il }) => {
   const f = useCurrentFrame(), ap = useApparition();
   const n = Math.floor(lin(f, 0, 40, 0, 12));
@@ -211,7 +224,7 @@ const Pile: React.FC<{ il: Illustration }> = ({ il }) => {
     <g>
       {Array.from({ length: n }).map((_, k) => <Billet key={k} x={230 + (k % 2) * 8} y={400 - k * 24} w={300} />)}
       <g opacity={ap(42)}><rect x={150} y={60} width={460} height={70} rx={35} fill={O} />
-        <T t={`${sansUnite(il.montant)} FCFA`} x={380} y={110} fontSize={44} fill={B} /></g>
+        <T t={`${montant(il.montant)} FCFA`} x={380} y={110} fontSize={tient(`${montant(il.montant)} FCFA`, 44, 420)} fill={B} /></g>
     </g>
   );
 };
@@ -225,8 +238,8 @@ const Frais: React.FC<{ il: Illustration }> = ({ il }) => {
       <path d="M 230 90 L 530 90 L 530 420 L 505 400 L 480 420 L 455 400 L 430 420 L 405 400 L 380 420 L 355 400 L 330 420 L 305 400 L 280 420 L 255 400 L 230 420 Z" fill={B} />
       <T t="FRAIS" x={380} y={170} fontSize={56} fill={N} />
       <rect x={270} y={200} width={220} height={10} fill={GC} />
-      {sansUnite(il.montant) ? <>
-        <T t={sansUnite(il.montant)} x={380} y={300} fontSize={sansUnite(il.montant).length > 9 ? 48 : 64} fill={O} />
+      {montant(il.montant) ? <>
+        <T t={montant(il.montant)} x={380} y={300} fontSize={tient(montant(il.montant), 64, 270)} fill={O} />
         <T t="FCFA" x={380} y={355} fontSize={36} fill={N} />
       </> : <T t="?" x={380} y={330} fontSize={110} fill={O} />}
     </g>

@@ -82,6 +82,14 @@ function motsCles(t: string): [string, boolean][] {
   return out;
 }
 
+// largeur approchée d'un mot en Montserrat 900, en em : un nombre lié à son unité par des espaces insécables
+// (« 2 325 267 000 FCFA ») ne passe jamais à la ligne, la taille doit donc tenir le mot le plus long (lot test 21/11/2026)
+const largeurMot = (m: string) => [...m].reduce((n, c) => n + (/\s/.test(c) ? 0.3 : /[A-ZÀ-Ý0-9%€$]/.test(c) ? 0.74 : 0.6), 0);
+export const ajusteTaille = (texte: string, taille: number, largeur: number) => {
+  const plusLong = Math.max(0, ...motsCles(texte).map(([m, cle]) => largeurMot(m) + 0.24 + (cle ? 28 / taille : 0)));
+  return plusLong * taille > largeur ? Math.floor(largeur / plusLong) : taille;
+};
+
 // ---------------------------------------------------------------- fonds
 const Fond: React.FC = () => {
   const f = useCurrentFrame();
@@ -147,9 +155,10 @@ const Pop: React.FC<{ delai?: number; children: React.ReactNode; style?: React.C
 };
 
 // immediat : tous les mots sont là dès la première image (le hook sert de couverture : TikTok, X et LinkedIn la prennent au début)
-const Cinetique: React.FC<{ texte: string; taille: number; top: number; pas?: number; immediat?: boolean }> = ({ texte, taille, top, pas = 3, immediat }) => {
+const Cinetique: React.FC<{ texte: string; taille: number; top: number; pas?: number; immediat?: boolean }> = ({ texte, taille: voulue, top, pas = 3, immediat }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const taille = ajusteTaille(texte, voulue, 1080 - G - (D - 40));
   return (
     <div style={{ position: "absolute", top, left: G, right: D - 40, textAlign: "center", fontFamily, fontWeight: 900, fontSize: taille,
       lineHeight: 1.14, color: BLANC, textShadow: "0 6px 24px rgba(0,0,0,0.6)" }}>
@@ -288,10 +297,12 @@ const SousTitres: React.FC<{ sc: SceneV3 }> = ({ sc }) => {
   );
 };
 
-// crédit obligatoire des images libres (auteur, licence), ou la source de l'article sur les scènes sans média
+// crédit obligatoire des images libres (auteur, licence), ou la source de l'article sur les scènes sans média ;
+// juste au-dessus des sous-titres : à y 1450, la légende et le nom du compte TikTok le couvraient (lot test 21/11/2026) ;
+// calé par le bas sur y 1262 pour qu'un crédit sur 2 lignes monte au lieu de mordre sur les sous-titres (1270, rendu du 01/12)
 const Credit: React.FC<{ texte?: string }> = ({ texte }) => texte ? (
-  <div style={{ position: "absolute", top: 1450, left: G, right: D, display: "flex" }}>
-    <div style={{ background: "rgba(14,14,14,0.7)", color: GRIS, fontFamily, fontWeight: 600, fontSize: 22, padding: "5px 12px", borderRadius: 6 }}>{texte}</div>
+  <div style={{ position: "absolute", bottom: 1920 - 1262, left: G, right: G, display: "flex" }}>
+    <div style={{ background: "rgba(14,14,14,0.7)", color: GRIS, fontFamily, fontWeight: 600, fontSize: 19, lineHeight: 1.2, padding: "4px 10px", borderRadius: 6 }}>{texte}</div>
   </div>
 ) : null;
 
@@ -319,7 +330,7 @@ export const MiniatureV3: React.FC<MiniatureV3Props> = (s) => {
   const titre = (s.titre_miniature || s.titre || "").trim();
   const photo = s.scenes.map((sc) => sc.media).find((m) => m && !m.video && !m.logo && !m.portrait);
   const n = titre.length;
-  const taille = n <= 28 ? 124 : n <= 45 ? 108 : n <= 65 ? 92 : 78;
+  const taille = ajusteTaille(titre, n <= 28 ? 124 : n <= 45 ? 108 : n <= 65 ? 92 : 78, 1080 - 2 * G);
   return (
     <AbsoluteFill style={{ backgroundColor: NOIR, fontFamily }}>
       {photo ? (

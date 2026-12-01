@@ -154,7 +154,29 @@ def _reparer(script: dict) -> dict:
             sc["illustration"] = {"type": "photo"}
         elif il.get("type") in ("pile", "frais") and not (il.get("montant") and _nombres(str(il["montant"])) & lu):
             sc["illustration"] = {"type": "photo"}
+        elif il.get("type") == "frais" and not FRAIS.search(HORS_TAXES.sub(" ", f"{_sans_etoiles(sc.get('ecran'))} {sc.get('dit', '')}")):
+            # lot test du 21/11 : « FRAIS » sur le prix d'un sac d'oignons et sur un marché de 630 millions ; une somme
+            # qui n'est pas un coût en plus passe sur la pile de billets, même montant
+            sc["illustration"] = {**il, "type": "pile"}
     return script
+
+
+# ce qui fait d'une somme un coût pour quelqu'un : seul cas où le ticket « FRAIS » a sa place
+# des noms seulement : « les bons engrais coûtent 45 000 FCFA » est un prix, pas des frais (rendu du 01/12)
+FRAIS = re.compile(r"\b(frais|tax(?:e|es)|co[uû]ts?|surco[uû]ts?|tarifs?|droits?|amendes?|p[ée]nalit[ée]s?|redevances?|"
+                   r"p[ée]ages?|pr[ée]l[èe]vements?|cotisations?|imp[ôo]ts?|factures?)\b", re.I)
+# « 630 millions d'euros hors taxes » dit comment le montant est compté, pas qu'il s'agit d'une taxe
+HORS_TAXES = re.compile(r"\b(hors|toutes) taxes\b|\b(HT|TTC)\b", re.I)
+
+# texte à l'écran du script de secours : le chiffre de la phrase avec son unité (lot test du 21/11 : le Short 02, sans
+# IA, n'avait que les sous-titres sur la même photo pendant 8 scènes)
+_CHIFFRE_ECRAN = re.compile(r"\d[\d\s  ]*(?:[.,]\d+)?(?:[\s  ]?(?:%|pour ?cent|F ?CFA|francs CFA|MW|km|"
+                            r"tonnes?|hectares?|(?:milliards?|millions?)(?: de F ?CFA)?|mois|ans|jours|emplois|places))?")
+
+
+def ecran_secours(phrase: str) -> str:
+    m = _CHIFFRE_ECRAN.search(phrase or "")
+    return f"*{m.group(0).strip()}*" if m and len(m.group(0).strip()) <= 28 else ""
 
 
 def question_du_public(article: dict) -> str | None:
@@ -247,7 +269,7 @@ def script_secours(article: dict) -> dict | None:
     question = question_du_public(article)
     if question:  # une réponse : la question, puis les phrases de l'article
         scenes = [{"type": "accroche", "fond": None, "ecran": question, "dit": question}]
-        scenes += [{"type": "explication", "illustration": {"type": "photo"}, "fond": None, "ecran": "", "dit": p}
+        scenes += [{"type": "explication", "illustration": {"type": "photo"}, "fond": None, "ecran": ecran_secours(p), "dit": p}
                    for p in gardees[:4]]
         return {"titre": article.get("title", ""), "scenes": scenes}
     if antenne_afrique():
@@ -259,7 +281,7 @@ def script_secours(article: dict) -> dict | None:
             while len(gardees) > 1 and sum(map(len, gardees)) > VOIX_MAX:
                 gardees.pop()
     scenes = [{"type": "accroche", "fond": None, "ecran": hook, "dit": gardees[0]}]
-    scenes += [{"type": "explication", "illustration": {"type": "photo"}, "fond": None, "ecran": "", "dit": p} for p in gardees[1:]]
+    scenes += [{"type": "explication", "illustration": {"type": "photo"}, "fond": None, "ecran": ecran_secours(p), "dit": p} for p in gardees[1:]]
     return {"titre": article.get("title", ""), "scenes": scenes}
 
 
@@ -320,7 +342,7 @@ def script_v3(article: dict, cfg: dict, journal=print, cache: Path | None = None
     if fichier and fichier.exists():
         garde = json.loads(fichier.read_text(encoding="utf-8"))
         if "question" not in garde:  # un script de l'ancien modèle se réécrit
-            return garde
+            return _reparer(garde)  # les règles de dessin ajoutées depuis valent aussi pour un script gardé
     import agent.script_video as sv
     if not os.environ.get("GEMINI_API_KEY") or sv._IA_HORS_SERVICE:  # Gemini saturé plus tôt dans ce passage : pas d'attente
         return None
