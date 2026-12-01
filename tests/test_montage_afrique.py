@@ -73,3 +73,20 @@ def test_photos_du_pays_meme_sans_photo_d_article_en_banque(monkeypatch, tmp_pat
                                         recentes={}), list)  # pays sans photo : la couverture prend le grand drapeau
     monkeypatch.delenv("DECIDE_ANTENNE")
     assert g.photos_du_sujet(art, tmp_path, set(), recentes={}) == []  # Cameroun et Burkina : inchangés
+
+
+def test_graphique_du_script_de_secours(monkeypatch):
+    """Sans IA, une phrase « de X à Y » reçoit le graphique à barres à l'échelle, chiffres recopiés (BRVM du 30/11/2026)."""
+    from agent.gabarit_v3 import graphique_secours, script_secours
+    monkeypatch.setenv("DECIDE_ANTENNE", "afrique")
+    g = graphique_secours("L'action Sonatel a reculé de 12 %, de 4 195 à 3 690 FCFA, soit 505 milliards FCFA.")
+    assert g == {"type": "pourcent", "sens": "baisse", "avant": "4 195", "apres": "3 690", "texte": "FCFA", "echelle": True}
+    assert graphique_secours("Son indice est passé de 518,96 à 453,57 points.")["texte"] == "points"
+    for p in ("Le plan court de 2025 à 2030.", "Ouvert de 10 h à 18 h.", "Un délai de 3 à 5 ans.", "Le recul touche tous les secteurs."):
+        assert graphique_secours(p) is None, p
+    art = {"title": "La Bourse régionale perd son souffle", "body": "L'indice BRVM Composite a perdu 12,6 % en 10 séances. "
+           "Son indice est passé de 518,96 à 453,57 points. Le recul touche tous les secteurs de la cote régionale."}
+    types = [(sc.get("illustration") or {}).get("type") for sc in script_secours(art)["scenes"][1:]]
+    assert types == ["pourcent", "photo"]
+    monkeypatch.delenv("DECIDE_ANTENNE")
+    assert graphique_secours("Son indice est passé de 518,96 à 453,57 points.") is None  # Cameroun inchangé

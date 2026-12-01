@@ -152,7 +152,7 @@ def _reparer(script: dict) -> dict:
         elif il.get("type") == "pourcent" and not (il.get("sens") and il.get("avant") and il.get("apres")
                                                    and _nombres(f"{il['avant']} {il['apres']}") <= lu):
             sc["illustration"] = {"type": "photo"}
-        elif il.get("type") == "pourcent" and antenne_benin():
+        elif il.get("type") == "pourcent" and (antenne_benin() or antenne_afrique()):
             # graphique à l'échelle (essai HyperFrames du 30/11/2026, retenu par Stéphane le 01/12) : barres partant de
             # zéro, chiffre qui défile ; une étiquette de barre (« 2026 ») n'est gardée que si la phrase lue la dit
             sc["illustration"] = {**il, "echelle": True,
@@ -287,8 +287,44 @@ def script_secours(article: dict) -> dict | None:
             while len(gardees) > 1 and sum(map(len, gardees)) > VOIX_MAX:
                 gardees.pop()
     scenes = [{"type": "accroche", "fond": None, "ecran": hook, "dit": gardees[0]}]
-    scenes += [{"type": "explication", "illustration": {"type": "photo"}, "fond": None, "ecran": ecran_secours(p), "dit": p} for p in gardees[1:]]
+    scenes += [{"type": "explication", "illustration": graphique_secours(p) or {"type": "photo"}, "fond": None,
+                "ecran": ecran_secours(p), "dit": p} for p in gardees[1:]]
     return {"titre": article.get("title", ""), "scenes": scenes}
+
+
+# Graphique du script de secours (Afrique et Bénin, 01/12/2026, essai HyperFrames du Short BRVM retenu par Stéphane) :
+# sans IA, toutes les scènes passaient sur le même visuel (BRVM du 30/11 : une photo figée 45 s). Une phrase qui dit
+# « de 4 195 à 3 690 FCFA » ou « de 518,96 à 453,57 points » reçoit le graphique à barres à l'échelle, avec ses deux
+# chiffres recopiés tels quels : aucun chiffre calculé, aucun chiffre absent de la phrase lue.
+_ESPACES = "[ \u00a0\u202f]"  # espace, insécable, fine insécable
+_NOMBRE = rf"\d{{1,3}}(?:{_ESPACES}\d{{3}})+(?:,\d+)?|\d+(?:,\d+)?"
+_UNITE = r"%|(?:millions?|milliards?)(?: (?:de |d')?[\w$€]+)?|[A-Za-zÀ-ÿ$€]+"
+_DE_A = re.compile(rf"\bde ({_NOMBRE}){_ESPACES}?(?:({_UNITE}))? à ({_NOMBRE}){_ESPACES}?({_UNITE})?", re.I)
+# une date ou une durée (« de 10 h à 18 h », « de 3 à 5 ans ») n'est pas une valeur à dessiner ; un petit mot après le
+# chiffre (« de 4 195 à 3 690 en novembre ») n'est simplement pas une unité
+_TEMPS = re.compile(r"^(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre|"
+                    r"heures?|h|minutes?|min|ans?|années?|jours?|mois|semaines?|séances?)$", re.I)
+_PAS_UNE_UNITE = re.compile(r"^(et|en|le|la|les|du|des|au|aux|sur|pour|dans|par|selon|soit|contre|avec)$", re.I)
+
+
+def graphique_secours(phrase: str) -> dict | None:
+    if not (antenne_afrique() or antenne_benin()):
+        return None
+    m = _DE_A.search(phrase or "")
+    if not m:
+        return None
+    avant, u1, apres, u2 = m.group(1), m.group(2), m.group(3), m.group(4)
+    if any(u and _TEMPS.match(u) for u in (u1, u2)):
+        return None
+    u1 = None if u1 and _PAS_UNE_UNITE.match(u1) else u1
+    u2 = None if u2 and _PAS_UNE_UNITE.match(u2) else u2
+    if u1 and u2 and u1.lower() != u2.lower():
+        return None
+    v1, v2 = (float(re.sub(_ESPACES, "", x).replace(",", ".")) for x in (avant, apres))
+    if v1 <= 0 or v2 <= 0 or v1 == v2 or (not (u1 or u2) and all(1900 <= v <= 2100 and v == int(v) for v in (v1, v2))):
+        return None  # « de 2025 à 2026 » : des années, pas des valeurs
+    return {"type": "pourcent", "sens": "baisse" if v2 < v1 else "hausse", "avant": avant, "apres": apres,
+            "texte": (u2 or u1 or "").strip(), "echelle": True}
 
 
 # Série « Le point pays » (antenne Afrique, décision de Stéphane du 23/11/2026, test de 2 semaines) : 3 à 5 brèves sur un
@@ -361,7 +397,7 @@ def script_v3(article: dict, cfg: dict, journal=print, cache: Path | None = None
         "\n\nDessin « pourcent » : c'est un graphique à barres à l'échelle. Donne aussi « a » et « b », les étiquettes "
         "courtes des deux barres prises dans la phrase lue (deux années, « 2026 » et « 2027 », ou « avant » et « après »), "
         "et dans « texte » l'unité des deux chiffres (« milliards FCFA », « % »). « avant » et « apres » sont les deux "
-        "chiffres seuls, dans la même unité, recopiés de la phrase." if antenne_benin() else "")
+        "chiffres seuls, dans la même unité, recopiés de la phrase." if antenne_benin() or antenne_afrique() else "")
     sv.SCHEMA = SCHEMA
     remarques: list[str] = []
     court = None  # meilleur script dont le seul défaut est une voix un peu courte
