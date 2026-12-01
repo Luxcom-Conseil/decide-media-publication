@@ -1593,203 +1593,13 @@
       "formule": "Enjeu",
       "id": "20261201-1830",
       "legende": "Prendre les critiques au sérieux peut détruire ta carrière professionnelle.\n\nAu bureau, on a souvent tendance à confondre ce qu'on fait avec ce qu'on est. Une remarque sur un dossier devient vite une attaque sur nos compétences ou notre valeur.\n\nPour éviter de réagir sur le coup de l'émotion, demande systématiquement un exemple factuel et précis. Prends ce qui t'aide à t'améliorer, et laisse le reste de côté sans amertume.\n\nQuelle a été la dernière critique reçue au travail ?\n\n#travail #confianceensoi #carriereprofessionnelle #communication #entrepreneuriat",
+      "media_id": "18131969905852636",
+      "publie_le": "2026-12-01T17:32:37+00:00",
       "quand": "2026-12-01T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Enjeu",
-            "texte": "Prendre les critiques au sérieux peut détruire ta carrière professionnelle."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de répondre aux critiques tant que tu n'as pas vu ça."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce réflexe face aux critiques te coûte plus cher que tu penses."
-          }
-        ],
-        "hashtags": [
-          "travail",
-          "confianceensoi",
-          "carriereprofessionnelle",
-          "communication",
-          "entrepreneuriat"
-        ],
-        "legende": "Prendre les critiques au sérieux peut détruire ta carrière professionnelle.\n\nAu bureau, on a souvent tendance à confondre ce qu'on fait avec ce qu'on est. Une remarque sur un dossier devient vite une attaque sur nos compétences ou notre valeur.\n\nPour éviter de réagir sur le coup de l'émotion, demande systématiquement un exemple factuel et précis. Prends ce qui t'aide à t'améliorer, et laisse le reste de côté sans amertume.\n\nQuelle a été la dernière critique reçue au travail ?",
-        "question": "Quelle a été la dernière critique reçue au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Prendre les critiques trop à cœur au bureau peut détruire ta carrière sans que tu t'en rendes compte.",
-            "ecran": "Prendre la critique trop à *cœur* détruit ta carrière",
-            "emoji": "🚨",
-            "recherche": "stressed employee office meeting",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est la réaction automatique qu'on a tous juste après l'avoir entendue.",
-            "ecran": "La pire *erreur* arrive juste après",
-            "emoji": "🔥",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au travail, on confond constamment la critique d'une tâche avec une attaque directe sur sa propre valeur.",
-            "ecran": "Séparer l'*action* de ton *identité*",
-            "emoji": "🧠",
-            "recherche": "disappointed worker laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton manager te dit en réunion que ton rapport manque de précision et qu'il faut tout revoir rapidement.",
-            "ecran": "En réunion avec ton *manager*",
-            "emoji": "📊",
-            "recherche": "manager talking to employee",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Instinctivement, tu te dis que tu es invalide, incompétent ou mauvais dans ton boulot au quotidien.",
-            "ecran": "Tu te sens *nul* immédiatement",
-            "emoji": "💥",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Du coup, soit tu te fermes complètement en boudant, soit tu deviens agressif pour te défendre sur-le-champ.",
-            "ecran": "Un réflexe d'*attaque* inutile",
-            "emoji": "💬",
-            "recherche": "angry corporate conversation",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pareil à la pause café quand un collègue critique ton style d'animation de projet devant l'équipe.",
-            "ecran": "La remarque d'un *collègue*",
-            "emoji": "☕",
-            "recherche": "office coffee machine talking",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourtant, le reproche vise uniquement un geste précis à un moment donné, pas l'intégralité de ta personne.",
-            "ecran": "La distinction *essentielle*",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Attaque personnelle",
-            "b": "Fait à corriger",
-            "dit": "Ton cerveau voit un danger vital là où il y a juste un document mal mis en page à corriger.",
-            "ecran": "Ce qu'on *évalue* au travail",
-            "emoji": "⚖️",
-            "recherche": "scale measurement concept",
-            "type": "comparaison",
-            "valeur_a": 3,
-            "valeur_b": 1
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici exactement comment tu dois réagir désormais avec cette méthode simple en trois étapes concrètes.",
-            "ecran": "La méthode en *3* étapes | 1. Exiger un fait | 2. Trier l'utile | 3. Laisser le reste",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Avant de répondre sous le coup de l'émotion, demande calmement un exemple très précis de ce qui pose problème.",
-            "ecran": "Un. Demande un *exemple* précis",
-            "emoji": "1️⃣",
-            "recherche": "person asking question meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Analyser froidement l'information pour garder les éléments pertinents qui vont te faire progresser.",
-            "ecran": "Deux. Garde ce qui est *utile*",
-            "emoji": "2️⃣",
-            "recherche": "writing notes notebook",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Abandonne totalement l'agressivité ou la mauvaise humeur de ton interlocuteur sans la prendre pour toi.",
-            "ecran": "Trois. Laisse *tomber* le reste",
-            "emoji": "3️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En posant des questions factuelles, tu obliges l'autre à sortir de l'émotionnel et à devenir constructif.",
-            "ecran": "Rester *professionnel* toujours",
-            "emoji": "🛡️",
-            "recherche": "professional handshake business",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Une critique parle d'une action, jamais de ta valeur.",
-            "ecran": "Une critique parle d'une *action*, jamais de ta *valeur*.",
-            "emoji": "📌",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Bien gérer les critiques au travail"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "critique",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dgaha_fhf7i/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-24/20261201-1830.mp4"
     },
     {
@@ -5735,6 +5545,13 @@
       "media_id": "18118020530334210",
       "sujet": "deux_minutes",
       "url": "https://www.instagram.com/reel/DgZ4OjNBxJk/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-01",
+      "media_id": "18131969905852636",
+      "sujet": "critique",
+      "url": "https://www.instagram.com/reel/Dgaha_fhf7i/"
     }
   ]
 }
