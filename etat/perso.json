@@ -1577,192 +1577,13 @@
       "formule": "Défi",
       "id": "20261201-1230",
       "legende": "Personne ne m'a expliqué ça, et ça a sauvé mes journées.\n\nOn pense souvent que reporter une micro-tâche n'a aucun impact. Pourtant, garder une idée en tête réclame plus d'effort à ton cerveau que de simplement l'exécuter.\n\nAdopte un nouveau réflexe : dès qu'une action prend moins de deux minutes, traite-la sur-le-champ. Tu vas alléger ta charge mentale et gagner en efficacité au quotidien.\n\nQuelle petite tâche repousses-tu inutilement aujourd'hui ?\n\n#productivite #organisation #gestiondutemps #psychologie #conseil",
+      "media_id": "18118020530334210",
+      "publie_le": "2026-12-01T11:32:33+00:00",
       "quand": "2026-12-01T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Défi",
-            "texte": "Personne ne m'a expliqué ça, et ça a sauvé mes journées."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe quotidien te coûte plus de temps que prévu."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Repousser les petites tâches quotidiennes peut ruiner totalement ta journée."
-          }
-        ],
-        "hashtags": [
-          "productivite",
-          "organisation",
-          "gestiondutemps",
-          "psychologie",
-          "conseil"
-        ],
-        "legende": "Personne ne m'a expliqué ça, et ça a sauvé mes journées.\n\nOn pense souvent que reporter une micro-tâche n'a aucun impact. Pourtant, garder une idée en tête réclame plus d'effort à ton cerveau que de simplement l'exécuter.\n\nAdopte un nouveau réflexe : dès qu'une action prend moins de deux minutes, traite-la sur-le-champ. Tu vas alléger ta charge mentale et gagner en efficacité au quotidien.\n\nQuelle petite tâche repousses-tu inutilement aujourd'hui ?",
-        "question": "Quelle petite tâche repousses-tu inutilement aujourd'hui ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Personne ne m'a expliqué ça, et ça a sauvé mes journées.",
-            "ecran": "Ça a *sauvé* mes journées",
-            "emoji": "🔥",
-            "recherche": "man stressed office desk",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est ce que tu fais sans t'en rendre compte.",
-            "ecran": "Le *pire* arrive après",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce principe simple s'appelle la règle des deux minutes.",
-            "ecran": "La *règle* des deux minutes",
-            "emoji": "🧠",
-            "recherche": "thinking student notebook",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu laisses ta tasse de café vide sur le bureau en te disant qu'on verra plus tard.",
-            "ecran": "La *tasse* sur la table",
-            "emoji": "☕",
-            "recherche": "coffee cup desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu reçois un mail rapide. Il demande une confirmation d'un mot, mais tu le fermes.",
-            "ecran": "Le *mail* d'un mot",
-            "emoji": "📧",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un proche te demande un contact. Tu te dis que tu l'enverras ce soir.",
-            "ecran": "Le *message* en attente",
-            "emoji": "📱",
-            "recherche": "typing smartphone hand",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu laisses ce dossier traîner sur le bureau au lieu de le classer tout de suite.",
-            "ecran": "Le *document* mal rangé",
-            "emoji": "📂",
-            "recherche": "messy desk papers",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Faire",
-            "b": "Penser",
-            "dit": "Ton cerveau dépense bien plus d'énergie à garder ces actions en tête qu'à les exécuter.",
-            "ecran": "Coût en *énergie*",
-            "emoji": "⚖️",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Chaque petite tâche en attente reste ouverte dans ton esprit et te fatigue.",
-            "ecran": "La *charge* mentale monte",
-            "emoji": "🤯",
-            "recherche": "tired person computer",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Heureusement, il existe une astuce très simple pour libérer ta tête.",
-            "ecran": "Le *réflexe* à adopter",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Tu vois une action. Deux. Si elle prend moins de deux minutes, fais-la tout de suite.",
-            "ecran": "Astuce : Évaluer | Agir | Libérer",
-            "emoji": "✅",
-            "recherche": "man smiling check mark",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu élimines le problème sur-le-champ sans encombrer ta mémoire.",
-            "ecran": "Résultat *immédiat*",
-            "emoji": "🚀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En appliquant ce filtre, tu évites l'accumulation qui te paralyse à la fin de la journée.",
-            "ecran": "Ne plus *accumuler*",
-            "emoji": "🛑",
-            "recherche": "clean desk workspace",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Moins de deux minutes ? Fais-le tout de suite.",
-            "ecran": "Moins de deux minutes ? Fais-le tout de suite.",
-            "emoji": "📌",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La règle des deux minutes"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "deux_minutes",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgZ4OjNBxJk/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-24/20261201-1230.mp4"
     },
     {
@@ -5907,6 +5728,13 @@
       "media_id": "17959375911317340",
       "sujet": "gratuit",
       "url": "https://www.instagram.com/reel/DgYNxhxzuJJ/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-01",
+      "media_id": "18118020530334210",
+      "sujet": "deux_minutes",
+      "url": "https://www.instagram.com/reel/DgZ4OjNBxJk/"
     }
   ]
 }
