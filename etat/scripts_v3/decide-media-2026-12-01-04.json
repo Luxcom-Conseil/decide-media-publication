@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "15 % des recettes de l'État ne sont pas appliqués aux communes.",
+    "Le Cameroun n'a pas fixé de date pour appliquer le seuil légal.",
+    "174,2 milliards FCFA ont évalué la dotation générale de la décentralisation en 2025."
+  ],
+  "titre": "Communes : le seuil légal sans date",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "15 % des recettes non *appliqués*",
+      "dit": "Le Cameroun n'a toujours pas fixé de date pour appliquer le seuil légal de 15 % des recettes de l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "26 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une annonce faite le 26 *novembre*",
+      "dit": "StopBlaBlaCam a rapporté cette information le 26 novembre 2026 selon le gouvernement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un relèvement progressif de la *DGD*",
+      "dit": "Le ministre des Finances Louis Paul Motaze a annoncé un relèvement progressif de la dotation générale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 décembre 2019",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une règle fixée depuis *2019*",
+      "dit": "La règle existe depuis la loi du 24 décembre 2019 portant Code général des collectivités."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "174200000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une évaluation à 174,2 milliards *FCFA*",
+      "dit": "Le rapport d'exécution du budget publié par le ministère a évalué la dotation à 174,2 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "280,1 milliards",
+        "apres": "60,6 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un taux d'exécution de 60,6 *%*",
+      "dit": "Sur les 280,1 milliards FCFA inscrits, 169,8 milliards ont été ordonnancés en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une baisse de 85,6 *%*",
+      "dit": "Les dépenses de fonctionnement ont connu une baisse de 85,6 % par rapport à l'année précédente."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des recommandations de la Chambre des *comptes*",
+      "dit": "Cette position fait suite aux recommandations de la Chambre des comptes de la Cour suprême."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un examen de l'exécution du *budget*",
+      "dit": "La Chambre a examiné l'exécution du budget 2025 avant de formuler ses observations."
+    }
+  ]
+}

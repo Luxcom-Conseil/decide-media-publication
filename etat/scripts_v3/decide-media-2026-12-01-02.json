@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "L'État camerounais rembourse son prêt pour racheter Société Générale.",
+    "129 milliards FCFA ont été déboursés pour racheter Société Générale.",
+    "Un prêt de quatre ans refinance le rachat de Société Générale."
+  ],
+  "titre": "Rachat de Société Générale au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Prêt de *4 ans* pour le rachat",
+      "dit": "L'État camerounais s'apprête à boucler un prêt syndiqué de quatre ans pour refinancer le rachat de Société Générale Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "129000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Déboursé de *129 milliards* FCFA",
+      "dit": "Le rachat a eu lieu le 12 mai 2026 pour un montant de 129 milliards de francs CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "26 semaines",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Remboursement d'un *prêt relais*",
+      "dit": "Ce nouveau prêt sur quatre ans sert à rembourser un prêt relais de vingt-six semaines contracté à l'origine."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "General Bank of *Cameroon*",
+      "dit": "La banque opère désormais sous l'enseigne General Bank of Cameroon selon EcoMatin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Conseil par la branche *d'Ecobank*",
+      "dit": "L'opération est structurée par la banque d'investissement d'Ecobank, qui conseille le gouvernement depuis mars 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Participation de *plusieurs banques*",
+      "dit": "Afriland First Bank, la BICEC, UBA et Commercial Bank-Cameroun participent à la syndication."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Intérêt de *trois groupes*",
+      "dit": "EcoMatin cite NSIA, Coris Bank International et Zenith Bank parmi les repreneurs potentiels."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Scénario d'un *partenariat*",
+      "dit": "Un scénario associant NSIA à hauteur de quarante pour cent et la CNPS à dix-huit pour cent est à l'étude."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "septembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Révision de *l'audit*",
+      "dit": "En septembre 2026, les participants au budget ont proposé de revoir l'échéance de l'audit prévue en 2029."
+    }
+  ]
+}

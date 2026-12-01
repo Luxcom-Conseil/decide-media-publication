@@ -1,0 +1,205 @@
+{
+  "accroches": [
+    "74 permis d'exploration minière ont été retirés au Cameroun.",
+    "Le Cameroun a retiré 74 permis d'exploration minière.",
+    "74 permis d'exploration minière retirés par le ministère."
+  ],
+  "titre": "Mines au Cameroun : 74 permis retirés",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "74 *permis* retirés au Cameroun",
+      "dit": "74 permis d'exploration minière ont été retirés au Cameroun."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ministère des Mines Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Annonce du *ministre* le 27 novembre",
+      "dit": "L'annonce a été faite le 27 novembre 2026 à Yaoundé par le ministre intérimaire des Mines, Fuh Calistus Gentry."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *200* sociétés non autorisées",
+      "dit": "Un comité de suivi a identifié plus de 200 sociétés minières non autorisées lors de sa première phase d'intervention."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "137",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*137* sociétés poursuivies pour amendes",
+      "dit": "De plus, 137 sociétés ont été poursuivies pour des amendes impayées, selon le ministère."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Fin des *opérations* illégales en 2026",
+      "dit": "L'année 2026 marque la fin des opérations illégales dans l'artisanat minier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Production minimale de *5 kg* d'or",
+      "dit": "Pour l'or, les exploitants semi-mécanisés doivent respecter une production mensuelle minimale à partir de 5 kg."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "63 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Caution de *63 millions* FCFA",
+      "dit": "Une caution environnementale de 63 millions de francs CFA est exigée pour remettre en état un site de 21 hectares."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Écart dans les *chiffres* de l'or",
+      "dit": "Un écart important apparaît entre les déclarations officielles et les données des partenaires commerciaux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "22,3 kg",
+        "apres": "15,2 t",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*15,2 tonnes* importées en 2023",
+      "dit": "Le Cameroun a déclaré 22,3 kg d'exportations d'or en 2023, contre environ 15,2 tonnes enregistrées par ses partenaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*Cinq* grands projets en 2025",
+      "dit": "Côté production, cinq grands projets sont entrés en production en 2025 selon le ministère."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2026-2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Nouveaux *projets* en 2026",
+      "dit": "Le gouvernement prévoit de lancer de nouveaux projets en 2026 et 2027, dont Mbalam, Nkout et Ngovayang."
+    }
+  ]
+}
