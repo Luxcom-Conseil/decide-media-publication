@@ -1,0 +1,178 @@
+{
+  "accroches": [
+    "En RDC, la seule raffinerie du pays est à l'arrêt depuis 1999.",
+    "La RDC a signé un accord avec la raffinerie Dangote à Lagos.",
+    "En 2025, la RDC a importé 1,15 million de mètres cubes de carburant."
+  ],
+  "titre": "RDC : accord pétrolier avec Dangote",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "En RDC, la *raffinerie* est à l'arrêt depuis 1999",
+      "dit": "En République démocratique du Congo, la seule raffinerie nationale est totalement à l'arrêt depuis 1999."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Lagos",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Accord signé à *Lagos* avec Dangote",
+      "dit": "Le 28 novembre 2026, à Lagos, la RDC a signé un protocole d'accord avec la raffinerie Dangote."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La RDC *diversifie* son carburant",
+      "dit": "Selon La Prospérité, le pays cherche ainsi à diversifier ses sources d'approvisionnement en pétrole."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "7 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*7 mois* de négociations",
+      "dit": "Ce partenariat non exclusif intervient après sept mois de négociations entre les deux parties."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Achats d'abord au *coup par coup*",
+      "dit": "Selon Ecofin, la RDC achètera d'abord du carburant au coup par coup avant un contrat de long terme."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Importations en *hausse* de 19 %",
+      "dit": "Par le corridor ouest, les importations ont atteint 1,15 million de mètres cubes en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "207 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*207 milliards* FCFA de pertes",
+      "dit": "Sur neuf mois en 2026, les pertes et manques à gagner des pétroliers atteignent 207 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 60 200 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Financement de *60,2 milliards* FCFA",
+      "dit": "De son côté, UBA RDC a annoncé avec la SOCIR une transaction de 60,2 milliards FCFA pour les achats."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "9 octobre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Proposition examinée le *9 octobre*",
+      "dit": "Une proposition de facilité renouvelable a été examinée en conseil des ministres le 9 octobre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun *prix* ni volume fixé",
+      "dit": "À ce stade, l'accord ne fixe ni prix, ni volume, ni date pour la première livraison de carburant."
+    }
+  ]
+}

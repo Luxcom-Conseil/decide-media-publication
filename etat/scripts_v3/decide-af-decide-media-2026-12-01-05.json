@@ -1,0 +1,186 @@
+{
+  "accroches": [
+    "Au Kenya l'inflation a atteint 7,6 % en novembre 2026.",
+    "Au Kenya le panier alimentaire a augmente de 10,8 % sur un an.",
+    "Au Kenya le litre de diesel a franchi 1060 FCFA en novembre."
+  ],
+  "titre": "Kenya : l'inflation sort de la fourchette",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Au Kenya l'*inflation* atteint 7,6 %",
+      "dit": "Au Kenya, l'inflation est montée à 7,6 % en novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "7,3 %",
+        "apres": "7,6 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une hausse de *7,3 %* à *7,6 %*",
+      "dit": "Elle s'établissait à 7,3 % en octobre, selon le Bureau national des statistiques."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Au-dessus de la *fourchette* officielle",
+      "dit": "Ce niveau dépasse la fourchette de 2,5 % à 7,5 % fixée par le gouvernement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "9 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Cinquième *hausse* mensuelle consécutive",
+      "dit": "C'est la cinquième hausse mensuelle de suite et le niveau le plus élevé depuis juin 2023."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une progression de *3,35 points*",
+      "dit": "Le taux était de 4,25 % en février 2026 : il a pris 3,35 points en neuf mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'inflation sous-jacente *double*",
+      "dit": "De son côté, l'inflation sous-jacente a plus que doublé pour s'établir à 4,6 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Alimentation en *hausse* de 10,8 %",
+      "dit": "Dans les ménages, l'alimentation et les boissons non alcoolisées augmentent de 10,8 % sur un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 33,9 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pommes de terre à *571 FCFA*",
+      "dit": "Les pommes de terre coûtent 33,9 % de plus sur un an, soit environ 571 FCFA le kilo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "319 FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le lait frais à *319 FCFA*",
+      "dit": "Le paquet de lait frais de 500 ml s'affiche désormais à environ 319 FCFA, en hausse de 22,9 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Transports en *hausse* de 16,9 %",
+      "dit": "Les transports progressent également de 16,9 % sur un an, selon Business Daily."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 060 FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le diesel atteint *1 060 FCFA*",
+      "dit": "À la pompe, le litre de diesel coûte environ 1 060 FCFA, marquant une hausse de 32,5 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 050 FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'essence coûte *1 050 FCFA*",
+      "dit": "L'essence atteint environ 1 050 FCFA le litre, tandis que le kérosène progresse de 41,6 %."
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "accroches": [
+    "Au Ghana, le diesel va monter jusqu'à 3,81 % dès ce 1er décembre.",
+    "Au Ghana, l'essence va baisser jusqu'à 15,13 % ce 1er décembre.",
+    "Au Ghana, le GPL va baisser jusqu'à 21,22 % dès ce 1er décembre."
+  ],
+  "titre": "Ghana : hausse du diesel, baisse de l'essence",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Au Ghana, le *diesel* monte",
+      "dit": "Au Ghana, le diesel va monter jusqu'à 3,81 % dès ce 1er décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'*essence* va baisser",
+      "dit": "À l'inverse, l'essence et le gaz de cuisine vont connaître des baisses de prix."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le *gaz* diminue aussi",
+      "dit": "Selon COMAC, le gaz de pétrole liquéfié devrait baisser entre 16,14 % et 21,22 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "970",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le diesel à *970 FCFA*",
+      "dit": "À la pompe, le litre de diesel est projeté à 19,10 cedi, soit environ 970 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "712",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'essence à *712 FCFA*",
+      "dit": "Le litre d'essence devrait revenir à 14,02 cedi, soit environ 712 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "894",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le GPL à *894 FCFA*",
+      "dit": "Pour le gaz liquéfié, le kilogramme est projeté à 17,61 cedi, soit environ 894 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "7 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Fin de l'*aide* de l'État",
+      "dit": "Le gouvernement met fin à son dispositif d'aide à la filière pétrolière lancé le 16 avril."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Retour de la *taxe*",
+      "dit": "Cette fin d'aide ramène le prélèvement ESSDRL et certaines marges sur le diesel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Cours mondiaux en *baisse*",
+      "dit": "Sur le marché international, le prix du GPL a reculé de 21,01 % et l'essence de 15,91 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le *cedi* s'est déprécié",
+      "dit": "Dans le même temps, la monnaie locale s'est dépréciée de 1,11 % face au dollar."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *prix* qui varient",
+      "dit": "COMAC rappelle que les prix réels peuvent encore varier selon chaque société."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Prix plancher à *12,36 GH¢*",
+      "dit": "Le prix plancher est fixé à 17,12 cedi pour le diesel et 12,36 cedi pour l'essence."
+    }
+  ]
+}
