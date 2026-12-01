@@ -1,0 +1,176 @@
+{
+  "accroches": [
+    "Coris Bank vend 20 % de sa filiale à 4 700 FCFA l'action.",
+    "Coris Holding met en vente 4,1 millions d'actions de sa filiale béninoise.",
+    "Le groupe Coris offre 20 % de décote à son personnel sur les actions."
+  ],
+  "titre": "Coris Bank Bénin met en vente ses actions",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Coris Bank *vend* 20 % de sa filiale",
+      "dit": "Coris Holding met en vente 20 % du capital de sa filiale béninoise à 4 700 FCFA l'action pour le public."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Une vente de *4,1 millions* d'actions",
+      "dit": "L'offre publique de vente porte sur 4,1 millions d'actions existantes, selon le journal Banouto."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "19 192 920 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une opération de *19,19 milliards* FCFA",
+      "dit": "Le montant global de cette opération financière s'élève à 19 192 920 000 FCFA, soit 19,19 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "7 au 11 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ouverture des *souscriptions* en décembre",
+      "dit": "Les souscriptions sont prévues du 7 au 11 décembre 2026, avec une clôture anticipée possible."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "3 760",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *décote* de 20 % pour le personnel",
+      "dit": "De son côté, le personnel du groupe Coris paie 3 760 FCFA l'action, soit 20 % de décote."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Visa *AMF-UMOA* obtenu en novembre",
+      "dit": "L'opération bénéficie du visa AMF-UMOA OA/26-06 accordé le 11 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le produit *revient* à Coris Holding",
+      "dit": "Les actions appartenant déjà à Coris Holding, le produit de la vente revient à la maison mère."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un résultat net en *hausse* de 80 %",
+      "dit": "Au premier semestre 2026, le produit net bancaire atteint 13,2 milliards et le résultat augmente de 80 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Bénin",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Objectif de *26 agences* d'ici 2030",
+      "dit": "La banque compte 17 agences pour 61 000 clients au Bénin et vise 26 agences en 2030."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *compte-titres* préalable est requis",
+      "dit": "Pour souscrire, un compte-titres alimenté est requis auprès de Coris Bourse ou d'une SGI membre du syndicat."
+    }
+  ]
+}

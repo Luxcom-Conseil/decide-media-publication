@@ -1,0 +1,142 @@
+{
+  "accroches": [
+    "Neuf banques béninoises affichent des crédits allant jusqu'à 14 %.",
+    "Le taux de base bancaire varie de 6,13 % à 9,50 % au Bénin.",
+    "L'épargne à terme atteint jusqu'à 7 % au Bénin selon la BCEAO."
+  ],
+  "titre": "Crédit : taux maximal de 14 % au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Neuf banques *facturent* 14 %",
+      "dit": "Neuf banques béninoises déclarent un taux débiteur maximum de 14 % pour le premier semestre 2026."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Selon la *BCEAO*",
+      "dit": "Selon le journal La Nation, ces chiffres proviennent des conditions réelles publiées par la BCEAO."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "12 %",
+        "apres": "13 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les autres *banques* plus bas",
+      "dit": "Les cinq autres banques de la place déclarent des plafonds compris entre 12 % et 13 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des *taux* pas automatiques",
+      "dit": "Ces taux ne fixent pas à eux seuls le coût final, qui varie selon la durée et les garanties."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un *écart* de 3,37 points",
+      "dit": "De son côté, le taux de base bancaire s'échelonne de 6,13 % à 9,50 % selon l'établissement choisi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Mali | Bénin | Côte d'Ivoire",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *Mali* le plus bas",
+      "dit": "Dans l'UEMOA, le taux de base le plus bas descend à 5 % au Mali et à 8 % en Côte d'Ivoire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Sénégal | Burkina Faso",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Jusqu'à 14 % ailleurs",
+      "dit": "Au Sénégal et au Burkina Faso, les plafonds des crédits bancaires montent également jusqu'à 14 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "7 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'épargne *rapporte* 7 %",
+      "dit": "Pour les épargnants, les dépôts à terme hors épargne réglementée rapportent jusqu'à 7 % au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Premier semestre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *organisme* à 11 %",
+      "dit": "De plus, un organisme de cautionnement béninois affiche un taux maximum de 11 % pour ce semestre."
+    }
+  ]
+}
