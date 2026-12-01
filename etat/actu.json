@@ -55,7 +55,15 @@
   "https://www.bfmtv.com/economie/economie-social/finances-publiques/la-copie-gouvernementale-nous-parait-absolument-insoutenable-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales-dans-le-budget-2027_AD-202611290259.html",
   "https://www.franceinfo.fr/replay-jt/france-2/20-heures/affaire-robert-boulin-tout-reprendre-a-zero-une-autopsie-ordonnee-47-ans-apres-sa-mort_8306124.html#xtor=RSS-3-%5Bfaits-divers%5D",
   "https://www.franceinfo.fr/culture/jeux-video/gta-vi/un-jeune-homme-tres-talentueux-qui-est-arion-kurtaj-le-hackeur-a-l-origine-de-la-fuite-de-gta-vi-condamne-a-sept-ans-de-prison_8300019.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
-  "https://www.franceinfo.fr/economie/greve/la-mobilisation-sociale-du-1er-decembre-n-aura-pas-d-impact-sur-les-transports-selon-la-sncf-et-la-ratp_8305848.html#xtor=RSS-3-%5Beconomie%5D"
+  "https://www.franceinfo.fr/economie/greve/la-mobilisation-sociale-du-1er-decembre-n-aura-pas-d-impact-sur-les-transports-selon-la-sncf-et-la-ratp_8305848.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/lessive-savon-les-eco-recharges-sont-elles-vraiment-un-bon-plan_8307576.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/transports/un-nouveau-ticket-unique-a-5-55-euros-permet-de-voyager-en-ter-ou-transilien-entre-la-region-parisienne-et-les-regions-voisines_8307006.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.bfmtv.com/economie/entreprises/industries/un-modele-deux-fois-moins-cher-que-son-equivalent-chez-volkswagen-pourquoi-byd-casse-les-prix-en-allemagne-avec-des-rabais-allant-jusqu-a-pres-de-50-aides-comprises_AV-202611300698.html",
+  "https://www.franceinfo.fr/economie/pouvoir-achat/manifestations-transports-ecoles-a-quoi-faut-il-s-attendre-pour-la-mobilisation-du-mardi-1er-decembre_8306931.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-chu-de-bordeaux-victime-d-une-cyberattaque-des-donnees-medicales-et-administratives-consultees-et-exfiltrees_8306634.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
+  "https://www.lefigaro.fr/conso/carburants-les-prix-du-gazole-et-de-l-essence-poursuivent-leur-chute-au-plus-bas-depuis-juillet-20261130",
+  "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-est-le-seul-beneficiaire-comment-la-cour-d-appel-de-paris-justifie-sa-condamnation-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs_8307243.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D",
+  "https://www.franceinfo.fr/economie/on-a-des-interets-qui-sont-parfois-contradictoires-avec-eux-les-negociations-entre-industriels-et-grandes-enseignes-s-ouvriront-le-1er-decembre_8307555.html#xtor=RSS-3-%5Beconomie%5D"
  ],
  "journal": [
   {
@@ -449,6 +457,62 @@
    "code": "2b",
    "nom": "actu-2026-11-30-7-2b",
    "url": "https://www.franceinfo.fr/economie/greve/la-mobilisation-sociale-du-1er-decembre-n-aura-pas-d-impact-sur-les-transports-selon-la-sncf-et-la-ratp_8305848.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-01",
+   "creneau": 0,
+   "code": "1c",
+   "nom": "actu-2026-12-01-0-1c",
+   "url": "https://www.franceinfo.fr/economie/lessive-savon-les-eco-recharges-sont-elles-vraiment-un-bon-plan_8307576.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-01",
+   "creneau": 1,
+   "code": "1a",
+   "nom": "actu-2026-12-01-1-1a",
+   "url": "https://www.franceinfo.fr/economie/transports/un-nouveau-ticket-unique-a-5-55-euros-permet-de-voyager-en-ter-ou-transilien-entre-la-region-parisienne-et-les-regions-voisines_8307006.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-01",
+   "creneau": 2,
+   "code": "5b",
+   "nom": "actu-2026-12-01-2-5b",
+   "url": "https://www.bfmtv.com/economie/entreprises/industries/un-modele-deux-fois-moins-cher-que-son-equivalent-chez-volkswagen-pourquoi-byd-casse-les-prix-en-allemagne-avec-des-rabais-allant-jusqu-a-pres-de-50-aides-comprises_AV-202611300698.html"
+  },
+  {
+   "jour": "2026-12-01",
+   "creneau": 3,
+   "code": "2a",
+   "nom": "actu-2026-12-01-3-2a",
+   "url": "https://www.franceinfo.fr/economie/pouvoir-achat/manifestations-transports-ecoles-a-quoi-faut-il-s-attendre-pour-la-mobilisation-du-mardi-1er-decembre_8306931.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-01",
+   "creneau": 4,
+   "code": "4b",
+   "nom": "actu-2026-12-01-4-4b",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-chu-de-bordeaux-victime-d-une-cyberattaque-des-donnees-medicales-et-administratives-consultees-et-exfiltrees_8306634.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D"
+  },
+  {
+   "jour": "2026-12-01",
+   "creneau": 5,
+   "code": "6b",
+   "nom": "actu-2026-12-01-5-6b",
+   "url": "https://www.lefigaro.fr/conso/carburants-les-prix-du-gazole-et-de-l-essence-poursuivent-leur-chute-au-plus-bas-depuis-juillet-20261130"
+  },
+  {
+   "jour": "2026-12-01",
+   "creneau": 6,
+   "code": "7a",
+   "nom": "actu-2026-12-01-6-7a",
+   "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-est-le-seul-beneficiaire-comment-la-cour-d-appel-de-paris-justifie-sa-condamnation-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs_8307243.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D"
+  },
+  {
+   "jour": "2026-12-01",
+   "creneau": 7,
+   "code": "2c",
+   "nom": "actu-2026-12-01-7-2c",
+   "url": "https://www.franceinfo.fr/economie/on-a-des-interets-qui-sont-parfois-contradictoires-avec-eux-les-negociations-entre-industriels-et-grandes-enseignes-s-ouvriront-le-1er-decembre_8307555.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ],
  "programmes": [
@@ -967,14 +1031,16 @@
    "nom": "actu-2026-11-30-0-1a",
    "reseau": "tiktok",
    "buffer": "6b0cadf429c771e720e58b60",
-   "heure": "2026-11-30T07:30:00+01:00"
+   "heure": "2026-11-30T07:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-11-30",
    "nom": "actu-2026-11-30-1-1b",
    "reseau": "tiktok",
    "buffer": "6b0cadf729c771e720e58c16",
-   "heure": "2026-11-30T09:00:00+01:00"
+   "heure": "2026-11-30T09:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-11-30",
@@ -988,21 +1054,24 @@
    "nom": "actu-2026-11-30-2-5b",
    "reseau": "tiktok",
    "buffer": "6b0cadfdfdca5b48940e9c6e",
-   "heure": "2026-11-30T10:30:00+01:00"
+   "heure": "2026-11-30T10:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-11-30",
    "nom": "actu-2026-11-30-3-6a",
    "reseau": "tiktok",
    "buffer": "6b0cae0029c771e720e5910c",
-   "heure": "2026-11-30T14:00:00+01:00"
+   "heure": "2026-11-30T14:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-11-30",
    "nom": "actu-2026-11-30-4-2c",
    "reseau": "tiktok",
    "buffer": "6b0cae02f3fb6202567500fd",
-   "heure": "2026-11-30T16:30:00+01:00"
+   "heure": "2026-11-30T16:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-11-30",
@@ -1016,14 +1085,16 @@
    "nom": "actu-2026-11-30-5-3b",
    "reseau": "tiktok",
    "buffer": "6b0cae0729c771e720e5934b",
-   "heure": "2026-11-30T18:00:00+01:00"
+   "heure": "2026-11-30T18:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-11-30",
    "nom": "actu-2026-11-30-6-4a",
    "reseau": "tiktok",
    "buffer": "6b0cae093e3c740122f40130",
-   "heure": "2026-11-30T19:30:00+01:00"
+   "heure": "2026-11-30T19:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-11-30",
@@ -1037,7 +1108,85 @@
    "nom": "actu-2026-11-30-7-2b",
    "reseau": "tiktok",
    "buffer": "6b0cae0f3e3c740122f40460",
-   "heure": "2026-11-30T22:00:00+01:00"
+   "heure": "2026-11-30T22:00:00+01:00",
+   "envoye": true
+  },
+  {
+   "jour": "2026-12-01",
+   "nom": "actu-2026-12-01-0-1c",
+   "reseau": "tiktok",
+   "buffer": "6b0e5fb148bc0a8b6ee410e5",
+   "heure": "2026-12-01T07:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-01",
+   "nom": "actu-2026-12-01-1-1a",
+   "reseau": "tiktok",
+   "buffer": "6b0e5fb4ea667602cb8fad6e",
+   "heure": "2026-12-01T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-01",
+   "nom": "actu-2026-12-01-1-1a",
+   "reseau": "youtube",
+   "youtube": "1sg0vYrO_jc",
+   "heure": "2026-12-01T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-01",
+   "nom": "actu-2026-12-01-2-5b",
+   "reseau": "tiktok",
+   "buffer": "6b0e5fbacf30ce2bf0447a10",
+   "heure": "2026-12-01T10:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-01",
+   "nom": "actu-2026-12-01-3-2a",
+   "reseau": "tiktok",
+   "buffer": "6b0e5fbc0da1630b29c9532b",
+   "heure": "2026-12-01T14:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-01",
+   "nom": "actu-2026-12-01-4-4b",
+   "reseau": "tiktok",
+   "buffer": "6b0e5fbf48bc0a8b6ee413a4",
+   "heure": "2026-12-01T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-01",
+   "nom": "actu-2026-12-01-4-4b",
+   "reseau": "youtube",
+   "youtube": "ju92kKlm0KA",
+   "heure": "2026-12-01T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-01",
+   "nom": "actu-2026-12-01-5-6b",
+   "reseau": "tiktok",
+   "buffer": "6b0e5fc3cf30ce2bf0447d99",
+   "heure": "2026-12-01T18:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-01",
+   "nom": "actu-2026-12-01-6-7a",
+   "reseau": "tiktok",
+   "buffer": "6b0e5fc648bc0a8b6ee41558",
+   "heure": "2026-12-01T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-01",
+   "nom": "actu-2026-12-01-6-7a",
+   "reseau": "youtube",
+   "youtube": "tB8W7_x380Q",
+   "heure": "2026-12-01T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-01",
+   "nom": "actu-2026-12-01-7-2c",
+   "reseau": "tiktok",
+   "buffer": "6b0e5fcbea667602cb8fb233",
+   "heure": "2026-12-01T22:00:00+01:00"
   }
  ]
 }
