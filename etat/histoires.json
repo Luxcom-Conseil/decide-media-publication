@@ -175,7 +175,8 @@
     "justice"
    ],
    "_credit_musique": "« Suspenseful Strings Music 01 » par Magmi.Soundtracks (CC0, Freesound)"
-  }
+  },
+  "echecs": 1
  },
  "journal": [
   {
@@ -567,6 +568,18 @@
    "id": "pechiney",
    "format": "serie",
    "nom": "hva-pechiney-p1"
+  },
+  {
+   "jour": "2026-12-01",
+   "id": "pechiney",
+   "format": "serie2",
+   "erreur": "script refusé au contrôle : accroche dite trop longue (85 caractères, 75 au plus : 2 à 4 secondes)"
+  },
+  {
+   "jour": "2026-12-01",
+   "id": "hughes",
+   "format": "serie",
+   "erreur": "script refusé au contrôle : 8 scènes (13 à 24 attendues) ; 635 caractères dits, il en faut de 1150 à 1700 (question comprise)"
   }
  ],
  "en_chiffre": [
@@ -586,7 +599,8 @@
   "onecoin",
   "rocancourt",
   "oustric",
-  "creditlyonnais"
+  "creditlyonnais",
+  "hughes"
  ],
  "ecartes": {
   "humbert": "script refusé au contrôle : 643 caractères dits, il en faut de 380 à 600 (question comprise)",
