@@ -12,6 +12,7 @@ const O = "#F26A1B", B = "#FFFFFF", N = "#0E0E0E", G = "#3A3A40", GC = "#9A9AA2"
 export type Illustration = {
   type: string; sens?: "baisse" | "hausse"; avant?: string; apres?: string; montant?: string; a?: string; b?: string; texte?: string;
   personnage?: string; expression?: string; geste?: string; // type « personnage »
+  echelle?: boolean; // « pourcent » : barres à l'échelle (antenne Bénin)
 };
 
 // 0 → 1 avec un léger rebond, à partir de `delai` images
@@ -94,7 +95,50 @@ const Pays: React.FC<{ il: Illustration }> = ({ il }) => {
   );
 };
 
+// « 4 757 », « 1,9 », « 14,7 % » → nombre ; NaN si ce n'est pas un chiffre seul
+const lireNombre = (t?: string) => {
+  const s = (t || "").replace(/[\s  ]/g, "").replace(/%$/, "").replace(",", ".");
+  return /^\d+(\.\d+)?$/.test(s) ? parseFloat(s) : NaN;
+};
+// écrit comme dans l'article : espace pour les milliers, virgule décimale, autant de décimales que l'original
+const ecrireNombre = (v: number, modele: string) => {
+  const dec = (modele.match(/,(\d+)/)?.[1] || "").length;
+  const [ent, frac] = v.toFixed(dec).split(".");
+  return ent.replace(/\B(?=(\d{3})+(?!\d))/g, " ") + (frac ? "," + frac : "");
+};
+
+// graphique à barres à l'échelle (antenne Bénin, essai HyperFrames retenu le 01/12/2026) : les deux barres partent de
+// zéro, leur hauteur suit les chiffres lus, le second chiffre défile jusqu'à sa valeur ; aucun chiffre calculé n'est affiché
+const BarresEchelle: React.FC<{ il: Illustration; v1: number; v2: number }> = ({ il, v1, v2 }) => {
+  const f = useCurrentFrame(), ap = useApparition();
+  const base = 430, hmax = 290, max = Math.max(v1, v2);
+  const h1 = hmax * (v1 / max) * ap(0, 90);
+  const p2 = lin(f, 14, 50);
+  const monte = 1 - Math.pow(1 - p2, 3); // départ rapide, arrivée douce
+  const h2 = hmax * (v2 / max) * monte;
+  const unite = (il.texte || "").trim();
+  return (
+    <g>
+      {unite && <T t={unite} x={380} y={36} fontSize={34} fill={GC} opacity={ap(2)} />}
+      <line x1={110} y1={base} x2={650} y2={base} stroke={G} strokeWidth={6} />
+      <rect x={150} y={base - h1} width={160} height={h1} fill={GC} rx={6} />
+      <T t={il.avant ?? ""} x={230} y={base - h1 - 18} fontSize={44} fill={GC} opacity={ap(6)} />
+      <rect x={450} y={base - h2} width={160} height={h2} fill={O} rx={6} />
+      <T t={p2 >= 1 ? (il.apres ?? "") : ecrireNombre(v2 * monte, il.apres ?? "")} x={530} y={base - h2 - 18} fontSize={54}
+        fill={O} opacity={lin(f, 14, 18)} />
+      {/* les deux étiquettes, ou aucune : « 2026 / APRÈS » ne se lit pas */}
+      <T t={(il.a && il.b ? il.a : "avant").toUpperCase()} x={230} y={base + 52} fontSize={34} fill={B} opacity={ap(4)} />
+      <T t={(il.a && il.b ? il.b : "après").toUpperCase()} x={530} y={base + 52} fontSize={34} fill={B} opacity={ap(14)} />
+    </g>
+  );
+};
+
 const Pourcent: React.FC<{ il: Illustration }> = ({ il }) => {
+  const v1 = lireNombre(il.avant), v2 = lireNombre(il.apres);
+  return il.echelle && v1 > 0 && v2 > 0 ? <BarresEchelle il={il} v1={v1} v2={v2} /> : <PourcentDessin il={il} />;
+};
+
+const PourcentDessin: React.FC<{ il: Illustration }> = ({ il }) => {
   const f = useCurrentFrame(), ap = useApparition();
   const baisse = il.sens !== "hausse";
   const p = lin(f, 18, 50);

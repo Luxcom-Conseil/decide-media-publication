@@ -152,6 +152,12 @@ def _reparer(script: dict) -> dict:
         elif il.get("type") == "pourcent" and not (il.get("sens") and il.get("avant") and il.get("apres")
                                                    and _nombres(f"{il['avant']} {il['apres']}") <= lu):
             sc["illustration"] = {"type": "photo"}
+        elif il.get("type") == "pourcent" and antenne_benin():
+            # graphique à l'échelle (essai HyperFrames du 30/11/2026, retenu par Stéphane le 01/12) : barres partant de
+            # zéro, chiffre qui défile ; une étiquette de barre (« 2026 ») n'est gardée que si la phrase lue la dit
+            sc["illustration"] = {**il, "echelle": True,
+                                  **{k: (il.get(k) if il.get(k) and len(str(il[k])) <= 14 and _nombres(str(il[k])) <= lu else None)
+                                     for k in ("a", "b")}}
         elif il.get("type") in ("pile", "frais") and not (il.get("montant") and _nombres(str(il["montant"])) & lu):
             sc["illustration"] = {"type": "photo"}
         elif il.get("type") == "frais" and not FRAIS.search(HORS_TAXES.sub(" ", f"{_sans_etoiles(sc.get('ecran'))} {sc.get('dit', '')}")):
@@ -351,7 +357,11 @@ def script_v3(article: dict, cfg: dict, journal=print, cache: Path | None = None
     sv.SYSTEME = SYSTEME + f"\n\nDate du jour : {date.today().isoformat()}. Un fait daté de plus de 7 jours s'écrit au passé, hook compris." + consignes_reponse(article) + (
         "\n\nAntenne Afrique (tout le continent) : l'accroche nomme le pays de l'article dès ses premiers mots "
         "(« L'Égypte… », « Au Nigeria… »), avec le chiffre ou le fait qui touche le plus le public. Une carte du pays et "
-        "son drapeau sont ajoutés automatiquement après l'accroche : n'en mets pas toi-même." if antenne_afrique() else "")
+        "son drapeau sont ajoutés automatiquement après l'accroche : n'en mets pas toi-même." if antenne_afrique() else "") + (
+        "\n\nDessin « pourcent » : c'est un graphique à barres à l'échelle. Donne aussi « a » et « b », les étiquettes "
+        "courtes des deux barres prises dans la phrase lue (deux années, « 2026 » et « 2027 », ou « avant » et « après »), "
+        "et dans « texte » l'unité des deux chiffres (« milliards FCFA », « % »). « avant » et « apres » sont les deux "
+        "chiffres seuls, dans la même unité, recopiés de la phrase." if antenne_benin() else "")
     sv.SCHEMA = SCHEMA
     remarques: list[str] = []
     court = None  # meilleur script dont le seul défaut est une voix un peu courte
@@ -443,6 +453,10 @@ NEGATIF = re.compile(r"accus|condamn|arrêt[ée]|arrestation|inculp|enquête|cor
 
 def antenne_afrique() -> bool:
     return os.environ.get("DECIDE_ANTENNE") == "afrique"
+
+
+def antenne_benin() -> bool:
+    return os.environ.get("DECIDE_ANTENNE") == "benin"
 
 
 def _cle_pays(t: str) -> str:
