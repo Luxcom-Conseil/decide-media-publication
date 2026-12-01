@@ -1609,103 +1609,13 @@
       "formule": "Liste",
       "id": "20261201-2100",
       "legende": "3 choses que tu perds à dire oui sans réfléchir.\n\nChaque choix dans ta vie implique de renoncer à autre chose. Apprends à identifier ce coût caché pour mieux utiliser ton temps.\n\nÀ quoi as-tu dit oui cette semaine ?\n\n#psychologie #productivite #developpement #temps",
+      "media_id": "17993753904087411",
+      "publie_le": "2026-12-01T20:02:20+00:00",
       "quand": "2026-12-01T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Liste",
-            "texte": "3 choses que tu perds à dire oui sans réfléchir."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Ton temps vaut plus que tu ne le penses."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de tout accepter avant d'avoir vu ça."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "productivite",
-          "developpement",
-          "temps"
-        ],
-        "legende": "3 choses que tu perds à dire oui sans réfléchir.\n\nChaque choix dans ta vie implique de renoncer à autre chose. Apprends à identifier ce coût caché pour mieux utiliser ton temps.\n\nÀ quoi as-tu dit oui cette semaine ?",
-        "question": "À quoi as-tu dit oui cette semaine ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "3 choses que tu perds à dire oui sans réfléchir.",
-            "ecran": "3 *erreurs* de choix",
-            "emoji": "⏳",
-            "recherche": "person looking at watch",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En psychologie, c'est ce qu'on appelle le coût d'opportunité.",
-            "ecran": "Le coût *caché*",
-            "emoji": "🧠",
-            "recherche": "thinking person head",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu acceptes une soirée alors que tu voulais vraiment te reposer chez toi.",
-            "ecran": "Un *choix* par soir",
-            "emoji": "🗓️",
-            "recherche": "tired person couch",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Chaque choix a un coût caché car tu perds l'autre option.",
-            "ecran": "Ce à quoi tu *renonces*",
-            "emoji": "❌",
-            "recherche": "confused crossroads",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Avant de dire oui, demande-toi à quoi tu dis non en même temps.",
-            "ecran": "La *méthode*",
-            "emoji": "💡",
-            "recherche": "light bulb idea",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Chaque choix a un coût caché : ce à quoi on renonce.",
-            "ecran": "Choisis *mieux*",
-            "emoji": "🎯",
-            "recherche": "target dart",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Le coût d'opportunité"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "cout_opportunite",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgaylRsz5bo/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-24/20261201-2100.mp4"
     },
     {
@@ -5552,6 +5462,13 @@
       "media_id": "18131969905852636",
       "sujet": "critique",
       "url": "https://www.instagram.com/reel/Dgaha_fhf7i/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-01",
+      "media_id": "17993753904087411",
+      "sujet": "cout_opportunite",
+      "url": "https://www.instagram.com/reel/DgaylRsz5bo/"
     }
   ]
 }
