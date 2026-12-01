@@ -265,6 +265,10 @@ antennes:
       creneaux: ["08:00", "11:00", "14:00", "17:00", "20:00", "12:30", "15:30", "18:30", "09:30", "21:15"]
       creneaux_par_reseau:
         tiktok_buffer: ["08:15", "11:15", "14:15", "17:15", "20:15", "12:45", "15:45", "18:45", "09:45", "21:30"]
+    # montage HyperFrames (agent/gabarit_hf.py) à la place de Remotion : « Oui, branche-le » (Stéphane, 01/12/2026,
+    # après le pilote du 30/11). Repli Remotion automatique en cas d'échec. Les autres antennes et le Cameroun : Remotion.
+    video:
+      moteur: hyperframes
   afrique:                          # DECIDE MEDIA Afrique, préparé le 23/11/2026 : tout le continent, YouTube et TikTok seulement
     actif: true                     # activée le 23/11/2026 (lot test 2026-11-23_TEST relu, 10 articles ; « effectues les 4 tâches »)
     cle_buffer: BUFFER_API_KEY_BURKINA        # compte Buffer du Burkina (3e chaîne du plan gratuit, connectée le 23/11/2026)

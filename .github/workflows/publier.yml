@@ -158,6 +158,14 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      # Shorts Burkina montés avec HyperFrames depuis le 01/12/2026 (config.yaml antennes.burkina.video.moteur) ;
+      # si cette étape échoue, l'agent rend les Shorts avec Remotion comme avant
+      - name: HyperFrames (montage des Shorts Burkina)
+        continue-on-error: true
+        run: |
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          npm install -g --no-audit --no-fund hyperframes@0.10.2
+
       - name: Lancer l'agent (antenne Burkina)
         env:
           SIMULATION: ${{ inputs.simulation }}

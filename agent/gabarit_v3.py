@@ -693,12 +693,25 @@ def rendre_v3(article: dict, image: Path, sortie: Path, journal=print, ecrit: di
         props.pop("credit_musique", None)
     except Exception as e:
         journal(f"    ⚠️ charte sonore non appliquée : {e}")
+    # montage HyperFrames (antennes.<nom>.video.moteur, Burkina depuis le 01/12/2026) : vraies photos, carte satellite,
+    # sommes et dates en typographie, sous-titres mot à mot ; au moindre échec, le Short est rendu par Remotion
+    from .gabarit_hf import moteur
+    hf = False
+    if moteur() == "hyperframes":
+        try:
+            from .gabarit_hf import rendre_hf
+            rendre_hf(props, MOTION / "public", sortie, journal)
+            hf = True
+        except Exception as e:
+            journal(f"    ↺ HyperFrames indisponible, rendu Remotion : {str(e)[-400:]}")
+            sortie.unlink(missing_ok=True)
     try:
         with tempfile.TemporaryDirectory() as d:
             fichier = Path(d) / "props.json"
             fichier.write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")
             npx = "npx.cmd" if shutil.which("npx.cmd") else "npx"
-            r = subprocess.run([npx, "remotion", "render", "src/index.ts", "DecideShortV3",
+            r = subprocess.CompletedProcess([], 0, "", "") if hf else \
+                subprocess.run([npx, "remotion", "render", "src/index.ts", "DecideShortV3",
                                 str(sortie.resolve()), f"--props={fichier}", "--codec=h264", "--crf=22", "--log=warn"],
                                cwd=MOTION, capture_output=True, text=True, timeout=2400)
             if r.returncode == 0:
