@@ -1,0 +1,153 @@
+{
+  "accroches": [
+    "619 milliards FCFA d'écart dans le budget 2027 du Burkina Faso.",
+    "Le Burkina Faso prévoit 4 839,4 milliards FCFA de dépenses pour 2027.",
+    "L'écart budgétaire atteint 2,9 % du PIB nominal au Burkina Faso."
+  ],
+  "titre": "Budget 2027 : 619 milliards d'écart",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un écart de *619 milliards* FCFA.",
+      "dit": "619 milliards FCFA d'écart dans le budget 2027 du Burkina Faso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4839400000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des dépenses de *4 839,4* milliards.",
+      "dit": "Le gouvernement prévoit 4 839,4 milliards FCFA de dépenses pour l'année prochaine."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des recettes de *4 220,4* milliards.",
+      "dit": "Face à cela, les recettes attendues s'élèvent à 4 220,4 milliards FCFA selon le Conseil des ministres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un déficit de *2,9 %* du PIB.",
+      "dit": "Cet écart entre recettes et dépenses représente 2,9 % du produit intérieur brut nominal."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "8 octobre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Examiné le *8 octobre 2026*.",
+      "dit": "Le texte a été examiné par le gouvernement le 8 octobre 2026 avant d'être transmis à l'Assemblée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Hausse des *recettes* de 13,2 %.",
+      "dit": "Les recettes prévues augmentent de 491,9 milliards FCFA par rapport aux prévisions révisées de 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "5,7 %",
+        "apres": "6,0 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une croissance estimée à *6,0 %*.",
+      "dit": "La croissance de l'économie est estimée à 6,0 % en août, contre 5,7 % prévus plus tôt dans l'année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une inflation de *0,3 %*.",
+      "dit": "De son côté, l'inflation se situerait à 0,3 % sur la même période selon les chiffres officiels."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2118400000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Déjà *2 118,4* milliards encaissés.",
+      "dit": "À fin juin 2026, l'État avait déjà encaissé 2 118,4 milliards FCFA de recettes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Juin 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des dépenses de *1 907,6* milliards.",
+      "dit": "Les dépenses exécutées atteignaient quant à elles 1 907,6 milliards FCFA à la même date."
+    }
+  ]
+}
