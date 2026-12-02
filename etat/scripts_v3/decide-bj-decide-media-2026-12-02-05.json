@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "Un poste électrique a été inauguré à Djakotomey le 27 novembre 2026.",
+    "Le poste de Hagoumey améliore la desserte électrique dans le Couffo et le Mono.",
+    "Le poste de Hagoumey a une capacité de 20 MVA."
+  ],
+  "titre": "Un poste électrique inauguré",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Djakotomey",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un poste électrique inauguré à *Djakotomey*",
+      "dit": "Un poste électrique a été inauguré à Djakotomey le 27 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La cérémonie conduite par le *ministre*",
+      "dit": "La cérémonie a été conduite par le ministre de l'Énergie, de l'Eau et des Mines, Édouard Dahomé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une capacité de *20 MVA*",
+      "dit": "Ce poste simplifié de transformation 63/20 kV a une capacité de 20 MVA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "décembre 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "En service depuis *décembre*",
+      "dit": "Il est en exploitation depuis décembre 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Améliorer la desserte dans le *Couffo*",
+      "dit": "Il vise à améliorer la desserte électrique dans le Couffo et le Mono."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un partenariat entre la *CEB* et le PNUD",
+      "dit": "Le poste est issu d'un partenariat entre la CEB et le Programme des Nations unies pour le développement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le financement vient du *Fonds*",
+      "dit": "Le financement vient du Fonds pour l'environnement mondial, dans le cadre du projet PANA Énergie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "29 septembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un bilan publié le *29 septembre*",
+      "dit": "Dans un bilan publié le 29 septembre 2026, le PNUD indique que le transformateur a réduit les coupures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une hausse du nombre d'*abonnés*",
+      "dit": "Le PNUD signale aussi une hausse du nombre d'abonnés de la SBEE dans les départements concernés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Deux accords signés ce *jour-là*",
+      "dit": "À la même cérémonie, deux accords ont été signés entre la CEB et le PNUD."
+    }
+  ]
+}

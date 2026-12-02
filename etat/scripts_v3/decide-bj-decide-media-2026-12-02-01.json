@@ -1,0 +1,159 @@
+{
+  "accroches": [
+    "Le budget 2027 du Bénin augmente de 14,7 % selon la presse.",
+    "Les recettes fiscales du Bénin visent 16 % du PIB d'ici 2029.",
+    "Le Bénin veut réduire son déficit budgétaire à 2,8 % en 2027."
+  ],
+  "titre": "Le budget et les impôts augmentent au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Le budget 2027 *augmente* de 14,7 %",
+      "dit": "Le budget 2027 du Bénin augmente de 14,7 % selon la presse."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4 757,029 milliards FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le budget atteint *4 757,029 milliards* FCFA",
+      "dit": "Le projet de loi de finances 2027 atteint 4 757,029 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "14,5",
+        "apres": "15",
+        "montant": null,
+        "a": "2026",
+        "b": "2027",
+        "texte": "% du PIB",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Recettes fiscales : *15 %* en 2027",
+      "dit": "Les recettes fiscales doivent passer de 14,5 % du PIB en 2026 à 15 % en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'État vise *16 %* du PIB",
+      "dit": "La programmation gouvernementale prévoit d'atteindre 16 % du PIB en 2029."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "160 FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pour 1 000 FCFA, *160 FCFA* d'impôts",
+      "dit": "Pour 1 000 FCFA produits dans le pays, les recettes fiscales passeront de 145 FCFA à 160 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Déjà *13,9 %* du PIB collectés",
+      "dit": "Selon la Banque africaine de développement, ce taux était de 13,9 % en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 324,2 milliards FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*1 324,2 milliards* d'impôts en 2025",
+      "dit": "En 2025, les impôts ont rapporté 1 324,2 milliards de FCFA à l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le déficit *réduit* à 2,8 %",
+      "dit": "Le gouvernement compte réduire le déficit budgétaire à 2,8 % du PIB en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pas de *hausse* des taux existants",
+      "dit": "Selon le ministre Rodrigue S. Chaou, aucun taux d'impôt n'augmente en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2029",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Objectif : *16 %* du PIB en 2029",
+      "dit": "L'État maintient son objectif d'atteindre 16 % du PIB en recettes fiscales en 2029."
+    }
+  ]
+}
