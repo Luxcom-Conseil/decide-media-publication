@@ -4,7 +4,7 @@
 // Zones sûres (1080×1920, Shorts / Reels / TikTok) : rien au-dessus de 230 (barres de recherche et onglets des applis),
 // en-tête 230–400, contenu 430–1240, sous-titres 1270–1430, crédit ~1450, rien d'important dans les 150 px de droite.
 import React from "react";
-import { AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, Img, Loop, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { loadFont } from "@remotion/google-fonts/Montserrat";
 import { Dessin, type Illustration } from "./Illustrations";
 
@@ -23,7 +23,7 @@ const G = 60, D = 150; // marges gauche / droite
 
 // voile : photo de fond très assombrie derrière un dessin (une image de plus, sans gêner la lecture du dessin)
 // portrait (antenne Afrique, 23/11/2026) : portrait officiel d'une personne citée, posé dans un cadre
-export type MediaV3 = { src: string; video: boolean; credit?: string; logo?: boolean; voile?: boolean; portrait?: boolean };
+export type MediaV3 = { src: string; video: boolean; duree?: number; credit?: string; logo?: boolean; voile?: boolean; portrait?: boolean };
 
 export type SceneV3 = {
   type: "accroche" | "media" | "explication" | "outro" | "breve";
@@ -108,6 +108,7 @@ const Fond: React.FC = () => {
 // photo ou vidéo plein écran, assombrie pour que le texte reste lisible ; un logo est posé sur une carte blanche
 const Media: React.FC<{ m: MediaV3; long: number; clair?: boolean }> = ({ m, long, clair }) => {
   const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
   if (m.portrait) {
     // portrait officiel : cadre orange, léger zoom, le visage n'est jamais sous le texte
     return (
@@ -137,7 +138,9 @@ const Media: React.FC<{ m: MediaV3; long: number; clair?: boolean }> = ({ m, lon
   const style: React.CSSProperties = { width: "100%", height: "100%", objectFit: "cover", transform: `scale(${zoom})` };
   return (
     <AbsoluteFill>
-      {m.video ? <OffthreadVideo src={staticFile(m.src)} muted style={style} /> : <Img src={staticFile(m.src)} style={style} />}
+      {/* insert vidéo de banque_videos (capsules.py) : extrait court, rejoué en boucle si la phrase dure plus longtemps */}
+      {m.video ? (m.duree ? <Loop durationInFrames={Math.floor(m.duree * fps)}><OffthreadVideo src={staticFile(m.src)} muted style={style} /></Loop>
+        : <OffthreadVideo src={staticFile(m.src)} muted style={style} />) : <Img src={staticFile(m.src)} style={style} />}
       <AbsoluteFill style={{ background: m.voile ? "rgba(14,14,14,0.8)"
         // couverture : la photo reste lumineuse au centre, le bas s'assombrit sous l'accroche
         : clair ? "linear-gradient(180deg, rgba(14,14,14,0.6) 0%, rgba(14,14,14,0) 22%, rgba(14,14,14,0) 42%, rgba(14,14,14,0.55) 56%, rgba(14,14,14,0.9) 80%)"

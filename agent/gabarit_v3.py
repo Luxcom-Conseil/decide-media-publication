@@ -580,6 +580,37 @@ def photos_du_sujet(article: dict, dossier: Path, pris: set[str], recentes: dict
     return sortie
 
 
+INSERTS_PAR_SHORT = 2
+
+
+def theme_du_sujet(article: dict) -> str | None:
+    """Thème de banque_photos de la photo vérifiée de l'article, ou None si elle n'y est pas."""
+    from .lots import cle_photo
+    from .medias_commons import BANQUE
+    page = cle_photo((article.get("image_provenance") or {}).get("page"))
+    if not page:
+        return None
+    index = json.loads((BANQUE / "index.json").read_text(encoding="utf-8"))
+    return next((e["theme"] for e in index if cle_photo(e.get("page")) == page), None)
+
+
+def inserts_video(scenes: list[dict], article: dict, dossier: Path, pris: set[str], journal) -> None:
+    """Capsules type reportage (02/12/2026) : 1 ou 2 extraits vidéo vérifiés de banque_videos, du thème de la photo de
+    l'article, à la place de la photo sur les scènes plein écran après l'accroche. Rien sans thème connu : pas d'image
+    devinée. La photo du lot reste sur l'accroche (couverture TikTok)."""
+    from . import capsules
+    theme = theme_du_sujet(article)
+    clips = capsules.dans_banque(theme, article.get("country"), pris, INSERTS_PAR_SHORT) if theme else []
+    places = [s for s in scenes[1:] if s["type"] == "media" and not (s.get("media") or {}).get("portrait")
+              and not (s.get("media") or {}).get("logo")]
+    for e, s in zip(clips, places):
+        cible = dossier / f"insert{len(pris)}.mp4"
+        shutil.copy(capsules.BANQUE / e["fichier"], cible)
+        pris.add(e["fichier"])
+        s["media"] = {"src": f"_v3/{cible.name}", "video": True, "duree": e["duree"], "credit": e["credit"]}
+        journal(f"      🎬 insert vidéo : {e['montre']} ({e['credit']})")
+
+
 def ouverture_pays(scenes: list[dict], article: dict, drapeau: str | None, journal) -> None:
     """Antenne Afrique : la première scène après l'accroche montre la carte qui zoome sur le pays, avec son drapeau.
     Une scène déjà illustrée d'un dessin chiffré (pourcentage, pile, calendrier…) le garde : on prend la suivante."""
@@ -687,6 +718,7 @@ def rendre_v3(article: dict, image: Path, sortie: Path, journal=print, ecrit: di
             s["media"] = {**photo, "voile": True}
     if photos:
         journal(f"      🖼 {len(photos)} photo(s) du thème, {tour} scène(s) illustrée(s)")
+    inserts_video(scenes, article, dossier, pris, journal)
     from .script_video import question_finale
     q = None if question_du_public(article) else question_finale(article)
     if q:  # débat (19/11/2026) : la question de l'article, avant le générique, pour lancer les commentaires

@@ -1,0 +1,78 @@
+# Sources des inserts vidéo des Shorts (« capsules » type reportage TV), lues par agent/capsules.py.
+# Une source n'est utilisable que si `actif: true`. Le module refuse tout le reste, et toute vidéo dont la licence lue
+# dans ses métadonnées n'est pas libre. Mise en place le 02/12/2026 ; conditions lues ce jour-là sur les pages citées.
+#
+# Niveaux :
+#   1 = libre d'usage (licence ouverte lue), extrait recadré et muet permis avec crédit
+#   2 = institution camerounaise : droits inconnus tant qu'aucune autorisation écrite n'est notée dans `autorisation`
+#   3 = médias (télévisions, chaînes d'info) : jamais repris par l'outil, même cités (règle déjà en vigueur pour les photos)
+
+sources:
+  commons:
+    nom: Wikimedia Commons
+    niveau: 1
+    actif: true
+    acces: api_commons            # recherche dans les fichiers vidéo (webm, ogv) ; licence lue fichier par fichier
+    licences: [domaine public, CC0, CC BY, CC BY-SA]
+    credit: "{auteur} / Wikimedia Commons · {licence}"
+
+  youtube_cc:
+    nom: YouTube, vidéos sous licence Creative Commons BY
+    niveau: 1
+    actif: true
+    acces: yt_dlp                 # la licence est lue dans les métadonnées ; « Creative Commons Attribution » seulement
+    licences: [CC BY 3.0]
+    credit: "{auteur} / YouTube · CC BY 3.0"
+
+  commission_europeenne:
+    nom: Service audiovisuel de la Commission européenne
+    niveau: 1
+    actif: true
+    acces: yt_dlp                 # page du clip sur audiovisual.ec.europa.eu, ou fichier mp4 direct
+    licences: [CC BY 4.0]
+    # https://audiovisual.ec.europa.eu/en/conditions-of-use (lu le 02/12/2026) : CC BY 4.0, changements à signaler,
+    # sens d'origine respecté ; personnes privées identifiables, logos, musique et œuvres de tiers hors licence.
+    # Vérifier aussi les conditions propres à chaque fichier.
+    credit: "© Union européenne, {annee} · CC BY 4.0"
+    exclure: [personne privée identifiable, logo ou marque, musique]
+
+  parlement_europeen:
+    nom: Centre multimédia du Parlement européen
+    niveau: 1
+    actif: false                  # conditions d'usage non lues (https://www.europarl.europa.eu/legal-notice/en/)
+    acces: yt_dlp
+
+  onu:
+    nom: Nations unies (UN Web TV, Audiovisual Library)
+    niveau: 1
+    actif: false
+    # https://media.un.org/avlibrary/en/guidelines (lu le 02/12/2026) : images non libres, licence signée et payante,
+    # aucune modification permise. Recadrer ou couper un extrait est donc exclu.
+    acces: aucun
+
+  # Institutions camerounaises : à activer une par une, seulement avec une autorisation écrite (date, signataire, référence
+  # du courrier ou du mail). Sans elle, les droits sont « inconnus » et l'outil refuse.
+  presidence_cm:
+    nom: Présidence de la République du Cameroun (prc.cm et ses comptes)
+    niveau: 2
+    actif: false
+    autorisation: null
+    acces: yt_dlp
+  primature_cm:
+    nom: Services du Premier ministre du Cameroun (spm.gov.cm et ses comptes)
+    niveau: 2
+    actif: false
+    autorisation: null
+    acces: yt_dlp
+  minfi_cm:
+    nom: Ministère des Finances du Cameroun (minfi.gov.cm et ses comptes)
+    niveau: 2
+    actif: false
+    autorisation: null
+    acces: yt_dlp
+
+  medias:
+    nom: Télévisions et médias (CRTV, chaînes privées, chaînes internationales)
+    niveau: 3
+    actif: false                  # jamais : images non libres, même citées
+    acces: aucun
