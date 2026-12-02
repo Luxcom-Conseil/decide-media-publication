@@ -1,0 +1,200 @@
+{
+  "accroches": [
+    "L'Égypte crée 600 000 emplois par an pour 1,3 million de demandeurs.",
+    "L'Égypte accuse un déficit de 700 000 emplois chaque année.",
+    "Près de la moitié des travailleurs en Égypte n'ont pas d'assurance sociale."
+  ],
+  "titre": "Égypte : le défi de l'emploi",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "L'Égypte crée 600 000 emplois par an pour 1,3 million de demandeurs.",
+      "dit": "L'Égypte crée 600 000 emplois par an pour 1,3 million de demandeurs."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Banque mondiale",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Rapport de la *Banque mondiale*",
+      "dit": "Le 30 novembre, la Banque mondiale a publié un rapport complet sur l'économie égyptienne."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "20 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vingt ans d'analyse du *travail*",
+      "dit": "Ce document analyse précisément l'évolution du marché du travail sur les vingt dernières années."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une croissance de *4,4 %* par an",
+      "dit": "Sur cette période, la croissance moyenne de l'économie égyptienne a atteint 4,4 % par an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pas de *sécurité* pour la moitié",
+      "dit": "Pourtant, près de la moitié des personnes occupées n'ont ni assurance ni sécurité de l'emploi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Miser sur l'*investissement privé*",
+      "dit": "L'institution recommande donc de réorienter le pays vers l'investissement privé et l'exportation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des postes *mieux payés*",
+      "dit": "Elle cite les services numériques et le tourisme pour créer des postes nettement mieux payés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*2,3 millions* d'emplois visés en 2027",
+      "dit": "En cas de réformes, 2,3 millions d'emplois par an pourraient voir le jour dès l'exercice 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Freins à l'*emploi des femmes*",
+      "dit": "Le manque de crèches abordables et de transports sûrs freine encore l'accès des femmes au travail."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*54,1 %* tirés par l'exportation",
+      "dit": "Pourtant, les secteurs tournés vers l'exportation représentaient déjà 54,1 % de l'économie en 2025/26."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Taux d'activité fixé à *46 %*",
+      "dit": "Selon le rapport, le taux d'activité du pays reste pour l'instant bloqué à 46 %."
+    }
+  ]
+}

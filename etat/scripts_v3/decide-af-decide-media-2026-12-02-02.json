@@ -1,0 +1,162 @@
+{
+  "accroches": [
+    "L'Afrique du Sud évite la récession technique avec 0,4 % de croissance.",
+    "L'Afrique du Sud enregistre 0,4 % de croissance au troisième trimestre.",
+    "Sept des dix secteurs sud-africains ont progressé au troisième trimestre."
+  ],
+  "titre": "L'Afrique du Sud évite la récession",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "L'Afrique du Sud *évite* la récession",
+      "dit": "L'Afrique du Sud évite la récession technique avec 0,4 % de croissance."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le PIB *repart* au troisième trimestre",
+      "dit": "Le produit intérieur brut repart au troisième trimestre 2026, après un recul de 0,1 % au trimestre précédent."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Statistics South Africa",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Des chiffres *publiés* ce mardi",
+      "dit": "Selon Statistics South Africa ce mardi 1er décembre, les économistes attendaient une hausse de 0,3 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "0,9",
+        "apres": "1,1",
+        "montant": null,
+        "a": "attendu",
+        "b": "réalisé",
+        "texte": "% sur un an",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Une *croissance* de 1,1 % sur un an",
+      "dit": "Sur un an, le produit intérieur brut augmente de 1,1 % entre juillet et septembre, contre 0,9 % attendu."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *finance* tire la croissance",
+      "dit": "Sept des dix secteurs suivis par l'institut statistique ont progressé sur la période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "+ 1,1 % pour la *finance*",
+      "dit": "Le secteur financier est le premier contributeur, avec une production en hausse de 1,1 % sur le trimestre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *reprise* qualifiée de modeste",
+      "dit": "Selon le journal BusinessDay, la reprise de l'économie sud-africaine reste toutefois modeste."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *blocages* structurels persistent",
+      "dit": "Le quotidien souligne que le pays reste confronté à une croissance faible et à des contraintes structurelles."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La deuxième *économie* industrielle du continent",
+      "dit": "L'Afrique du Sud demeure la deuxième économie industrielle du continent africain."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Trois mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *rebond* sur trois mois",
+      "dit": "Cette progression de 0,4 % sur trois mois marque un simple rebond pour le pays."
+    }
+  ]
+}

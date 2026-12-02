@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "En Angola, 872 milliards FCFA financent une usine d'engrais.",
+    "L'Angola investit 1 560 milliards FCFA dans une usine d'engrais.",
+    "En Angola, une nouvelle usine va créer 4 700 emplois."
+  ],
+  "titre": "Angola : usine d'engrais à Soyo",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Angola : 872 milliards FCFA pour une *usine* d'engrais",
+      "dit": "En Angola, 872 milliards FCFA financent une usine d'engrais."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Soyo",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un accord *signé* avec Afreximbank",
+      "dit": "Afreximbank et des prêteurs ont signé ce financement le 30 novembre avec l'entreprise AMUFERT à Soyo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 560 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un projet de 1 560 *milliards* FCFA",
+      "dit": "Le coût total du projet s'élève à 1 560 milliards FCFA, selon Ecofin Agency."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Début de la *production* en 2027",
+      "dit": "L'usine s'étendra sur 152 hectares et la production doit démarrer en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "1,4 million de *tonnes* d'urée",
+      "dit": "Le site doit produire 1,4 million de tonnes d'urée granulée par an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Création de 4 700 *emplois*",
+      "dit": "Les promoteurs prévoient la création de 4 700 emplois au total."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "3 000 postes pour la *construction*",
+      "dit": "Le chantier mobilisera 3 000 personnes, puis 1 700 pendant l'exploitation."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Sonangol",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Un contrat de *gaz* de 35 ans",
+      "dit": "Sonagás fournira le gaz nécessaire dans le cadre d'un contrat de 35 ans."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réduire les *importations* d'engrais",
+      "dit": "L'objectif est de remplacer les importations et de livrer l'Afrique australe."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "80 % d'engrais *importés* au sud du Sahara",
+      "dit": "Selon la Banque africaine de développement, l'Afrique subsaharienne importe 80 % de ses engrais."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le pétrole : 95 % des *exportations*",
+      "dit": "D'après la Banque mondiale, le pétrole représente encore plus de 95 % des exportations angolaises."
+    }
+  ]
+}
