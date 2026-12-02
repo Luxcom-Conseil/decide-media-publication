@@ -1,0 +1,144 @@
+{
+  "accroches": [
+    "Le gouvernement supprime le droit de sortie sur le coton dès 2027.",
+    "Les exportations de fibre de coton ont baissé de 29,8 % en 2025.",
+    "La Sodecoton perd plus de 10 milliards de FCFA par an."
+  ],
+  "titre": "Coton au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Taxe de sortie *supprimée* sur le coton",
+      "dit": "Le gouvernement prévoit de supprimer le droit de sortie sur le coton à partir de 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un projet de *loi de finances*",
+      "dit": "Cette mesure figure dans le projet de loi de finances consulté par EcoMatin et par Investir au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La fibre de *coton*",
+      "dit": "La fibre est ce qui reste du coton récolté une fois les graines séparées pour l'industrie textile."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2018",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le retour à *l'ancienne* règle",
+      "dit": "Le coton brut était exempté de ce droit jusqu'en 2017 avant d'entrer dans le régime de droit commun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Recettes en *baisse*",
+      "dit": "Selon le ministère de l'Économie, les recettes d'exportation ont baissé de 29,8 % en 2025 à 124,4 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Moins de *volumes*",
+      "dit": "Les volumes expédiés vers le Bangladesh ont reculé de 24 % à 115 493 tonnes, leur plus bas niveau depuis 2020."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La chute de *la Sodecoton*",
+      "dit": "La Sodecoton détient le monopole et ses quantités livrées ont chuté de 36,4 % en deux campagnes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "10000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un manque à *gagner*",
+      "dit": "Les attaques d'insectes et les inondations provoquent un manque à gagner de plus de 10 milliards de FCFA par an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Assemblée nationale",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Examen par le *Parlement*",
+      "dit": "Le texte doit encore être examiné et voté par l'Assemblée nationale avant son application."
+    }
+  ]
+}

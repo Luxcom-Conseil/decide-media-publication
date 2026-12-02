@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "150 millions d'euros ont été autorisés pour le contournement de Yaoundé.",
+    "Le Cameroun signe deux accords de financement pour la route T3.",
+    "Un décret présidentiel autorise le financement de la section T3."
+  ],
+  "titre": "Contournement de Yaoundé",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaounde",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "150 millions d'euros pour le *contournement* de Yaoundé",
+      "dit": "150 millions d'euros ont été autorisés pour le contournement de Yaoundé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "5 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un décret signé le *5* *novembre*",
+      "dit": "Un décret signé le 5 novembre 2026 par le président Paul Biya autorise le ministre de l'Économie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Deux *accords* de financement sont prévus",
+      "dit": "Ce texte autorise la signature de deux accords de financement pour la section prioritaire T3."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "98390000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La Banque européenne prête *98,39* *milliards*",
+      "dit": "Le premier accord est un contrat avec la Banque européenne d'investissement pour 150 millions d'euros."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une convention de l'Union *européenne*",
+      "dit": "Le second accord est une convention de subvention de l'Union européenne avec une assistance technique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2026/342",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le décret porte le numéro *2026/342*",
+      "dit": "Selon le média Lebledparle, ce décret porte le numéro 2026/342."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun *décaissement* n'est encore prévu",
+      "dit": "Le texte ne fait état ni d'un décaissement des fonds ni d'un calendrier de démarrage des travaux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des incohérences dans les *montants*",
+      "dit": "Le média relève une incohérence dans les montants de la subvention européenne."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *clarification* est jugée nécessaire",
+      "dit": "Lebledparle estime qu'une clarification est nécessaire pour établir le montant exact de cette composante."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "Le coût de construction du barrage de Kikot dépasse 1 000 milliards de FCFA.",
+    "L'écart atteint 748 milliards de FCFA sur le projet du barrage de Kikot.",
+    "Le coût du barrage de Kikot dépasse de 73 % celui de Nachtigal."
+  ],
+  "titre": "Barrage de Kikot : la facture s'envole",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Sanaga River",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le coût dépasse *1 000 milliards* de FCFA",
+      "dit": "Le coût de construction du barrage de Kikot dépasse déjà 1 000 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un audit demandé par le *ministre*",
+      "dit": "Devant les parlementaires, le ministre des Finances Louis Paul Motaze a demandé un audit pour comprendre cette hausse."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "6 juillet 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un document officiel chiffre à *872 milliards*",
+      "dit": "Le Document de programmation économique et budgétaire publié le 6 juillet 2026 chiffre le projet à 872 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 620 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une autre estimation atteint *1 620 milliards*",
+      "dit": "Une lettre de septembre 2025 de la société du projet citait pourtant 1 620 milliards de FCFA, tirés de l'avant-projet détaillé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "748 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *écart* de 748 milliards de FCFA",
+      "dit": "L'écart atteint ainsi 748 milliards de FCFA entre les différentes évaluations disponibles."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "février 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La Caisse autonome annonce *1 050 milliards*",
+      "dit": "En février 2025, la Caisse autonome d'amortissement avait de son côté communiqué 1 050 milliards, dont l'État au capital."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un coût supérieur de *73 pour cent*",
+      "dit": "Investir au Cameroun en déduit un coût supérieur d'environ 73 pour cent par rapport à la centrale de Nachtigal."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "29 juin 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le groupe français *EDF* évoque la crise",
+      "dit": "Le 29 juin 2026, Louis Paul Motaze citait les effets de la pandémie de Covid-19 et des conflits internationaux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "second semestre 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Clôture financière au *second semestre 2027*",
+      "dit": "La clôture financière du projet était envisagée au plus tôt au second semestre 2027 selon Lebledparle."
+    }
+  ]
+}

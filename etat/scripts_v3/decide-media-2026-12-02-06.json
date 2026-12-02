@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "Les ressources internes ont finance 62,6 pour cent du budget d'investissement du Cameroun en 2025.",
+    "Le budget d'investissement public du Cameroun repose a 62,6 pour cent sur les ressources internes.",
+    "La part des ressources internes dans le budget d'investissement atteint 62,6 pour cent en 2025."
+  ],
+  "titre": "Budget d'investissement au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Assemblee nationale du Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Les ressources internes financent *62,6 %* du budget.",
+      "dit": "Les ressources internes ont finance 62,6 pour cent du budget d'investissement public du Cameroun en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La part etait de *55,9 %* en 2024.",
+      "dit": "Cette part etait de 55,9 pour cent en 2024 et de 46,8 pour cent en 2023, selon le ministere de l'Economie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": "hausse",
+        "avant": null,
+        "apres": null,
+        "montant": "+ 261 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une hausse de *261 milliards* de l'enveloppe.",
+      "dit": "Le ministre l'explique par une hausse de 261 milliards de francs CFA de l'enveloppe interne par rapport a 2024."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2024",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le basculement date de *2024*.",
+      "dit": "Le basculement date de 2024, annee ou la part des ressources exterieures est passee sous la barre des 50 pour cent."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "837 200 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des depenses internes de *837,2 milliards*.",
+      "dit": "Les projets payes sur ressources internes se realisent mieux et atteignent 837,2 milliards de francs CFA en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "59,8 %",
+        "apres": "89,9 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un taux de realisation de *89,9 %*.",
+      "dit": "Ce montant represente 89,9 pour cent des credits prevus, contre 59,8 pour cent pour les financements exterieurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "69,4 %",
+        "apres": "72,73 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La realisation physique monte a *72,73 %*.",
+      "dit": "Pour l'ensemble du budget, le taux de realisation physique progresse de 69,4 a 72,73 pour cent."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "349 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'Etat mobilise *349 milliards* par titres publics.",
+      "dit": "Une part interne plus haute ne signifie pas que l'Etat depend moins de l'emprunt pour couvrir ses besoins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "425 100 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'emprunt bancaire atteint *425,1 milliards*.",
+      "dit": "L'Etat a ainsi mobilisė 425,1 milliards de francs CFA aupres des banques en 2025 selon le projet de loi de reglement."
+    }
+  ]
+}

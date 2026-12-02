@@ -1,0 +1,173 @@
+{
+  "accroches": [
+    "Le budget de l'État pour 2027 atteint 9 761,7 milliards de FCFA.",
+    "Le projet de budget de l'État pour 2027 augmente de 945 milliards.",
+    "Le budget de l'État pour 2027 progresse de 10,7 %."
+  ],
+  "titre": "Budget 2027 au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaounde",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le budget 2027 atteint *9 761,7 milliards*",
+      "dit": "Le projet de budget de l'État pour 2027 s'établit à 9 761,7 milliards de FCFA au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Hausse de *10,7 %*",
+      "dit": "Ce montant représente une hausse de 10,7 % sur le budget initialement adopté pour 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "945300000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un écart de *945,3 milliards*",
+      "dit": "Selon le projet de loi de finances consulté par EcoMatin, l'écart atteint 945,3 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les impôts et taxes *majoritaires*",
+      "dit": "Côté recettes, le gouvernement table sur des recettes budgétaires nettes tirées majoritairement des taxes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Recettes pétrolières en *hausse*",
+      "dit": "Les recettes pétrolières sont attendues à 591,2 milliards, en hausse de près de 13 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1655000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le personnel absorbe *1 655 milliards*",
+      "dit": "Les dépenses incluent 1 655 milliards pour le personnel selon les données recueillies."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "949000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Déficit budgétaire de *949 milliards*",
+      "dit": "Le déficit budgétaire ressort à près de 949 milliards de FCFA pour cette période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2711000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La dette absorbe *2 711 milliards*",
+      "dit": "De son côté, la dette absorbe en plus 2 711 milliards de FCFA, intérêts compris."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Nouvelles *mesures fiscales*",
+      "dit": "Pour accroître ses recettes hors pétrole, l'État envisage une hausse de la taxation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Examen par le *Parlement*",
+      "dit": "Le projet doit encore être examiné par le Parlement avant son adoption définitive."
+    }
+  ]
+}
