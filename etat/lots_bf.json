@@ -1544,10 +1544,14 @@
     "tiktok_buffer": {
       "erreur": "buffer tiktok_buffer : Invalid post: Video could not be read from its URL.",
       "lot": "2026-12-02",
-      "maj": "2026-12-02T08:08:30+00:00",
-      "statut": "echec",
+      "maj": "2026-12-02T10:01:32+00:00",
+      "piste": "principale",
+      "post_id": "6b0fec7c4a1d59ca578155e8",
+      "programme_pour": "2026-12-02T11:15:00+00:00",
+      "statut": "programme",
       "tentatives": 1,
-      "titre": "7 050 milliards pour trois filières"
+      "titre": "7 050 milliards pour trois filières",
+      "url": "https://publish.buffer.com/channels/6b03621f8541f09ecb6ab6aa/schedule"
     },
     "youtube_bf": {
       "lot": "2026-12-02",
