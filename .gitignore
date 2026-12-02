@@ -46,3 +46,6 @@ motion/out/
 sortie/
 cache/
 .medias/
+
+# extraits vérifiés des capsules vidéo (agent/capsules.py) : lus par le rendu sur GitHub Actions
+!banque_videos/**/*.mp4
