@@ -1657,169 +1657,13 @@
       "formule": "Contre-pied",
       "id": "20261202-2100",
       "legende": "Tu crois négocier ton salaire calmement ? Ton cerveau est déjà piégé par un mécanisme redoutable.\n\nLe tout premier chiffre que tu entends dans une discussion fixe ton jugement pour tout le reste. C'est l'effet d'ancrage.\n\nPour reprendre le dessus, prends les devants en annonçant ton montant en premier, et juge toujours la valeur réelle finale.\n\nQuel est le dernier chiffre qui t'a influencé au travail ?\n\n#psychologie #travail #negociation #carriere",
+      "media_id": "18111236206971254",
+      "publie_le": "2026-12-02T20:04:01+00:00",
       "quand": "2026-12-02T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois négocier ton salaire calmement ? Ton cerveau est déjà piégé."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Dire ton salaire en premier peut détruire ta négociation."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce premier chiffre que tu entends contrôle tous tes choix."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "negociation",
-          "carriere"
-        ],
-        "legende": "Tu crois négocier ton salaire calmement ? Ton cerveau est déjà piégé par un mécanisme redoutable.\n\nLe tout premier chiffre que tu entends dans une discussion fixe ton jugement pour tout le reste. C'est l'effet d'ancrage.\n\nPour reprendre le dessus, prends les devants en annonçant ton montant en premier, et juge toujours la valeur réelle finale.\n\nQuel est le dernier chiffre qui t'a influencé au travail ?",
-        "question": "Quel est le dernier chiffre qui t'a influencé au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu crois négocier ton salaire calmement ? Ton cerveau est déjà piégé par un piège invisible.",
-            "ecran": "Tu *crois* négocier calmement ?",
-            "emoji": "🧠",
-            "recherche": "man stressed office",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu ne remarques même pas quand les autres utilisent cette astuce contre toi.",
-            "ecran": "Et le *pire* arrive vite.",
-            "emoji": "🔥",
-            "recherche": "business meeting tension",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ça s'appelle l'effet d'ancrage. Le tout premier chiffre que tu entends fixe ton jugement pour tout le reste.",
-            "ecran": "L'ancrage *mental*.",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pense à ton entretien annuel avec ton manager. Il pose une base dès les premières minutes de la discussion.",
-            "ecran": "Au *bureau* chaque jour",
-            "emoji": "💼",
-            "recherche": "boss employee meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si on te glisse un montant faible au début, toute augmentation te paraîtra correcte, même si elle est insuffisante.",
-            "ecran": "Une *offre* trop basse",
-            "emoji": "📉",
-            "recherche": "looking at computer sad",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Même quand vous discutez d'un budget pour un projet d'équipe, le premier chiffre lancé devient la référence absolue.",
-            "ecran": "Entre *collègues*",
-            "emoji": "🤝",
-            "recherche": "team discussing office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour économiser de l'énergie, ton esprit se raccroche au premier repère chiffré qu'il reçoit sans chercher plus loin.",
-            "ecran": "Pourquoi ton *cerveau* fait ça",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Heureusement, tu peux utiliser ce mécanisme à ton avantage pour tes prochaines discussions professionnelles.",
-            "ecran": "Reprends le *contrôle*",
-            "emoji": "⚡",
-            "recherche": "confident businessman",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici comment procéder en deux étapes concrètes lors de tes prochains échanges au travail.",
-            "ecran": "Deux *règles* simples",
-            "emoji": "✅",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Premièrement, dans une négociation, prends les devants et annonce ton chiffre en premier pour poser ton ancre.",
-            "ecran": "Annonce ton *chiffre*",
-            "emoji": "1️⃣",
-            "recherche": "handshake business",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxièmement, quand on t'annonce un prix barré ou une réduction, regarde uniquement le montant final à payer.",
-            "ecran": "Juge le *prix* final",
-            "emoji": "2️⃣",
-            "recherche": "calculator paperwork",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Le premier chiffre fixe ton choix, alors prends le contrôle de la discussion dès le départ.",
-            "ecran": "Le premier chiffre *fixe* ton choix.",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'effet d'ancrage au travail"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "ancrage",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgdXiJgRLJJ/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-26/20261202-2100.mp4"
     },
     {
@@ -5170,6 +5014,13 @@
       "media_id": "18134664415694232",
       "sujet": "present",
       "url": "https://www.instagram.com/reel/DgdGLIBAAD7/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-02",
+      "media_id": "18111236206971254",
+      "sujet": "ancrage",
+      "url": "https://www.instagram.com/reel/DgdXiJgRLJJ/"
     }
   ]
 }
