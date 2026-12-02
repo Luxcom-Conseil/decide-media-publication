@@ -1625,126 +1625,13 @@
       "formule": "Ordre",
       "id": "20261202-1230",
       "legende": "Arrête de tout donner au milieu de tes présentations.\n\nTous tes efforts s'évaporent si tu places le plus important au milieu de ton discours. Le cerveau retient principalement ce qu'il entend en premier et la toute dernière impression.\n\nPour impacter tes interlocuteurs, place l'essentiel dès l'ouverture, puis répète cette idée juste avant de conclure.\n\nTu places ton meilleur argument au début ou à la fin ?\n\n#psychologie #communication #prisedeparole #memorisation #productivite",
+      "media_id": "18149862433581890",
+      "publie_le": "2026-12-02T11:32:21+00:00",
       "quand": "2026-12-02T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de tout donner au milieu de tes présentations."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Tu perds tes clients à cause de ce détail."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce réflexe ruine tes chances d'être retenu."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "communication",
-          "prise de parole",
-          "memorisation",
-          "productivite"
-        ],
-        "legende": "Arrête de tout donner au milieu de tes présentations.\n\nTous tes efforts s'évaporent si tu places le plus important au milieu de ton discours. Le cerveau retient principalement ce qu'il entend en premier et la toute dernière impression.\n\nPour impacter tes interlocuteurs, place l'essentiel dès l'ouverture, puis répète cette idée juste avant de conclure.\n\nTu places ton meilleur argument au début ou à la fin ?",
-        "question": "Tu places ton meilleur argument au début ou à la fin ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Arrête de donner tes meilleurs arguments au milieu de tes présentations.",
-            "ecran": "*Arrête* de tout donner au milieu !",
-            "emoji": "⚠️",
-            "recherche": "man speaking presentation business",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En psychologie, c'est l'effet du début et de la fin.",
-            "ecran": "Le début et la *fin*",
-            "emoji": "🧠",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand tu donnes une liste, ton interlocuteur oublie presque tout le milieu.",
-            "ecran": "Ton client *oublie* le milieu",
-            "emoji": "📉",
-            "recherche": "bored person meeting desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Son cerveau est hyper attentif au départ, puis il décroche.",
-            "ecran": "L'attention *sature* vite",
-            "emoji": "🔋",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et il se réveille juste à la fin, pour le dernier mot.",
-            "ecran": "La fin reste *fraîche*",
-            "emoji": "🔄",
-            "recherche": "person listening nod head",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Alors change de méthode. Un : mets ton message fort au début.",
-            "ecran": "Méthode : 1. Fort au début | 2. Répète à la fin",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux : répète ce même message clé juste avant de conclure.",
-            "ecran": "*Répète* à la fin",
-            "emoji": "🎯",
-            "recherche": "writing notes marker board",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "On retient l'amorce et la chute, le reste s'efface.",
-            "ecran": "On retient l'*amorce* et la *chute*",
-            "emoji": "✨",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'effet de position sérielle"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "primaute",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dgcc-RmutOO/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-25/20261202-1230.mp4"
     },
     {
@@ -5469,6 +5356,13 @@
       "media_id": "17993753904087411",
       "sujet": "cout_opportunite",
       "url": "https://www.instagram.com/reel/DgaylRsz5bo/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-02",
+      "media_id": "18149862433581890",
+      "sujet": "primaute",
+      "url": "https://www.instagram.com/reel/Dgcc-RmutOO/"
     }
   ]
 }
