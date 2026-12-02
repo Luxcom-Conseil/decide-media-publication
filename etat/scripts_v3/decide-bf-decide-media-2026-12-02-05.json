@@ -1,0 +1,155 @@
+{
+  "accroches": [
+    "Le principal taux directeur de la BCEAO reste fixé à 3,00 %.",
+    "La BCEAO réunit son Comité de politique monétaire ce mercredi à Dakar.",
+    "L'inflation dans l'Union avait atteint 0,4 % au deuxième trimestre 2026."
+  ],
+  "titre": "BCEAO : réunion sur les taux",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Le principal taux *directeur* reste à 3,00 %",
+      "dit": "Le principal taux directeur de la BCEAO reste fixé à 3,00 %."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Dakar",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Réunion au *siège* de Dakar",
+      "dit": "Ce mercredi 2 décembre 2026, la banque centrale tient sa quatrième réunion de l'année à son siège de Dakar."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *décision* encore publiée",
+      "dit": "L'annonce publiée par l'institution ne précise ni l'ordre du jour ni l'heure de la rencontre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Taux du guichet *marginal* à 5,00 %",
+      "dit": "Le taux du guichet de prêt marginal aux banques s'établit de son côté à 5,00 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "16 mars 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Niveaux en *vigueur* depuis mars",
+      "dit": "Ces conditions financières s'appliquent dans l'ensemble des États membres depuis le 16 mars 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "9 septembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Maintien décidé en *septembre*",
+      "dit": "Le Comité avait déjà choisi de les maintenir lors de sa précédente réunion du 9 septembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Réserves obligatoires à *3,00 %*",
+      "dit": "À cette occasion, le coefficient de réserves obligatoires des banques avait aussi été maintenu à 3,00 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Inflation à *0,4 %* au 2e trimestre",
+      "dit": "Selon la BCEAO, l'inflation dans l'Union avait atteint 0,4 % au deuxième trimestre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Hausse liée aux *produits pétroliers*",
+      "dit": "Cette augmentation s'expliquait par les prix du transport, du logement, de la viande et des légumes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Croissance attendue à *6,1 %*",
+      "dit": "L'activité économique est restée dynamique avec une croissance globale attendue à 6,1 % sur l'année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 6,6 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Crédit au *secteur privé* en hausse",
+      "dit": "Le crédit bancaire accordé au secteur privé avait quant à lui augmenté de 6,6 % à la fin juin 2026."
+    }
+  ]
+}

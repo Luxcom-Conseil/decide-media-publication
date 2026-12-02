@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "La BAD investit 10 millions d'euros dans Scanning Systems.",
+    "10 millions d'euros approuvés pour Scanning Systems par la BAD.",
+    "La Banque africaine de développement mise sur Scanning Systems."
+  ],
+  "titre": "La BAD mise sur les frontières",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Banque africaine de développement",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "La BAD investit *10 millions* d'euros.",
+      "dit": "La Banque africaine de développement a approuvé une prise de participation de 10 millions d'euros."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "6 560 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Environ *6,56 milliards* de FCFA.",
+      "dit": "Cela représente environ 6,56 milliards de francs CFA dans le capital de l'entreprise Scanning Systems."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "25 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une décision du *25 novembre* 2026.",
+      "dit": "Le conseil d'administration a validé cette opération le 25 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le poste frontalier de *Cinkansé*.",
+      "dit": "Scanning Systems exploite déjà le poste frontalier commun de Cinkansé entre le Burkina et le Togo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le trafic a plus que *doublé*.",
+      "dit": "Le temps de passage y est passé de plusieurs jours à quelques heures selon le journal Sidwaya."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un secteur privé plus *rapide*.",
+      "dit": "Selon Solomon Quaynor de la BAD, le secteur privé peut rendre les opérations frontalières plus transparentes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un réseau de postes de *contrôle*.",
+      "dit": "Mory Diané, directeur général de Scanning Systems, évoque un réseau continental de postes juxtaposés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La stratégie de la *ZLECAf*.",
+      "dit": "Le projet vise la circulation des biens et des personnes dans le marché unique de la zone de libre-échange."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Africa50 est *partenaire*.",
+      "dit": "Africa50 est également partenaire de Scanning Systems sur ce projet."
+    }
+  ]
+}

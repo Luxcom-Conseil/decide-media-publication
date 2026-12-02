@@ -1,0 +1,182 @@
+{
+  "accroches": [
+    "25,73 milliards de francs CFA sont investis pour un complexe industriel au Burkina Faso.",
+    "Le Burkina Faso lance la construction d'un complexe industriel de compteurs d'eau.",
+    "7,48 milliards de francs CFA lancent la première phase du projet industriel."
+  ],
+  "titre": "Usine de compteurs d'eau au Burkina Faso",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bobo-Dioulasso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "25,73 milliards *investis* au Burkina Faso",
+      "dit": "25,73 milliards de francs CFA sont investis pour un complexe industriel au Burkina Faso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Première *pierre* posée le 1er décembre",
+      "dit": "Le 1er décembre, le Premier ministre a posé la première pierre de ce projet à Banankélédaga."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "7 480 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La première *phase* coûte 7,48 milliards",
+      "dit": "La première phase, de 2026 à 2027, coûte 7,48 milliards de francs CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2028 à 2029",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La seconde phase *mobilise* 18,25 milliards",
+      "dit": "De son côté, la seconde phase, de 2028 à 2029, mobilisera 18,25 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des ateliers prévus pour la *fonderie*",
+      "dit": "Cette seconde phase servira pour l'électrochloration, une fonderie et des ateliers d'usinage."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'État *détient* 70 % du capital",
+      "dit": "Selon le communiqué de la Primature, l'État détient 70 % du capital de la société."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des actionnaires *privés* détiennent 30 %",
+      "dit": "De plus, des actionnaires privés nationaux détiennent les 30 % restants du capital."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le site *couvre* une vaste surface",
+      "dit": "Pour ce faire, le site industriel couvre une surface totale de 16 hectares."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Près de 300 emplois *directs*",
+      "dit": "À pleine capacité, le complexe doit créer près de 300 emplois directs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des emplois pour les *jeunes*",
+      "dit": "Ces postes profiteront surtout à des jeunes de la région selon les autorités."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réduire la *dépendance* aux fournisseurs",
+      "dit": "Le projet vise à réduire la dépendance du pays aux fournisseurs étrangers."
+    }
+  ]
+}
