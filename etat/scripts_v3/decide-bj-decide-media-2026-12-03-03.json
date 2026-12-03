@@ -1,0 +1,155 @@
+{
+  "accroches": [
+    "32 367 aspirants enseignants sont éligibles au recrutement sur titre au Bénin.",
+    "32 367 aspirants enseignants remplissent les conditions pour un recrutement sur titre.",
+    "Le gouvernement béninois recrute 32 367 aspirants enseignants sur titre."
+  ],
+  "titre": "Recrutement des AME au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "32 367 enseignants *éligibles*",
+      "dit": "32 367 aspirants enseignants sont éligibles au recrutement sur titre au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "34 241",
+        "apres": "32 367",
+        "montant": null,
+        "a": "recensés",
+        "b": "éligibles",
+        "texte": "aspirants",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "94,5 % des *aspirants*",
+      "dit": "Sur 34 241 aspirants recensés, 32 367 le sont, soit 94,5 %, selon le Conseil des ministres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une *dérogation* sur l'âge",
+      "dit": "Une dérogation sur la condition d'âge pèse dans ce chiffre et porte le total à 32 367."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2019 à 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "De la promotion *2019*",
+      "dit": "Ils se répartissent entre 18 274 aspirants de la promotion 2019 et 14 093 des promotions suivantes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2026 à 2033",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Par *vagues*",
+      "dit": "Le recrutement sera organisé par vagues entre 2026 et 2033, en commençant par les plus âgés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Hausse des *rémunérations*",
+      "dit": "À l'intégration, les rémunérations augmenteront de 51 % dans le primaire et de 47 % dans le secondaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "11 septembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Engagement pris le *11 septembre*",
+      "dit": "La mesure fait suite à l'engagement pris le 11 septembre 2026 avec les syndicats et les représentants."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Données *rapprochées*",
+      "dit": "Selon Banouto, les données ont été rapprochées avec celles de l'ANIP et de l'Agence nationale pour l'emploi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Fin des *sélections*",
+      "dit": "Le gouvernement a aussi décidé de mettre fin à toute nouvelle sélection d'AME dès le 1er janvier 2027."
+    }
+  ]
+}

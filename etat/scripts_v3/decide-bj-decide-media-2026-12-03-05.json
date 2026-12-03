@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "Le Bénin signe 3,54 milliards FCFA pour un laboratoire ADN.",
+    "Une convention de 5,4 millions d'euros signée avec Bpifrance.",
+    "Le Bénin se dote d'une première capacité d'expertise ADN."
+  ],
+  "titre": "Un laboratoire ADN au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le Bénin signe 3,54 milliards FCFA pour un laboratoire *ADN*.",
+      "dit": "Le Bénin signe 3,54 milliards FCFA pour un laboratoire ADN."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une convention de 5,4 millions *d'euros*.",
+      "dit": "Selon La Nouvelle Tribune, cette convention de 5,4 millions d'euros a été signée le 1er décembre 2026 à Cotonou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La somme couvre 90 % *du coût*.",
+      "dit": "La somme de 3,54 milliards FCFA couvre 90 % du coût total du projet."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "3 940 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le coût total est de 6 millions *d'euros*.",
+      "dit": "Ce coût total est estimé à 6 millions d'euros, soit près de 3,94 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le projet s'appelle *PRIAM*.",
+      "dit": "Le projet s'appelle PRIAM et permettra de disposer bientôt d'une capacité nationale d'expertise ADN."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 000 analyses",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une capacité de 30 000 *analyses* par an.",
+      "dit": "La plateforme prévoit une capacité de 30 000 analyses par an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de 500 professionnels *formés*.",
+      "dit": "Plus de 500 professionnels de la santé et de la justice doivent être formés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Développé avec le laboratoire *de Bordeaux*.",
+      "dit": "Le projet est développé avec le laboratoire d'hématologie médico-légale de Bordeaux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 février 2020",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une convention signée le 24 février *2020*.",
+      "dit": "Cette signature s'inscrit dans le prolongement d'une convention-cadre nouée avec Bpifrance le 24 février 2020."
+    }
+  ]
+}

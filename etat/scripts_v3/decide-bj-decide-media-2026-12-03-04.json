@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "Des coupures d'électricité sont possibles ce jeudi 3 décembre 2026 au Bénin.",
+    "La SBPE et la SBEE annoncent des perturbations électriques ce jeudi.",
+    "Une maintenance corrective perturbe la centrale thermique de Maria-Gléta."
+  ],
+  "titre": "Coupures d'électricité au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Des coupures d'électricité sont possibles ce jeudi 3 décembre 2026 au Bénin.",
+      "dit": "Des coupures d'électricité sont possibles ce jeudi 3 décembre 2026 au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "3 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "De *7 heures* à *13 heures*",
+      "dit": "Ces perturbations électriques peuvent survenir de 7 h à 13 h selon les autorités."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un communiqué *conjoint*",
+      "dit": "Cette annonce provient d'un communiqué conjoint de la SBPE et de la SBEE."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La centrale de *Maria-Gléta*",
+      "dit": "La cause annoncée est une maintenance corrective sur la centrale thermique de Maria-Gléta."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *incident* technique",
+      "dit": "Cette intervention fait suite à un incident sur le poste d'évacuation d'énergie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des mesures de *compensation*",
+      "dit": "Le communiqué indique que des mesures de compensation sont mises en place sur le réseau."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une remise en *service*",
+      "dit": "La remise en service est promise dans les meilleurs délais sans date précise."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des restrictions au *Ghana*",
+      "dit": "Début novembre, des restrictions d'approvisionnement venant du Ghana et du Nigeria avaient été signalées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une baisse des *apports*",
+      "dit": "Le gouvernement a attribué ces coupures à une baisse des apports venus du Nigeria."
+    }
+  ]
+}

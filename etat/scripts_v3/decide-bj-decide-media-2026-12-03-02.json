@@ -1,0 +1,165 @@
+{
+  "accroches": [
+    "La BCEAO a maintenu son principal taux directeur à 3 % au Bénin.",
+    "Le taux directeur de la BCEAO reste stable à 3 % en décembre.",
+    "La Banque centrale maintient son taux directeur à 3 % ce mardi."
+  ],
+  "titre": "Taux directeur : le statu quo",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "La BCEAO maintient son *taux* à 3 %",
+      "dit": "La BCEAO a maintenu son principal taux directeur à 3 % lors de sa réunion du 2 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "5 %",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prêt marginal à *5 %*",
+      "dit": "Le taux du guichet de prêt marginal est reconduit à 5 % selon l'Agence de presse africaine."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "3 %",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réserves obligatoires à *3 %*",
+      "dit": "De son côté, le coefficient de réserves obligatoires des banques reste fixé à 3 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une baisse en *mars*",
+      "dit": "La BCEAO avait abaissé les deux taux directeurs de 0,25 point en mars dernier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pas d'ajustement en *juin*",
+      "dit": "Les réunions de juin et de septembre n'ont donné lieu à aucun nouvel ajustement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "0,4",
+        "apres": "1,5",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "L'inflation à *1,5 %*",
+      "dit": "Dans l'Union, l'inflation a atteint 1,5 % au troisième trimestre, après 0,4 % au deuxième."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "6",
+        "apres": "5,8",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Croissance à *5,8 %*",
+      "dit": "La croissance a ralenti de 6 % à 5,8 % entre ces deux trimestres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Hausse du *PIB*",
+      "dit": "La BCEAO attend une hausse du produit intérieur brut de 6 % pour l'ensemble de 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des *liquidités* pour les banques",
+      "dit": "Le taux directeur sert de référence aux opérations par lesquelles les banques obtiennent des liquidités."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pas de *fixation* directe",
+      "dit": "Il ne fixe pas directement les taux que paient les particuliers ou les entreprises selon Financial Afrik."
+    }
+  ]
+}

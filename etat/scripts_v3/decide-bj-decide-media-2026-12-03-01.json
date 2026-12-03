@@ -1,0 +1,185 @@
+{
+  "accroches": [
+    "Une hausse de 22,1 % du maïs en une semaine à Cotonou.",
+    "Le kilo de maïs atteint 177 FCFA à Cotonou le 15 novembre.",
+    "Les prix du maïs flambent dans plusieurs villes du Bénin."
+  ],
+  "titre": "Hausse du prix du maïs au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Hausse de *22,1 %* en une semaine",
+      "dit": "Une hausse de 22,1 % du maïs en une semaine à Cotonou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": "hausse",
+        "avant": null,
+        "apres": null,
+        "montant": "+ 32",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le kilo *augmente* de 32 FCFA",
+      "dit": "Le kilogramme de maïs séché en grains est passé de 145 à 177 FCFA entre le 9 et le 15 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Lokossa | Natitingou | Bohicon",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "D'autres *villes* sont touchées",
+      "dit": "La hausse touche d'autres villes sur la même période selon les relevés de l'INStaD cités par La Nation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "19,1",
+        "apres": "17,2",
+        "montant": null,
+        "a": "Lokossa",
+        "b": "Natitingou",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Hausse de *19,1 %* à Lokossa",
+      "dit": "Le journal relève une augmentation de 19,1 % à Lokossa et de 17,2 % à Natitingou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "12,2",
+        "apres": "11,5",
+        "montant": null,
+        "a": "Bohicon",
+        "b": "Parakou",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Hausse de *12,2 %* à Bohicon",
+      "dit": "Les prix montent aussi de 12,2 % à Bohicon et de 11,5 % à Parakou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Hausse de *9,8 %* à Porto-Novo",
+      "dit": "À Porto-Novo, la hausse atteint 9,8 % sur la même semaine de novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "134",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un mois d'octobre *calme*",
+      "dit": "Ce bond fait suite à un mois d'octobre calme avec un prix moyen national de 134 FCFA le kilo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "octobre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une offre *diminuée* sur les marchés",
+      "dit": "L'INStaD explique cette flambée de novembre par une diminution de l'offre sur les marchés suivis."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": "hausse",
+        "avant": null,
+        "apres": null,
+        "montant": "100",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une redevance de *100 FCFA*",
+      "dit": "Le bulletin mentionne aussi le maintien d'une redevance de 100 FCFA par kilogramme à l'exportation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pas de *pénurie* nationale",
+      "dit": "La Nation précise toutefois que cette flambée ne suffit pas à conclure à une pénurie nationale."
+    }
+  ]
+}
