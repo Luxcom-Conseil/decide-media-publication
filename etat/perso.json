@@ -1689,103 +1689,13 @@
       "formule": "Défi",
       "id": "20261203-1830",
       "legende": "Personne ne m'a jamais expliqué ça, et ça a tout changé.\n\nQuand tu travailles des heures sans avancer, insister ne sert à rien. Ton cerveau sature et chaque effort supplémentaire produit moins de résultats.\n\nLa solution est simple : change d'approche au lieu de forcer. Fais une pause ou passe à autre chose.\n\nTu fais quoi quand tu bloques sur une tâche au travail ?\n\n#psychologie #productivite #travail #astuce",
+      "media_id": "18132873346876082",
+      "publie_le": "2026-12-03T17:31:59+00:00",
       "quand": "2026-12-03T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Défi",
-            "texte": "Personne ne m'a jamais expliqué ça, et ça a tout changé."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Travailler plus sans t'arrêter peut détruire tes résultats."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que forcer plus résout tout ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "productivite",
-          "travail",
-          "astuce"
-        ],
-        "legende": "Personne ne m'a jamais expliqué ça, et ça a tout changé.\n\nQuand tu travailles des heures sans avancer, insister ne sert à rien. Ton cerveau sature et chaque effort supplémentaire produit moins de résultats.\n\nLa solution est simple : change d'approche au lieu de forcer. Fais une pause ou passe à autre chose.\n\nTu fais quoi quand tu bloques sur une tâche au travail ?",
-        "question": "Tu fais quoi quand tu bloques sur une tâche au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Personne ne m'a jamais expliqué ça, et ça a tout changé dans mon travail.",
-            "ecran": "Personne ne m'a *jamais* expliqué ça",
-            "emoji": "🔥",
-            "recherche": "man working hard desk",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ça s'appelle les rendements décroissants. Au-delà d'un certain point, chaque effort rapporte moins.",
-            "ecran": "Les *rendements* décroissants",
-            "emoji": "🧠",
-            "recherche": "stressed worker office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu passes des heures sur le même dossier au bureau et ta productivité chute.",
-            "ecran": "Tu passes des *heures* sur un dossier",
-            "emoji": "💻",
-            "recherche": "person typing computer late",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau sature car il n'est pas conçu pour produire sans s'arrêter.",
-            "ecran": "Ton cerveau sature *vite*",
-            "emoji": "⚡",
-            "recherche": "tired person rubbing eyes",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand tes efforts rapportent moins, change d'approche au lieu d'insister bêtement.",
-            "ecran": "Change *d'approche*",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Fais une vraie pause ou change de tâche pour relancer ton efficacité.",
-            "ecran": "Fais une *pause* ou change de tâche",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Les rendements décroissants"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "rendements",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dgfq9zkByol/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-26/20261203-1830.mp4"
     },
     {
@@ -6145,6 +6055,13 @@
       "media_id": "17887201218628681",
       "sujet": "procrastination",
       "url": "https://www.instagram.com/reel/DgfByFYhGxn/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-03",
+      "media_id": "18132873346876082",
+      "sujet": "rendements",
+      "url": "https://www.instagram.com/reel/Dgfq9zkByol/"
     }
   ]
 }
