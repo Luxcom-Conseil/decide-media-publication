@@ -1705,203 +1705,13 @@
       "formule": "Enjeu",
       "id": "20261203-2100",
       "legende": "Rester dans ta zone de confort peut détruire ta carrière.\n\nOn garde souvent un contrat, une habitude ou une méthode de travail obsolète simplement parce que le changement demande un effort. Votre cerveau perçoit la nouveauté comme un risque inutile et préfère la sécurité du connu.\n\nPour sortir de ce piège, posez-vous la bonne question : si vous n'aviez pas cette habitude aujourd'hui, l'choisiriez-vous vraiment ? Et pour convaincre les autres, proposez toujours une transition simple et sans risque.\n\nQuelle habitude tu gardes uniquement parce que c'est plus simple ?\n\n#psychologie #développementpersonnel #travail #productivité #conseils",
+      "media_id": "18002536766825973",
+      "publie_le": "2026-12-03T20:02:37+00:00",
       "quand": "2026-12-03T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Enjeu",
-            "texte": "Rester dans ta zone de confort peut détruire ta carrière."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe quotidien te coûte plus cher que tu ne crois."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête d'accepter tout par habitude tant que tu n'as pas vu ça."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "développementpersonnel",
-          "travail",
-          "productivité",
-          "conseils"
-        ],
-        "legende": "Rester dans ta zone de confort peut détruire ta carrière.\n\nOn garde souvent un contrat, une habitude ou une méthode de travail obsolète simplement parce que le changement demande un effort. Votre cerveau perçoit la nouveauté comme un risque inutile et préfère la sécurité du connu.\n\nPour sortir de ce piège, posez-vous la bonne question : si vous n'aviez pas cette habitude aujourd'hui, l'choisiriez-vous vraiment ? Et pour convaincre les autres, proposez toujours une transition simple et sans risque.\n\nQuelle habitude tu gardes uniquement parce que c'est plus simple ?",
-        "question": "Quelle habitude tu gardes uniquement parce que c'est plus simple ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Rester dans ta zone de confort peut détruire ta carrière sans que tu ne t'en rendes compte.",
-            "ecran": "Rester *immobile* peut tout détruire",
-            "emoji": "🚨",
-            "recherche": "man sitting worried office",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu gardes cet abonnement trop cher, et le pire, c'est ce que tu acceptes au travail.",
-            "ecran": "Tu préfères *ne rien changer*",
-            "emoji": "🫣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce blocage psychologique bien connu s'appelle tout simplement le biais du statu quo.",
-            "ecran": "Le biais du *statu quo*",
-            "emoji": "🧠",
-            "recherche": "brain animation graphic",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au quotidien, tu conserves ce forfait mobile trop cher depuis trois ans sans comparer les offres.",
-            "ecran": "Tu *payes* pour rien",
-            "emoji": "💸",
-            "recherche": "person checking phone bill",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au supermarché, tu achètes toujours la même marque de café par pur réflexe, sans regarder à côté.",
-            "ecran": "Toujours le *même produit*",
-            "emoji": "🛒",
-            "recherche": "woman shopping supermarket aisle",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au travail, tu restes dans des missions qui ne te plaisent plus parce que le changement te fait peur.",
-            "ecran": "Bloqué dans ton *poste*",
-            "emoji": "💼",
-            "recherche": "bored worker desk office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton équipe garde un fichier lourd et mal rangé uniquement parce qu'on a toujours fait comme ça.",
-            "ecran": "Des *méthodes* dépassées",
-            "emoji": "📁",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Changer",
-            "b": "Rester",
-            "dit": "Pourquoi ce piège ? Parce que pour ton cerveau, changer demande un effort et paraît très risqué.",
-            "ecran": "Le coût de l'effort",
-            "emoji": "⚖️",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 3,
-            "valeur_b": 1
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau cherche avant tout à te protéger, alors il choisit la facilité de la routine.",
-            "ecran": "La *routine* te rassure",
-            "emoji": "🛡️",
-            "recherche": "person relaxing sofa home",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Heureusement, il existe deux astuces concrètes pour débloquer la situation dès aujourd'hui.",
-            "ecran": "Reprends le *contrôle*",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Pour toi-même, demande-toi si tu gardes cette situation par vrai choix ou par simple habitude.",
-            "ecran": "Pour soi : Choix ou habitude ? | Option zéro",
-            "emoji": "💡",
-            "recherche": "man thinking looking window",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Demande-toi : si je n'avais pas ce contrat aujourd'hui, est-ce que je le signerais maintenant ?",
-            "ecran": "La bonne *question*",
-            "emoji": "❓",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Si tu veux convaincre un collègue, rends le premier pas ultra simple et rassurant pour lui.",
-            "ecran": "Pour les autres : Rendre facile | Rassurer | Tester",
-            "emoji": "🤝",
-            "recherche": "two colleagues discussion office",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ne propose pas une révolution totale. Propose juste d'essayer la nouvelle méthode pendant une semaine.",
-            "ecran": "Propose un *test*",
-            "emoji": "🧪",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Le confort d'aujourd'hui peut devenir ton piège de demain.",
-            "ecran": "Le *confort* d'aujourd'hui peut devenir ton piège de *demain*.",
-            "emoji": "📌",
-            "recherche": "person walking outdoors perspective",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Le biais du statu quo"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "statu_quo",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dgf8KDOgvhP/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-27/20261203-2100.mp4"
     },
     {
@@ -6062,6 +5872,13 @@
       "media_id": "18132873346876082",
       "sujet": "rendements",
       "url": "https://www.instagram.com/reel/Dgfq9zkByol/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-03",
+      "media_id": "18002536766825973",
+      "sujet": "statu_quo",
+      "url": "https://www.instagram.com/reel/Dgf8KDOgvhP/"
     }
   ]
 }
