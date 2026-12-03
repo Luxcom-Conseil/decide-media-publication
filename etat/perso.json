@@ -1673,191 +1673,13 @@
       "formule": "Révélation",
       "id": "20261203-1230",
       "legende": "Ce petit réflexe au bureau te coûte toutes tes primes.\n\nOn repousse souvent ce qui nous met mal à l'aise au travail. Le secret est de fractionner la montagne en un tout petit pas.\n\nQuelle est la tâche que tu repousses depuis des jours au bureau ?\n\n#psychologie #productivite #travail #carriere",
+      "media_id": "17887201218628681",
+      "publie_le": "2026-12-03T11:32:26+00:00",
       "quand": "2026-12-03T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe au bureau te coûte toutes tes primes."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Être très bon dans ton travail peut détruire ta carrière."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de remettre au lendemain tant que tu n'as pas vu ça."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "productivite",
-          "travail",
-          "carriere"
-        ],
-        "legende": "Ce petit réflexe au bureau te coûte toutes tes primes.\n\nOn repousse souvent ce qui nous met mal à l'aise au travail. Le secret est de fractionner la montagne en un tout petit pas.\n\nQuelle est la tâche que tu repousses depuis des jours au bureau ?",
-        "question": "Quelle est la tâche que tu repousses depuis des jours au bureau ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce petit réflexe au bureau te coûte toutes tes primes.",
-            "ecran": "Ce *réflexe* au bureau te coûte cher",
-            "emoji": "💼",
-            "recherche": "stressed office worker",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu culpabilises toute la journée sans rien faire.",
-            "ecran": "Et le *pire*, c'est la suite",
-            "emoji": "🔥",
-            "recherche": "worker looking at computer",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "On repousse surtout les tâches qui nous mettent mal à l'aise au travail.",
-            "ecran": "Ton cerveau te *piège* chaque matin",
-            "emoji": "🧠",
-            "recherche": "thinking in office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ça arrive quand le dossier est ennuyeux, trop flou ou que tu as peur d'échouer.",
-            "ecran": "Tâches *ennuyeuses* ou floues",
-            "emoji": "🥱",
-            "recherche": "bored at desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu regardes ton écran, tu as ce rapport important à boucler pour ton chef.",
-            "ecran": "Le dossier *attendra* encore un jour",
-            "emoji": "📊",
-            "recherche": "office employee typing",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et au lieu de l'ouvrir, tu décides soudainement de ranger ton bureau ou prendre un café.",
-            "ecran": "Le piège de la *pause* café",
-            "emoji": "☕",
-            "recherche": "coffee break office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu passes des heures à faire des choses secondaires pour fuir la vraie difficulté.",
-            "ecran": "Le temps *file* sans avancer",
-            "emoji": "⏰",
-            "recherche": "clock ticking office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Plus tu attends, plus la montagne paraît haute et plus tu paniques devant tes collègues.",
-            "ecran": "La *peur* de mal faire",
-            "emoji": "📉",
-            "recherche": "worried man desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Heureusement, il existe une astuce infaillible pour tromper ton cerveau.",
-            "ecran": "Voici la *solution* simple",
-            "emoji": "💡",
-            "recherche": "lightbulb idea office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Premièrement, découpe ta tâche en une toute première action ultra précise.",
-            "ecran": "*Découper* la tâche",
-            "emoji": "🎯",
-            "recherche": "planning notes desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ne pense pas à tout le rapport. Pense juste à ouvrir le fichier sur ton écran.",
-            "ecran": "Juste ouvrir le *fichier*",
-            "emoji": "📝",
-            "recherche": "typing on laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxièmement, engage toi uniquement sur cette petite action, rien de plus pour l'instant.",
-            "ecran": "S'engager *seulement* dessus",
-            "emoji": "✅",
-            "recherche": "confident businessman",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Une fois que c'est fait, la peur disparaît et l'élan naturel prend le relais.",
-            "ecran": "L'élan fait le *reste*",
-            "emoji": "🚀",
-            "recherche": "success office celebration",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Découpe la tâche en une toute première action précise, et engage-toi seulement sur celle-là.",
-            "ecran": "Découpe la tâche en une première action",
-            "emoji": "📌",
-            "recherche": "focused worker",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La procrastination"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "procrastination",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgfByFYhGxn/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-26/20261203-1230.mp4"
     },
     {
@@ -5021,6 +4843,13 @@
       "media_id": "18111236206971254",
       "sujet": "ancrage",
       "url": "https://www.instagram.com/reel/DgdXiJgRLJJ/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-03",
+      "media_id": "17887201218628681",
+      "sujet": "procrastination",
+      "url": "https://www.instagram.com/reel/DgfByFYhGxn/"
     }
   ]
 }
