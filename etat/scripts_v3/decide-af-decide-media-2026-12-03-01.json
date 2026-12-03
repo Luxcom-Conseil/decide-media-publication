@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "Au Nigeria, le budget révisé 2026 atteint 66 459 milliards de nairas.",
+    "La Chambre des représentants du Nigeria a approuvé un budget révisé de 66 459 milliards de nairas.",
+    "Le Nigeria a approuvé le 2 décembre un budget 2026 révisé de 66 459 milliards de nairas."
+  ],
+  "titre": "Abuja gonfle son budget révisé",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abuja",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Budget révisé de *66 459 milliards* de nairas",
+      "dit": "Au Nigeria, la Chambre des représentants a approuvé un budget révisé de 66 459 milliards de nairas le 2 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un total inférieur de *2,78 %*",
+      "dit": "Selon BusinessDay, ce chiffre est inférieur d'environ 2,78 % au budget initial de 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 280 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les députés ajoutent *1 280 milliards*",
+      "dit": "Les députés y ont ajouté environ 1 280 milliards de nairas par rapport à la proposition du président Bola Tinubu."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le Sénat valide le *vote*",
+      "dit": "De son côté, le Sénat a approuvé le même jour, par un vote oral, une hausse à 66 400 milliards de nairas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "20 290 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La dette pèse *20 290 milliards*",
+      "dit": "Le service de la dette est fixé à 20 290 milliards de nairas, ce qui représente environ 31 % du budget."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "25 470 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les dépenses en capital à *25 470 milliards*",
+      "dit": "Les dépenses en capital reçoivent 25 470 milliards de nairas, soit environ 38 % du total."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4 970 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Transferts aux *États*",
+      "dit": "Les transferts obligatoires aux États et collectivités s'élèvent quant à eux à 4 970 milliards de nairas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "150 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de fonds pour *l'INEC*",
+      "dit": "Les commissions recommandent 150 milliards de nairas de plus pour la Commission électorale avant 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 mars 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Report de la *date limite*",
+      "dit": "Le Sénat a voté le report du 31 décembre 2026 au 31 mars 2027 pour exécuter la partie investissement."
+    }
+  ]
+}
