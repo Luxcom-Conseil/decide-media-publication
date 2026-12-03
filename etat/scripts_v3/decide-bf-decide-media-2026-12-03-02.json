@@ -1,0 +1,182 @@
+{
+  "accroches": [
+    "3,6 % d'inflation annuelle au Burkina Faso en septembre 2026.",
+    "Les prix à la consommation ont baissé de 0,1 % en septembre.",
+    "Le sac de riz local coûte en moyenne 22 230 FCFA en septembre."
+  ],
+  "titre": "Inflation au Burkina Faso",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Inflation à *3,6 %* au Burkina Faso.",
+      "dit": "L'inflation annuelle s'établit à 3,6 % en septembre 2026 au Burkina Faso, selon la DGEP."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les prix *reculent* de 0,1 %.",
+      "dit": "En septembre 2026, les prix à la consommation ont baissé de 0,1 % par rapport à août."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "1,4",
+        "apres": "0,3",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Inflation moyenne à *0,3 %*.",
+      "dit": "L'inflation moyenne annuelle atteint 0,3 % en septembre 2026, contre 1,4 % un an plus tôt."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "22 230",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le sac de riz *local* baisse.",
+      "dit": "Au marché, le sac de 50 kg de riz local fumé coûte en moyenne 22 230 FCFA en septembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le riz importé *augmente* un peu.",
+      "dit": "De son côté, le riz importé monte de 1,6 % pour s'établir à 22 776,4 FCFA le sac."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "241",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le sorgho blanc *renchérit* en septembre.",
+      "dit": "Le sorgho blanc passe ainsi de 223 à 241 FCFA le kilo, soit une hausse de 8,1 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "297",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le mil local *progresse* aussi.",
+      "dit": "Le mil local augmente également de 4,6 % pour atteindre 297 FCFA le kilo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "189",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le maïs blanc *coûte* 189 FCFA.",
+      "dit": "Le maïs blanc monte pour sa part à 189 FCFA le kilo, affichant une progression de 3,3 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Moins 22,2 % pour le *maïs*.",
+      "dit": "Sur un an, ces céréales restent pourtant moins chères, avec une baisse de 22,2 % pour le maïs blanc."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "420",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le niébé à *420 FCFA*.",
+      "dit": "Le niébé se vend quant à lui à 420 FCFA le kilo en septembre, contre 427 FCFA en août."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des mesures *gouvernementales* efficaces.",
+      "dit": "La DGEP attribue cette situation aux mesures de contrôle des prix et de restriction des exportations."
+    }
+  ]
+}

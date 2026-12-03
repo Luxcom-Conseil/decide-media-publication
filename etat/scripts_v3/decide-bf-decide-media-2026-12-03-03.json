@@ -1,0 +1,157 @@
+{
+  "accroches": [
+    "50 camions par jour peuvent passer au nouveau scanner de Bobo-Gare.",
+    "Un scanner à rayons X a été mis en service à Bobo-Dioulasso.",
+    "Le contrôle des camions à la douane dure désormais moins de dix minutes."
+  ],
+  "titre": "Un scanner à la douane de Bobo",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bobo-Dioulasso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "50 camions *contrôlés* par jour",
+      "dit": "50 camions par jour peuvent passer au nouveau scanner de Bobo-Gare."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bobo-Dioulasso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le ministre a *inauguré* l'appareil",
+      "dit": "Le ministre de l'Économie et des Finances, Aboubakar Nacanabo, a mis en service l'appareil ce mercredi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "10 minutes",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un contrôle en moins de *dix* minutes",
+      "dit": "L'appareil examine par rayons X les conteneurs sans les décharger, en moins de dix minutes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les agents *analysent* les images",
+      "dit": "Selon le chef du bureau, Timbo Zongo, l'inspection atteint au minimum 50 camions par jour."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le scanner *oriente* les contrôles",
+      "dit": "En cas d'anomalie de forme ou de densité, une visite physique ciblée est organisée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La fin des *déchargements* systématiques",
+      "dit": "La Chambre de commerce indique que les transporteurs passent au scanner au lieu de tout décharger."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une réforme de la *gouvernance*",
+      "dit": "Le ministre rattache cette installation au plan de relance consacré à la refondation de l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un autre site déjà *prêt*",
+      "dit": "Après Bobo-Gare, le site de Dakola dispose également d'un scanner prêt à fonctionner."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "D'autres équipements seront *commandés*",
+      "dit": "Le ministère annonce que d'autres équipements de dernière génération seront bientôt commandés."
+    }
+  ]
+}
