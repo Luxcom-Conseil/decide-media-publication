@@ -4072,6 +4072,1301 @@
       "sujet": "foi_inquietude",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261207-2100.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261208-1230.jpg",
+      "format": "long",
+      "formule": "Défi",
+      "id": "20261208-1230",
+      "legende": "Personne ne m'a jamais expliqué ça, et ça a tout changé.\n\nDans notre vie active, il est facile de culpabiliser dès qu'on s'arrête. Pourtant, le repos n'est pas de la paresse : c'est un commandement biblique essentiel pour notre équilibre.\n\nPrends un vrai jour par semaine pour déconnecter totalement et souffler.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #repos #culpabilite #productivite",
+      "quand": "2026-12-08T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Défi",
+            "texte": "Personne ne m'a jamais expliqué ça, et ça a tout changé."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Travailler sept jours sur sept peut détruire ta santé."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que te reposer c'est de la paresse ? C'est faux."
+          }
+        ],
+        "hashtags": [
+          "travail",
+          "foi",
+          "repos",
+          "culpabilite",
+          "productivite"
+        ],
+        "legende": "Personne ne m'a jamais expliqué ça, et ça a tout changé.\n\nDans notre vie active, il est facile de culpabiliser dès qu'on s'arrête. Pourtant, le repos n'est pas de la paresse : c'est un commandement biblique essentiel pour notre équilibre.\n\nPrends un vrai jour par semaine pour déconnecter totalement et souffler.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Personne ne m'a jamais expliqué ça, et ça a tout changé dans mon travail.",
+            "ecran": "Personne ne m'a *jamais* expliqué ça.",
+            "emoji": "🔥",
+            "recherche": "man stressed office",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu penses ne jamais pouvoir t'arrêter sans culpabiliser.",
+            "ecran": "Et le pire, c'est la *fatigue*.",
+            "emoji": "⏰",
+            "recherche": "tired worker desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu réponds aux eMails professionnels le soir, le week-end, sans prendre de vraie pause.",
+            "ecran": "Toujours *connecté* au bureau.",
+            "emoji": "💻",
+            "recherche": "phone working late",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, sur le chantier ou dans ton commerce, tu enchaînes les journées sans répit.",
+            "ecran": "Toujours en train de *courir*.",
+            "emoji": "🏃",
+            "recherche": "busy person walking",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais la foi nous enseigne une autre voie avec le principe du repos voulu par Dieu.",
+            "ecran": "Le principe *biblique* du repos.",
+            "emoji": "📖",
+            "recherche": "reading bible quiet",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Exode 20.9-10 : Tu travailleras six jours, et tu feras tout ton ouvrage.",
+            "ecran": "Exode vingt, versets neuf à dix.",
+            "emoji": "📜",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais le septième jour est le jour du repos de l'Éternel, ton Dieu.",
+            "ecran": "Le septième *jour* de repos.",
+            "emoji": "🛑",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu ne feras aucun ouvrage, car le repos fait partie du commandement.",
+            "ecran": "Tu ne feras *aucun* ouvrage.",
+            "emoji": "🚫",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Comprends bien ceci : ce repos n'est pas de la paresse, c'est un ordre divin.",
+            "ecran": "Ce n'est pas de la *paresse*.",
+            "emoji": "🙏",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici ton astuce pratique pour appliquer cela dès cette semaine sans stress.",
+            "ecran": "Ton plan pour la *semaine*.",
+            "emoji": "✅",
+            "recherche": "calm planning week",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Premièrement, garde chaque semaine un vrai jour sans travail ni mails professionnels.",
+            "ecran": "Un vrai jour *sans* travail.",
+            "emoji": "📅",
+            "recherche": "calendar weekend rest",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deuxièmement, utilise ce temps précieux pour Dieu, ta famille et ton corps.",
+            "ecran": "Pour Dieu, la *famille* et ton corps.",
+            "emoji": "👨‍👩‍👧‍👦",
+            "recherche": "family walking happy",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le repos fait partie du commandement, pas de la paresse.",
+            "ecran": "Le repos est un *commandement*.",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le repos voulu par Dieu"
+      },
+      "statut": "programme",
+      "sujet": "foi_repos",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261208-1230.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261208-1830.jpg",
+      "format": "long",
+      "formule": "Enjeu",
+      "id": "20261208-1830",
+      "legende": "Abandonner trop tôt peut ruiner tous tes efforts. 📉\n\nPour garder ta motivation intacte, la solution est de rendre ta progression bien visible. Divise tes tâches en petites étapes et coche-les une à une.\n\nQuel est le grand projet que tu vas enfin découper dès aujourd'hui ?\n\n#psychologie #motivation #productivite #objectifs",
+      "quand": "2026-12-08T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Enjeu",
+            "texte": "Abandonner trop tôt peut ruiner tous tes efforts."
+          },
+          {
+            "formule": "Liste",
+            "texte": "3 erreurs qui cassent ta motivation chaque jour."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de voir grand tant que tu n'as pas fait ça."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "motivation",
+          "productivite",
+          "objectifs"
+        ],
+        "legende": "Abandonner trop tôt peut ruiner tous tes efforts. 📉\n\nPour garder ta motivation intacte, la solution est de rendre ta progression bien visible. Divise tes tâches en petites étapes et coche-les une à une.\n\nQuel est le grand projet que tu vas enfin découper dès aujourd'hui ?",
+        "question": "Quel est le grand projet que tu vas enfin découper en étapes dès aujourd'hui ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Abandonner trop tôt peut ruiner tous tes efforts.",
+            "ecran": "Abandonner *trop tôt* ruine tes efforts",
+            "emoji": "🔥",
+            "recherche": "man stressed desk",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu passes à côté de la réussite sans le savoir.",
+            "ecran": "Et le pire, c'est la *suite*.",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Plus tu te rapproches d'un but, plus ton cerveau accélère l'effort.",
+            "ecran": "Ton cerveau adore *finir* ce qui est proche.",
+            "emoji": "🧠",
+            "recherche": "brain glowing",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voir ta progression te donne une dose incroyable de motivation pour terminer.",
+            "ecran": "Voir ta *progression* change tout.",
+            "emoji": "📊",
+            "recherche": "chart progress",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu le vois quand tu remplis ta carte de fidélité chez ton commerçant habituel.",
+            "ecran": "Tu le vois au *supermarché*.",
+            "emoji": "🛒",
+            "recherche": "supermarket shopping",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Plus la carte est remplie, plus tu achètes vite pour obtenir ton cadeau.",
+            "ecran": "Plus c'est *proche*, plus tu cours.",
+            "emoji": "🏃",
+            "recherche": "running fast",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, c'est la même chose pour tes gros dossiers de la semaine.",
+            "ecran": "Au *bureau*, c'est pareil.",
+            "emoji": "💻",
+            "recherche": "office working",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un grand projet sans repère visuel te décourage avant même de commencer.",
+            "ecran": "Le gros *projet* fait peur.",
+            "emoji": "⏳",
+            "recherche": "hourglass timer",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici ton astuce en trois étapes simples pour tromper ton cerveau.",
+            "ecran": "Découpe et *coche* tes étapes",
+            "emoji": "✅",
+            "recherche": "checklist ticking",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un, découpe ton objectif principal en petites tâches très faciles.",
+            "ecran": "Un. Divise ton *objectif*.",
+            "emoji": "1️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux, trace une ligne ou une barre de progression bien visible.",
+            "ecran": "Deux. Rends-le *visible*.",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois, coche chaque case validée pour voir ton avancement en direct.",
+            "ecran": "Trois. Coche chaque *case*.",
+            "emoji": "3️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Une barre qui avance donne envie de finir.",
+            "ecran": "Une barre qui avance donne *envie* de finir.",
+            "emoji": "🎯",
+            "recherche": "target dart",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'effet de gradient d'objectif"
+      },
+      "statut": "programme",
+      "sujet": "gradient",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261208-1830.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261208-2100.jpg",
+      "format": "long",
+      "formule": "Liste",
+      "id": "20261208-2100",
+      "legende": "3 signes que l'anxiété détruit tes projets professionnels.\n\nNous portons souvent un poids immense sur nos épaules au travail. Peur de rater une présentation, de louper un contrat ou de décevoir nos collaborateurs.\n\nPourtant, la Bible nous invite à une autre approche. Travailler avec rigueur, donner le meilleur de soi-même, puis confier entièrement le résultat entre les mains de Dieu.\n\nAvant ton prochain rendez-vous important, prépare-toi à fond, prie sincèrement et avance la tête haute, libéré de l'angoisse.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #developpementpersonnel #conseildujour #entrepreneuriat #serenite",
+      "quand": "2026-12-08T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Liste",
+            "texte": "3 signes que l'anxiété détruit tes projets professionnels."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce reflexe au travail te coûte ton sommeil et ta paix."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que tout contrôler assure ton succès ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "foiettravail",
+          "developpementpersonnel",
+          "conseildujour",
+          "entrepreneuriat",
+          "serenite"
+        ],
+        "legende": "3 signes que l'anxiété détruit tes projets professionnels.\n\nNous portons souvent un poids immense sur nos épaules au travail. Peur de rater une présentation, de louper un contrat ou de décevoir nos collaborateurs.\n\nPourtant, la Bible nous invite à une autre approche. Travailler avec rigueur, donner le meilleur de soi-même, puis confier entièrement le résultat entre les mains de Dieu.\n\nAvant ton prochain rendez-vous important, prépare-toi à fond, prie sincèrement et avance la tête haute, libéré de l'angoisse.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici 3 signes que l'anxiété est en train de détruire tes plus beaux projets professionnels.",
+            "ecran": "3 signes que *l'anxiété* détruit tout",
+            "emoji": "😰",
+            "recherche": "stressed man office computer",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu travailles dur, mais le stress te bouffe. Et le pire, c'est ce qui se passe avant chaque RDV.",
+            "ecran": "Et le pire arrive à la *fin*",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Que tu sois au bureau, sur un chantier ou en magasin, tu as cette peur constante de tout rater.",
+            "ecran": "Tu portes *tout* tout seul",
+            "emoji": "💼",
+            "recherche": "tired businessman walking street",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu révises tes présentations dix fois, tu stresses la nuit, mais la peur de l'échec reste là.",
+            "ecran": "Travailler dur ne *suffit* plus",
+            "emoji": "📈",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Il existe une posture spirituelle puissante pour libérer ton esprit de cette pression lourde.",
+            "ecran": "La *clé* de la sérénité",
+            "emoji": "🕊️",
+            "recherche": "man praying peacefully",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le principe est simple : donner ton maximum dans le travail, et remettre le résultat à Dieu.",
+            "ecran": "Une *promesse* ancienne",
+            "emoji": "📖",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Recommande à l'Éternel tes oeuvres, Et tes projets réussiront. Proverbes chapitre 16, verset 3.",
+            "ecran": "Proverbes 16.3 : Recommande à l'Éternel tes oeuvres, Et tes projets réussiront.",
+            "emoji": "📜",
+            "recherche": "open bible on wooden desk",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand tu lâches prise sur ce que tu ne contrôles pas, la peur d'échouer disparaît complètement.",
+            "ecran": "La vraie *paix* mentale",
+            "emoji": "🧠",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici la méthode concrète à appliquer avant chaque grande échéance de ta semaine.",
+            "ecran": "Comment le *faire* au quotidien",
+            "emoji": "🎯",
+            "recherche": "writing goals notebook office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Prépare ton dossier à fond avec sérieux. Deux. Prie pour le confier. Trois. Vas-y en paix.",
+            "ecran": "Plan : 1. Prépare | 2. Prie | 3. Avance en paix",
+            "emoji": "📋",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Tout seul",
+            "b": "Avec Dieu",
+            "dit": "Travailler avec Dieu change tout : tu passes de la peur d'échouer à la certitude d'être accompagné.",
+            "ecran": "Pression VS Sérénité",
+            "emoji": "⚖️",
+            "recherche": "confident businessman presentation",
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Fais ta part avec excellence, et laisse Dieu gérer l'issue de tes réunions et contrats.",
+            "ecran": "Fais ta *part* simplement",
+            "emoji": "🤝",
+            "recherche": "handshake business deal",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Travailler dur, remettre le résultat à Dieu et vivre en paix.",
+            "ecran": "Travailler dur, *remettre* le résultat à Dieu et vivre en paix.",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Confier ses projets à Dieu"
+      },
+      "statut": "programme",
+      "sujet": "foi_confier_projets",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261208-2100.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261209-1230.jpg",
+      "format": "long",
+      "formule": "Ordre",
+      "id": "20261209-1230",
+      "legende": "Arrête de négliger les détails au travail tant que tu n'as pas vu ça.\n\nDans notre vie professionnelle, notre intégrité se mesure souvent à travers de petites choses, comme une heure déclarée ou une simple promesse.\n\nChoisis un domaine où tu as l'habitude de transiger et sois irréprochable cette semaine.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏✨\n\n#foi #travail #developpementpersonnel #chretiens",
+      "quand": "2026-12-09T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de négliger les détails au travail tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Ton manque de rigueur dans les petites choses détruit ta crédibilité."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit arrangement avec la vérité au travail te coûte plus que tu ne crois."
+          }
+        ],
+        "hashtags": [
+          "foi",
+          "travail",
+          "developpementpersonnel",
+          "chretiens"
+        ],
+        "legende": "Arrête de négliger les détails au travail tant que tu n'as pas vu ça.\n\nDans notre vie professionnelle, notre intégrité se mesure souvent à travers de petites choses, comme une heure déclarée ou une simple promesse.\n\nChoisis un domaine où tu as l'habitude de transiger et sois irréprochable cette semaine.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏✨",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Arrête de négliger les petits détails au travail tant que tu n'as pas vu ça.",
+            "ecran": "Arrête de négliger les *détails* !",
+            "emoji": "🛑",
+            "recherche": "man stressed office desk",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est la façon dont cela impacte la confiance de ton entourage.",
+            "ecran": "Et le pire, c'est ta *réputation*.",
+            "emoji": "🔥",
+            "recherche": "colleagues in meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu l'as déjà fait sur une note de frais ou sur une heure déclarée au bureau.",
+            "ecran": "Une note de *frais* modifiée ?",
+            "emoji": "💼",
+            "recherche": "person looking at laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ou simplement sur une petite promesse faite à un collègue que tu laisses tomber.",
+            "ecran": "Une *promesse* qu'on oublie.",
+            "emoji": "⏱️",
+            "recherche": "clock ticking on wall",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La Bible nous rappelle que l'honnêteté se joue toujours dans les détails du quotidien.",
+            "ecran": "Le principe de *fidélité*.",
+            "emoji": "📖",
+            "recherche": "open book on table",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Celui qui est fidèle dans les moindres choses l'est aussi dans les grandes.",
+            "ecran": "Luc 16.10",
+            "emoji": "✨",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Celui qui est injuste dans les moindres choses l'est aussi dans les grandes.",
+            "ecran": "Tout se joue dans les *détails*.",
+            "emoji": "🔍",
+            "recherche": "person working focused",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici une astuce simple pour grandir dans cette droiture dès aujourd'hui.",
+            "ecran": "Ton *astuce* pour la semaine.",
+            "emoji": "💡",
+            "recherche": "light bulb idea office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Choisis un petit domaine où tu as l'habitude d'arrondir la vérité au travail.",
+            "ecran": "Choisis un *domaine* précis.",
+            "emoji": "🎯",
+            "recherche": "target dart success",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Sois totalement irréprochable là-dessus pendant toute cette semaine.",
+            "ecran": "Sois *irréprochable* maintenant.",
+            "emoji": "✅",
+            "recherche": "checkmark digital screen",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Celui qui est fidèle dans les moindres choses l'est aussi dans les grandes.",
+            "ecran": "La *foi* dans le travail.",
+            "emoji": "🙌",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Fidèle dans les petites choses"
+      },
+      "statut": "programme",
+      "sujet": "foi_integrite",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261209-1230.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261209-1830.jpg",
+      "format": "long",
+      "formule": "Démasquer",
+      "id": "20261209-1830",
+      "legende": "On te fait croire que ton travail ordinaire ne sert à rien. Mais la vérité est bien différente.\n\nAvant de commencer son ministère, Jésus a travaillé de ses mains comme charpentier. Cela nous rappelle qu'aucun métier honnête n'est trop petit ou sans valeur aux yeux de Dieu.\n\nQue tu sois au bureau, dans un magasin ou sur un chantier, ton travail de tous les jours est un lieu où Dieu est présent. Regarde tes tâches quotidiennes avec un œil nouveau et accomplis-les avec cœur.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #viechretienne #motivationchretienne #travail",
+      "quand": "2026-12-09T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Démasquer",
+            "texte": "On te fait croire que ton travail ordinaire ne sert à rien."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Mépriser ton métier actuel peut bloquer ton épanouissement spirituel."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que le travail spirituel se fait uniquement à l'église ?"
+          }
+        ],
+        "hashtags": [
+          "foiettravail",
+          "viechretienne",
+          "motivationchretienne",
+          "travail"
+        ],
+        "legende": "On te fait croire que ton travail ordinaire ne sert à rien. Mais la vérité est bien différente.\n\nAvant de commencer son ministère, Jésus a travaillé de ses mains comme charpentier. Cela nous rappelle qu'aucun métier honnête n'est trop petit ou sans valeur aux yeux de Dieu.\n\nQue tu sois au bureau, dans un magasin ou sur un chantier, ton travail de tous les jours est un lieu où Dieu est présent. Regarde tes tâches quotidiennes avec un œil nouveau et accomplis-les avec cœur.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "On te fait croire que ton travail ordinaire ne sert à rien.",
+            "ecran": "On te *ment* sur ton travail",
+            "emoji": "👀",
+            "recherche": "man working office computer",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est de penser que Dieu s'intéresse uniquement à ce qui se passe le dimanche.",
+            "ecran": "Le piège de la *routine*",
+            "emoji": "🤯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Avant d'enseigner la foule, Jésus a travaillé de ses propres mains pendant des années.",
+            "ecran": "Jésus était *artisan*",
+            "emoji": "🔨",
+            "recherche": "carpenter working wood",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Marc chapitre 6 verset 3 : N'est-ce pas le charpentier, le fils de Marie, le frère de Jacques, de Joses, de Jude et de Simon?",
+            "ecran": "Marc 6:3",
+            "emoji": "📖",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Cela signifie qu'aucun métier honnête n'est trop petit ou insignifiant aux yeux de Dieu.",
+            "ecran": "Aucun métier n'est *trop petit*",
+            "emoji": "💡",
+            "recherche": "street cleaner morning",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Que tu sois au bureau, sur un chantier, dans un commerce ou en réunion.",
+            "ecran": "Dans ton *quotidien*",
+            "emoji": "🏢",
+            "recherche": "business meeting conversation",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Remplir des tableurs, nettoyer des locaux ou répondre au téléphone a une vraie valeur.",
+            "ecran": "Même les tâches *répétitives*",
+            "emoji": "🧹",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton lieu de travail de tous les jours est un endroit où Dieu est pleinement présent avec toi.",
+            "ecran": "Dieu est *présent*",
+            "emoji": "✨",
+            "recherche": "person typing laptop smiling",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici trois étapes simples pour transformer ta vision du travail au quotidien.",
+            "ecran": "Mon conseil : Change de regard | Fais-le avec cœur | Honore Dieu",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Arrête de dévaloriser tes tâches courantes. Chaque geste bien fait honore le Créateur.",
+            "ecran": "Un. Change de *regard*",
+            "emoji": "1️⃣",
+            "recherche": "focused worker artisan",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Avant de commencer ta journée, rappelle-toi que Jésus connaît l'effort du travail manuel.",
+            "ecran": "Deux. Invite sa *présence*",
+            "emoji": "2️⃣",
+            "recherche": "deep breath worker",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Travaille avec intégrité et amour pour tes collègues et tes clients.",
+            "ecran": "Trois. Vise *l'excellence*",
+            "emoji": "3️⃣",
+            "recherche": "handshake office colleagues",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand tu sers les autres par ton métier, tu glorifies Dieu là où il t'a placé.",
+            "ecran": "Servir avec *dignité*",
+            "emoji": "🤝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Aucun métier honnête n'est trop petit.",
+            "ecran": "Aucun métier honnête n'est trop petit",
+            "emoji": "💎",
+            "recherche": "sunrise city skyline",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Jésus, un artisan"
+      },
+      "statut": "programme",
+      "sujet": "jesus_charpentier",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261209-1830.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261209-2100.jpg",
+      "format": "long",
+      "formule": "Contre-pied",
+      "id": "20261209-2100",
+      "legende": "Tu crois que les gens retiennent tout ? C'est l'inverse.\n\nTon cerveau est ainsi fait qu'il juge une expérience entière uniquement sur son intensité maximale et sur sa toute fin. La moyenne des bons moments ne pèse pas lourd face à une conclusion ratée.\n\nPrends l'habitude de soigner la dernière impression que tu laisses, que ce soit en fin de réunion ou lors d'un échange avec un client. C'est ce détail qui restera gravé dans les mémoires.\n\nQuel est le dernier moment qui t'a marqué cette semaine ? 🧠✨\n\n#psychologie #developpementpersonnel #productivite #travail #cerveau",
+      "quand": "2026-12-09T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que les gens retiennent tout ? C'est l'inverse."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Oublier ce détail peut ruiner tous tes efforts au travail."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ton cerveau te ment sur les souvenirs que tu gardes."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "developpementpersonnel",
+          "productivite",
+          "travail",
+          "cerveau"
+        ],
+        "legende": "Tu crois que les gens retiennent tout ? C'est l'inverse.\n\nTon cerveau est ainsi fait qu'il juge une expérience entière uniquement sur son intensité maximale et sur sa toute fin. La moyenne des bons moments ne pèse pas lourd face à une conclusion ratée.\n\nPrends l'habitude de soigner la dernière impression que tu laisses, que ce soit en fin de réunion ou lors d'un échange avec un client. C'est ce détail qui restera gravé dans les mémoires.\n\nQuel est le dernier moment qui t'a marqué cette semaine ? 🧠✨",
+        "question": "Quel est le dernier moment qui t'a marqué cette semaine ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu crois que les gens retiennent tout de toi ? C'est l'inverse.",
+            "ecran": "Tu *crois* tout retenir ? C'est faux.",
+            "emoji": "🧠",
+            "recherche": "man confused thinking",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que ton cerveau choisit ce qu'il garde en mémoire.",
+            "ecran": "Et le *pire*, c'est la fin.",
+            "emoji": "🔥",
+            "recherche": " stressed office worker",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ça s'appelle la règle du pic et de la fin. Retiens bien ce nom.",
+            "ecran": "La *règle* du pic et fin",
+            "emoji": "🎯",
+            "recherche": "target goal success",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Imagine un super week-end entre amis qui se termine par une grosse dispute sur le parking.",
+            "ecran": "Un super *week-end* gâché",
+            "emoji": "🛒",
+            "recherche": "friends arguing outside",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu ne te rappelleras que de la dispute en rentrant chez toi le dimanche soir.",
+            "ecran": "Tu *oublies* le reste",
+            "emoji": "❌",
+            "recherche": "sad person looking away",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, c'est pareil lors d'une présentation importante devant ton chef ou un client.",
+            "ecran": "En *rendez-vous* professionnel",
+            "emoji": "💼",
+            "recherche": "business meeting presentation",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Peu importe si le début a été moyen, tout se joue sur les dernières minutes.",
+            "ecran": "Tout se *joue* à la fin",
+            "emoji": "⏳",
+            "recherche": "clock ticking time",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Il juge une expérience sur son moment le plus fort et sur sa fin.",
+            "ecran": "Ton *cerveau* fait le tri",
+            "emoji": "💡",
+            "recherche": "idea light bulb",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici comment utiliser cela pour marquer les esprits dès aujourd'hui.",
+            "ecran": "Soigne *tes* fins",
+            "emoji": "✅",
+            "recherche": "checklist success",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Soigne la fin de tes rendez-vous professionnels ou de tes réunions.",
+            "ecran": "Un. Le *rendez-vous*",
+            "emoji": "🤝",
+            "recherche": "shake hands meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Laisse une impression positive au moment de dire au revoir à un client.",
+            "ecran": "Deux. Le *service*",
+            "emoji": "🎁",
+            "recherche": "giving gift service",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Termine toujours tes projets ou tes journées sur une note agréable.",
+            "ecran": "Trois. L'*événement*",
+            "emoji": "✨",
+            "recherche": "celebration happy event",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Soigne la fin d'un rendez-vous ou d'un service. C'est elle dont on se souviendra.",
+            "ecran": "Soigne *toujours* la fin.",
+            "emoji": "📌",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La règle du pic et de la fin"
+      },
+      "statut": "programme",
+      "sujet": "pic_fin",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261209-2100.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261210-1230.jpg",
+      "format": "long",
+      "formule": "Révélation",
+      "id": "20261210-1230",
+      "legende": "Ce petit réflexe du soir te coûte plus cher que tu ne crois.\n\nChaque décision que tu prends dans la journée épuise tes réserves d'énergie mentale. Plus les heures passent, plus ton cerveau cherche la facilité, ce qui te pousse aux mauvais choix le soir venu.\n\nPour préserver ton efficacité, prends tes décisions clés dès le matin. Automatise tes repas et tes tenues pour garder ton énergie concentrée sur l'essentiel.\n\nQuelle petite décision vas-tu automatiser dès ce soir ?\n\n#psychologie #productivite #conseil #discipline",
+      "quand": "2026-12-10T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe du soir te coûte plus cher que tu ne crois."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de choisir tes vêtements le matin tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que repousser tes choix te fait gagner du temps ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "productivite",
+          "conseil",
+          "discipline"
+        ],
+        "legende": "Ce petit réflexe du soir te coûte plus cher que tu ne crois.\n\nChaque décision que tu prends dans la journée épuise tes réserves d'énergie mentale. Plus les heures passent, plus ton cerveau cherche la facilité, ce qui te pousse aux mauvais choix le soir venu.\n\nPour préserver ton efficacité, prends tes décisions clés dès le matin. Automatise tes repas et tes tenues pour garder ton énergie concentrée sur l'essentiel.\n\nQuelle petite décision vas-tu automatiser dès ce soir ?",
+        "question": "Quelle petite décision vas-tu automatiser dès ce soir ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce petit réflexe du soir te coûte plus cher que tu ne crois.",
+            "ecran": "Ce *réflexe* te coûte très cher",
+            "emoji": "💸",
+            "recherche": "exhausted person shopping online",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qui se passe quand tu rentres du travail.",
+            "ecran": "Et le *pire* arrive après...",
+            "emoji": "⏳",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce phénomène a un nom tout simple : la fatigue décisionnelle.",
+            "ecran": "La *fatigue* décisionnelle",
+            "emoji": "🧠",
+            "recherche": "brain burning animation",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu passes vingt minutes à choisir un film sur ton téléphone sans rien regarder.",
+            "ecran": "Tu *hésites* pendant des heures",
+            "emoji": "📱",
+            "recherche": "person scrolling phone late night",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu commandes du fast-food alors que tu voulais manger équilibré.",
+            "ecran": "Les *mauvais* choix du soir",
+            "emoji": "🍕",
+            "recherche": "fast food delivery box open",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Même choisir ton t-shirt le matin commence à te demander un effort surhumain.",
+            "ecran": "Même s'habiller devient *dur*",
+            "emoji": "👔",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourquoi ton cerveau fait ça ? Parce que chaque décision consomme de l'énergie.",
+            "ecran": "Chaque *choix* vide ta batterie",
+            "emoji": "🪫",
+            "recherche": "low battery icon burning",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Matin",
+            "b": "Soir",
+            "dit": "Plus la journée avance, plus la qualité de tes choix s'effondre.",
+            "ecran": "Qualité de tes *décisions*",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, tu peux corriger ça dès aujourd'hui avec cette astuce.",
+            "ecran": "Voici la *solution* en 3 étapes",
+            "emoji": "💡",
+            "recherche": "man lightbulb idea",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Prends toutes tes décisions importantes le matin, dès le réveil.",
+            "ecran": "Méthode : 1. Le matin | 2. Automatise | 3. Routine",
+            "emoji": "✅",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Simplifie les petits choix : fixe tes repas et ta tenue la veille.",
+            "ecran": "Deux. *Automatise* le quotidien",
+            "emoji": "🥗",
+            "recherche": "meal prep containers",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Crée une routine stricte pour ne plus avoir à réfléchir aux détails.",
+            "ecran": "Trois. Crée ta *routine*",
+            "emoji": "📅",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand tu fais tes courses le soir, les supermarchés en profitent pour te faire craquer.",
+            "ecran": "Attention aux *pièges* en magasin",
+            "emoji": "🛒",
+            "recherche": "supermarket checkout line candy",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour te protéger, prépare toujours ta liste de courses quand ton esprit est reposé.",
+            "ecran": "Fais une *liste* avant de partir",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Économise ton énergie pour l'essentiel.",
+            "ecran": "*Économise* ton énergie pour l'essentiel",
+            "emoji": "🎯",
+            "recherche": "focused man looking forward",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La fatigue décisionnelle"
+      },
+      "statut": "programme",
+      "sujet": "fatigue_decision",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261210-1230.mp4"
     }
   ],
   "publications": [
