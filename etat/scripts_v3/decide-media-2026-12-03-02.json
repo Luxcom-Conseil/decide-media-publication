@@ -1,0 +1,182 @@
+{
+  "accroches": [
+    "Le droit d'accises des télécoms passe à 5 % au Cameroun.",
+    "Le gouvernement veut augmenter la taxe télécoms à partir de 2027.",
+    "La taxe sur le chiffre d'affaires des télécoms augmentera en 2027."
+  ],
+  "titre": "La taxe télécoms passe à 5 %",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La taxe télécoms *passe* à 5 %",
+      "dit": "Le droit d'accises sur le chiffre d'affaires des télécoms passera de 2 % à 5 % dès le 1er janvier 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le taux serait *multiplié* par deux",
+      "dit": "Ce taux serait multiplié par deux et demi, ce qui représente une hausse de 150 % selon les médias."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Calculé sur le *chiffre* d'affaires",
+      "dit": "Ce droit se calcule sur le chiffre d'affaires et non sur le bénéfice des entreprises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Versement de 5 milliards *par* tranche",
+      "dit": "Pour chaque tranche de 100 milliards de FCFA, les sociétés reverseraient 5 milliards à l'État contre 2 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les opérateurs ont *encaissé* 630,9 milliards",
+      "dit": "D'après l'ART, les opérateurs mobiles ont encaissé 630,9 milliards de FCFA en 2024 au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une hausse de 11,9 *pour* cent",
+      "dit": "Ce montant marque une augmentation de 11,9 % par rapport aux 563,9 milliards de FCFA en 2023."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Orange et MTN *réalisent* 97 %",
+      "dit": "Orange Cameroun et MTN Cameroon réalisent plus de 97 % de ce chiffre d'affaires total."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Camtel et les FAI *concernés*",
+      "dit": "EcoMatin ajoute que Camtel et les fournisseurs d'accès à Internet seraient aussi concernés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "18 900 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Environ 18,9 milliards *de* plus",
+      "dit": "Le droit passerait ainsi de 12,6 milliards à 31,5 milliards de FCFA selon les estimations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune hausse *automatique* prévue",
+      "dit": "Le projet de loi de finances ne prévoit aucune hausse automatique des tarifs pour les abonnés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Application au 1er *janvier* 2027",
+      "dit": "L'impact sur les prix dépendra des choix des opérateurs dès l'entrée en vigueur de la loi."
+    }
+  ]
+}

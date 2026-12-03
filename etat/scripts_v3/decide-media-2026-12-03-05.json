@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "74,7 % du capital de Chococam attendent un quitus fiscal.",
+    "La vente de Chococam attend le feu vert du fisc.",
+    "La vente de la chocolaterie Chococam est retardée par le fisc."
+  ],
+  "titre": "Chococam : la vente attend le fisc",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Douala",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "74,7 % du *capital* attendent le fisc.",
+      "dit": "74,7 % du capital de Chococam attendent l'obtention d'un quitus fiscal pour finaliser sa vente."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Toutes les autres *autorisations* sont obtenues.",
+      "dit": "Le groupe sud-africain Tiger Brands a obtenu sans conditions toutes les autorisations réglementaires nécessaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "26 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Résultats *publiés* le 26 novembre.",
+      "dit": "Cette information a été indiquée dans ses résultats annuels du 26 novembre 2026, selon le journal EcoMatin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des discussions avec les *gouvernements*.",
+      "dit": "Le groupe discute avec de hauts responsables camerounais et sud-africains sur une convention fiscale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 septembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le calendrier a *glissé* cette année.",
+      "dit": "La vente était initialement attendue avant le 30 septembre 2026 après une saisine en mars dernier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "fin de 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une fin prévue fin *2027*.",
+      "dit": "L'opération pourrait finalement se terminer d'ici la fin de l'année 2027 selon le nouveau calendrier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'acheteur est *Minkama* Capital.",
+      "dit": "L'acquéreur est Minkama Capital Ltd, une société d'investissement spécialisée dans les biens de consommation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "10 novembre 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un accord signé en *2025*.",
+      "dit": "L'accord de rachat de la chocolaterie de Douala a été signé le 10 novembre 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "46 676 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un prêt de *46,676* milliards.",
+      "dit": "Son financement bénéficie d'un prêt syndiqué de 46,676 milliards de francs CFA arrangé par BGFIBank."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "55 500 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un chiffre d'affaires en *baisse*.",
+      "dit": "Le chiffre d'affaires atteint 55,5 milliards de francs CFA, en baisse de 3,7 % sur un an."
+    }
+  ]
+}

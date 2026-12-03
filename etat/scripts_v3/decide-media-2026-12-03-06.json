@@ -1,0 +1,163 @@
+{
+  "accroches": [
+    "Le soutien de l'État au super baisse de 74,7 % en décembre 2026.",
+    "L'État réduit son soutien au litre de super de 204,98 à 51,87 FCFA.",
+    "Le soutien public au super chute à 51,87 FCFA en décembre 2026."
+  ],
+  "titre": "Carburants : moins de soutien public",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Douala",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le soutien baisse de *74,7 %*",
+      "dit": "Le soutien de l'État au litre de super baisse de 74,7 % en décembre 2026 selon Investir au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "204,98",
+        "apres": "51,87",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "De *204,98* à *51,87* FCFA",
+      "dit": "L'aide passe ainsi de 204,98 FCFA en novembre à 51,87 FCFA ce mois-ci pour chaque litre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le prix à la pompe *ne bouge pas*",
+      "dit": "Malgré cette baisse de l'aide publique, le prix payé à la pompe par les usagers ne change pas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er au 31 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Applicable jusqu'au *31 décembre*",
+      "dit": "Ces chiffres proviennent de la structure des prix applicable du 1er au 31 décembre au dépôt de Douala-Bonabéri."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le coût d'importation *baisse*",
+      "dit": "En cause, le coût d'importation du super recule de 701,82 FCFA à 548,71 FCFA le litre, soit une baisse de 21,8 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le gasoil aussi *baisse*",
+      "dit": "Pour le gasoil, le coût d'importation diminue de 6,5 % et son soutien recule de 14,6 % pour s'établir à 375,42 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le pétrole *diminue* aussi",
+      "dit": "Le soutien au pétrole lampant passe quant à lui de 722,34 à 611 FCFA, enregistrant 15,4 % de moins sur un mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "840",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les prix restent à *840 FCFA*",
+      "dit": "À Douala, les tarifs de détail restent fixés à 840 FCFA pour le super, et 828 FCFA pour le gasoil."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "350",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le pétrole à *350 FCFA*",
+      "dit": "Le pétrole lampant reste vendu pour sa part à 350 FCFA le litre dans les stations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "57 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une facture de *57 milliards*",
+      "dit": "Le ministre des Finances Louis Paul Motaze évaluait l'aide publique à 57 milliards de FCFA pour le seul mois de septembre."
+    }
+  ]
+}

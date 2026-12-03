@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "Une ligne de 1 350 km relierait la Centrafrique au port de Kribi.",
+    "Un projet de train minier de 3 386 milliards de FCFA est en étude.",
+    "Le contrat d'études du rail centrafricain a été attribué à un groupe chinois."
+  ],
+  "titre": "Un rail centrafricain vers Kribi",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Kribi",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un rail de *1 350 km* vers Kribi",
+      "dit": "Une ligne de chemin de fer de 1 350 km pourrait relier la République centrafricaine au port de Kribi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Seules des *études* sont engagées",
+      "dit": "Pour l'instant, seules des études sont engagées sur ce projet selon l'International Railway Journal."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un contrat confié à un *groupe chinois*",
+      "dit": "Trans Africa Railway Systems a attribué un marché à une filiale de China Railway Construction Corporation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Début des *travaux* en décembre",
+      "dit": "Le travail confié porte sur les études de faisabilité et devrait commencer en décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "3 386 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un financement de *3 386 milliards*",
+      "dit": "Un communiqué de A&S Resources a évoqué 6 milliards de dollars, soit environ 3 386 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun décaissement *documenté*",
+      "dit": "Investir au Cameroun relève cependant que les conditions ne sont pas connues et qu'aucun décaissement n'a été fait."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des *chiffres* qui changent",
+      "dit": "Les chiffres changent d'une annonce à l'autre, avec des prévisions de fret divisées par cinq selon les sources."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Évacuer le minerai de *fer*",
+      "dit": "La ligne servirait d'abord à évacuer le minerai de fer de Bakala-Topa et de Bogoin en Centrafrique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *recettes* pour le Cameroun",
+      "dit": "Pour le Cameroun, elle pourrait apporter des flux de marchandises et des recettes de services portuaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 novembre 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un protocole signé en *2025*",
+      "dit": "Un protocole du 4 novembre 2025 prévoit un terminal minéralier de 330 hectares à Kribi."
+    }
+  ]
+}

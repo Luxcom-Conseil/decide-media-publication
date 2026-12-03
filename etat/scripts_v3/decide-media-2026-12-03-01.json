@@ -1,0 +1,181 @@
+{
+  "accroches": [
+    "1 % de taxe en plus sur les achats en espèces.",
+    "Un droit de timbre de 1 % sur les achats en liquide.",
+    "Payer en espèces pourrait coûter 1 % de plus en 2027."
+  ],
+  "titre": "Le cash coûtera 1 % de plus au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Payer en *espèces* coûtera 1 % de plus",
+      "dit": "À partir du 1er janvier 2027, payer en espèces pourrait coûter 1 % de plus au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un droit de *timbre* de 1 %",
+      "dit": "Le projet de loi de finances 2027 prévoit un droit de timbre sur les achats réglés en liquide."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "100 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Dès *100 000* francs CFA d'achats",
+      "dit": "Cette taxe s'appliquerait aux biens et services à partir de 100 000 francs CFA, selon EcoMatin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2 500",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *réfrigérateur* plus cher",
+      "dit": "Un client achetant un réfrigérateur à 250 000 francs CFA en liquide paierait 2 500 francs de plus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Dix mille de *supplément*",
+      "dit": "Pour un achat d'un million de francs CFA, Investir au Cameroun compte 10 000 francs supplémentaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les versements *fractionnés* ne changent rien",
+      "dit": "Les paiements fractionnés pour une même prestation seraient additionnés pour le calcul."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Mobile *Money* sans taxe",
+      "dit": "Les règlements par virement, chèque, carte bancaire ou Mobile Money ne seraient pas taxés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 du mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Reversement au *fisc*",
+      "dit": "Le commerçant collecterait le droit et le reverserait à l'administration au plus tard le 15."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une *amende* en cas d'oubli",
+      "dit": "En cas d'oubli, il devrait la somme plus une amende de 10 % des encaissements concernés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Obligation d'un autre *moyen*",
+      "dit": "Le projet oblige aussi les entreprises à proposer au moins un autre moyen de paiement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Jusqu'à un million *d'amende*",
+      "dit": "L'amende irait jusqu'à un million de francs par mois pour les grandes entreprises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des comptes *bancaires* rares",
+      "dit": "Selon la Banque mondiale, 21 % des Camerounais avaient un compte bancaire en 2024."
+    }
+  ]
+}
