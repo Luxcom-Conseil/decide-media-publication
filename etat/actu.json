@@ -71,7 +71,13 @@
   "https://www.bfmtv.com/economie/entreprises/energie/c-est-historique-il-dormait-sur-560-millions-de-barils-et-importait-tout-son-carburant-desormais-le-kenya-va-produire-ses-premieres-gouttes-de-petrole_AV-202612020496.html",
   "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/des-agriculteurs-bloquent-l-a20-pour-peser-sur-les-negociations-commerciales_8311023.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pourquoi-nicolas-sarkozy-claude-gueant-et-brice-hortefeux-sont-condamnes-a-verser-5-millions-d-euros-a-l-etat-libyen-et-des-dommages-et-interets-aux-autres-parties-civiles_8308287.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D",
-  "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/travail-et-handicap/infographie-plus-diplomes-mieux-payes-mais-plombes-par-l-immobilier-decouvrez-comment-la-vie-des-trentenaires-a-change-en-30-ans_8288429.html#xtor=RSS-3-%5Beconomie%5D"
+  "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/travail-et-handicap/infographie-plus-diplomes-mieux-payes-mais-plombes-par-l-immobilier-decouvrez-comment-la-vie-des-trentenaires-a-change-en-30-ans_8288429.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.20minutes.fr/economie/4267468-20261203-bred-banque-populaire-touchee-cyberattaque-donnees-fuite?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/economie/immobilier/est-ce-que-j-ai-bien-lu-en-baie-de-somme-les-proprietaires-abasourdis-par-la-hausse-des-impots-locaux_8312823.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/monde/usa/le-milliardaire-qui-voulait-payer-plus-d-impots_8312769.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.20minutes.fr/consommation/4267647-20261203-comment-eviter-arnaques-pendant-achats-noel?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/economie/immobilier/4267615-20261203-banque-clients-credit-mutuel-arkea-portent-plainte-apres-avoir-perdu-argent-placements-immobiliers?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4267509-20261203-peur-retrouver-rue-personnes-situation-handicap-vont-perdre-precieuse-allocation?at_medium=display&at_campaign=149"
  ],
  "journal": [
   {
@@ -577,6 +583,48 @@
    "code": "2b",
    "nom": "actu-2026-12-03-7-2b",
    "url": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/travail-et-handicap/infographie-plus-diplomes-mieux-payes-mais-plombes-par-l-immobilier-decouvrez-comment-la-vie-des-trentenaires-a-change-en-30-ans_8288429.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-04",
+   "creneau": 2,
+   "code": "4a",
+   "nom": "actu-2026-12-04-2-4a",
+   "url": "https://www.20minutes.fr/economie/4267468-20261203-bred-banque-populaire-touchee-cyberattaque-donnees-fuite?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-04",
+   "creneau": 3,
+   "code": "2a",
+   "nom": "actu-2026-12-04-3-2a",
+   "url": "https://www.franceinfo.fr/economie/immobilier/est-ce-que-j-ai-bien-lu-en-baie-de-somme-les-proprietaires-abasourdis-par-la-hausse-des-impots-locaux_8312823.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-04",
+   "creneau": 4,
+   "code": "6a",
+   "nom": "actu-2026-12-04-4-6a",
+   "url": "https://www.franceinfo.fr/monde/usa/le-milliardaire-qui-voulait-payer-plus-d-impots_8312769.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-04",
+   "creneau": 5,
+   "code": "5b",
+   "nom": "actu-2026-12-04-5-5b",
+   "url": "https://www.20minutes.fr/consommation/4267647-20261203-comment-eviter-arnaques-pendant-achats-noel?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-04",
+   "creneau": 6,
+   "code": "7b",
+   "nom": "actu-2026-12-04-6-7b",
+   "url": "https://www.20minutes.fr/economie/immobilier/4267615-20261203-banque-clients-credit-mutuel-arkea-portent-plainte-apres-avoir-perdu-argent-placements-immobiliers?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-04",
+   "creneau": 7,
+   "code": "2b",
+   "nom": "actu-2026-12-04-7-2b",
+   "url": "https://www.20minutes.fr/societe/4267509-20261203-peur-retrouver-rue-personnes-situation-handicap-vont-perdre-precieuse-allocation?at_medium=display&at_campaign=149"
   }
  ],
  "programmes": [
@@ -1265,14 +1313,16 @@
    "nom": "actu-2026-12-03-0-1a",
    "reseau": "tiktok",
    "buffer": "6b1024b4b04326999139ef96",
-   "heure": "2026-12-03T07:30:00+01:00"
+   "heure": "2026-12-03T07:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-03",
    "nom": "actu-2026-12-03-1-1b",
    "reseau": "tiktok",
    "buffer": "6b1024bbf4880db4f622c242",
-   "heure": "2026-12-03T09:00:00+01:00"
+   "heure": "2026-12-03T09:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-03",
@@ -1286,21 +1336,24 @@
    "nom": "actu-2026-12-03-2-2c",
    "reseau": "tiktok",
    "buffer": "6b1024c167b1ec920280b50f",
-   "heure": "2026-12-03T10:30:00+01:00"
+   "heure": "2026-12-03T10:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-03",
    "nom": "actu-2026-12-03-3-4a",
    "reseau": "tiktok",
    "buffer": "6b1024c3f4880db4f622cf7c",
-   "heure": "2026-12-03T14:00:00+01:00"
+   "heure": "2026-12-03T14:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-03",
    "nom": "actu-2026-12-03-4-6a",
    "reseau": "tiktok",
    "buffer": "6b1024c6f4880db4f622d149",
-   "heure": "2026-12-03T16:30:00+01:00"
+   "heure": "2026-12-03T16:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-03",
@@ -1314,7 +1367,8 @@
    "nom": "actu-2026-12-03-5-1a",
    "reseau": "tiktok",
    "buffer": "6b1024cbb0432699913a05bc",
-   "heure": "2026-12-03T18:00:00+01:00"
+   "heure": "2026-12-03T18:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-03",
@@ -1336,6 +1390,69 @@
    "reseau": "tiktok",
    "buffer": "6b1024d3f4880db4f622de3b",
    "heure": "2026-12-03T22:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-04",
+   "nom": "actu-2026-12-04-2-4a",
+   "reseau": "tiktok",
+   "buffer": "6b11a50146d678104ecad234",
+   "heure": "2026-12-04T10:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-04",
+   "nom": "actu-2026-12-04-2-4a",
+   "reseau": "youtube",
+   "youtube": "QOaGlDkuhN4",
+   "heure": "2026-12-04T10:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-04",
+   "nom": "actu-2026-12-04-3-2a",
+   "reseau": "tiktok",
+   "buffer": "6b11a505a85095147ed71d15",
+   "heure": "2026-12-04T14:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-04",
+   "nom": "actu-2026-12-04-4-6a",
+   "reseau": "tiktok",
+   "buffer": "6b11a508d7c7b7aee4edb48e",
+   "heure": "2026-12-04T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-04",
+   "nom": "actu-2026-12-04-4-6a",
+   "reseau": "youtube",
+   "youtube": "poNovz3lb38",
+   "heure": "2026-12-04T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-04",
+   "nom": "actu-2026-12-04-5-5b",
+   "reseau": "tiktok",
+   "buffer": "6b11a50c2be846653bb912f9",
+   "heure": "2026-12-04T18:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-04",
+   "nom": "actu-2026-12-04-6-7b",
+   "reseau": "tiktok",
+   "buffer": "6b11a50f2be846653bb91439",
+   "heure": "2026-12-04T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-04",
+   "nom": "actu-2026-12-04-6-7b",
+   "reseau": "youtube",
+   "youtube": "vwEZSTYVG54",
+   "heure": "2026-12-04T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-04",
+   "nom": "actu-2026-12-04-7-2b",
+   "reseau": "tiktok",
+   "buffer": "6b11a5132be846653bb915eb",
+   "heure": "2026-12-04T22:00:00+01:00"
   }
  ]
 }
