@@ -1,0 +1,194 @@
+{
+  "accroches": [
+    "Dans l'UEMOA, la BCEAO maintient son taux directeur principal à 3,00 %.",
+    "L'inflation projetée dans l'UEMOA atteindra 2,7 % en 2027.",
+    "La croissance économique dans l'UEMOA est projetée à 6,0 % en 2026."
+  ],
+  "titre": "BCEAO : taux directeur inchangé",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "La BCEAO maintient son *taux*",
+      "dit": "Dans l'UEMOA, la BCEAO maintient son taux directeur principal à 3,00 %."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Dakar",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Réunion tenue à *Dakar*",
+      "dit": "Son Comité de politique monétaire s'est réuni à Dakar le mercredi 2 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Taux marginal fixé à *5,00 %*",
+      "dit": "Le taux du guichet de prêt marginal reste fixe à 5,00 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réserves obligatoires à *3,0 %*",
+      "dit": "De plus, le coefficient des réserves obligatoires des banques demeure inchangé à 3,0 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "16 mars 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Taux inchangés depuis *mars*",
+      "dit": "D'après le site de la BCEAO, ces différents taux sont en vigueur depuis le 16 mars 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Inflation à *1,5 %* fin 2026",
+      "dit": "Dans l'Union, l'inflation a atteint 1,5 % sur un an au troisième trimestre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Progression récente des *prix*",
+      "dit": "Cette hausse fait suite à un niveau de 0,4 % enregistré trois mois plus tôt."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Inflation sous-jacente à *1,1 %*",
+      "dit": "L'inflation sous-jacente est quant à elle passée de 0,8 % à 1,1 % au cours de l'année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Inflation à *2,7 %* en 2027",
+      "dit": "Selon les projections, la hausse des prix atteindra 1,1 % en 2026 puis 2,7 % en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Croissance du PIB à *5,8 %*",
+      "dit": "Du côté de l'activité, le produit intérieur brut réel a progressé de 5,8 % au troisième trimestre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Croissance prévue à *6,0 %*",
+      "dit": "Pour l'ensemble de l'année 2026, la croissance économique globale est projetée à 6,0 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des perspectives encore *incertaines*",
+      "dit": "Enfin, la BCEAO indique que ces perspectives dépendent du climat et de la conjoncture internationale."
+    }
+  ]
+}

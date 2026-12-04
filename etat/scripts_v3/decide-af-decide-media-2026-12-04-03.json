@@ -1,0 +1,165 @@
+{
+  "accroches": [
+    "Au Maroc, la déduction d'impôt par personne monte à 41 900 FCFA.",
+    "Au Maroc, le projet de budget réduit les impôts des ménages.",
+    "Au Maroc, les taxes sur les smartphones passent de 2,5 % à 10 %."
+  ],
+  "titre": "Maroc : baisse d'impôts et nouvelles taxes",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Au Maroc, *déduction* d'impôt rehaussée",
+      "dit": "Au Maroc, la déduction d'impôt pour charge de famille monte à 41 900 FCFA par personne."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "251 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le plafond passe à *251 000 FCFA*",
+      "dit": "Selon le journal Libération, le plafond annuel passe ainsi à environ 251 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "329 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un coût de *329 milliards FCFA*",
+      "dit": "Le gouvernement évalue la réforme de l'impôt sur le revenu à 329 milliards FCFA."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Parlement du Maroc",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La commission adopte le *budget*",
+      "dit": "Ce mercredi, la commission des finances de la Chambre des conseillers a adopté la première partie du budget."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "2,5",
+        "apres": "10",
+        "montant": null,
+        "a": "avant",
+        "b": "après",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Taxes sur les *smartphones* en hausse",
+      "dit": "Côté douane, le droit sur les smartphones passe de 2,5 % à 10 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "17,5",
+        "apres": "30",
+        "montant": null,
+        "a": "avant",
+        "b": "après",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Sacs plastiques *plus taxés*",
+      "dit": "La taxe sur les films et sacs plastiques augmente aussi, passant de 17,5 % à 30 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "10",
+        "apres": "17,5",
+        "montant": null,
+        "a": "avant",
+        "b": "après",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Fibres polyester *plus chères*",
+      "dit": "Le droit sur les fibres de polyester destinées au rembourrage monte de 10 % à 17,5 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Près de 70 *amendements* approuvés",
+      "dit": "Sur 200 propositions d'amendements examinées, l'exécutif en a accepté près de 70."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er juillet 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Marquage fiscal dès le *1er juillet 2027*",
+      "dit": "Le marquage fiscal du carburant est avancé au 1er juillet 2027 pour le gasoil et le supercarburant."
+    }
+  ]
+}

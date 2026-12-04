@@ -1,0 +1,162 @@
+{
+  "accroches": [
+    "En Ouganda l'inflation a atteint 7,2 % en novembre 2026.",
+    "En Ouganda les cultures vivrières ont augmenté de 17,5 %.",
+    "En Ouganda le prix du diesel a bondi de 54,1 %."
+  ],
+  "titre": "Ouganda : l'inflation grimpe à 7,2 %",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "En Ouganda l'inflation *atteint* 7,2 %",
+      "dit": "En Ouganda, l'inflation annuelle a atteint 7,2 % en novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Elle était de *5,8 %* avant",
+      "dit": "Selon l'Office ougandais de la statistique, elle était de 5,8 % en octobre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les produits vivriers *augmentent* fortement",
+      "dit": "Les prix des cultures vivrières annuelles ont monté de 17,5 % sur un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "12,5",
+        "apres": "17,7",
+        "montant": null,
+        "a": "maïs",
+        "b": "blé",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "La farine coûte *plus* cher",
+      "dit": "La farine de blé a pris 17,7 % et la farine de maïs 12,5 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "37,7",
+        "apres": "54,1",
+        "montant": null,
+        "a": "essence",
+        "b": "diesel",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Les carburants sont en *forte* hausse",
+      "dit": "Le diesel progresse de 54,1 % sur un an et l'essence de 37,7 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "15,1",
+        "apres": "22,8",
+        "montant": null,
+        "a": "motos",
+        "b": null,
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Les transports deviennent *plus* chers",
+      "dit": "Les transports longue distance coûtent 22,8 % de plus et les motos-taxis 15,1 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La sécheresse *explique* la hausse",
+      "dit": "La banque centrale relie cette hausse à la sécheresse du premier semestre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'inflation sous-jacente *passe* à 5,3 %",
+      "dit": "Hors alimentation et énergie, l'inflation sous-jacente est passée à 5,3 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "7,5",
+        "apres": "8,0",
+        "montant": null,
+        "a": "minimum",
+        "b": "maximum",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Prévision entre *7,5 %* et 8,0 %",
+      "dit": "La Banque d'Ouganda prévoit une inflation entre 7,5 % et 8,0 % sur 12 mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "12 %",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le taux directeur *fixé* à 12 %",
+      "dit": "Le taux directeur de la banque centrale est fixé à 12 %."
+    }
+  ]
+}
