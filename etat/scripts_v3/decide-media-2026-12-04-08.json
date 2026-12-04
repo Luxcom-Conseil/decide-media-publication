@@ -1,0 +1,221 @@
+{
+  "accroches": [
+    "Le taux de la taxe foncière baisserait à 0,1 % pour les hôteliers camerounais.",
+    "Le projet de loi de finances 2027 fixe la taxe foncière à 0,1 %.",
+    "Les hôteliers camerounais pourraient bénéficier d'une taxe foncière de 0,1 %."
+  ],
+  "titre": "Taxe foncière : un allègement pour hôteliers",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Taxe foncière à *0,1 %*",
+      "dit": "Le projet de loi de finances 2027 ramènerait à 0,1 % la taxe foncière pour les hôteliers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Actifs *éligibles* des promoteurs",
+      "dit": "Cette mesure concernerait les actifs éligibles des hôteliers et des promoteurs immobiliers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Immeubles en *commercialisation*",
+      "dit": "Le texte viserait notamment les immeubles qui sont actuellement en cours de commercialisation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un taux fixé selon la *valeur*",
+      "dit": "Aujourd'hui, le taux de cette taxe dépend directement de la valeur du patrimoine immobilier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Inscription à *l'actif* immobilisé",
+      "dit": "Pour en profiter, les biens doivent être inscrits à l'actif immobilisé des entreprises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un état annuel *détailleur* requis",
+      "dit": "Les entreprises doivent également fournir un état annuel détaillé pour chaque immeuble concerné."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Perte du régime en cas de *cession*",
+      "dit": "Une cession ou une réaffectation du bien fait perdre immédiatement ce régime préférentiel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*1 450* établissements classés",
+      "dit": "Le pays comptait 1 450 établissements d'hébergement classés en 2024 selon la SND30."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une hausse de *36 %* en trois ans",
+      "dit": "Ce chiffre représente une augmentation de 36 % par rapport aux 1 066 établissements de 2021."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une capacité de *35 000* chambres",
+      "dit": "Le secteur dispose d'une capacité totale de 35 000 chambres avec un taux d'occupation de 72 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "19 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Dépôt au *Parlement* le 19 novembre",
+      "dit": "Le projet de loi de finances a été déposé au Parlement le 19 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le texte doit encore être *voté*",
+      "dit": "Cette mesure reste pour l'instant un projet et le texte doit encore être voté."
+    }
+  ]
+}

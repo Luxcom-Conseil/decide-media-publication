@@ -1,0 +1,169 @@
+{
+  "accroches": [
+    "Le projet de loi de finances 2027 propose de porter le crédit d'impôt à 30 %.",
+    "Le crédit d'impôt pour l'embauche des femmes pourrait passer de 20 à 30 %.",
+    "Le gouvernement camerounais veut augmenter le crédit d'impôt pour l'insertion des femmes."
+  ],
+  "titre": "Embauche des femmes : le crédit monte",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Le crédit d'impôt *passe* à 30 %",
+      "dit": "Le projet de loi de finances 2027 propose de porter de 20 à 30 % le crédit d'impôt pour l'embauche des femmes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "19 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Déposé au *Parlement* le 19 novembre",
+      "dit": "Selon Financial Afrik, ce texte a été déposé au Parlement le 19 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *mesure* pour la formation",
+      "dit": "Cette mesure concerne les dépenses de formation, d'encadrement et d'insertion professionnelle des femmes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "3 à 5 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'exonération *passe* à 5 ans",
+      "dit": "Le projet prévoit aussi de porter de trois à cinq ans l'exonération des charges fiscales et patronales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les cotisations *restent* dues",
+      "dit": "D'après Investir au Cameroun, les cotisations sociales restent dues malgré cet allongement de l'exonération."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les entreprises au *régime* du réel",
+      "dit": "Seules les entreprises soumises au régime du réel sont concernées par ce dispositif d'incitation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un recrutement *jusqu'à* 40 ans",
+      "dit": "Le dispositif s'adresse aux jeunes diplômés de 35 ans au plus, et la limite est portée à 40 ans pour une femme."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *vote* des parlementaires",
+      "dit": "L'entrée en vigueur de la réforme dépend de l'approbation du texte par les parlementaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le taux *actuel* s'applique",
+      "dit": "En attendant le vote définitif de la loi de finances, le taux actuel continue de s'appliquer."
+    }
+  ]
+}

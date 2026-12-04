@@ -1,0 +1,202 @@
+{
+  "accroches": [
+    "Le projet de loi de finances 2027 supprime le taux réduit de 5 % du droit de douane sur le maïs.",
+    "La demande de maïs est estimée à 3,54 millions de tonnes au Cameroun selon EcoMatin.",
+    "Les importations de maïs ont atteint 72 586 tonnes en 2025 pour une facture de 10,27 milliards FCFA."
+  ],
+  "titre": "Le maïs importé perd son rabais",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le taux réduit de *5 %* disparaît",
+      "dit": "Le projet de loi de finances 2027 supprime le taux réduit de 5 % du droit de douane sur le maïs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une mesure prévue par le *projet*",
+      "dit": "Cette suppression figure à l'alinéa 3 de l'article 7 du texte qui doit encore passer devant le Parlement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le maïs et la *farine* touchés",
+      "dit": "Le taux réduit s'applique actuellement au maïs ainsi qu'à la farine de maïs selon le journal EcoMatin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un tarif extérieur commun de *30 %*",
+      "dit": "Le tarif extérieur commun de la Cemac est de 30 % et le rabais de 2007 abaissait le droit de 25 points."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Préserver le pouvoir d'*achat*",
+      "dit": "En 2007, le texte justifiait ce rabais par la volonté de préserver le pouvoir d'achat face aux tensions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une demande estimée à *3,54 millions*",
+      "dit": "Côté chiffres, la demande de maïs est estimée à 3,54 millions de tonnes au niveau national."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "2020",
+        "apres": "2024",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une production en *hausse* de 19 %",
+      "dit": "La production atteignait 2,86 millions de tonnes fin 2024, en hausse de 19 % entre 2020 et 2024."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "10270000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une facture de *10,27 milliards*",
+      "dit": "Les importations sont passées à 72 586 tonnes en 2025 pour une facture de 10,27 milliards de francs CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "mai 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des permis suspendus en *mai 2026*",
+      "dit": "En mai 2026, l'État a suspendu la délivrance des permis d'importation de maïs après une réunion."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "21 octobre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un pacte signé le *21 octobre*",
+      "dit": "Le Pacte AgriConnect, signé le 21 octobre avec la Banque mondiale, prévoit un allègement fiscal."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2028",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un précompte aboli en *2028*",
+      "dit": "Le précompte de 10 % sur les ventes de maïs local doit ainsi être aboli dès la loi de finances 2028."
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "accroches": [
+    "21 % des projets BAD sont en difficulté au Cameroun.",
+    "La BAD compte 21 % de projets en difficulté au Cameroun.",
+    "Le portefeuille de la BAD au Cameroun atteint 1 647 milliards FCFA."
+  ],
+  "titre": "Projets BAD : nette amélioration au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "21 % des projets BAD *en difficulté*",
+      "dit": "21 % des projets de la Banque africaine de développement sont en difficulté au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "45 %",
+        "apres": "21 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une part en *baisse* constante",
+      "dit": "Selon Ecomatin, cette part est passée de 45 % en février à 21 % en novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sous le *seuil* de 25 %",
+      "dit": "Le pays passe ainsi sous le seuil institutionnel fixé à 25 %."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Kribi",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Bilan tiré à *Kribi*",
+      "dit": "Ce bilan vient d'une revue organisée à Kribi du 23 au 27 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 647,06 milliards FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "31 *opérations* financées",
+      "dit": "La banque suit 31 opérations au Cameroun, pour 1 647,06 milliards FCFA d'engagements."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Transports et *énergie* d'abord",
+      "dit": "Ces financements vont principalement dans les transports, l'énergie et l'agriculture."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "18 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "18 mois pour le *premier paiement*",
+      "dit": "Un délai moyen de dix-huit mois sépare l'approbation d'un projet de son premier décaissement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 460 milliards FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sept projets en *attente*",
+      "dit": "Sept projets approuvés depuis 2023, pour plus de 460 milliards FCFA, attendent leur signature."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Décembre 2028",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un plan d'*amélioration* adopté",
+      "dit": "Un plan d'amélioration du portefeuille est adopté pour la période de décembre 2026 à décembre 2028."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 jours max",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Traitement en *15 jours*",
+      "dit": "La BAD s'engage à traiter les demandes d'avis de non-objection en quinze jours au plus."
+    }
+  ]
+}

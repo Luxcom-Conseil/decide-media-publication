@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "Les recettes pétrolières du Cameroun ont baissé de 130,7 milliards FCFA.",
+    "L'État a encaissé 173,7 milliards FCFA au 30 juin 2026.",
+    "Seulement 33,2 % de l'objectif budgétaire annuel ont été mobilisés."
+  ],
+  "titre": "Pétrole : 130,7 milliards en moins",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Recettes en baisse de *130,7 milliards* FCFA",
+      "dit": "Les recettes pétrolières du Cameroun ont baissé de 130,7 milliards FCFA en six mois selon le ministère."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "173700000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Encaissement de *173,7 milliards* au *30 juin*",
+      "dit": "Au 30 juin 2026, l'État avait ainsi encaissé 173,7 milliards FCFA contre 304,4 milliards en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "523,7",
+        "apres": "33,2",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Objectif atteint à *33,2 %* seulement",
+      "dit": "La loi de finances prévoyait 523,7 milliards pour toute l'année, soit 33,2 pour cent mobilisés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "350000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Il reste *350 milliards* à trouver",
+      "dit": "Il reste environ 350 milliards à trouver en six mois selon les calculs du rapport."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "126000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Versements SNH en baisse à *126 milliards*",
+      "dit": "Les versements de la SNH au Trésor public passent de 226,7 à 126 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "47700000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Impôts des sociétés à *47,7 milliards*",
+      "dit": "De leur côté, les impôts sur les sociétés pétrolières descendent de 77,7 à 47,7 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Production en baisse de *9,4 %*",
+      "dit": "La production nationale de pétrole brut est passée de 21,377 à 19,374 millions de barils."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un rapport transmis à la *rédaction*",
+      "dit": "Les chiffres reposent sur un document transmis sans lien public vérifié vers le rapport."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Prochaine note",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Suivi du *budget* par le ministère",
+      "dit": "Ces recettes financent le budget de l'État dans l'attente de la prochaine note ministérielle."
+    }
+  ]
+}
