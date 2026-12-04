@@ -77,7 +77,15 @@
   "https://www.franceinfo.fr/monde/usa/le-milliardaire-qui-voulait-payer-plus-d-impots_8312769.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.20minutes.fr/consommation/4267647-20261203-comment-eviter-arnaques-pendant-achats-noel?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/economie/immobilier/4267615-20261203-banque-clients-credit-mutuel-arkea-portent-plainte-apres-avoir-perdu-argent-placements-immobiliers?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/societe/4267509-20261203-peur-retrouver-rue-personnes-situation-handicap-vont-perdre-precieuse-allocation?at_medium=display&at_campaign=149"
+  "https://www.20minutes.fr/societe/4267509-20261203-peur-retrouver-rue-personnes-situation-handicap-vont-perdre-precieuse-allocation?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/economie/4267689-20261203-fortune-milliardaires-monde-grimpe-pres-25-rien-annee?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/croissance/l-ocde-releve-sa-prevision-de-croissance-mondiale-pour-2026-mais-l-abaisse-pour-la-france_8314209.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/tourisme/paris-les-emeutes-de-l-automne-ont-elles-refroidi-les-touristes-etrangers-pour-noel_8314977.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.20minutes.fr/economie/4267969-20261204-budget-2027-combien-temps-allons-accepter-aberration-zucman-denonce-encore-ultra-riches?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-franceinfo-trois-hommes-mis-en-examen-dans-l-enquete-sur-brixhub-un-moteur-de-recherche-illicite-qui-revend-des-donnees-personnelles-volees_8315079.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
+  "https://www.20minutes.fr/economie/4267597-20261203-explique-pourquoi-bitcoin-plonge?at_medium=display&at_campaign=149",
+  "https://www.lefigaro.fr/elections/presidentielles/une-extraordinaire-revolution-le-grand-oral-des-candidats-a-la-presidentielle-sur-l-ia-20261204"
  ],
  "journal": [
   {
@@ -625,6 +633,62 @@
    "code": "2b",
    "nom": "actu-2026-12-04-7-2b",
    "url": "https://www.20minutes.fr/societe/4267509-20261203-peur-retrouver-rue-personnes-situation-handicap-vont-perdre-precieuse-allocation?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-05",
+   "creneau": 0,
+   "code": "1c",
+   "nom": "actu-2026-12-05-0-1c",
+   "url": "https://www.20minutes.fr/economie/4267689-20261203-fortune-milliardaires-monde-grimpe-pres-25-rien-annee?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-05",
+   "creneau": 1,
+   "code": "1a",
+   "nom": "actu-2026-12-05-1-1a",
+   "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-05",
+   "creneau": 2,
+   "code": "6b",
+   "nom": "actu-2026-12-05-2-6b",
+   "url": "https://www.franceinfo.fr/economie/croissance/l-ocde-releve-sa-prevision-de-croissance-mondiale-pour-2026-mais-l-abaisse-pour-la-france_8314209.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-05",
+   "creneau": 3,
+   "code": "5c",
+   "nom": "actu-2026-12-05-3-5c",
+   "url": "https://www.franceinfo.fr/economie/tourisme/paris-les-emeutes-de-l-automne-ont-elles-refroidi-les-touristes-etrangers-pour-noel_8314977.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-05",
+   "creneau": 4,
+   "code": "2a",
+   "nom": "actu-2026-12-05-4-2a",
+   "url": "https://www.20minutes.fr/economie/4267969-20261204-budget-2027-combien-temps-allons-accepter-aberration-zucman-denonce-encore-ultra-riches?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-05",
+   "creneau": 5,
+   "code": "4b",
+   "nom": "actu-2026-12-05-5-4b",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-franceinfo-trois-hommes-mis-en-examen-dans-l-enquete-sur-brixhub-un-moteur-de-recherche-illicite-qui-revend-des-donnees-personnelles-volees_8315079.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D"
+  },
+  {
+   "jour": "2026-12-05",
+   "creneau": 6,
+   "code": "3b",
+   "nom": "actu-2026-12-05-6-3b",
+   "url": "https://www.20minutes.fr/economie/4267597-20261203-explique-pourquoi-bitcoin-plonge?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-05",
+   "creneau": 7,
+   "code": "2c",
+   "nom": "actu-2026-12-05-7-2c",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/une-extraordinaire-revolution-le-grand-oral-des-candidats-a-la-presidentielle-sur-l-ia-20261204"
   }
  ],
  "programmes": [
@@ -1375,7 +1439,8 @@
    "nom": "actu-2026-12-03-6-7b",
    "reseau": "tiktok",
    "buffer": "6b1024cef4880db4f622d81e",
-   "heure": "2026-12-03T19:30:00+01:00"
+   "heure": "2026-12-03T19:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-03",
@@ -1389,14 +1454,16 @@
    "nom": "actu-2026-12-03-7-2b",
    "reseau": "tiktok",
    "buffer": "6b1024d3f4880db4f622de3b",
-   "heure": "2026-12-03T22:00:00+01:00"
+   "heure": "2026-12-03T22:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-04",
    "nom": "actu-2026-12-04-2-4a",
    "reseau": "tiktok",
    "buffer": "6b11a50146d678104ecad234",
-   "heure": "2026-12-04T10:30:00+01:00"
+   "heure": "2026-12-04T10:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-04",
@@ -1410,14 +1477,16 @@
    "nom": "actu-2026-12-04-3-2a",
    "reseau": "tiktok",
    "buffer": "6b11a505a85095147ed71d15",
-   "heure": "2026-12-04T14:00:00+01:00"
+   "heure": "2026-12-04T14:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-04",
    "nom": "actu-2026-12-04-4-6a",
    "reseau": "tiktok",
    "buffer": "6b11a508d7c7b7aee4edb48e",
-   "heure": "2026-12-04T16:30:00+01:00"
+   "heure": "2026-12-04T16:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-04",
@@ -1431,14 +1500,16 @@
    "nom": "actu-2026-12-04-5-5b",
    "reseau": "tiktok",
    "buffer": "6b11a50c2be846653bb912f9",
-   "heure": "2026-12-04T18:00:00+01:00"
+   "heure": "2026-12-04T18:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-04",
    "nom": "actu-2026-12-04-6-7b",
    "reseau": "tiktok",
    "buffer": "6b11a50f2be846653bb91439",
-   "heure": "2026-12-04T19:30:00+01:00"
+   "heure": "2026-12-04T19:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-04",
@@ -1452,7 +1523,85 @@
    "nom": "actu-2026-12-04-7-2b",
    "reseau": "tiktok",
    "buffer": "6b11a5132be846653bb915eb",
-   "heure": "2026-12-04T22:00:00+01:00"
+   "heure": "2026-12-04T22:00:00+01:00",
+   "envoye": true
+  },
+  {
+   "jour": "2026-12-05",
+   "nom": "actu-2026-12-05-0-1c",
+   "reseau": "tiktok",
+   "buffer": "6b13450c440ea314293c0590",
+   "heure": "2026-12-05T07:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-05",
+   "nom": "actu-2026-12-05-1-1a",
+   "reseau": "tiktok",
+   "buffer": "6b13450feaa13026b619791e",
+   "heure": "2026-12-05T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-05",
+   "nom": "actu-2026-12-05-1-1a",
+   "reseau": "youtube",
+   "youtube": "XzTXYfnFkJQ",
+   "heure": "2026-12-05T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-05",
+   "nom": "actu-2026-12-05-2-6b",
+   "reseau": "tiktok",
+   "buffer": "6b1345147dfe7571aa07e0a8",
+   "heure": "2026-12-05T10:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-05",
+   "nom": "actu-2026-12-05-3-5c",
+   "reseau": "tiktok",
+   "buffer": "6b134516eaa13026b6197b9b",
+   "heure": "2026-12-05T14:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-05",
+   "nom": "actu-2026-12-05-4-2a",
+   "reseau": "tiktok",
+   "buffer": "6b134519eaa13026b6197d37",
+   "heure": "2026-12-05T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-05",
+   "nom": "actu-2026-12-05-4-2a",
+   "reseau": "youtube",
+   "youtube": "rXTyxweWmD4",
+   "heure": "2026-12-05T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-05",
+   "nom": "actu-2026-12-05-5-4b",
+   "reseau": "tiktok",
+   "buffer": "6b13451deaa13026b6197ecb",
+   "heure": "2026-12-05T18:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-05",
+   "nom": "actu-2026-12-05-6-3b",
+   "reseau": "tiktok",
+   "buffer": "6b13451f7dfe7571aa07e2b3",
+   "heure": "2026-12-05T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-05",
+   "nom": "actu-2026-12-05-6-3b",
+   "reseau": "youtube",
+   "youtube": "V0FuFnNzPy4",
+   "heure": "2026-12-05T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-05",
+   "nom": "actu-2026-12-05-7-2c",
+   "reseau": "tiktok",
+   "buffer": "6b134523553e4aa09cc78936",
+   "heure": "2026-12-05T22:00:00+01:00"
   }
  ]
 }
