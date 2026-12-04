@@ -1753,103 +1753,13 @@
       "formule": "Démasquer",
       "id": "20261204-2100",
       "legende": "Les vendeurs utilisent ça sur toi tous les jours.\n\nOn regarde souvent les effets immédiats d'une décision sans voir plus loin. Une promo fait vendre aujourd'hui mais peut détruire tes prix demain.\n\nPrends l'habitude de te demander ce qui se passe après.\n\nQuelle décision vas tu analyser avec cette méthode aujourd'hui ?\n\n#psychologie #strategie #travail #reflexion",
+      "media_id": "18003226919823609",
+      "publie_le": "2026-12-04T19:54:40+00:00",
       "quand": "2026-12-04T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Démasquer",
-            "texte": "Les vendeurs utilisent ça sur toi tous les jours."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu penses faire une bonne affaire mais tu perds."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe te coûte plus cher que tu ne crois."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "strategie",
-          "travail",
-          "reflexion"
-        ],
-        "legende": "Les vendeurs utilisent ça sur toi tous les jours.\n\nOn regarde souvent les effets immédiats d'une décision sans voir plus loin. Une promo fait vendre aujourd'hui mais peut détruire tes prix demain.\n\nPrends l'habitude de te demander ce qui se passe après.\n\nQuelle décision vas tu analyser avec cette méthode aujourd'hui ?",
-        "question": "Quelle décision vas tu analyser avec cette méthode aujourd'hui ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Les vendeurs utilisent ça sur toi tous les jours.",
-            "ecran": "Les *vendeurs* utilisent ça",
-            "emoji": "🎯",
-            "recherche": "man shopping store",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ça s'appelle la pensée de second ordre.",
-            "ecran": "La pensée de *second ordre*",
-            "emoji": "🧠",
-            "recherche": "thinking man brain",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu craques pour une promotion au supermarché aujourd'hui.",
-            "ecran": "Une promo te *coûte*",
-            "emoji": "🛒",
-            "recherche": "grocery shopping supermarket",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais cela habitue tes clients à attendre les soldes.",
-            "ecran": "Les effets *cachés*",
-            "emoji": "⏳",
-            "recherche": "clock ticking time",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Avant de décider, demande toi et ensuite, qu'est-ce qui se passe ?",
-            "ecran": "Réfléchis *ensuite*",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Regarde non seulement les effets immédiats, mais aussi les effets de ces effets.",
-            "ecran": "Regarde les *effets*",
-            "emoji": "✅",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La pensée de second ordre"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "second_ordre",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgigGpoBMlN/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-28/20261204-2100.mp4"
     },
     {
@@ -6304,6 +6214,13 @@
       "media_id": "18104677037434316",
       "sujet": "empilement",
       "url": "https://www.instagram.com/reel/DgiPxy_gF-b/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-04",
+      "media_id": "18003226919823609",
+      "sujet": "second_ordre",
+      "url": "https://www.instagram.com/reel/DgigGpoBMlN/"
     }
   ]
 }
