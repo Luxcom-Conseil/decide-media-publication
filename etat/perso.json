@@ -1737,192 +1737,13 @@
       "formule": "Ordre",
       "id": "20261204-1830",
       "legende": "Arrête d'essayer de créer de nouvelles habitudes au travail tant que tu n'as pas vu ça.\n\nAu lieu d'utiliser toute ton énergie et ta volonté pour tenir une bonne résolution au bureau, appuie-toi sur ce que tu fais déjà tous les jours sans y penser.\n\nApplique la formule magique : « Après avoir… (habitude existante), je… (nouvelle habitude) ». Par exemple, juste après ton café du matin ou immédiatement après ta dernière réunion.\n\nQuelle routine existante au bureau vas-tu utiliser dès demain ?\n\n#productivite #habitudes #travail #organisation #efficacite",
+      "media_id": "18104677037434316",
+      "publie_le": "2026-12-04T17:32:28+00:00",
       "quand": "2026-12-04T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Ordre",
-            "texte": "Arrête d'essayer de créer de nouvelles habitudes au travail tant que tu n'as pas vu ça."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Vouloir changer tes routines au bureau risque de ruiner tes journées."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois qu'il faut de la volonté au travail ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "productivite",
-          "habitudes",
-          "travail",
-          "organisation",
-          "efficacite"
-        ],
-        "legende": "Arrête d'essayer de créer de nouvelles habitudes au travail tant que tu n'as pas vu ça.\n\nAu lieu d'utiliser toute ton énergie et ta volonté pour tenir une bonne résolution au bureau, appuie-toi sur ce que tu fais déjà tous les jours sans y penser.\n\nApplique la formule magique : « Après avoir… (habitude existante), je… (nouvelle habitude) ». Par exemple, juste après ton café du matin ou immédiatement après ta dernière réunion.\n\nQuelle routine existante au bureau vas-tu utiliser dès demain ?",
-        "question": "Quelle routine existante au bureau vas-tu utiliser dès demain ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Arrête d'essayer de créer de nouvelles habitudes au travail tant que tu n'as pas vu ça.",
-            "ecran": "Arrête de créer des *habitudes* sans ça",
-            "emoji": "🛑",
-            "recherche": "man stressed office computer",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu t'y prends mal depuis le début sans le savoir.",
-            "ecran": "Le secret des *routines* efficaces",
-            "emoji": "🤫",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En psychologie, la meilleure technique a un nom : accrocher une habitude.",
-            "ecran": "Mécanisme : *Accrocher* une habitude",
-            "emoji": "🧠",
-            "recherche": "brain network connection icon",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu arrives au bureau, tu te dis que tu vas lire tes mails urgents. Mais tu oublies.",
-            "ecran": "Ton *café* du matin",
-            "emoji": "☕",
-            "recherche": "coffee machine office work",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu veux classer tes dossiers après chaque réunion ? Le soir arrive et rien n'est fait.",
-            "ecran": "Le piège de la *volonté*",
-            "emoji": "💻",
-            "recherche": "woman frustrated laptop office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourquoi ? Parce que ton cerveau refuse de créer un nouveau bloc à partir de zéro.",
-            "ecran": "Utilise tes *ancres* déjà là",
-            "emoji": "🔗",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Une nouvelle habitude tient beaucoup mieux quand elle s'accroche à une habitude déjà bien ancrée.",
-            "ecran": "Fixe le *nouveau* sur l'ancien",
-            "emoji": "💡",
-            "recherche": "gears turning together mechanism",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au lieu de compter sur la motivation, utilise une formule ultra simple.",
-            "ecran": "La *formule* exacte à suivre",
-            "emoji": "📝",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La formule est la suivante : Après avoir fait mon habitude existante, je fais ma nouvelle habitude.",
-            "ecran": "Après (ancienne), je (nouvelle)",
-            "emoji": "🎯",
-            "recherche": "writing notes office desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Après avoir fait couler mon café du matin, je valide mes trois priorités du jour.",
-            "ecran": "Exemple 1 : Le *café* quotidien",
-            "emoji": "☕",
-            "recherche": "drinking coffee office worker",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Après être sorti de la salle de réunion, je range mon poste de travail.",
-            "ecran": "Exemple 2 : Fin de *réunion*",
-            "emoji": "🚪",
-            "recherche": "people leaving meeting room",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Après avoir fermé mon ordinateur à dix-sept heures, je note l'action du lendemain.",
-            "ecran": "Exemple 3 : Éteindre l'*écran*",
-            "emoji": "🖥️",
-            "recherche": "closing laptop screen office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau utilise le premier geste comme un déclencheur automatique pour le second.",
-            "ecran": "L'*automatisation* est lancée",
-            "emoji": "🚀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Accroche ton action sur une routine déjà installée.",
-            "ecran": "Accroche ton *action* sur une routine déjà *installée*.",
-            "emoji": "📌",
-            "recherche": "concept success office checklist",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Accrocher une habitude"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "empilement",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgiPxy_gF-b/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-27/20261204-1830.mp4"
     },
     {
@@ -5707,6 +5528,13 @@
       "media_id": "17991874994881665",
       "sujet": "leurre",
       "url": "https://www.instagram.com/reel/DghmrLKSVU_/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-04",
+      "media_id": "18104677037434316",
+      "sujet": "empilement",
+      "url": "https://www.instagram.com/reel/DgiPxy_gF-b/"
     }
   ]
 }
