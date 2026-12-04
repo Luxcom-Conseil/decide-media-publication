@@ -4729,6 +4729,775 @@
       "sujet": "fatigue_decision",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261210-1230.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261210-1830.jpg",
+      "format": "long",
+      "formule": "Défi",
+      "id": "20261210-1830",
+      "legende": "Personne ne m'a expliqué ça sur l'épuisement, et ça a tout changé.\n\nAu quotidien, entre les dossiers urgents, la pression des objectifs et les attentes des collègues, on cherche souvent à tout porter tout seul. On cache notre fatigue comme si c'était une honte.\n\nPourtant, ta fatigue n'est pas une faiblesse à dissimuler. C'est simplement le signal qu'il est temps de poser la charge.\n\nQuand la pression devient trop forte, prends deux minutes à l'écart. Respire calmement et parle-lui en toute simplicité de ce qui te pèse. Il est là pour renouveler tes forces.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #viechretienne #paixinterieure #conseilstravail #repos",
+      "quand": "2026-12-10T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Défi",
+            "texte": "Personne ne m'a expliqué ça sur l'épuisement, et ça a tout changé."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Cacher ta fatigue au travail risque de te détruire en silence."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que ta fatigue est une faiblesse ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "foiettravail",
+          "viechretienne",
+          "paixinterieure",
+          "conseilstravail",
+          "repos"
+        ],
+        "legende": "Personne ne m'a expliqué ça sur l'épuisement, et ça a tout changé.\n\nAu quotidien, entre les dossiers urgents, la pression des objectifs et les attentes des collègues, on cherche souvent à tout porter tout seul. On cache notre fatigue comme si c'était une honte.\n\nPourtant, ta fatigue n'est pas une faiblesse à dissimuler. C'est simplement le signal qu'il est temps de poser la charge.\n\nQuand la pression devient trop forte, prends deux minutes à l'écart. Respire calmement et parle-lui en toute simplicité de ce qui te pèse. Il est là pour renouveler tes forces.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Personne ne m'a expliqué ça sur l'épuisement, et ça a tout changé.",
+            "ecran": "Ce *secret* change tout au travail",
+            "emoji": "🤯",
+            "recherche": "tired businessman office",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qu'on fait tous quand la pression monte à fond.",
+            "ecran": "Le pire *piège* aujourd'hui",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu enchaînes les dossiers, les réunions, les appels difficiles sans vraie pause.",
+            "ecran": "Au *bureau* ou sur le chantier",
+            "emoji": "💼",
+            "recherche": "busy worker office stress",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu souris devant tes collègues et ton patron, mais à l'intérieur tu craques.",
+            "ecran": "Tu *masques* ta fatigue",
+            "emoji": "🎭",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dans notre société, avouer sa fatigue passe souvent pour une vraie faiblesse.",
+            "ecran": "La fatigue n'est pas un *échec*",
+            "emoji": "🛑",
+            "recherche": "exhausted man sitting desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourtant la fatigue du travail n'est pas une faute qu'il faut cacher.",
+            "ecran": "Un autre *regard* spirituel",
+            "emoji": "📖",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Matthieu chapitre 11 verset 28 : Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos.",
+            "ecran": "Matthieu 11.28 : « Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. »",
+            "emoji": "✝️",
+            "recherche": "open bible table",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Jésus ne te demande pas de faire semblant. Il t'invite à tout lui apporter.",
+            "ecran": "Il veut ton *fardeau*",
+            "emoji": "🤝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici ce que tu peux appliquer dès aujourd'hui quand la pression monte.",
+            "ecran": "Une *astuce* simple au quotidien",
+            "emoji": "💡",
+            "recherche": "man taking break windows",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Prends deux minutes à l'écart, dans un endroit calme ou même aux toilettes.",
+            "ecran": "Soulager la pression : 2 min à l'écart | Respire à fond | Parle-lui simplement",
+            "emoji": "✅",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Respire profondément et baisse les épaules pour relâcher le corps.",
+            "ecran": "Deux. *Respire* calmement",
+            "emoji": "🫁",
+            "recherche": "deep breathing man",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Dis-lui simplement ce qui te pèse, sans grand discours ni tabou.",
+            "ecran": "Trois. *Dis-lui* tout",
+            "emoji": "🙏",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu verras que lui déposer ta journée change immédiatement ta charge mentale.",
+            "ecran": "Retrouve la *paix*",
+            "emoji": "🕊️",
+            "recherche": "peaceful man smiling",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ta fatigue n'est pas une faiblesse à cacher, mais une occasion d'apporter ton fardeau à Jésus.",
+            "ecran": "Ta fatigue n'est pas une faiblesse à cacher, mais une occasion d'apporter ton fardeau à Jésus.",
+            "emoji": "✨",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Venir à Jésus quand on est épuisé"
+      },
+      "statut": "programme",
+      "sujet": "jesus_repos",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261210-1830.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261210-2100.jpg",
+      "format": "long",
+      "formule": "Enjeu",
+      "id": "20261210-2100",
+      "legende": "Vouloir devenir le chef peut détruire ta carrière au bureau.\n\nDans le monde du travail, on pense souvent que diriger signifie imposer son autorité. Pourtant, le modèle biblique inverse totalement cette logique : le vrai leader est celui qui se met au service des autres.\n\nSi tu encadres une équipe, essaie de poser cette simple question chaque semaine à tes collaborateurs : « De quoi as-tu besoin pour bien travailler ? » Tu verras ton impact changer radicalement.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #leadershipchretien #management #viechretienne #conseiltravail",
+      "quand": "2026-12-10T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Enjeu",
+            "texte": "Vouloir devenir le chef peut détruire ta carrière au bureau."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que commander donne de l'autorité ? C'est l'inverse."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce réflexe d'imposer tes choix te coûte plus cher que prévu."
+          }
+        ],
+        "hashtags": [
+          "foiettravail",
+          "leadershipchretien",
+          "management",
+          "viechretienne",
+          "conseiltravail"
+        ],
+        "legende": "Vouloir devenir le chef peut détruire ta carrière au bureau.\n\nDans le monde du travail, on pense souvent que diriger signifie imposer son autorité. Pourtant, le modèle biblique inverse totalement cette logique : le vrai leader est celui qui se met au service des autres.\n\nSi tu encadres une équipe, essaie de poser cette simple question chaque semaine à tes collaborateurs : « De quoi as-tu besoin pour bien travailler ? » Tu verras ton impact changer radicalement.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Vouloir devenir le chef peut détruire ta carrière au bureau.",
+            "ecran": "Vouloir *être chef* peut te détruire",
+            "emoji": "😱",
+            "recherche": "man stressed office meeting",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qui se passe quand tu cherches le pouvoir.",
+            "ecran": "La suite va tout *changer*",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses qu'un bon manager doit tout imposer et donner des ordres.",
+            "ecran": "Vouloir *tout* contrôler",
+            "emoji": "💼",
+            "recherche": "angry boss shouting office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En réunion, tu coupes la parole pour imposer tes idées à ton équipe.",
+            "ecran": "Des réunions *tensions*",
+            "emoji": "🗣️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Sur le chantier ou au magasin, tu surveilles au lieu de soutenir.",
+            "ecran": "Sur le *terrain*",
+            "emoji": "🚧",
+            "recherche": "construction site manager supervisor",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourtant, dans la Bible, la vraie grandeur se mesure au service rendu.",
+            "ecran": "Diriger en *servant*",
+            "emoji": "📖",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "quiconque veut être grand parmi vous, qu'il soit votre serviteur; et quiconque veut être le premier parmi vous, qu'il soit l'esclave de tous.",
+            "ecran": "Marc 10.43-44",
+            "emoji": "✨",
+            "recherche": "open bible light background",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Dominer",
+            "b": "Servir",
+            "dit": "L'autorité biblique n'est pas une domination, c'est un soutien.",
+            "ecran": "Le vrai *leadership*",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si tu encadres des collaborateurs, transforme ta façon de diriger.",
+            "ecran": "Changer de *posture*",
+            "emoji": "💡",
+            "recherche": "business meeting team support",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici l'action concrète à poser dès cette semaine avec ton équipe.",
+            "ecran": "L'astuce : Demander | Écouter | Aider",
+            "emoji": "📋",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Demande chaque semaine à chacun : De quoi as-tu besoin pour bien travailler ?",
+            "ecran": "La *question* clé",
+            "emoji": "1️⃣",
+            "recherche": "colleagues talking work friendly",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Mets tout en œuvre pour leur faciliter la tâche au quotidien.",
+            "ecran": "Retirer les *obstacles*",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En agissant comme un serviteur, tu gagnes leur respect sincère.",
+            "ecran": "Créer de la *confiance*",
+            "emoji": "🤝",
+            "recherche": "happy team handshake success",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour Jésus, l'autorité se mesure au service rendu.",
+            "ecran": "Pour Jésus, l'autorité se mesure au service rendu.",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Diriger en servant"
+      },
+      "statut": "programme",
+      "sujet": "jesus_serviteur",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261210-2100.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261211-1230.jpg",
+      "format": "long",
+      "formule": "Liste",
+      "id": "20261211-1230",
+      "legende": "3 signes que tu devrais arrêter de forcer au travail aujourd'hui. Parfois, on s'épuise à vouloir réussir par nos propres forces, alors qu'on a juste besoin d'une nouvelle direction.\n\nPierre a vécu ce moment de découragement total après une nuit blanche de travail inutile. Il n'a pas recommencé par orgueil, mais en acceptant de changer sa façon de faire.\n\nLa clé ? Prier pour demander la sagesse, écouter un bon conseil autour de soi, et relancer une dernière fois, mais avec une stratégie différente. Ne laisse pas l'épuisement dicter ta vie.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏\n\n#foi #travail #developpementpersonnel #courage #reussite",
+      "quand": "2026-12-11T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Liste",
+            "texte": "3 signes que tu devrais *arrêter* de forcer au travail aujourd'hui."
+          },
+          {
+            "formule": "Défi",
+            "texte": "Personne ne m'a expliqué ça, et ça a tout changé au travail."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que travailler plus dur est la solution ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "foi",
+          "travail",
+          "developpementpersonnel",
+          "courage",
+          "reussite"
+        ],
+        "legende": "3 signes que tu devrais arrêter de forcer au travail aujourd'hui. Parfois, on s'épuise à vouloir réussir par nos propres forces, alors qu'on a juste besoin d'une nouvelle direction.\n\nPierre a vécu ce moment de découragement total après une nuit blanche de travail inutile. Il n'a pas recommencé par orgueil, mais en acceptant de changer sa façon de faire.\n\nLa clé ? Prier pour demander la sagesse, écouter un bon conseil autour de soi, et relancer une dernière fois, mais avec une stratégie différente. Ne laisse pas l'épuisement dicter ta vie.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "3 signes que tu devrais arrêter de forcer au travail aujourd'hui. Et la troisième est capitale.",
+            "ecran": "3 signes que tu devrais *arrêter* de forcer",
+            "emoji": "🛑",
+            "recherche": "man stressed office",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Tu as bossé dur toute la semaine sur ton projet, mais le résultat est toujours à zéro.",
+            "ecran": "Échec malgré tous *tes efforts*",
+            "emoji": "📉",
+            "recherche": "working late office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Tu te sens totalement vidé. Tu as tout essayé, toutes les méthodes, et rien ne décolle.",
+            "ecran": "Tu es *épuisé* et frustré",
+            "emoji": "😫",
+            "recherche": "woman tired desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Le pire, c'est que tu continues à faire exactement la même chose. Ça, c'est l'épuisement total.",
+            "ecran": "Tu tournes en *rond*",
+            "emoji": "🔄",
+            "recherche": "frustrated businessman",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pierre, dans la Bible, était exactement dans ce cas. Il avait pêché toute la nuit sans rien prendre.",
+            "ecran": "L'exemple de *Pierre*",
+            "emoji": "📖",
+            "recherche": "fishing boat calm",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Simon lui répondit : Maître, nous avons travaillé toute la nuit sans rien prendre ; mais, sur ta parole, je jetterai le filet.",
+            "ecran": "Luc 5.5 : *Sur ta parole*...",
+            "emoji": "⚓",
+            "recherche": "sunset sea calm",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Il était fatigué, mais il a choisi d'écouter au lieu de s'obstiner par fierté ou par peur.",
+            "ecran": "Ne pas agir par *orgueil*",
+            "emoji": "💡",
+            "recherche": "man thinking listen",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici comment faire : Prie d'abord. Écoute un bon conseil. Puis relance une seule fois, mais différemment.",
+            "ecran": "3 étapes pour *recommencer* : Prie | Écoute | Relance",
+            "emoji": "🎯",
+            "recherche": "man talking to colleague",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si ton patron ou ton collègue te dit que c'est bloqué, ne force pas le même mur. Cherche une autre porte.",
+            "ecran": "Changer ta *méthode*",
+            "emoji": "🛠️",
+            "recherche": "office meeting team",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Parfois, la réussite ne dépend pas de tes heures supplémentaires, mais de ton humilité à changer de tactique.",
+            "ecran": "Lâche prise *maintenant*",
+            "emoji": "🙏",
+            "recherche": "praying hands light",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Sur ta parole, je jetterai le filet.",
+            "ecran": "Sur ta parole, *je jetterai* le filet",
+            "emoji": "✅",
+            "recherche": "open hand palm",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Recommencer sur sa Parole"
+      },
+      "statut": "programme",
+      "sujet": "foi_recommencer",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261211-1230.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261211-1830.jpg",
+      "format": "long",
+      "formule": "Ordre",
+      "id": "20261211-1830",
+      "legende": "Arrête de tout reporter tant que tu n'as pas vu ça.\n\nToutes ces tâches non finies tournent en boucle dans ta tête et t'empêchent de te détendre. Ton cerveau déteste laisser une action en suspend.\n\nPour contrer ça, applique ces deux réflexes : commence une tâche pendant 5 minutes pour enclencher l'envie de la finir, et note tout ce qu'il reste à faire le soir sur un papier pour soulager ton esprit.\n\nAs-tu tendance à trop penser au travail le soir ?\n\n#psychologie #productivite #mental #conseilsvie #organisation",
+      "quand": "2026-12-11T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de tout reporter tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe du soir te coûte un sommeil précieux."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois manquer de volonté ? C'est tout l'inverse."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "productivite",
+          "mental",
+          "conseilsvie",
+          "organisation"
+        ],
+        "legende": "Arrête de tout reporter tant que tu n'as pas vu ça.\n\nToutes ces tâches non finies tournent en boucle dans ta tête et t'empêchent de te détendre. Ton cerveau déteste laisser une action en suspend.\n\nPour contrer ça, applique ces deux réflexes : commence une tâche pendant 5 minutes pour enclencher l'envie de la finir, et note tout ce qu'il reste à faire le soir sur un papier pour soulager ton esprit.\n\nAs-tu tendance à trop penser au travail le soir ?",
+        "question": "As-tu tendance à trop penser au travail le soir ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Arrête de tout reporter tant que tu n'as pas vu ça. Ça détruit ta concentration.",
+            "ecran": "*Arrête* de tout reporter maintenant",
+            "emoji": "🛑",
+            "recherche": "person procrastinating laptop desk",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qui se passe dans ta tête juste avant de t'endormir.",
+            "ecran": "Le *pire* arrive ce soir",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce phénomène a un nom bien précis : on l'appelle l'effet Zeigarnik.",
+            "ecran": "L'effet *Zeigarnik*",
+            "emoji": "🧠",
+            "recherche": "brain animation glowing thought",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En clair : une tâche inachevée occupe beaucoup plus ton esprit qu'une tâche enfin terminée.",
+            "ecran": "Une *tension* mentale permanente",
+            "emoji": "⚡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand tu laisses un travail en cours, ton cerveau crée une boucle ouverte. Il reste sous tension.",
+            "ecran": "Ton cerveau reste *ouvert*",
+            "emoji": "🔓",
+            "recherche": "stressed man working office evening",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est pour ça que tu repenses à ce rapport non fini pendant ton dîner ou dans les transports.",
+            "ecran": "Tu penses au *bureau* chez toi",
+            "emoji": "💻",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est aussi pour ça qu'un simple mail non répondu te hante toute la soirée sur ton canapé.",
+            "ecran": "Ces *messages* sans réponse",
+            "emoji": "📱",
+            "recherche": "woman checking phone couch bed",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau dépense une énergie folle à garder ces dossiers ouverts en arrière-plan.",
+            "ecran": "Ta batterie mentale *s'épuise*",
+            "emoji": "🔋",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Non fini",
+            "b": "Terminé",
+            "dit": "Une tâche inachevée tourne en boucle, alors qu'une tâche finie libère totalement ton esprit.",
+            "ecran": "Charge mentale selon l'état",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais la bonne nouvelle, c'est que tu peux utiliser ce piège à ton avantage dès aujourd'hui.",
+            "ecran": "Utilise le piège à ton *avantage*",
+            "emoji": "💡",
+            "recherche": "smiling man writing notebook idea",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Pour te mettre au travail, force-toi à commencer juste 5 minutes. Rien de plus.",
+            "ecran": "Un. *Commence* juste 5 minutes",
+            "emoji": "1️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Une fois l'action lancée, la boucle est ouverte. Ton esprit ressent le besoin naturel de la finir.",
+            "ecran": "Ton cerveau veut *terminer*",
+            "emoji": "🧲",
+            "recherche": "focused woman writing notes laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Avant de couper le soir, note précisément sur un papier ce qu'il te reste à faire.",
+            "ecran": "Deux. *Note* tout ce qui reste",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En posant ces étapes par écrit, ton cerveau considère la tâche sous contrôle et se détend enfin.",
+            "ecran": "Ferme la *boucle* sur papier",
+            "emoji": "📝",
+            "recherche": "closing notebook hand desk sunset",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En gros : démarre 5 minutes pour te lancer, et note tout sur papier le soir pour couper.",
+            "ecran": "La méthode anti-stress : 5 min pour démarrer | Tout noter le soir | Couper l'esprit",
+            "emoji": "📋",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour libérer ton esprit le soir, commence le jour et écris la suite.",
+            "ecran": "Pour *libérer* ton esprit le soir, commence le jour et écris la suite.",
+            "emoji": "🎯",
+            "recherche": "peaceful man relaxed sunset outside",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'effet Zeigarnik"
+      },
+      "statut": "programme",
+      "sujet": "zeigarnik",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261211-1830.mp4"
     }
   ],
   "publications": [
