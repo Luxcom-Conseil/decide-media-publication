@@ -1721,192 +1721,13 @@
       "formule": "Liste",
       "id": "20261204-1230",
       "legende": "3 pièges que les vendeurs utilisent pour te faire dépenser plus.\n\nQuand tu hésites entre deux choix, les vendeurs ajoutent souvent une troisième option moins intéressante. Ce leurre est placé uniquement pour rendre l'offre la plus chère irrésistible à tes yeux.\n\nPour éviter ce piège, masque l'option intermédiaire et concentre-toi uniquement sur ton besoin de départ.\n\nAs-tu déjà acheté la plus grande taille juste parce qu'elle paraissait plus rentable ?\n\n#psychologie #influence #biaiscognitif #conseils #decisions",
+      "media_id": "17991874994881665",
+      "publie_le": "2026-12-04T11:33:04+00:00",
       "quand": "2026-12-04T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Liste",
-            "texte": "3 pièges que les vendeurs utilisent pour te faire dépenser plus."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe au restaurant te coûte plus cher que prévu."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois choisir librement ? C'est totalement l'inverse au magasin."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "influence",
-          "biaiscognitif",
-          "conseils",
-          "decisions"
-        ],
-        "legende": "3 pièges que les vendeurs utilisent pour te faire dépenser plus.\n\nQuand tu hésites entre deux choix, les vendeurs ajoutent souvent une troisième option moins intéressante. Ce leurre est placé uniquement pour rendre l'offre la plus chère irrésistible à tes yeux.\n\nPour éviter ce piège, masque l'option intermédiaire et concentre-toi uniquement sur ton besoin de départ.\n\nAs-tu déjà acheté la plus grande taille juste parce qu'elle paraissait plus rentable ?",
-        "question": "As-tu déjà acheté la plus grande taille juste parce qu'elle paraissait plus rentable ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici 3 pièges que les vendeurs utilisent pour te faire dépenser plus.",
-            "ecran": "3 pièges pour *te faire dépenser*",
-            "emoji": "🛍️",
-            "recherche": "man shopping store money",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est le troisième, tu te fais avoir à tous les coups.",
-            "ecran": "Le troisième est *le pire*",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce mécanisme psychologique s'appelle simplement l'effet leurre.",
-            "ecran": "L'effet *leurre*",
-            "emoji": "🧠",
-            "recherche": "brain thinking psychology",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu veux un petit popcorn, mais le grand ne coûte qu'un peu plus.",
-            "ecran": "Au *cinéma*",
-            "emoji": "🍿",
-            "recherche": "eating popcorn cinema",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu vois trois tailles de boisson au lieu de deux habituelles.",
-            "ecran": "Au *café*",
-            "emoji": "☕",
-            "recherche": "coffee shop menu",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois abonnements sont proposés pour te pousser vers le plus cher.",
-            "ecran": "Sur *internet*",
-            "emoji": "📱",
-            "recherche": "scrolling phone screen",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ajouter une troisième option moins intéressante change toute ton analyse.",
-            "ecran": "Une *troisième option*",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Option leurre",
-            "b": "Option visée",
-            "dit": "L'option inutile est là pour faire briller l'option la plus chère.",
-            "ecran": "La fausse *affaire*",
-            "emoji": "📊",
-            "recherche": "comparing price chart",
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau compare les choix proches et croit faire une affaire.",
-            "ecran": "Ton cerveau *se piège*",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Repère l'option intermédiaire qui semble n'avoir aucun intérêt réel.",
-            "ecran": "Un. *Identifie*",
-            "emoji": "1️⃣",
-            "recherche": "man thinking list",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Masque cette option inutile pour comparer uniquement ton besoin.",
-            "ecran": "Deux. *Cache*",
-            "emoji": "2️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Demande-toi ce que tu voulais acheter avant de voir le menu.",
-            "ecran": "Parade : Identifie le leurre | Masque la fausse option | Choisis ton besoin réel",
-            "emoji": "🛠️",
-            "recherche": "decision maker checklist",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ne laisse plus une fausse option guider tes achats au quotidien.",
-            "ecran": "Protège *ton argent*",
-            "emoji": "🛡️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand une option semble évidente, cherche ce qui la fait briller.",
-            "ecran": "Quand une option semble évidente, cherche ce qui la fait briller.",
-            "emoji": "💬",
-            "recherche": "wise man quote",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'effet leurre"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "leurre",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DghmrLKSVU_/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-27/20261204-1230.mp4"
     },
     {
@@ -5879,6 +5700,13 @@
       "media_id": "18002536766825973",
       "sujet": "statu_quo",
       "url": "https://www.instagram.com/reel/Dgf8KDOgvhP/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-04",
+      "media_id": "17991874994881665",
+      "sujet": "leurre",
+      "url": "https://www.instagram.com/reel/DghmrLKSVU_/"
     }
   ]
 }
