@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-02T23:54+00:00",
- "jour": "2026-12-02",
+ "maj": "2026-12-04T02:52+00:00",
+ "jour": "2026-12-04",
  "lecture": "Classement des 14 derniers jours. sujets_forts / sujets_faibles : vues cumulées de tous les réseaux par titre. top[].commentaires_du_public : ce que demande le public sous les vidéos TikTok les plus commentées ; facebook_commentees[].commentaires_du_public : la même chose sous les vidéos de la Page Facebook qui ont au moins 2 commentaires (texte brut des internautes : des questions à traiter avec des sources, jamais des faits).",
  "reseaux": {
   "x": {
    "depuis_le_debut": {
-    "publies": 307,
-    "vues": 1300,
+    "publies": 316,
+    "vues": 1348,
     "moyenne": 4,
     "mediane": 3,
     "reactions": 30,
@@ -14,28 +14,28 @@
     "partages": 2
    },
    "7_derniers_jours": {
-    "publies": 74,
-    "vues": 185,
-    "moyenne": 2,
+    "publies": 65,
+    "vues": 184,
+    "moyenne": 3,
     "mediane": 2,
-    "reactions": 1,
-    "commentaires": 1,
-    "partages": 1
-   },
-   "7_jours_avant": {
-    "publies": 45,
-    "vues": 249,
-    "moyenne": 6,
-    "mediane": 4,
     "reactions": 0,
     "commentaires": 1,
     "partages": 0
+   },
+   "7_jours_avant": {
+    "publies": 53,
+    "vues": 230,
+    "moyenne": 4,
+    "mediane": 3,
+    "reactions": 1,
+    "commentaires": 1,
+    "partages": 1
    }
   },
   "linkedin": {
    "depuis_le_debut": {
-    "publies": 315,
-    "vues": 1851,
+    "publies": 324,
+    "vues": 1915,
     "moyenne": 6,
     "mediane": 1,
     "reactions": 39,
@@ -43,85 +43,85 @@
     "partages": 0
    },
    "7_derniers_jours": {
-    "publies": 75,
-    "vues": 334,
-    "moyenne": 4,
+    "publies": 65,
+    "vues": 369,
+    "moyenne": 6,
     "mediane": 1,
-    "reactions": 9,
+    "reactions": 7,
     "commentaires": 3,
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 45,
-    "vues": 488,
-    "moyenne": 11,
-    "mediane": 3,
-    "reactions": 3,
+    "publies": 54,
+    "vues": 504,
+    "moyenne": 9,
+    "mediane": 2,
+    "reactions": 5,
     "commentaires": 0,
     "partages": 0
    }
   },
   "tiktok": {
    "depuis_le_debut": {
-    "publies": 317,
-    "vues": 256439,
-    "moyenne": 809,
-    "mediane": 251,
-    "reactions": 11346,
-    "commentaires": 473,
-    "partages": 1238
+    "publies": 326,
+    "vues": 267997,
+    "moyenne": 822,
+    "mediane": 264,
+    "reactions": 11720,
+    "commentaires": 490,
+    "partages": 1294
    },
    "7_derniers_jours": {
-    "publies": 75,
-    "vues": 26052,
-    "moyenne": 347,
-    "mediane": 266,
-    "reactions": 1350,
-    "commentaires": 28,
-    "partages": 48
+    "publies": 65,
+    "vues": 30980,
+    "moyenne": 477,
+    "mediane": 278,
+    "reactions": 1393,
+    "commentaires": 38,
+    "partages": 89
    },
    "7_jours_avant": {
-    "publies": 50,
-    "vues": 20168,
-    "moyenne": 403,
-    "mediane": 329,
-    "reactions": 1119,
-    "commentaires": 32,
-    "partages": 57
+    "publies": 59,
+    "vues": 22562,
+    "moyenne": 382,
+    "mediane": 321,
+    "reactions": 1250,
+    "commentaires": 33,
+    "partages": 51
    }
   },
   "youtube": {
    "depuis_le_debut": {
-    "publies": 327,
-    "vues": 14554,
-    "moyenne": 45,
+    "publies": 335,
+    "vues": 14659,
+    "moyenne": 44,
     "mediane": 13,
-    "reactions": 48,
+    "reactions": 49,
     "commentaires": 12,
     "partages": 0
    },
    "7_derniers_jours": {
-    "publies": 76,
-    "vues": 654,
-    "moyenne": 9,
-    "mediane": 5,
-    "reactions": 1,
+    "publies": 64,
+    "vues": 465,
+    "moyenne": 7,
+    "mediane": 4,
+    "reactions": 0,
     "commentaires": 0,
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 54,
-    "vues": 2284,
-    "moyenne": 42,
-    "mediane": 34,
-    "reactions": 7,
+    "publies": 64,
+    "vues": 1879,
+    "moyenne": 29,
+    "mediane": 24,
+    "reactions": 4,
     "commentaires": 2,
     "partages": 0
    }
   },
   "facebook": {
    "depuis_le_debut": {
-    "publies": 278,
+    "publies": 286,
     "vues": 239,
     "moyenne": 1,
     "mediane": 0,
@@ -130,7 +130,7 @@
     "partages": 0
    },
    "7_derniers_jours": {
-    "publies": 76,
+    "publies": 64,
     "vues": 1,
     "moyenne": 0,
     "mediane": 0,
@@ -139,8 +139,8 @@
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 54,
-    "vues": 3,
+    "publies": 64,
+    "vues": 1,
     "moyenne": 0,
     "mediane": 0,
     "reactions": 0,
@@ -154,29 +154,51 @@
    "titre": "Mines : retrait annoncé de 74 permis",
    "date": "2026-12-01",
    "lien": "https://tiktok.com/@decide_media/video/7714300357844733205",
-   "vues": 5382,
-   "reactions": 286,
+   "vues": 6964,
+   "reactions": 363,
    "commentaires": 3,
-   "partages": 28,
-   "visionnage_s": 20.46,
+   "partages": 45,
+   "visionnage_s": 19.84,
+   "reseau": "tiktok"
+  },
+  {
+   "titre": "Le cash coûtera 1 % de plus",
+   "date": "2026-12-03",
+   "lien": "https://tiktok.com/@decide_media/video/7714972979788188948",
+   "vues": 4609,
+   "reactions": 114,
+   "commentaires": 9,
+   "partages": 30,
+   "visionnage_s": 19.67,
    "reseau": "tiktok"
   },
   {
    "titre": "Impôt numérique : Apple ajuste ses versements Apple dit avoir modifié, au Cameroun, les sommes…",
    "date": "2026-11-25",
    "lien": "https://www.tiktok.com/@decide_media/video/7712189748856524084?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1634,
+   "vues": 1652,
    "reactions": 65,
    "commentaires": 1,
    "partages": 3,
-   "visionnage_s": 24.17,
+   "visionnage_s": 24.16,
+   "reseau": "tiktok"
+  },
+  {
+   "titre": "Contournement : deux accords à signer",
+   "date": "2026-12-02",
+   "lien": "https://tiktok.com/@decide_media/video/7714806827330096402",
+   "vues": 1601,
+   "reactions": 56,
+   "commentaires": 0,
+   "partages": 0,
+   "visionnage_s": 14.58,
    "reseau": "tiktok"
   },
   {
    "titre": "Les eaux minérales changent de nom",
    "date": "2026-11-21",
    "lien": "https://www.tiktok.com/@decide_media/video/7710543063336144136?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1438,
+   "vues": 1444,
    "reactions": 49,
    "commentaires": 0,
    "partages": 0,
@@ -184,21 +206,10 @@
    "reseau": "tiktok"
   },
   {
-   "titre": "L'oignon fait pleurer le panier",
-   "date": "2026-11-19",
-   "lien": "https://www.tiktok.com/@decide_media/video/7709777720523115782?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1351,
-   "reactions": 73,
-   "commentaires": 3,
-   "partages": 9,
-   "visionnage_s": 8.52,
-   "reseau": "tiktok"
-  },
-  {
    "titre": "Le courant se rationne dans sept régions",
    "date": "2026-11-22",
    "lien": "https://www.tiktok.com/@decide_media/video/7710937367875505416?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1292,
+   "vues": 1313,
    "reactions": 60,
    "commentaires": 3,
    "partages": 11,
@@ -209,7 +220,7 @@
    "titre": "Bekoko fait gonfler le carnet de GHV Le projet d'usine de pneus de Bekoko représente 42,3 % du…",
    "date": "2026-11-23",
    "lien": "https://www.tiktok.com/@decide_media/video/7711308466186358037?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1102,
+   "vues": 1120,
    "reactions": 72,
    "commentaires": 1,
    "partages": 13,
@@ -220,44 +231,33 @@
    "titre": "La SRC encaisse moins qu'elle vise",
    "date": "2026-11-29",
    "lien": "https://www.tiktok.com/@decide_media/video/7713581057685196033?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 784,
+   "vues": 800,
    "reactions": 19,
    "commentaires": 0,
    "partages": 2,
-   "visionnage_s": 21.26,
+   "visionnage_s": 20.96,
    "reseau": "tiktok"
   },
   {
    "titre": "Le courant vise 243 localités L'Agence d'électrification rurale (AER) a lancé le 25 novembre 2026…",
    "date": "2026-11-28",
    "lien": "https://www.tiktok.com/@decide_media/video/7713279834218171669?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 739,
-   "reactions": 29,
+   "vues": 756,
+   "reactions": 30,
    "commentaires": 0,
    "partages": 3,
-   "visionnage_s": 15.55,
+   "visionnage_s": 15.37,
    "reseau": "tiktok"
   },
   {
-   "titre": "Le fret chinois fait des vagues",
-   "date": "2026-11-18",
-   "lien": "https://www.tiktok.com/@decide_media/video/7709406647080258824?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 678,
-   "reactions": 31,
-   "commentaires": 0,
-   "partages": 3,
-   "visionnage_s": 13.34,
-   "reseau": "tiktok"
-  },
-  {
-   "titre": "Un financement durable de 550 millions d'euros",
-   "date": "2026-11-27",
-   "lien": "https://www.tiktok.com/@decide_media/video/7712951326019243285?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 607,
-   "reactions": 35,
+   "titre": "Le moins cher ne gagne pas toujours",
+   "date": "2026-12-02",
+   "lien": "https://tiktok.com/@decide_media/video/7714764149686848769",
+   "vues": 633,
+   "reactions": 17,
    "commentaires": 1,
    "partages": 0,
-   "visionnage_s": 16.78,
+   "visionnage_s": 13.68,
    "reseau": "tiktok"
   }
  ],
@@ -265,100 +265,101 @@
  "sujets_forts": [
   {
    "titre": "Mines : retrait annoncé de 74 permis",
-   "vues": 5388,
+   "vues": 6975,
    "reseaux": {
     "x": 0,
     "linkedin": 1,
-    "tiktok": 5382,
-    "youtube": 5,
+    "tiktok": 6964,
+    "youtube": 10,
+    "facebook": 0
+   }
+  },
+  {
+   "titre": "Le cash coûtera 1 % de plus",
+   "vues": 4614,
+   "reseaux": {
+    "x": 0,
+    "linkedin": 2,
+    "tiktok": 4609,
+    "youtube": 3,
     "facebook": 0
    }
   },
   {
    "titre": "Impôt numérique : Apple ajuste ses versements Apple dit avoir modifié, au Cameroun, les sommes…",
-   "vues": 1634,
+   "vues": 1652,
    "reseaux": {
     "x": 0,
-    "tiktok": 1634
+    "tiktok": 1652
+   }
+  },
+  {
+   "titre": "Contournement : deux accords à signer",
+   "vues": 1630,
+   "reseaux": {
+    "x": 0,
+    "linkedin": 3,
+    "tiktok": 1601,
+    "youtube": 26,
+    "facebook": 0
    }
   },
   {
    "titre": "Les eaux minérales changent de nom",
-   "vues": 1569,
+   "vues": 1575,
    "reseaux": {
     "x": 2,
     "linkedin": 86,
-    "tiktok": 1438,
+    "tiktok": 1444,
     "youtube": 43,
     "facebook": 0
    }
   },
   {
-   "titre": "L'oignon fait pleurer le panier",
-   "vues": 1411,
-   "reseaux": {
-    "x": 8,
-    "linkedin": 3,
-    "tiktok": 1351,
-    "youtube": 49,
-    "facebook": 0
-   }
-  },
-  {
    "titre": "Le courant se rationne dans sept régions",
-   "vues": 1355,
+   "vues": 1376,
    "reseaux": {
     "x": 20,
     "linkedin": 3,
-    "tiktok": 1292,
+    "tiktok": 1313,
     "youtube": 40,
     "facebook": 0
    }
   },
   {
    "titre": "Bekoko fait gonfler le carnet de GHV Le projet d'usine de pneus de Bekoko représente 42,3 % du…",
-   "vues": 1121,
+   "vues": 1139,
    "reseaux": {
     "x": 19,
-    "tiktok": 1102
+    "tiktok": 1120
    }
   },
   {
    "titre": "La SRC encaisse moins qu'elle vise",
-   "vues": 790,
+   "vues": 806,
    "reseaux": {
     "x": 2,
     "linkedin": 1,
-    "tiktok": 784,
+    "tiktok": 800,
     "youtube": 3,
     "facebook": 0
    }
   },
   {
    "titre": "Le courant vise 243 localités L'Agence d'électrification rurale (AER) a lancé le 25 novembre 2026…",
-   "vues": 739,
+   "vues": 756,
    "reseaux": {
-    "tiktok": 739
+    "tiktok": 756
    }
   },
   {
-   "titre": "Le fret chinois fait des vagues",
-   "vues": 720,
+   "titre": "Le moins cher ne gagne pas toujours",
+   "vues": 638,
    "reseaux": {
-    "x": 8,
-    "linkedin": 0,
-    "tiktok": 678,
-    "youtube": 34,
-    "facebook": 0
-   }
-  },
-  {
-   "titre": "Un financement durable de 550 millions d'euros",
-   "vues": 621,
-   "reseaux": {
-    "x": 3,
-    "linkedin": 11,
-    "tiktok": 607,
+    "x": 1,
+    "linkedin": 4,
+    "tiktok": 633,
+    "youtube": 0,
     "facebook": 0
    }
   }
@@ -402,13 +403,6 @@
    }
   },
   {
-   "titre": "Comptes de l'État : avis défavorable, encore Pour la quatrième année consécutive, la Chambre des…",
-   "vues": 3,
-   "reseaux": {
-    "x": 3
-   }
-  },
-  {
    "titre": "Impôt numérique : Apple ajuste ses versements",
    "vues": 4,
    "reseaux": {
@@ -425,19 +419,27 @@
    }
   },
   {
-   "titre": "Orange mise sur la 4G rurale NuRAN Wireless, entreprise canadienne spécialisée dans les…",
-   "vues": 4,
-   "reseaux": {
-    "x": 4
-   }
-  },
-  {
    "titre": "Le courant vise 243 localités",
    "vues": 4,
    "reseaux": {
     "x": 1,
     "linkedin": 1,
     "youtube": 2,
+    "facebook": 0
+   }
+  },
+  {
+   "titre": "Comptes de l'État : avis défavorable, encore Pour la quatrième année consécutive, la Chambre des…",
+   "vues": 4,
+   "reseaux": {
+    "x": 4
+   }
+  },
+  {
+   "titre": "Banque mondiale : le portefeuille grossit",
+   "vues": 5,
+   "reseaux": {
+    "youtube": 5,
     "facebook": 0
    }
   }
