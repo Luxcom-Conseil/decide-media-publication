@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "99 % de personnes enrôlées sont attendues dans la région du Nando.",
+    "L'enrôlement au registre de l'identifiant unique est gratuit au Burkina Faso.",
+    "Plus de 20 000 personnes ont rejoint le registre après le lancement."
+  ],
+  "titre": "Identifiant unique au Burkina Faso",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Koudougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "99 % des habitants *visés*",
+      "dit": "99 % de personnes enrôlées sont attendues dans la région du Nando."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Lancement le *2 décembre*",
+      "dit": "Le 2 décembre 2026, la région du Nando a lancé l'enrôlement de masse à Koudougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Koudougou | Ouagadougou",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Extension à tout le *pays*",
+      "dit": "Cette phase régionale suit le lancement national du 11 novembre à Ouagadougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un numéro unique et *permanent*",
+      "dit": "L'identifiant est un numéro unique et permanent, attribué pour toute la vie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une opération entièrement *gratuite*",
+      "dit": "L'opération est gratuite et concerne toute personne physique selon Bassolma Bazié."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "20000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *20 000* inscrits",
+      "dit": "Plus de 20 000 personnes supplémentaires ont rejoint le registre après les dirigeants."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Quatre pièces *acceptées*",
+      "dit": "La démarche nécessite un acte de naissance, la carte d'identité, un passeport ou la carte militaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Relier les *administrations*",
+      "dit": "Son rôle est de relier les systèmes d'information des administrations entre elles."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Combattre les faux *documents*",
+      "dit": "Le dispositif doit aider à combattre les usurpations d'identité et les faux documents."
+    }
+  ]
+}
