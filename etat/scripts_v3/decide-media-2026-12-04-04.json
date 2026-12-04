@@ -1,0 +1,195 @@
+{
+  "accroches": [
+    "Renaprov Finance a représenté 85,7 % des échanges à la BVMAC.",
+    "Renaprov Finance a levé seulement 14,7 % de l'objectif visé.",
+    "L'action de Renaprov a pris 2,38 % dès son premier jour."
+  ],
+  "titre": "BVMAC : entrée en Bourse de Renaprov",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Douala",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Renaprov capte *85,7 %* des échanges",
+      "dit": "Renaprov Finance a concentré 85,7 % de la valeur des échanges d'actions pour son entrée en Bourse."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Douala",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Premier jour coté à *Douala*",
+      "dit": "La première séance s'est tenue le 1er décembre 2026 à Douala selon Investir au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "21 000 FCFA",
+        "apres": "21 500 FCFA",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'action monte de *2,38 %*",
+      "dit": "Introduit à 21 000 FCFA, le titre a clôturé à 21 500 FCFA, soit une hausse de 2,38 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "15 050 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "15,05 millions FCFA *échangés*",
+      "dit": "Au total, 700 actions ont été échangées pour un montant de 15,05 millions FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "17 570 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Séance totale de *17,57 millions*",
+      "dit": "La séance complète de la bourse régionale représentait 17,57 millions FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Seulement *4 transactions* réalisées",
+      "dit": "Ces quatre transactions n'ont porté que sur 1,19 % des 58 919 actions admises à la cote."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2 520 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "2,52 millions pour *7 autres*",
+      "dit": "De leur côté, les sept autres sociétés cotées ont totalisé 2,52 millions FCFA d'échanges."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "12 020 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une capitalisation de *12,02 milliards*",
+      "dit": "Renaprov Finance devient la huitième société cotée avec une capitalisation de 12,02 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La BVMAC monte à *1 771,69 milliards*",
+      "dit": "La capitalisation globale de l'ensemble des actions BVMAC passe ainsi à 1 771,69 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 237 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Seulement *1,237 milliard* levé",
+      "dit": "L'entreprise voulait levait 8,4 milliards FCFA mais n'a mobilisé que 1,237 milliard FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1996",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un réseau de *28 agences*",
+      "dit": "Créée en 1996, cette microfinance s'appuie aujourd'hui sur un réseau de 28 agences."
+    }
+  ]
+}
