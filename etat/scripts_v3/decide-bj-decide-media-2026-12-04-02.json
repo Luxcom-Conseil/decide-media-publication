@@ -1,0 +1,160 @@
+{
+  "accroches": [
+    "Le Bénin va recruter 32 367 enseignants d'ici 2033.",
+    "Le Bénin revalorise le salaire des enseignants jusqu'à 51 %.",
+    "Le Bénin réserve 94,5 % des postes aux enseignants aspirants."
+  ],
+  "titre": "Le Bénin recrute 32 367 enseignants",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Le Bénin recrute 32 367 *enseignants*",
+      "dit": "Le Bénin va recruter 32 367 aspirants au métier d'enseignant d'ici 2033."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un plan étalé de 2026 à *2033*",
+      "dit": "Le Conseil des ministres du 2 décembre 2026 a acté ce plan étalé par vagues."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "94,5 % des *aspirants* retenus",
+      "dit": "Les agents retenus représentent 94,5 % du fichier stabilisé des aspirants."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2019 à 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "18 274 agents issus de *2019*",
+      "dit": "Le plan concerne 18 274 agents de la promotion 2019 et 14 093 des promotions suivantes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Priorité aux plus âgés",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Priorité aux *plus âgés* de 2019",
+      "dit": "La priorité sera accordée aux agents les plus âgés de la promotion 2019."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun nouveau *test* de recrutement",
+      "dit": "L'intégration se fera sur titre, sans nouveau test de recrutement pour ces agents."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une dérogation *sauve* 8 298 emplois",
+      "dit": "Une dérogation sur l'âge à la prise de service permet de sauver 8 298 emplois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Fin des sélections au 1er *janvier*",
+      "dit": "Aucune nouvelle sélection d'aspirants ne sera faite à compter du 1er janvier 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Salaire du *primaire* à + 51 %",
+      "dit": "Les rémunérations actuelles seront revalorisées de 51 % pour les agents du primaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Salaire du *secondaire* à + 47 %",
+      "dit": "La hausse atteindra 47 % pour les enseignants du secondaire dès leur intégration."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le calendrier des *vagues* non précisé",
+      "dit": "Les sources ne précisent pas encore le calendrier exact des recrutements par vague."
+    }
+  ]
+}

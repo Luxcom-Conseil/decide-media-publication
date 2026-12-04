@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "16 250 dossiers fonciers en attente au Bénin.",
+    "Le gouvernement veut débloquer 16 250 dossiers fonciers en quatre mois.",
+    "Un stock de 16 250 dossiers fonciers attend un traitement au Bénin."
+  ],
+  "titre": "Dossiers fonciers au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "16 250 *dossiers* fonciers au Bénin",
+      "dit": "Le gouvernement veut résorber en quatre mois un stock de 16 250 dossiers fonciers en attente."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une décision prise en *Conseil* des ministres",
+      "dit": "La décision a été prise lors du Conseil des ministres du mercredi 2 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "13740",
+        "a": null,
+        "b": null,
+        "texte": "demandes",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "13 740 demandes attendent un *bornage*",
+      "dit": "Dans le détail, 13 740 demandes attendent un bornage contradictoire selon le journal La Nouvelle Tribune."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "510 dossiers pour un *avis*",
+      "dit": "Ensuite, 510 dossiers attendent un avis de préemption prévu par le Code foncier et domanial."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2000",
+        "a": null,
+        "b": null,
+        "texte": "certificats",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "2 000 *certificats* d'enregistrement cadastral",
+      "dit": "De plus, 2 000 autres concernent des certificats d'enregistrement sur des immeubles déjà couverts par l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une opération de *traitement* collectif",
+      "dit": "Le gouvernement a donc demandé aux structures compétentes de lancer une opération de traitement collectif."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les équipes locales et les *communes* mobilisées",
+      "dit": "Les équipes locales d'enregistrement cadastral, les communes, les notaires et les géomètres seront mobilisés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Faciliter les contacts avec les *propriétaires*",
+      "dit": "Les communes devront faciliter les contacts avec les propriétaires et organiser des séances d'information."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le respect des *droits* des tiers",
+      "dit": "Cependant, l'opération devra respecter les droits des tiers et les vérifications juridiques nécessaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "6 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un chantier distinct du programme *Terra*",
+      "dit": "Ce chantier reste distinct du programme Terra Bénin annoncé le 6 novembre pour 1,5 million de parcelles."
+    }
+  ]
+}
