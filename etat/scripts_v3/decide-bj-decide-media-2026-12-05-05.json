@@ -1,0 +1,173 @@
+{
+  "accroches": [
+    "La viande locale couvre seulement 49,3 % de la demande au Bénin.",
+    "L'élevage béninois mobilise plus de 606 000 ménages selon La Nation.",
+    "Le Bénin vise 60 % de couverture en viande locale d'ici 2027."
+  ],
+  "titre": "Viande locale : l'objectif 2027",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La demande *couverte* partiellement",
+      "dit": "La viande produite localement couvre seulement 49,3 % de la demande nationale au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'objectif *60 %* non atteint",
+      "dit": "Ce chiffre reste éloigné des 60 % visés par le plan national d'investissement agricole d'ici 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "artisan",
+        "expression": "pensive",
+        "geste": "repos"
+      },
+      "fond": null,
+      "ecran": "Un secteur *économique* clé",
+      "dit": "Ce secteur est vital puisqu'il mobilise plus de 606 000 ménages et génère 17 % du PIB agricole béninois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une *hausse* de couverture",
+      "dit": "Le taux de couverture des besoins nationaux a tout de même progressé de 5,31 points entre 2023 et 2024."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "119 550",
+        "a": null,
+        "b": null,
+        "texte": "tonnes",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *production* mesurée en 2024",
+      "dit": "En 2024, le Bénin a produit environ 119 550 tonnes de viande ainsi que 23 000 tonnes d'œufs de table."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "125 257",
+        "a": null,
+        "b": null,
+        "texte": "tonnes",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La production *laitière* en 2024",
+      "dit": "La filière laitière a atteint quant à elle plus de 125 257 tonnes de lait sur la même période annuelle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des objectifs *2027* fixés",
+      "dit": "Le gouvernement prévoit désormais une hausse de 25 % pour la viande et de 18 % pour la production d'œufs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Une *agence* dédiée créée",
+      "dit": "L'Agence de développement de l'élevage des ruminants a été créée en juillet 2025 pour piloter ces efforts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": "montre"
+      },
+      "fond": null,
+      "ecran": "Améliorer la *génétique* bovine",
+      "dit": "L'État prévoit aussi l'insémination artificielle de 15 000 vaches afin d'améliorer la génétique des élevages."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'abattoir de *Kandi-Fô* en service",
+      "dit": "L'abattoir de Kandi-Fô, inauguré en février 2026, dispose d'une capacité annuelle de 400 000 têtes traitées."
+    }
+  ]
+}

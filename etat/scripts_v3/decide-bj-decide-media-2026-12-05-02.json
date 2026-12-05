@@ -1,0 +1,200 @@
+{
+  "accroches": [
+    "Le Bénin fixe quatre mois pour régler 16 250 titres fonciers.",
+    "16 250 dossiers de titres fonciers restent bloqués au Bénin.",
+    "13 740 parcelles attendent un bornage pour obtenir leur titre."
+  ],
+  "titre": "Titres fonciers : 4 mois pour 16 250 dossiers",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "4 mois pour 16 250 *titres* fonciers",
+      "dit": "Le Bénin donne quatre mois pour régler 16 250 dossiers de titres fonciers en attente."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "120 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *délai* de 120 jours fixé",
+      "dit": "Le Conseil des ministres du 2 décembre 2026 exige leur traitement total sous 120 jours, selon Banouto."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Agence nationale du domaine et du foncier",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Des *dossiers* bloqués à l'ANDF",
+      "dit": "Ces demandes accumulées sont actuellement enregistrées au sein des régies foncières de l'ANDF."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "13 740 *bornages* en attente",
+      "dit": "Parmi les blocages, 13 740 dossiers attendent encore un bornage contradictoire sur le terrain."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "510 *avis* de préemption requis",
+      "dit": "De son côté, l'article 362 du Code foncier exige un avis de préemption pour 510 demandes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "2 000 *certificats* d'enregistrement cadastral",
+      "dit": "Les 2 000 autres cas concernent des certificats d'enregistrement cadastral sur des titres de l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *équipes* locales sur le terrain",
+      "dit": "Pour accélérer les étapes, le gouvernement déploie des équipes avec les notaires et les géomètres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *réunions* de sensibilisation prévues",
+      "dit": "Des actions de sensibilisation de masse doivent mobiliser l'ensemble des parties prenantes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *pièces* d'identité à fournir",
+      "dit": "Pour chaque dossier en cours, l'ANDF demande une pièce d'identité et les preuves de transaction."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *justificatifs* de propriété requis",
+      "dit": "Les usagers doivent fournir un plan cartographique ainsi qu'un certificat foncier ou des avis d'imposition."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *frais* encore non précisés",
+      "dit": "Le média Banouto souligne que le coût final pour les demandeurs n'a pas été communiqué."
+    }
+  ]
+}
