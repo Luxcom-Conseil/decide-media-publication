@@ -1,0 +1,202 @@
+{
+  "accroches": [
+    "La SOBTO traite 100 tonnes de tomates par jour à Bobo-Dioulasso.",
+    "L'usine SOBTO annonce 100 emplois directs et 1 500 emplois indirects.",
+    "La SOBTO a présenté sa production lors de portes ouvertes ce 3 décembre 2026."
+  ],
+  "titre": "SOBTO : 100 tonnes par jour",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bobo-Dioulasso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La SOBTO traite *100 tonnes* par jour",
+      "dit": "La SOBTO traite 100 tonnes de tomates par jour, a indiqué son directeur général le 3 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "100",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'usine annonce *100 emplois* directs",
+      "dit": "Le directeur général Adama Kaboré annonce aussi 100 emplois directs et 1 500 emplois indirects."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Implantation à *Bindougousso* à Bobo-Dioulasso",
+      "dit": "L'usine est installée à Bindougousso, à Bobo-Dioulasso, selon le journal Sidwaya."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Découverte de la marque *A'diaa*",
+      "dit": "Le public y a découvert les produits de la marque A'diaa, un concentré de tomate."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un produit *sans additif* ni conservateur",
+      "dit": "L'entreprise présente ce concentré comme étant sans additif, sans colorant et sans conservateur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 novembre au 4 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *Semaine* de l'industrie burkinabè",
+      "dit": "Cette visite s'est tenue pendant la VIIe Semaine de l'industrie burkinabè dans la même ville."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "3 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des portes ouvertes le *3 décembre*",
+      "dit": "Ces événements ont été marqués par une journée portes ouvertes de l'usine le jeudi 3 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Intervention du *ministère* de l'Industrie",
+      "dit": "Le ministre de l'Industrie, du Commerce et de l'Artisanat s'est exprimé par l'intermédiaire de son secrétaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La région du *Guiriko* représentée",
+      "dit": "Le secrétaire général de la région du Guiriko, Souleymane Nakanabo, a pris la parole pour l'occasion."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des difficultés d'*approvisionnement* évoquées",
+      "dit": "Selon le site Burkina 24, le directeur évoque deux difficultés concernant l'approvisionnement et les coûts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La maîtrise des *coûts* de production",
+      "dit": "L'entreprise fait face à un défi lié à la maîtrise des coûts de production de son usine."
+    }
+  ]
+}

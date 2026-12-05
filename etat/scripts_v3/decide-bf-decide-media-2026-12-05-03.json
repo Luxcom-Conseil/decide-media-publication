@@ -1,0 +1,171 @@
+{
+  "accroches": [
+    "Moins de 400 000 comptes-titres existent dans toute la zone UEMOA.",
+    "Une vente d'actions a levé 149,1 milliards de FCFA en deux heures.",
+    "L'action de Coris Bank s'est vendue en deux heures et demie."
+  ],
+  "titre": "Moins de 400 000 comptes en bourse",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Moins de *400 000* comptes boursiers",
+      "dit": "Moins de 400 000 comptes-titres existent dans l'ensemble de la zone UEMOA."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Chiffres présentés à *Ouagadougou*",
+      "dit": "Ce chiffre a été présenté ce jeudi 3 décembre 2026 lors d'une rencontre à Ouagadougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le compte pour *acheter* des actions",
+      "dit": "Un compte-titres est le compte obligatoire à ouvrir pour pouvoir acheter des actions en bourse."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un marché de *8 pays*",
+      "dit": "Le marché financier régional réunit huit pays et la BRVM compte 48 sociétés cotées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Troisième formation de la *SA2IF*",
+      "dit": "La rencontre a réuni une trentaine de professionnels des médias pour une formation de la SA2IF."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vente de *Coris Bank*",
+      "dit": "L'offre publique de vente de Coris Bank International CI a été lancée le 30 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2h 30min",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Bouclée en *2h30*",
+      "dit": "Cette opération s'est fermée par anticipation après seulement deux heures et demie de souscription."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "149 100 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*149,1 milliards* demandés",
+      "dit": "Elle a réuni 27 641 souscripteurs pour une demande globale de 149,1 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "7 720",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Action à *7 720 FCFA*",
+      "dit": "L'action individuelle était proposée au prix de 7 720 FCFA pour le grand public."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "17-18 février 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Forum les *17 et 18 février*",
+      "dit": "Le quatrième Forum international sur l'investissement boursier aura lieu les 17 et 18 février 2027."
+    }
+  ]
+}

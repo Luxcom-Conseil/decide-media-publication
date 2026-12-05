@@ -1,0 +1,161 @@
+{
+  "accroches": [
+    "5 commerces ont été fermés après un contrôle des prix.",
+    "Des contrôles ont relevé des prix illicites sur le gaz butane.",
+    "Quatre commerçants ont été réquisitionnés pour des travaux d'intérêt général."
+  ],
+  "titre": "Prix illicites et commerces fermés",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "5 commerces *fermés* après contrôle",
+      "dit": "Cinq commerces ont été fermés après des contrôles de prix sur cinquante-cinq établissements inspectés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1 au 3 déc. 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Opération du *1er au 3 décembre*",
+      "dit": "L'opération s'est déroulée du 1er au 3 décembre 2026 selon la direction régionale du commerce."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Trois localités dans le *Nando*",
+      "dit": "Les vérifications ont eu lieu dans les localités de Siglé, Koné et Nassoulou, dans la région du Nando."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prix *illicites* sur le butane",
+      "dit": "Les agents ont relevé des prix illicites sur le gaz butane et le ciment chez plusieurs vendeurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Produits *périmés* et prohibés",
+      "dit": "Des produits périmés, prohibés ou impropres à la consommation ont également été découverts sur place."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Contrôles aussi à *Ouagadougou*",
+      "dit": "À Ouagadougou, la brigade mobile de contrôle économique a aussi mené une tournée le 2 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Trois *quartiers* inspectés",
+      "dit": "Les vérifications ont visé des boutiques et restaurants à Wemtenga, Zogona et la Cité 1200 Logements."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Travaux d'*intérêt général*",
+      "dit": "Dans la capitale, quatre acteurs du commerce ont été réquisitionnés pour des travaux d'intérêt général."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Trois lieux *scellés*",
+      "dit": "De plus, trois lieux de commerce ont été scellés lors de cette intervention dans la ville."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Durée des *fermetures* non précisée",
+      "dit": "Les communiqués publiés ne précisent pas la durée exacte pendant laquelle ces établissements restent fermés."
+    }
+  ]
+}
