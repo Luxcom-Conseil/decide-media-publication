@@ -1769,103 +1769,13 @@
       "formule": "Contre-pied",
       "id": "20261205-1230",
       "legende": "Tu crois faire tes propres choix ? Tu choisis juste ce qu'on a précoché.\n\nLe cerveau cherche la simplicité. Face à une option déjà cochée, il baisse sa garde et valide sans réfléchir. C'est un biais redoutable utilisé partout en ligne.\n\nLa solution est simple : prends l'habitude de relire chaque case avant de valider tes achats.\n\nQuelle case cochée faillis-tu accepter aujourd'hui ? 🛒🧠\n\n#psychologie #biaiscognitif #developpementpersonnel #productivite",
+      "media_id": "18654713740025889",
+      "publie_le": "2026-12-05T11:31:56+00:00",
       "quand": "2026-12-05T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois faire tes propres choix ? Tu choisis juste ce qu'on a précoché."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Ne clique jamais trop vite sur valider sans regarder."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit piège te fait accepter des options sans t'en rendre compte."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "biaiscognitif",
-          "developpementpersonnel",
-          "productivite"
-        ],
-        "legende": "Tu crois faire tes propres choix ? Tu choisis juste ce qu'on a précoché.\n\nLe cerveau cherche la simplicité. Face à une option déjà cochée, il baisse sa garde et valide sans réfléchir. C'est un biais redoutable utilisé partout en ligne.\n\nLa solution est simple : prends l'habitude de relire chaque case avant de valider tes achats.\n\nQuelle case cochée faillis-tu accepter aujourd'hui ? 🛒🧠",
-        "question": "Quelle case cochée faillis-tu accepter aujourd'hui ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu crois faire tes propres choix ? Tu choisis juste ce qu'on a précoché.",
-            "ecran": "Tu *choisis* vraiment ?",
-            "emoji": "🧠",
-            "recherche": "person looking at phone screen",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "On accepte très souvent l'option déjà cochée sans même y réfléchir.",
-            "ecran": "L'option par *défaut*",
-            "emoji": "📋",
-            "recherche": "clicking web button",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand tu achètes un billet en ligne, tu laisses l'assurance cachée activée.",
-            "ecran": "Le piège des *cases*",
-            "emoji": "🛒",
-            "recherche": "online shopping checkout",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Notre cerveau adore la facilité et évite l'effort de la décision.",
-            "ecran": "Économie *d'énergie*",
-            "emoji": "⚡",
-            "recherche": "tired brain concept",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Relis toujours les cases cochées avant de valider. Et simplifie tes bonnes habitudes.",
-            "ecran": "Reprends le *contrôle*",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ne laisse jamais les autres choisir à ta place.",
-            "ecran": "Choisis en *conscience*",
-            "emoji": "🎯",
-            "recherche": "focused person working",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'effet de l'option par défaut"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "defaut",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgkLYaFuV_g/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-28/20261205-1230.mp4"
     },
     {
@@ -6221,6 +6131,13 @@
       "media_id": "18003226919823609",
       "sujet": "second_ordre",
       "url": "https://www.instagram.com/reel/DgigGpoBMlN/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-05",
+      "media_id": "18654713740025889",
+      "sujet": "defaut",
+      "url": "https://www.instagram.com/reel/DgkLYaFuV_g/"
     }
   ]
 }
