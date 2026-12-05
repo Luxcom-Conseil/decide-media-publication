@@ -1,0 +1,163 @@
+{
+  "accroches": [
+    "Le fret maritime est environ 10 % plus cher pour des entreprises.",
+    "Des entreprises signalent un fret maritime environ 10 % plus cher.",
+    "Le fret maritime a coûté environ 10 % plus cher à des entreprises."
+  ],
+  "titre": "Hausse du fret au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Douala",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le fret *coûte* 10 % plus cher",
+      "dit": "Des entreprises agro-industrielles de Yaoundé et de Douala ont signalé un fret maritime environ 10 % plus cher."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des *délais* de livraison allongés",
+      "dit": "Elles font aussi face à des délais de livraison allongés de 20 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une enquête *menée* entre mai et juin",
+      "dit": "Cette information provient d'une enquête menée du 25 mai au 6 juin 2026 auprès d'opérateurs économiques."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *bulletin* publié par le Trésor",
+      "dit": "L'enquête a été relayée le 4 décembre par Investir au Cameroun à partir d'un bulletin du Trésor."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un recul de la *production*",
+      "dit": "Les entreprises signalent aussi un recul de leur production et de leur chiffre d'affaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des difficultés de *trésorerie*",
+      "dit": "S'ajoutent à cela des difficultés de trésorerie et le report de certains investissements."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le prix du *pétrole* en hausse",
+      "dit": "Entre le 24 février et le 22 mai 2026, le prix du pétrole a augmenté de 42 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'urée en *hausse* de 54 %",
+      "dit": "Le prix de l'urée, un engrais, a quant à lui augmenté de 54 % sur la même période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le gouvernement *précise* des mesures",
+      "dit": "Le gouvernement prévoit notamment une ligne de crédit concessionnelle à conditions avantageuses."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *réductions* de redevances portuaires",
+      "dit": "Sont aussi prévues des réductions de redevances portuaires sur les matières premières stratégiques."
+    }
+  ]
+}

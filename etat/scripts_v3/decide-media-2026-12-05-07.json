@@ -1,0 +1,135 @@
+{
+  "accroches": [
+    "L'État prévoit 300 milliards FCFA pour subventionner les carburants en 2027.",
+    "Le soutien public atteint 51,87 FCFA par litre de super à Douala.",
+    "Les prix des carburants à la pompe restent fixés par l'État camerounais."
+  ],
+  "titre": "Subvention des carburants au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "300 milliards *pour* le carburant",
+      "dit": "L'État prévoit 300 milliards FCFA pour subventionner les carburants en 2027."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Assemblée nationale du Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Annonce à l'*Assemblée* nationale",
+      "dit": "Cette somme a été annoncée le 3 décembre par le ministre des Finances devant la Commission des finances."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une hausse en *2027*",
+      "dit": "En 2026, la subvention annuelle attendue s'élève à 253,74 milliards FCFA selon Ecomatin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prix *fixés* par l'État",
+      "dit": "Au Cameroun, les prix à la pompe sont fixés par l'État et ne suivent pas automatiquement le marché."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Compensation des *opérateurs*",
+      "dit": "Quand le cours du baril augmente, le gouvernement compense l'écart auprès des distributeurs."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Douala",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Soutien au dépôt de *Douala*",
+      "dit": "En décembre 2026, le soutien public tombe à 51,87 FCFA par litre de super au dépôt de Douala-Bonabéri."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "840",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Super maintenu à *840 FCFA*",
+      "dit": "Selon Investir au Cameroun, le prix du super en détail reste bloqué à 840 FCFA à Douala."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Février 2024",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Précédentes *hausses* de prix",
+      "dit": "Ecomatin rappelle que les tarifs à la pompe avaient été augmentés en février 2023 puis en février 2024."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Protéger le *pouvoir d'achat*",
+      "dit": "Le ministre a indiqué que ce maintien vise à préserver le pouvoir d'achat des citoyens en 2027."
+    }
+  ]
+}

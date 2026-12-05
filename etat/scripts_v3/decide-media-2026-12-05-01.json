@@ -1,0 +1,149 @@
+{
+  "accroches": [
+    "100 000 FCFA gagnés au jeu subiront 5 000 FCFA de retenue.",
+    "L'État prévoit de taxer les gains de jeux à 5 %.",
+    "Les parieurs au Cameroun misent plus de 274 millions FCFA par jour."
+  ],
+  "titre": "Taxe de 5 % sur les gains de paris",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "100 000 FCFA gagnés : *5 000 FCFA* retenus",
+      "dit": "Un parieur qui gagne 100 000 FCFA se verrait retenir 5 000 FCFA dès 2027 au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une retenue de *5 %* au brut",
+      "dit": "Selon Sikafinance, le projet de loi de finances fixe un taux de 5 % sur le montant brut des gains."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *déduction* des mises perdues",
+      "dit": "Cette retenue s'applique sans aucune déduction des mises de départ ou des pertes précédentes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 du mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les entreprises *prélèvent* directement l'impôt",
+      "dit": "Selon EcoMatin, les opérateurs prélevaient la somme et devront la reverser avant le 15 du mois suivant."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "274 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*274 millions FCFA* misés par jour",
+      "dit": "Le gouvernement indique que les mises engagées dépassent 274 millions FCFA par jour dans le pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un rendement estimé à *5 milliards*",
+      "dit": "L'État évalue ainsi les recettes de cette nouvelle retenue à 5 milliards FCFA par an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les transferts déjà *taxés* à 1 %",
+      "dit": "Depuis janvier 2025, les dépôts et retraits sur les plateformes de jeux subissaient déjà 1 % de taxe."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Freiner les comportements *addictifs*",
+      "dit": "Le texte vise aussi à freiner les comportements addictifs chez les ménages à faibles revenus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Examen prévu au *Parlement*",
+      "dit": "Ce projet de loi de finances doit à présent être examiné puis voté par le Parlement."
+    }
+  ]
+}

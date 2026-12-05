@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "304 mégawatts sont hors service dans les centrales de Kribi et de Dibamba.",
+    "Globeleq retire ses centrales du réseau camerounais sur fond de différend fiscal.",
+    "L'opérateur réclame au moins 11 milliards de francs CFA pour la maintenance."
+  ],
+  "titre": "Centrales de Kribi et Dibamba à l'arrêt",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Kribi",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "304 MW à l'arrêt à *Kribi*",
+      "dit": "Les 304 mégawatts des centrales de Kribi et de Dibamba sont hors service depuis trois semaines."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un opérateur *britannique* détient les parts",
+      "dit": "Globeleq détient 56 % de KPDC et DPDC, tandis que l'État camerounais en possède 44 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "11 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Au moins 11 milliards FCFA *réclamés*",
+      "dit": "Selon le ministre Gaston Eloundou Essomba, l'opérateur réclame ce montant minimal pour la maintenance."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "74 %",
+        "apres": "68 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le niveau des *réservoirs* hydroélectriques baisse",
+      "dit": "Le taux de remplissage des réservoirs est tombé à 68 % contre 74 % un an plus tôt."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *demande* progresse de sept pour cent",
+      "dit": "Cette situation s'accompagne d'une hausse de la demande d'environ sept pour cent sur le réseau."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "20 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *perturbations* annoncées fin novembre",
+      "dit": "La Socadel avait annoncé des perturbations sur le Réseau interconnecté Sud le 20 novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "80 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'État prépare le *rachat*",
+      "dit": "Les négociations portaient en août sur une valorisation indicative de 80 milliards de francs CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Finalisation prévue pour *2027*",
+      "dit": "Le programme 2027 présenté par le Premier ministre Joseph Dion Ngute prévoit de finaliser ce rachat."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "146 900 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des créances de *146,9* milliards",
+      "dit": "Les créances commerciales atteignaient 146,9 milliards de francs CFA à fin décembre 2025."
+    }
+  ]
+}
