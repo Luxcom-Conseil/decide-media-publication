@@ -1,0 +1,200 @@
+{
+  "accroches": [
+    "Au Niger, le FMI prépare un programme de 123 milliards FCFA.",
+    "Le FMI verse immédiatement 20 milliards FCFA au Niger.",
+    "La dette publique du Niger va atteindre 50 % du PIB en 2026."
+  ],
+  "titre": "Niger : 123 milliards FCFA visés avec le FMI",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Au Niger, le *FMI* prépare 123 milliards FCFA",
+      "dit": "Au Niger, le FMI prépare un nouveau programme de 123 milliards FCFA, selon Ecofin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "20 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *versement* immédiat de 20 milliards FCFA",
+      "dit": "Le 2 décembre 2026, le FMI a validé la fin du plan actuel, ouvrant un versement de 20 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "38 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un nouvel *accord* sur 38 mois",
+      "dit": "Ce premier programme durait depuis décembre 2021 et un nouvel accord de 38 mois a été examiné."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "6,9",
+        "apres": "7",
+        "montant": null,
+        "a": "2025",
+        "b": "2026",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Une *croissance* attendue à 7 %",
+      "dit": "L'économie a progressé de 6,9 % en 2025, et le FMI table sur 7 % en 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une *moyenne* fixée à 6 %",
+      "dit": "La croissance repasserait à 6,7 % en 2027, puis à une moyenne de 6 % par an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Mines et *agriculture* portent l'activité",
+      "dit": "Ces chiffres s'appuient sur les investissements dans les industries extractives et l'agriculture irriguée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "3,7",
+        "apres": "2,6",
+        "montant": null,
+        "a": null,
+        "b": "2026",
+        "texte": "% PIB",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Le *déficit* courant s'améliore en 2026",
+      "dit": "De son côté, le déficit du compte courant doit baisser de 3,7 % à 2,6 % du PIB en 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *risques* sécuritaires et climatiques persistent",
+      "dit": "Toutefois, les risques sécuritaires et climatiques ainsi que la baisse de l'aide internationale pèsent."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "45,9",
+        "apres": "50",
+        "montant": null,
+        "a": "avant",
+        "b": "2026",
+        "texte": "% PIB",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "La *dette* atteint 50 % du PIB",
+      "dit": "Sur le plan financier, la dette publique atteindrait 50 % du PIB en 2026 contre 45,9 % prévus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "11,2 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *recettes* publiques très faibles",
+      "dit": "Les recettes de l'État avec les impôts ne représenteraient que 11,2 % du PIB en 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2028",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *déficit* sous 3 % en 2028",
+      "dit": "Enfin, le déficit budgétaire ne repasserait sous le plafond de 3 % de l'UEMOA qu'en 2028."
+    }
+  ]
+}

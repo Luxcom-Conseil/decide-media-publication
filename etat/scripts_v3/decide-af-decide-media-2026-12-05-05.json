@@ -1,0 +1,173 @@
+{
+  "accroches": [
+    "Au Nigeria, l'État de Lagos propose un budget 2027 record de 4 690 milliards de nairas.",
+    "L'État de Lagos propose un budget 2027 record de 4 690 milliards de nairas.",
+    "Le budget 2027 de l'État de Lagos atteint le montant record de 4 690 milliards de nairas."
+  ],
+  "titre": "Lagos : budget 2027 record",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Lagos",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Au Nigeria, *Lagos* propose un budget 2027 record",
+      "dit": "Au Nigeria, l'État de Lagos propose un budget 2027 record de 4 690 milliards de nairas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2 090",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Environ 2 090 *milliards* FCFA selon BusinessDay",
+      "dit": "Cela représente environ 2 090 milliards FCFA d'après le journal BusinessDay."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le gouverneur a présenté le *projet*",
+      "dit": "Le gouverneur Babajide Sanwo-Olu a présenté ce projet de loi de finances à l'Assemblée législative."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'Assemblée doit encore *approuver*",
+      "dit": "Ce sont des montants proposés et l'Assemblée doit encore approuver le budget."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La dépense proposée est en *hausse*",
+      "dit": "La dépense proposée est de 4 685 milliards de nairas, en hausse de 5,4 % par rapport à 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 100",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les investissements atteignent 1 100 *milliards*",
+      "dit": "Les investissements en prennent 2 460 milliards, soit 53 %, l'équivalent de 1 100 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le fonctionnement en prend *47*",
+      "dit": "Le fonctionnement en prend 2 220 milliards, soit 47 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les affaires économiques reçoivent la *part*",
+      "dit": "Par secteur, les affaires économiques reçoivent la plus grande part avec 31 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "572,95",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La dette publique dotée de *572,95*",
+      "dit": "Le service de la dette publique est doté de 572,95 milliards de nairas, soit 12 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4 470",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Lagos attend 4 470 milliards de *recettes*",
+      "dit": "Côté recettes, l'État en attend 4 470 milliards de nairas, dont 3 510 milliards de recettes propres."
+    }
+  ]
+}

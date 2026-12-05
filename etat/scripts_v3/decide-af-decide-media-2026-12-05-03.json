@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "Les banques de l'UMOA ont 18 mois pour se conformer aux nouvelles règles.",
+    "Un incident de cybersécurité doit être signalé en 10 heures par les banques.",
+    "L'intelligence artificielle intervient dans 55 % des cybercrimes signalés en Afrique."
+  ],
+  "titre": "Cybersécurité : les banques ont dix-huit mois",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abidjan",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Les banques ont *18 mois*",
+      "dit": "Les banques de l'UMOA ont dix-huit mois pour se conformer aux nouvelles règles de cybersécurité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Entrée en *vigueur*",
+      "dit": "Le texte a été adopté le 1er décembre 2026 à Abidjan par la Commission bancaire et entre en vigueur le 1er janvier 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "10 heures",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Signalement en *10 heures*",
+      "dit": "En cas d'incident majeur, l'établissement doit prévenir la Commission bancaire et la BCEAO dans les dix heures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "36 heures",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Déclaration sous *36 heures*",
+      "dit": "Une déclaration est ensuite transmise sous trente-six heures après la détection de l'attaque."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "72 heures",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Rapport en *72 heures*",
+      "dit": "Un rapport détaillé doit suivre dans les soixante-douze heures suivant la notification."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Rapport *post-incident*",
+      "dit": "Un rapport post-incident est exigé dans les trente jours calendaires suivant la transmission du rapport détaillé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 juin 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Auto-évaluation sous *6 mois*",
+      "dit": "Selon Ecofin Agency, les banques doivent remettre une auto-évaluation et un plan de mise en conformité avant le 30 juin 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 avril",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Rapport *annuel*",
+      "dit": "Un rapport de tests d'intrusion doit parvenir chaque année à la Commission bancaire, au plus tard le 30 avril."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Pertes en *hausse*",
+      "dit": "D'après un rapport d'Interpol, les pertes liées aux cybermenaces en Afrique sont passées de 192 à 484 millions de dollars."
+    }
+  ]
+}
