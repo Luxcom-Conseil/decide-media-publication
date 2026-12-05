@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "Entre 9 et 10 % des budgets ne sont pas exécutés au Cameroun.",
+    "L'État devait encore 22,5 milliards FCFA fin 2025 à l'entreprise de l'autoroute.",
+    "Les dépenses d'infrastructures ont subi des coupes importantes depuis 2022."
+  ],
+  "titre": "Cameroun : 9 % du budget inexécuté",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Entre 9 et 10 % des budgets *inexécutés*",
+      "dit": "Entre 9 et 10 % des crédits inscrits aux budgets ne sont pas exécutés au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un rapport de la *Banque* mondiale",
+      "dit": "Ce chiffre provient d'un rapport de la Banque mondiale sur la situation économique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des coupes sur les *infrastructures*",
+      "dit": "Les déficits pèsent sur les investissements publics depuis l'année 2022."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Gérer activement la *dette*",
+      "dit": "L'institution recommande de réduire le coût de l'emprunt par une gestion active."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Protéger les investissements *structurants*",
+      "dit": "Selon l'économiste Aïcha Bouba, les réductions ne doivent pas toucher ces projets."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "12 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'autoroute Yaoundé *Douala*",
+      "dit": "Plus de 12 ans après son lancement en 2014, l'autoroute illustre le problème."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "10 juin 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réunion le 10 *juin*",
+      "dit": "Une réunion s'est tenue le 10 juin 2026 avec le ministère des Travaux publics."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des retards de *paiement*",
+      "dit": "L'entreprise chargée des travaux a évoqué des impayés sur d'autres marchés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "22 500 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une dette de *22,5* milliards",
+      "dit": "L'État lui devait encore 22,5 milliards de francs CFA fin 2025."
+    }
+  ]
+}

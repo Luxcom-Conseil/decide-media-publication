@@ -1,0 +1,143 @@
+{
+  "accroches": [
+    "948,8 milliards FCFA de déficit budgétaire prévus pour 2027 au Cameroun.",
+    "Le déficit budgétaire du Cameroun atteint 948,8 milliards FCFA pour 2027.",
+    "Une hausse de 50,4 % du déficit budgétaire constatée pour 2027."
+  ],
+  "titre": "Budget 2027 : le déficit se creuse",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un déficit de *948,8 milliards* FCFA",
+      "dit": "Le projet de loi de finances 2027 prévoit un déficit global de 948,8 milliards FCFA selon Cameroon Tribune."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une hausse de *50,4 %* du déficit",
+      "dit": "Ce montant représente une hausse de 50,4 % par rapport au budget 2026 qui affichait 631 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un ratio de *2,4 %* du PIB",
+      "dit": "Ce déficit global atteint 2,4 % du produit intérieur brut selon les informations relayées par la presse."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "12 octobre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une cible fixée à *2,7 %*",
+      "dit": "En octobre, la circulaire présidentielle signée par Paul Biya visait un déficit budgétaire de 2,7 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un projet plus *bas* que prévu",
+      "dit": "Le projet déposé en décembre s'établit donc en dessous de cette cible présidentielle initiale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Au-dessus du niveau de *2026*",
+      "dit": "Le FMI situait de son côté le déficit global de l'année précédente à 1,7 % du PIB."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Sous le seuil de la *Cemac*",
+      "dit": "Le niveau de 2027 reste légèrement sous le seuil de référence de la Cemac fixé à 2,5 % du PIB."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "6 062,4",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des recettes de *6 062,4 milliards*",
+      "dit": "Cameroon Tribune chiffre les recettes budgétaires nettes à 6 062,4 milliards FCFA pour cet exercice."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "7 011,2",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des dépenses de *7 011,2 milliards*",
+      "dit": "Les dépenses budgétaires totales s'élèvent quant à elles à 7 011,2 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Examen au Parlement",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un texte examiné par le *Parlement*",
+      "dit": "Le projet doit encore être examiné par le Parlement et ces chiffres peuvent changer avant le vote."
+    }
+  ]
+}

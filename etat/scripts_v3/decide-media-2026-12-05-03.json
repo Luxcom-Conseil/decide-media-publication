@@ -1,0 +1,181 @@
+{
+  "accroches": [
+    "Les contrôles routiers ont généré 1,13 milliard FCFA d'amendes au Cameroun.",
+    "La vitesse représente près de 60 % des infractions routières relevées.",
+    "Les accidents de la route coûtent 800 milliards FCFA par an."
+  ],
+  "titre": "Contrôles routiers : 1,13 milliard d'amendes",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "1,13 milliard FCFA *d'amendes* routières",
+      "dit": "Les contrôles routiers ont généré 1,13 milliard FCFA d'amendes au Cameroun entre juin et septembre 2026."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ministère des Transports Cameroun",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "32 206 *infractions* relevées sur la route",
+      "dit": "Selon le ministère des Transports, 32 206 infractions ont été comptabilisées durant cette période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "35 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Environ 35 000 FCFA *par* infraction",
+      "dit": "Cela représente une moyenne d'environ 35 000 FCFA par infraction constatée sur les axes routiers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "19 313 cas de *vitesse* excessive",
+      "dit": "La vitesse constitue le premier motif avec 19 313 cas enregistrés, soit près de 60 % du total."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "7 268 conduites sans *assurance*",
+      "dit": "Les autorités ont aussi recensé 7 268 conduites sans assurance lors des opérations de vérification."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "5 625 véhicules sans *visite* technique",
+      "dit": "De plus, 5 625 véhicules roulaient sans visite technique valide sur le réseau national."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "5 143 *opérations* sur les routes",
+      "dit": "Au total, 5 143 opérations sur route ont été menées par les forces de l'ordre et des partenaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "1 458 usagers *sanctionnés* par l'État",
+      "dit": "Le ministère indique que 1 458 usagers et transporteurs ont déjà reçu des sanctions officielles."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "800 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "800 milliards FCFA de *coût* annuel",
+      "dit": "Selon le ministre Jean Ernest Masséna Ngallè Bibéhè, les accidents coûtent 800 milliards par an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "9 déc - 15 fév",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Nouveaux *contrôles* dès le 9 décembre",
+      "dit": "Une nouvelle campagne de contrôles aura lieu du 9 décembre 2026 au 15 février 2027."
+    }
+  ]
+}
