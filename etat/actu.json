@@ -93,7 +93,15 @@
   "https://www.20minutes.fr/economie/4267855-20261204-livret-pourriez-toucher-367-20-euros-31-decembre-condition-remplir-critere?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/economie/4267992-20261204-craintes-liees-ia-font-passer-bitcoin-sous-50-000-dollars-premiere-depuis-2024?at_medium=display&at_campaign=149",
   "https://www.franceinfo.fr/politique/front-national/ce-que-l-on-sait-de-l-enquete-sur-les-frais-de-campagne-du-rn-en-2022-et-2024-apres-la-mise-en-examen-de-deux-ex-proches-de-marine-le-pen_8315916.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D",
-  "https://www.bfmtv.com/economie/entreprises/agriculture/soutenir-les-exploitations-lactalis-s-engage-a-payer-plus-cher-une-partie-du-lait-achete-aux-eleveurs-des-amrs-2027_AD-202612050194.html"
+  "https://www.bfmtv.com/economie/entreprises/agriculture/soutenir-les-exploitations-lactalis-s-engage-a-payer-plus-cher-une-partie-du-lait-achete-aux-eleveurs-des-amrs-2027_AD-202612050194.html",
+  "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-la-truite-n-est-plus-tres-loin-du-saumon-et-gagne-du-terrain-sur-les-tables-de-fetes-des-francais_8149700.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.bfmtv.com/economie/consommation/on-fait-de-moins-en-moins-de-bebes-mais-on-n-a-jamais-achete-autant-de-jouets-pourquoi-les-ventes-ont-bondi-de-22-et-sont-au-plus-haut-historique_AV-202612060229.html",
+  "https://www.franceinfo.fr/economie/fraude/fraude-a-l-assurance-7-suspects-interpelles-apres-une-escroquerie-a-6-millions-d-euros_8317503.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.20minutes.fr/politique/4268167-20261206-justifie-plus-senat-supprime-avantages-anciens-premiers-ministres?at_medium=display&at_campaign=149",
+  "https://www.bfmtv.com/economie/patrimoine/retraite/desindexation-des-pensions-ou-suppression-de-l-abattement-voici-les-efforts-auxquels-doivent-s-attendre-les-retraites-en-cas-de-recours-du-gouvernement-au-49-3-ou-aux-ordonnances-pour-le-budget_AV-202612060056.html",
+  "https://www.bfmtv.com/economie/economie-social/finances-publiques/la-roumanie-va-demander-l-aide-de-la-grece-pour-ses-finances-publiques-avec-son-deficit-proche-des-8-le-pire-eleve-de-l-ue-veut-s-inspirer-du-spectaculaire-redressement-grec_AN-202612060273.html",
+  "https://www.lefigaro.fr/secteur/high-tech/je-n-ai-pas-dormi-pendant-48-heures-immersion-dans-le-cauchemar-des-petites-entreprises-victimes-de-cyberattaques-20261206",
+  "https://www.franceinfo.fr/replay-radio/info-immobilier/credit-immobilier-avec-la-hausse-des-taux-comment-emprunter-avec-methode_8293148.html#xtor=RSS-3-%5Beconomie%5D"
  ],
  "journal": [
   {
@@ -753,6 +761,62 @@
    "code": "2a",
    "nom": "actu-2026-12-06-7-2a",
    "url": "https://www.bfmtv.com/economie/entreprises/agriculture/soutenir-les-exploitations-lactalis-s-engage-a-payer-plus-cher-une-partie-du-lait-achete-aux-eleveurs-des-amrs-2027_AD-202612050194.html"
+  },
+  {
+   "jour": "2026-12-07",
+   "creneau": 0,
+   "code": "1a",
+   "nom": "actu-2026-12-07-0-1a",
+   "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-la-truite-n-est-plus-tres-loin-du-saumon-et-gagne-du-terrain-sur-les-tables-de-fetes-des-francais_8149700.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-07",
+   "creneau": 1,
+   "code": "1b",
+   "nom": "actu-2026-12-07-1-1b",
+   "url": "https://www.bfmtv.com/economie/consommation/on-fait-de-moins-en-moins-de-bebes-mais-on-n-a-jamais-achete-autant-de-jouets-pourquoi-les-ventes-ont-bondi-de-22-et-sont-au-plus-haut-historique_AV-202612060229.html"
+  },
+  {
+   "jour": "2026-12-07",
+   "creneau": 2,
+   "code": "1a",
+   "nom": "actu-2026-12-07-2-1a",
+   "url": "https://www.franceinfo.fr/economie/fraude/fraude-a-l-assurance-7-suspects-interpelles-apres-une-escroquerie-a-6-millions-d-euros_8317503.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-07",
+   "creneau": 3,
+   "code": "6a",
+   "nom": "actu-2026-12-07-3-6a",
+   "url": "https://www.20minutes.fr/politique/4268167-20261206-justifie-plus-senat-supprime-avantages-anciens-premiers-ministres?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-07",
+   "creneau": 4,
+   "code": "2c",
+   "nom": "actu-2026-12-07-4-2c",
+   "url": "https://www.bfmtv.com/economie/patrimoine/retraite/desindexation-des-pensions-ou-suppression-de-l-abattement-voici-les-efforts-auxquels-doivent-s-attendre-les-retraites-en-cas-de-recours-du-gouvernement-au-49-3-ou-aux-ordonnances-pour-le-budget_AV-202612060056.html"
+  },
+  {
+   "jour": "2026-12-07",
+   "creneau": 5,
+   "code": "3b",
+   "nom": "actu-2026-12-07-5-3b",
+   "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/la-roumanie-va-demander-l-aide-de-la-grece-pour-ses-finances-publiques-avec-son-deficit-proche-des-8-le-pire-eleve-de-l-ue-veut-s-inspirer-du-spectaculaire-redressement-grec_AN-202612060273.html"
+  },
+  {
+   "jour": "2026-12-07",
+   "creneau": 6,
+   "code": "4a",
+   "nom": "actu-2026-12-07-6-4a",
+   "url": "https://www.lefigaro.fr/secteur/high-tech/je-n-ai-pas-dormi-pendant-48-heures-immersion-dans-le-cauchemar-des-petites-entreprises-victimes-de-cyberattaques-20261206"
+  },
+  {
+   "jour": "2026-12-07",
+   "creneau": 7,
+   "code": "2b",
+   "nom": "actu-2026-12-07-7-2b",
+   "url": "https://www.franceinfo.fr/replay-radio/info-immobilier/credit-immobilier-avec-la-hausse-des-taux-comment-emprunter-avec-methode_8293148.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ],
  "programmes": [
@@ -1751,6 +1815,27 @@
    "reseau": "tiktok",
    "buffer": "6b149581917a597feb66c3ae",
    "heure": "2026-12-06T22:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-07",
+   "nom": "actu-2026-12-07-1-1b",
+   "reseau": "youtube",
+   "youtube": "I91-O2SA0Ok",
+   "heure": "2026-12-07T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-07",
+   "nom": "actu-2026-12-07-4-2c",
+   "reseau": "youtube",
+   "youtube": "Fen-auwKnXc",
+   "heure": "2026-12-07T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-07",
+   "nom": "actu-2026-12-07-6-4a",
+   "reseau": "youtube",
+   "youtube": "-LMcrVxXhFU",
+   "heure": "2026-12-07T19:30:00+01:00"
   }
  ]
 }
