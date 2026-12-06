@@ -1,0 +1,122 @@
+{
+  "accroches": [
+    "En Éthiopie, un nouvel aéroport dessert une région de 135 000 producteurs.",
+    "L'Éthiopie a inauguré son 28e aéroport intérieur le 3 décembre.",
+    "Une région de 100 000 tonnes de café a son aéroport."
+  ],
+  "titre": "Éthiopie : un nouvel aéroport dans le café",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "En Éthiopie, un nouvel *aéroport* inaugure",
+      "dit": "En Éthiopie, l'aéroport de Gore-Metu Aba Gemechis a été inauguré ce 3 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le réseau passe à *28* destinations",
+      "dit": "Selon Ecofin, ce site porte le réseau aérien intérieur du pays à 28 destinations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une zone *majeure* de production",
+      "dit": "La zone d'Illubabor, desservie par l'aéroport, est une grande région productrice de café."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*135 000* producteurs de café engagés",
+      "dit": "Environ 135 000 petits producteurs y travaillaient d'après une étude basée sur des données de 2020."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*100 000* tonnes de café vert",
+      "dit": "Cette même étude évalue la récolte annuelle de la zone à 100 000 tonnes de café vert."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Trois localités fournissent *40 %*",
+      "dit": "Les localités de Yayu, Metu et Ale fournissent environ 40 % de ce volume."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ethiopian Airlines",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Un projet annoncé par *Ethiopian Airlines*",
+      "dit": "En février 2026, Ethiopian Airlines avait annoncé vouloir ajouter trois dessertes intérieures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*3* vols prévus par semaine",
+      "dit": "La compagnie prévoyait trois vols par semaine vers Gore-Metu, Negele Borena et Debre Markos."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Service régulier non confirmé",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le début *régulier* reste incertain",
+      "dit": "Selon Ecofin, des horaires lient Gore à la capitale mais le lancement régulier n'est pas confirmé."
+    }
+  ]
+}

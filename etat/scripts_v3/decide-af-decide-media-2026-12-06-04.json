@@ -1,0 +1,176 @@
+{
+  "accroches": [
+    "En Côte d'Ivoire Coris Bank a levé 149,1 milliards FCFA.",
+    "Au Côte d'Ivoire les souscriptions de Coris Bank dépassent les prévisions.",
+    "En Côte d'Ivoire 27 641 souscripteurs ont visé Coris Bank."
+  ],
+  "titre": "Coris Bank sursouscrite en Côte d'Ivoire",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Coris Bank",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "En Côte d'Ivoire *149,1 milliards* FCFA levés",
+      "dit": "En Côte d'Ivoire, Coris Bank a reçu 149,1 milliards FCFA de souscriptions pour sa bourse."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Plus du *double* des montants proposés",
+      "dit": "C'est plus du double des 62,74 milliards FCFA initialement proposés par l'établissement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 heures et demie",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ordres passés en *2h30* seulement",
+      "dit": "Selon Ecofin, ces ordres ont été passés en seulement deux heures et demie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 novembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Clôture anticipée le *30 novembre*",
+      "dit": "Face à ce succès, les souscriptions se sont fermées le lundi 30 novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*27 641* souscripteurs ont participé",
+      "dit": "L'opération d'introduction a attiré au total 27 641 souscripteurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "19 382 686",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Demandé : *19 382 686* actions",
+      "dit": "Les investisseurs ont demandé 19 382 686 actions pendant cette période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "8 160 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "En vente : *8 160 000* actions",
+      "dit": "Pourtant, la banque ne mettait en vente que 8 160 000 actions au départ."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bourse régionale des valeurs mobilières",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Entrée à la *BRVM* prévue",
+      "dit": "La banque doit devenir la 49e société cotée à la Bourse régionale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *plaintes* sur la souscription",
+      "dit": "De leur côté, plusieurs sociétés de bourse ont déploré un traitement inégal."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Cotation le *15 janvier 2027*",
+      "dit": "L'entrée officielle sur le segment Prestige est fixée au 15 janvier 2027."
+    }
+  ]
+}
