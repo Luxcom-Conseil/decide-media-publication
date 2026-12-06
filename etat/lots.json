@@ -23883,10 +23883,14 @@
     "youtube": {
       "erreur": "youtube : limite d'envoi du jour atteinte (≈ 10 vidéos/jour) — réessai au prochain passage",
       "lot": "2026-12-06",
-      "maj": "2026-12-06T06:14:28+00:00",
-      "statut": "echec",
+      "maj": "2026-12-06T09:50:32+00:00",
+      "piste": "principale",
+      "post_id": "MBOlXN5xmoQ",
+      "programme_pour": "2026-12-06T14:00:00+01:00",
+      "statut": "programme",
       "tentatives": 0,
-      "titre": "Liquidité : les banques demandent davantage"
+      "titre": "Liquidité : les banques demandent davantage",
+      "url": "https://youtu.be/MBOlXN5xmoQ"
     }
   },
   "decide-media-2026-12-06-04": {
@@ -23944,6 +23948,17 @@
       "tentatives": 0,
       "titre": "SFI : 1 821 milliards FCFA mobilisés",
       "url": "https://publish.buffer.com/channels/6ad88f9c778b240e2f78d689/schedule"
+    },
+    "youtube": {
+      "lot": "2026-12-06",
+      "maj": "2026-12-06T10:08:10+00:00",
+      "piste": "principale",
+      "post_id": "8zvPZ9N0Y58",
+      "programme_pour": "2026-12-06T17:00:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "SFI : 1 821 milliards FCFA mobilisés",
+      "url": "https://youtu.be/8zvPZ9N0Y58"
     }
   },
   "decide-media-2026-12-06-05": {
@@ -24001,6 +24016,17 @@
       "tentatives": 0,
       "titre": "Sucre et sel : prélèvement au kilo",
       "url": "https://publish.buffer.com/channels/6ad88f9c778b240e2f78d689/schedule"
+    },
+    "youtube": {
+      "lot": "2026-12-06",
+      "maj": "2026-12-06T10:11:31+00:00",
+      "piste": "principale",
+      "post_id": "m2Q_b8LnUL8",
+      "programme_pour": "2026-12-06T20:00:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Sucre et sel : prélèvement au kilo",
+      "url": "https://youtu.be/m2Q_b8LnUL8"
     }
   },
   "decide-media-2026-12-06-06": {
@@ -24058,6 +24084,17 @@
       "tentatives": 0,
       "titre": "Arriérés de l'État : 550 milliards",
       "url": "https://publish.buffer.com/channels/6ad88f9c778b240e2f78d689/schedule"
+    },
+    "youtube": {
+      "lot": "2026-12-06",
+      "maj": "2026-12-06T10:20:50+00:00",
+      "piste": "principale",
+      "post_id": "Enlucbr0pn0",
+      "programme_pour": "2026-12-06T12:30:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Arriérés de l'État : 550 milliards",
+      "url": "https://youtu.be/Enlucbr0pn0"
     }
   }
 }
