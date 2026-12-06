@@ -1850,190 +1850,13 @@
       "formule": "Ordre",
       "id": "20261206-2100",
       "legende": "Arrête d'acheter quoi que ce soit tant que tu n'as pas vu ça.\n\nUne chose nous paraît différente selon ce à quoi on la compare. C'est l'effet de contraste. Dans un magasin ou au travail, notre cerveau prend des repères immédiats qui faussent notre jugement.\n\nPour montrer la valeur de ton travail, montre toujours l'état initial. Et avant d'acheter, compare avec ce dont tu as réellement besoin, pas avec l'article voisin placé là exprès.\n\nAs-tu déjà acheté un objet juste parce qu'il semblait moins cher qu'un autre à côté ?\n\n#psychologie #influence #decisions",
+      "media_id": "18174703072462483",
+      "publie_le": "2026-12-06T20:03:06+00:00",
       "quand": "2026-12-06T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Ordre",
-            "texte": "Arrête d'acheter quoi que ce soit tant que tu n'as pas vu ça."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Comparer au mauvais endroit peut te faire perdre beaucoup d'argent."
-          },
-          {
-            "formule": "Démasquer",
-            "texte": "Les vendeurs utilisent ce piège visuel sur toi tous les jours."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "influence",
-          "decisions"
-        ],
-        "legende": "Arrête d'acheter quoi que ce soit tant que tu n'as pas vu ça.\n\nUne chose nous paraît différente selon ce à quoi on la compare. C'est l'effet de contraste. Dans un magasin ou au travail, notre cerveau prend des repères immédiats qui faussent notre jugement.\n\nPour montrer la valeur de ton travail, montre toujours l'état initial. Et avant d'acheter, compare avec ce dont tu as réellement besoin, pas avec l'article voisin placé là exprès.\n\nAs-tu déjà acheté un objet juste parce qu'il semblait moins cher qu'un autre à côté ?",
-        "question": "As-tu déjà acheté un objet juste parce qu'il semblait moins cher qu'un autre à côté ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Arrête d'acheter quoi que ce soit tant que tu n'as pas vu cette vidéo.",
-            "ecran": "Arrête d'acheter sans *savoir* ça",
-            "emoji": "🛑",
-            "recherche": "man shopping looking at price tag",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est la troisième astuce que je vais te donner juste après.",
-            "ecran": "Un piège *très* discret",
-            "emoji": "🔥",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce phénomène mental a un nom bien précis : l'effet de contraste.",
-            "ecran": "L'effet de *contraste*",
-            "emoji": "🧠",
-            "recherche": "brain perception visual effect",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Une chose nous paraît tout à fait différente selon l'élément auquel on la compare.",
-            "ecran": "Tout est *question* de comparaison",
-            "emoji": "🛒",
-            "recherche": "supermarket shelves clothes store",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au magasin, un objet te semble bon marché juste parce qu'il est placé à côté d'un autre très cher.",
-            "ecran": "Le produit *très* cher",
-            "emoji": "🏷️",
-            "recherche": "expensive luxury item price label",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau ne juge jamais une valeur de manière absolue, il cherche toujours un repère proche.",
-            "ecran": "Ton cerveau se *trompe*",
-            "emoji": "📱",
-            "recherche": "thinking man looking at smartphone",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Objet isolé",
-            "b": "Avec repère",
-            "dit": "La même option paraît minuscule à côté d'une option géante, mais énorme si elle est isolée.",
-            "ecran": "La *perception* de la valeur",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au travail, tes efforts semblent faibles si tu ne montres pas le problème qu'il y avait avant.",
-            "ecran": "Aussi au *travail*",
-            "emoji": "💼",
-            "recherche": "office worker meeting room",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Heureusement, tu peux utiliser ce mécanisme à ton avantage et éviter les pièges au quotidien.",
-            "ecran": "Comment *reprendre* le contrôle",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Pour faire valoir un progrès ou un travail, montre d'abord clairement la situation de départ.",
-            "ecran": "Un. *Montre* le point de départ",
-            "emoji": "1️⃣",
-            "recherche": "person presenting laptop screen",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Avant d'acheter un objet, ne le compare pas au produit d'à côté, mais à tes vrais besoins.",
-            "ecran": "Deux. *Change* de référence",
-            "emoji": "2️⃣",
-            "recherche": "thoughtful person choosing store",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Isole le produit de son contexte de vente pour évaluer sa vraie valeur pour toi.",
-            "ecran": "Repères : Vrai besoin | Isolation | Valeur réelle",
-            "emoji": "📋",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En gardant tes propres critères en tête, tu ne te feras plus influencer par les fausses affaires.",
-            "ecran": "Ne te laisse plus *avoir*",
-            "emoji": "🛡️",
-            "recherche": "confident person walking street",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ne compare que ce qui compte vraiment pour toi.",
-            "ecran": "Ne compare que ce qui *compte* vraiment pour toi.",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'effet de contraste"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "contraste",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgnqohHo3Pm/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261206-2100.mp4"
     },
     {
@@ -6666,6 +6489,13 @@
       "media_id": "18347290132275585",
       "sujet": "paradoxe_choix",
       "url": "https://www.instagram.com/reel/DgnZVkjhPPJ/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-06",
+      "media_id": "18174703072462483",
+      "sujet": "contraste",
+      "url": "https://www.instagram.com/reel/DgnqohHo3Pm/"
     }
   ]
 }
