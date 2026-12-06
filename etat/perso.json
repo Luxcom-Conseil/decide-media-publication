@@ -1833,115 +1833,14 @@
       "formule": "Liste",
       "id": "20261206-1830",
       "legende": "3 choses que tu fais sans t'en rendre compte quand tu dois choisir. Trop d'options finissent par bloquer notre capacité à agir au quotidien.\n\nEn limitant les choix et en éliminant le superflu, tu gagnes un temps précieux pour avancer.\n\nQuel est le sujet sur lequel tu mets le plus de temps à te décider ?\n\n#psychologie #productivite #cerveau #developpementpersonnel",
+      "media_id": "18347290132275585",
+      "publie_le": "2026-12-06T17:31:50+00:00",
       "quand": "2026-12-06T18:30:00+01:00",
       "refait_le": "2026-11-30T23:29:48+00:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Liste",
-            "texte": "3 choses que tu fais sans t'en rendre compte quand tu dois choisir."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Passer des heures à choisir peut bloquer toute ta journée."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que plus de choix est mieux ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "productivite",
-          "cerveau",
-          "developpementpersonnel"
-        ],
-        "legende": "3 choses que tu fais sans t'en rendre compte quand tu dois choisir. Trop d'options finissent par bloquer notre capacité à agir au quotidien.\n\nEn limitant les choix et en éliminant le superflu, tu gagnes un temps précieux pour avancer.\n\nQuel est le sujet sur lequel tu mets le plus de temps à te décider ?",
-        "question": "Quel est le sujet sur lequel tu mets le plus de temps à te décider ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "3 choses que tu fais sans t'en rendre compte quand tu dois choisir.",
-            "ecran": "3 *erreurs* en choisissant",
-            "emoji": "🤔",
-            "recherche": "person looking confused",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "C'est le paradoxe du choix, trop d'options nous paralysent complètement.",
-            "ecran": "Trop d'options te *paralysent*",
-            "emoji": "🧠",
-            "recherche": "overwhelmed menu",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu passes dix minutes devant Netflix ou le rayon café sans rien acheter.",
-            "ecran": "Devant Netflix ou un *magasin*",
-            "emoji": "🛒",
-            "recherche": "supermarket aisle shopping",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau sature face à la trop grande quantité d'informations.",
-            "ecran": "Le cerveau *sature*",
-            "emoji": "⚡",
-            "recherche": "stressed person working",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Premier point, limite-toi à trois options et recommande-en une seule.",
-            "ecran": "Garde 3 options et *tranche*",
-            "emoji": "✅",
-            "recherche": "making a decision",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxième point, élimine d'abord les options qui ne te conviennent pas du tout.",
-            "ecran": "Elimine le *superflu*",
-            "emoji": "🗑️",
-            "recherche": "sorting papers",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Moins de choix mène souvent à plus de décisions pour avancer.",
-            "ecran": "Moins de choix, *plus* de décisions.",
-            "emoji": "💡",
-            "recherche": "light bulb idea",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Le paradoxe du choix"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "paradoxe_choix",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgnZVkjhPPJ/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261206-1830-r.mp4"
     },
     {
@@ -6014,6 +5913,13 @@
       "media_id": "18000066858106852",
       "sujet": "carte",
       "url": "https://www.instagram.com/reel/DgmwK3IS3t1/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-06",
+      "media_id": "18347290132275585",
+      "sujet": "paradoxe_choix",
+      "url": "https://www.instagram.com/reel/DgnZVkjhPPJ/"
     }
   ]
 }
