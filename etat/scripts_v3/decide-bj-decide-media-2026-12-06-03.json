@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "16 250 dossiers de titre foncier doivent être apurés en quatre mois au Bénin.",
+    "Le gouvernement béninois veut régler 16 250 dossiers fonciers en quatre mois.",
+    "16 250 dossiers fonciers en instance doivent être traités en quatre mois au Bénin."
+  ],
+  "titre": "Titres fonciers : 16 250 dossiers",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "16 250 dossiers fonciers en *4 mois* au Bénin",
+      "dit": "16 250 dossiers de titre foncier doivent être apurés en quatre mois au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un ordre du Conseil des *ministres*",
+      "dit": "La décision a été prise le 2 décembre 2026 par le Conseil des ministres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des dossiers en attente à *l'ANDF*",
+      "dit": "Ces dossiers sont en instance dans les régies foncières de l'Agence nationale du Domaine et du Foncier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "13 740 dossiers pour un *bornage*",
+      "dit": "Selon le compte rendu officiel, 13 740 dossiers attendent un bornage contradictoire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des difficultés pour mobiliser les *parties*",
+      "dit": "Ce retard est causé par des difficultés à mobiliser les parties et régulariser les formalités."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "510 dossiers pour un avis de *préemption*",
+      "dit": "De plus, 510 dossiers attendent un avis de préemption prévu par le Code foncier et domanial."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "2 000 certificats pour des immeubles de *l'État*",
+      "dit": "Enfin, 2 000 autres sont des certificats d'enregistrement cadastral sur des immeubles de l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un traitement *collectif* et accéléré",
+      "dit": "Pour régler ce stock, le gouvernement annonce un traitement collectif et des équipes locales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'appui des communes et des *notaires*",
+      "dit": "Ces équipes seront appuyées par les communes, les notaires et les géomètres-experts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un comité de *supervision* créé",
+      "dit": "Le même Conseil a pris deux textes, dont l'un crée le Comité de supervision du cadastre."
+    }
+  ]
+}
