@@ -1817,180 +1817,13 @@
       "formule": "Enjeu",
       "id": "20261206-1230",
       "legende": "Croire aveuglément aux chiffres de ton bureau peut détruire ta carrière.\n\nNous passons notre temps à analyser des graphiques et des rapports parfaits. Mais ces outils ne sont que des représentations, pas la réalité du terrain.\n\nPour réussir, sort de ton bureau et va écouter directement les personnes concernées.\n\nTe fies-tu plus aux chiffres qu'à l'avis de ton équipe ?\n\n#psychologie #travail #carriere #management",
+      "media_id": "18000066858106852",
+      "publie_le": "2026-12-06T11:32:24+00:00",
       "quand": "2026-12-06T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Enjeu",
-            "texte": "Croire aveuglément aux chiffres de ton bureau peut détruire ta carrière."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit rapport que tu prépares te coûte ta place."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu penses que les tableaux disent tout ? C'est faux."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "carriere",
-          "management"
-        ],
-        "legende": "Croire aveuglément aux chiffres de ton bureau peut détruire ta carrière.\n\nNous passons notre temps à analyser des graphiques et des rapports parfaits. Mais ces outils ne sont que des représentations, pas la réalité du terrain.\n\nPour réussir, sort de ton bureau et va écouter directement les personnes concernées.\n\nTe fies-tu plus aux chiffres qu'à l'avis de ton équipe ?",
-        "question": "Te fies-tu plus aux chiffres qu'à l'avis de ton équipe ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Croire aveuglément aux chiffres de ton bureau peut détruire ta carrière.",
-            "ecran": "Croire aux *chiffres* peut te détruire",
-            "emoji": "📈",
-            "recherche": "stressed worker office",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu bases toutes tes décisions sur des graphiques parfaits.",
-            "ecran": "Et le pire arrive *bientôt*",
-            "emoji": "🔥",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En psychologie, on appelle cela : la carte n'est pas le territoire.",
-            "ecran": "La *carte* n'est pas le territoire",
-            "emoji": "🧠",
-            "recherche": "business meeting analytics",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu passes des heures devant tes tableaux Excel et tes indicateurs de performance.",
-            "ecran": "Tes *tableaux* ne montrent pas tout",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais ces graphiques ne sont que des résumés. Ils oublient la vraie vie des gens.",
-            "ecran": "Oublier les *humains* derrière",
-            "emoji": "👥",
-            "recherche": "office colleagues talking",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu penses comprendre ton équipe juste en lisant un rapport trimestriel.",
-            "ecran": "Le piège du *bureau*",
-            "emoji": "📉",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pendant ce temps, la réalité sur le terrain est totalement différente.",
-            "ecran": "La *réalité* est sur le terrain",
-            "emoji": "⚠️",
-            "recherche": "frustrated employee desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau adore les modèles simples pour éviter de faire l'effort de chercher.",
-            "ecran": "Le cerveau *simplifie* tout",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici comment sortir de ce piège en trois étapes très simples.",
-            "ecran": "Trois *étapes* pour changer",
-            "emoji": "🎯",
-            "recherche": "man planning whiteboard",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Discute avec tes collègues au lieu de seulement lire leurs notes.",
-            "ecran": "Un : *douter* des rapports",
-            "emoji": "1️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Va voir comment le travail se fait réellement dans les bureaux.",
-            "ecran": "Deux : aller sur le *terrain*",
-            "emoji": "2️⃣",
-            "recherche": "people working together",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Pose des questions ouvertes pour comprendre les vrais blocages.",
-            "ecran": "Trois : *écouter* vraiment",
-            "emoji": "3️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ne te fie pas qu'aux tableaux et aux statistiques : va parler aux vraies personnes.",
-            "ecran": "Ne te fie pas *qu'aux tableaux*",
-            "emoji": "✅",
-            "recherche": "happy team office",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La carte n'est pas le territoire"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "carte",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgmwK3IS3t1/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-11-29/20261206-1230.mp4"
     },
     {
@@ -6174,6 +6007,13 @@
       "media_id": "18113528911928525",
       "sujet": "intention",
       "url": "https://www.instagram.com/reel/DglFvuOzZur/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-06",
+      "media_id": "18000066858106852",
+      "sujet": "carte",
+      "url": "https://www.instagram.com/reel/DgmwK3IS3t1/"
     }
   ]
 }
