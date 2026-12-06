@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "1 821 milliards de FCFA ont étés mobilisés par la SFI au Cameroun.",
+    "La SFI a mobilisé 1 821 milliards de FCFA au Cameroun.",
+    "Les engagements de la SFI atteignent 1 821 milliards de FCFA au Cameroun."
+  ],
+  "titre": "SFI : 1 821 milliards FCFA mobilisés",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "1 821 milliards *FCFA* mobilisés",
+      "dit": "Au 30 juin 2026, les engagements cumulés de la SFI au Cameroun atteignent 1 821 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une hausse de *6,28 %*",
+      "dit": "C'est 6,28 % de plus que sur la même période en 2025 selon Investir au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "732",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*732 milliards* de FCFA",
+      "dit": "Les engagements de la SFI pour son propre compte représentent environ 732 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1089",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*59,8 %* du total",
+      "dit": "Les financements apportés par d'autres investisseurs pèsent près de 1 089 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "85",
+        "apres": "89",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "De 85 à *89 projets*",
+      "dit": "Le nombre cumulé de projets soutenus est ainsi passé de 85 à 89 sur la période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les deux tiers de la *hausse*",
+      "dit": "Les financements mobilisés expliquent plus des deux tiers de la hausse enregistrée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Cameroun | Gabon",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "64,9 % dans la *Cemac*",
+      "dit": "Le Cameroun concentre 64,9 % des engagements recensés dans cinq pays de la zone Cemac."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4,92",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un prêt de *4,92 milliards*",
+      "dit": "Un prêt de 4,92 milliards de FCFA a été accordé à l'entreprise de logistique Catramp."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 juin 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Signé le *30 juin*",
+      "dit": "Un investissement obligataire dans Alios Finance Cameroun a été signé le 30 juin 2026."
+    }
+  ]
+}

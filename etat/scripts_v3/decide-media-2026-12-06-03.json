@@ -1,0 +1,163 @@
+{
+  "accroches": [
+    "Les banques de la zone Cemac ont demandé 1 096 milliards de FCFA à la BEAC.",
+    "La BEAC a servi 850 milliards de FCFA aux banques le 1er décembre.",
+    "Les banques ont demandé un montant record de 1 096 milliards de FCFA."
+  ],
+  "titre": "Liquidité : les banques demandent davantage",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Banque des Etats de l'Afrique Centrale",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Les banques demandent *1 096 milliards*",
+      "dit": "Les banques de la zone Cemac ont demandé 1 096 milliards de FCFA à la BEAC le 1er décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "850 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La BEAC a servi *850 milliards*",
+      "dit": "Selon le communiqué de la BEAC, l'institution a servi 850 milliards de FCFA, soit 246 milliards de moins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un taux de *128,94 %*",
+      "dit": "Le communiqué compte 18 participants et 34 offres pour un taux de souscription de 128,94 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le taux directeur est de *4,50 %*",
+      "dit": "Le taux directeur, appelé taux d'intérêt des appels d'offres, est fixé à 4,50 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le taux moyen est de *4,98 %*",
+      "dit": "Le taux marginal ressort à 4,94 % et le taux moyen pondéré des montants adjugés à 4,98 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "32 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un record depuis *32 ans*",
+      "dit": "D'après Investir au Cameroun, c'est un record depuis le lancement du marché monétaire en 1994."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une hausse de la *demande*",
+      "dit": "Cette forte hausse de la demande de liquidité peut s'expliquer par la hausse du crédit bancaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "168 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le Tchad et le Gabon *empruntent*",
+      "dit": "Le Tchad et le Gabon annoncent une demande de titres publics comprise entre 158 et 168 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "103 milliards",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le Tchad cherche *103 milliards*",
+      "dit": "Le Tchad tentera de lever un total de 103 milliards de FCFA au cours de ce mois de décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les taux des crédits restent *inconnus*",
+      "dit": "Pour les clients des banques, le communiqué de la BEAC ne donne aucune information sur les taux."
+    }
+  ]
+}

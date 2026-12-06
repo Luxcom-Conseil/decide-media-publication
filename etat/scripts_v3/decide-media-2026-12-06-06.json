@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "550 milliards de FCFA sont prévus pour les arriérés de l'État en 2027.",
+    "Le projet de budget 2027 compte 550 milliards pour la dette non structurée.",
+    "50 milliards de moins ont été prévus par rapport aux annonces d'octobre."
+  ],
+  "titre": "Arriérés de l'État : 550 milliards",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "550 milliards de *FCFA* pour la dette",
+      "dit": "550 milliards de FCFA sont prévus pour les arriérés de l'État dans le projet de budget 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Selon *Cameroon* Tribune ce 4 décembre",
+      "dit": "Selon Cameroon Tribune ce 4 décembre, ces besoins concernent les arriérés du Trésor et la dette."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2711000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "En plus du service de la *dette*",
+      "dit": "Le projet de loi de finances prévoit ce montant en plus des 2 711 milliards de service de la dette."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "27 octobre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Fin *octobre*, le ministre annonçait 600 milliards",
+      "dit": "Fin octobre, le ministre des Finances Louis Paul Motaze avait annoncé 600 milliards pour la dette."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un écart de 50 *milliards*",
+      "dit": "Cet écart représente 50 milliards de moins qu'en octobre, sans que les montants soient comparables."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "703500000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les restes à payer à *fin* juin",
+      "dit": "À fin juin 2026, les restes à payer du Trésor s'établissaient à 703,5 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Plus de trois *mois* d'attente",
+      "dit": "Selon la Caisse autonome d'amortissement, 83,6 pour cent attendaient un règlement depuis plus de trois mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le budget n'est pas *voté*",
+      "dit": "Le site camer.be rappelle que le budget 2027 n'est pas encore adopté par le Parlement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des chiffres qui restent des *projections*",
+      "dit": "Ces chiffres constituent donc des projections qui peuvent évoluer au cours du débat parlementaire."
+    }
+  ]
+}

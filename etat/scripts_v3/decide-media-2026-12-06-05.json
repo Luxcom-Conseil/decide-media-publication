@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "100 FCFA de taxe par kilo de sucre importé au Cameroun.",
+    "25 FCFA de taxe par kilo de sel importé au Cameroun.",
+    "Un projet de loi de finances 2027 instaure de nouvelles taxes."
+  ],
+  "titre": "Sucre et sel : prélèvement au kilo",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Assemblée nationale du Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "100 FCFA par kilo de *sucre*",
+      "dit": "Le projet de loi de finances 2027 prévoit un prélèvement de 100 FCFA par kilo de sucre importé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 25",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "25 FCFA par kilo de *sel*",
+      "dit": "Un prélèvement de 25 FCFA par kilo est aussi appliqué au sel importé selon Le Bled Parle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Présentation par le Premier *ministre*",
+      "dit": "Le Premier ministre Joseph Dion Ngute a présenté ce texte à l'Assemblée nationale le 3 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Entrée en vigueur le *1er janvier*",
+      "dit": "Ce n'est qu'un projet et le Parlement doit encore l'adopter avant une application le 1er janvier 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Droits d'accises *spécifiques*",
+      "dit": "Cameroon Tribune classe ces prélèvements parmi les droits d'accises spécifiques sur les produits importés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 500",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "500 FCFA pour 5 *kilos*",
+      "dit": "Sur un sac de 5 kilos de sucre importé, le montant atteint 500 FCFA selon un calcul de DECIDE."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun chiffre sur les *prix*",
+      "dit": "Aucune publication ne chiffre l'effet exact sur le prix final payé par le client en boutique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "30 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un fonds de 30 * milliards*",
+      "dit": "Le Bled Parle ajoute qu'un fonds de 30 milliards de FCFA est prévu pour remplacer les importations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Alimenté par d'autres *taxes*",
+      "dit": "Ce fonds serait alimenté par la moitié des recettes des droits sur le riz, le blé et le poisson."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Vote final",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "En attente du vote du *Parlement*",
+      "dit": "La suite dépend du vote du Parlement et du texte final pour confirmer ces montants."
+    }
+  ]
+}
