@@ -1,0 +1,166 @@
+{
+  "accroches": [
+    "Les PME ont généré 65 400 emplois au Cameroun en 2026.",
+    "19 000 PME ont été créées au Cameroun en 2026.",
+    "Les moins de 35 ans créent 42 % des PME au Cameroun."
+  ],
+  "titre": "19 000 PME et 65 400 emplois au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "65 400 *emplois* générés en 2026",
+      "dit": "Les PME ont généré 65 400 emplois au Cameroun en 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "19 000 PME",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "19 000 *PME* créées cette année",
+      "dit": "Selon le gouvernement, 19 000 petites et moyennes entreprises ont été créées cette année."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Assemblée nationale du Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Bilan *présenté* au Parlement",
+      "dit": "Ce bilan a été présenté au Parlement par le Premier ministre pour le programme 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Comptage via les *CFCE*",
+      "dit": "Ce chiffre couvre seulement les créations enregistrées par les Centres de formalités des entreprises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Objectif : 20 000 *PME* en 2027",
+      "dit": "Pour 2027, le gouvernement veut dépasser le cap des 20 000 nouvelles PME."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun *détail* sur la méthode",
+      "dit": "Le texte ne détaille ni les moyens prévus, ni la méthode de comptage des emplois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "42 % créées par les *jeunes*",
+      "dit": "Selon le ministère, la part des PME créées par les moins de 35 ans est passée à 42 % en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "33 % créées par des *femmes*",
+      "dit": "De son côté, la part des entreprises créées par les femmes a atteint 33 % en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "79 % dans le *tertiaire*",
+      "dit": "Près de 79 % des structures suivies par ce ministère travaillent dans le secteur tertiaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *chiffres* 2025 contradictoires",
+      "dit": "Selon EcoMatin, les créations progressent mais les données de 2025 publiées diffèrent."
+    }
+  ]
+}

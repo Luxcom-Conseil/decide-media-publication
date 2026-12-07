@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "Les anciennes pièces de FCFA ne servent plus à payer depuis le 1er novembre 2026.",
+    "L'échange des anciennes pièces de FCFA est gratuit au Cameroun.",
+    "Les pièces de 1958 à 1985 ne sont plus acceptées pour les paiements."
+  ],
+  "titre": "Vieilles pièces : l'échange est gratuit",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Les pièces *ne servent* plus",
+      "dit": "Les anciennes pièces de FCFA ne servent plus à payer depuis le 1er novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 juillet 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Échange gratuit *jusqu'au* 31 juillet",
+      "dit": "Elles peuvent être échangées gratuitement en banque jusqu'au 31 juillet 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 octobre 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La BEAC *continue* jusqu'en octobre",
+      "dit": "L'opération se poursuit ensuite à la BEAC jusqu'au 31 octobre 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La décision *vient* du comité",
+      "dit": "La décision a été prise le 7 octobre par le Comité ministériel de l'UMAC."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Six pays *de* la CEMAC",
+      "dit": "Cette mesure concerne l'ensemble des six pays membres de la communauté."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les gammes *de* 1958 à 1985",
+      "dit": "Sont concernées les pièces des gammes de 1958, 1959, 1971, 1976 et 1985."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les pièces *de* 2006 restent valables",
+      "dit": "En revanche, les pièces des émissions 2006 et 2024 restent totalement valables."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pas besoin *d'avoir* de compte",
+      "dit": "Aucun compte bancaire n'est nécessaire pour effectuer cette opération d'échange."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une identification *demandée* sans compte",
+      "dit": "Une pièce d'identité est demandée pour la traçabilité sans obligation d'ouverture."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus aucun *échange* en novembre",
+      "dit": "À partir du 1er novembre 2027, plus aucun échange ne sera possible."
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "accroches": [
+    "L'État veut racheter les parts de Globeleq en 2027.",
+    "L'État veut finir en 2027 le rachat des parts de Globeleq.",
+    "Le rachat des centrales de Kribi et Dibamba vise 2027."
+  ],
+  "titre": "Rachat des centrales électriques",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Kribi",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "L'État veut racheter *Globeleq* en 2027",
+      "dit": "L'État veut finir en 2027 le rachat des parts de Globeleq dans les centrales de Kribi et Dibamba."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un programme présenté au *Parlement*",
+      "dit": "C'est ce que prévoit le programme 2027 présenté au Parlement par le Premier ministre Joseph Dion Ngute."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Plus de *20 %* des capacités",
+      "dit": "Selon Financial Afrik, ces deux centrales représentent plus de 20 % des capacités du réseau du Sud."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un réseau pour *Yaoundé* et Douala",
+      "dit": "Ce réseau alimente Yaoundé, Douala et la zone industrialo-portuaire de Kribi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Globeleq détient *56 %* du capital",
+      "dit": "Globeleq détient 56 % du capital de KPDC pour la centrale à gaz et de DPDC pour la centrale à fioul."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'État détient les *44 %* restants",
+      "dit": "L'État camerounais détient les 44 % restants et a exercé son droit de préemption en juillet 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "80 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une valorisation d'environ *80 milliards*",
+      "dit": "La valorisation indicative est d'environ 80 milliards de francs CFA selon des sources non officielles."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "36 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une économie de *36 milliards*",
+      "dit": "Un plan ministériel envisage après le rachat une économie de 36 milliards de francs CFA par an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "146 900 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des créances de *146,9 milliards*",
+      "dit": "Les créances commerciales des deux sociétés atteignaient 146,9 milliards de francs CFA fin décembre 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "février 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un redémarrage en *février 2025*",
+      "dit": "La centrale de Kribi avait cessé de produire avant de redémarrer en février 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Agrandir la centrale de *Kribi*",
+      "dit": "Le programme prévoit aussi d'agrandir la centrale de Kribi pour porter sa puissance à 656 mégawatts."
+    }
+  ]
+}

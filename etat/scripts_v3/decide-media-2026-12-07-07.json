@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "Les livraisons de gaz de Bipaga ont baissé de 29,5 % en 2026.",
+    "Le centre de Bipaga a produit 17 000 tonnes de gaz en 2026.",
+    "La bouteille de gaz s'est vendue jusqu'à 15 000 francs en septembre."
+  ],
+  "titre": "Gaz de Bipaga : baisse de production",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Baisse de *29,5 %* pour le gaz",
+      "dit": "Les livraisons de gaz du centre de Bipaga ont reculé de 29,5 % sur les dix premiers mois de 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "24 100",
+        "apres": "17 000",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Production de *17 000* tonnes en 2026",
+      "dit": "Le centre a produit 17 000 tonnes entre janvier et octobre 2026, contre 24 100 tonnes en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un recul de *7 100* tonnes",
+      "dit": "Le recul est de 7 100 tonnes selon des données de la Société nationale des hydrocarbures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "16 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Chiffres relayés en *novembre* 2026",
+      "dit": "Ces chiffres ont été relayés par Investir au Cameroun le 16 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "6500",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prix homologué de *6 500* FCFA",
+      "dit": "La bouteille de 12,5 kg a un prix homologué de 6 500 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "15000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vente jusqu'à *15 000* FCFA",
+      "dit": "En septembre 2026, elle se négociait entre 10 000 et 15 000 FCFA dans le secteur informel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Plus de *83 %* d'importations",
+      "dit": "Le pays dépend des importations avec plus de 83 % de la quantité consommée venue de l'étranger en 2023."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "avril 2024",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Note du ministère des *Finances*",
+      "dit": "Ces chiffres proviennent d'une note de conjoncture du ministère des Finances publiée en avril 2024."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "mai 2019",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sonara arrêtée en *mai* 2019",
+      "dit": "La Société nationale de raffinage a été arrêtée après un incendie survenu en mai 2019."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "fin 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Projet Etinde d'ici *fin* 2027",
+      "dit": "Selon Bowleven, une décision d'investissement pour le projet Etinde n'est pas attendue avant fin 2027."
+    }
+  ]
+}
