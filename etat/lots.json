@@ -24281,10 +24281,14 @@
     "x_buffer": {
       "erreur": "média pas encore en ligne après 300 s : https://luxcom-conseil.github.io/decide-media-publication/2026-12-07/decide-media-2026-12-07-03.mp4",
       "lot": "2026-12-07",
-      "maj": "2026-12-07T07:21:43+00:00",
-      "statut": "echec",
+      "maj": "2026-12-07T10:18:26+00:00",
+      "piste": "principale",
+      "post_id": "6b1687f23697a9e66e17a6b3",
+      "programme_pour": "2026-12-07T17:00:00+01:00",
+      "statut": "programme",
       "tentatives": 1,
-      "titre": "19 000 PME, 65 400 emplois annoncés"
+      "titre": "19 000 PME, 65 400 emplois annoncés",
+      "url": "https://publish.buffer.com/channels/6ad88f9c778b240e2f78d689/schedule"
     },
     "youtube": {
       "lot": "2026-12-07",
@@ -24561,10 +24565,14 @@
     "youtube": {
       "erreur": "youtube : limite d'envoi du jour atteinte (≈ 10 vidéos/jour) — réessai au prochain passage",
       "lot": "2026-12-07",
-      "maj": "2026-12-07T06:43:32+00:00",
-      "statut": "echec",
+      "maj": "2026-12-07T09:58:11+00:00",
+      "piste": "principale",
+      "post_id": "Hi3zrCtSpME",
+      "programme_pour": "2026-12-07T15:30:00+01:00",
+      "statut": "programme",
       "tentatives": 0,
-      "titre": "Gaz : Bipaga recule de 29,5 %"
+      "titre": "Gaz : Bipaga recule de 29,5 %",
+      "url": "https://youtu.be/Hi3zrCtSpME"
     }
   },
   "decide-media-2026-12-07-08": {
@@ -24622,6 +24630,17 @@
       "tentatives": 0,
       "titre": "Subventions étudiantes : comment ça marche",
       "url": "https://publish.buffer.com/channels/6ad88f9c778b240e2f78d689/schedule"
+    },
+    "youtube": {
+      "lot": "2026-12-07",
+      "maj": "2026-12-07T10:06:31+00:00",
+      "piste": "principale",
+      "post_id": "dVgDbc7z4Ck",
+      "programme_pour": "2026-12-07T18:30:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Subventions étudiantes : comment ça marche",
+      "url": "https://youtu.be/dVgDbc7z4Ck"
     }
   },
   "decide-media-2026-12-07-09": {
@@ -24679,6 +24698,17 @@
       "tentatives": 0,
       "titre": "Pétrole tchadien : 28,96 milliards perçus",
       "url": "https://publish.buffer.com/channels/6ad88f9c778b240e2f78d689/schedule"
+    },
+    "youtube": {
+      "lot": "2026-12-07",
+      "maj": "2026-12-07T10:10:39+00:00",
+      "piste": "principale",
+      "post_id": "InENBkoq4rs",
+      "programme_pour": "2026-12-07T21:15:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Pétrole tchadien : 28,96 milliards perçus",
+      "url": "https://youtu.be/InENBkoq4rs"
     }
   },
   "decide-media-2026-12-07-10": {
@@ -24736,6 +24766,17 @@
       "tentatives": 0,
       "titre": "TVA : le remboursement qui tarde",
       "url": "https://publish.buffer.com/channels/6ad88f9c778b240e2f78d689/schedule"
+    },
+    "youtube": {
+      "lot": "2026-12-07",
+      "maj": "2026-12-07T10:14:41+00:00",
+      "piste": "principale",
+      "post_id": "ghimgRcxtL8",
+      "programme_pour": "2026-12-08T08:00:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "TVA : le remboursement qui tarde",
+      "url": "https://youtu.be/ghimgRcxtL8"
     }
   }
 }
