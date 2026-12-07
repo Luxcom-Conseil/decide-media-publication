@@ -1898,181 +1898,13 @@
       "formule": "Révélation",
       "id": "20261207-2100",
       "legende": "Ce petit réflexe te coûte plus cher que tu ne crois.\n\nL'inquiétude pour le lendemain finit toujours par nous voler l'énergie dont nous avons besoin aujourd'hui, que ce soit au bureau, sur un chantier ou dans un commerce.\n\nPour retrouver la paix, essaie cette astuce dès ce soir : pose par écrit tes trois prochaines tâches, confie-les simplement, puis passe à autre chose.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foietravail #developpementpersonnel #sagesse #entrepreneur #vieprofessionnelle",
+      "media_id": "18096579608691449",
+      "publie_le": "2026-12-07T20:02:17+00:00",
       "quand": "2026-12-07T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe te coûte plus cher que tu ne crois."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Travailler avec angoisse peut détruire ta paix intérieure."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu penses devoir t'inquiéter pour demain ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "foietravail",
-          "developpementpersonnel",
-          "sagesse",
-          "entrepreneur",
-          "vieprofessionnelle"
-        ],
-        "legende": "Ce petit réflexe te coûte plus cher que tu ne crois.\n\nL'inquiétude pour le lendemain finit toujours par nous voler l'énergie dont nous avons besoin aujourd'hui, que ce soit au bureau, sur un chantier ou dans un commerce.\n\nPour retrouver la paix, essaie cette astuce dès ce soir : pose par écrit tes trois prochaines tâches, confie-les simplement, puis passe à autre chose.\n\nEt toi, comment vis-tu ta foi au travail ?",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce petit réflexe te coûte plus cher que tu ne crois chaque jour.",
-            "ecran": "Ce réflexe te *coûte* cher",
-            "emoji": "💸",
-            "recherche": "man stressed phone",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu penses déjà aux dossiers du lendemain pendant ton week-end.",
-            "ecran": "Le piège de *demain*",
-            "emoji": "⏳",
-            "recherche": "worried worker desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "L'inquiétude pour demain vole l'énergie dont on a besoin aujourd'hui au travail.",
-            "ecran": "L'énergie *volée*",
-            "emoji": "📉",
-            "recherche": "tired employee office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu arrives fatigué en réunion avec ton patron parce que tu as trop gambergé la veille.",
-            "ecran": "Au *bureau*",
-            "emoji": "💼",
-            "recherche": "business meeting tense",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ou alors sur le chantier, tu n'arrives pas à te concentrer sur la tâche en cours.",
-            "ecran": "Sur le *chantier*",
-            "emoji": "🏗️",
-            "recherche": "construction worker thinking",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Même dans ton commerce, tu penses aux chiffres de la semaine prochaine au lieu de servir le client présent.",
-            "ecran": "Dans le *commerce*",
-            "emoji": "🏪",
-            "recherche": "shopkeeper worried",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La Bible nous invite à changer totalement cette mauvaise habitude dans notre vie professionnelle.",
-            "ecran": "Le principe *biblique*",
-            "emoji": "🧠",
-            "recherche": "open bible light",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Matthieu 6.34 : Ne vous inquiétez donc pas du lendemain; car le lendemain aura soin de lui-même.",
-            "ecran": "Matthieu 6.34",
-            "emoji": "📖",
-            "recherche": "reading bible closeup",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La suite est claire : à chaque jour suffit sa peine. C'est une vraie libération pour nous.",
-            "ecran": "A chaque jour *sa peine*",
-            "emoji": "✅",
-            "recherche": "peaceful worker smiling",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici l'astuce simple à tester dès ce soir pour appliquer cela concrètement.",
-            "ecran": "Écris tes *tâches*",
-            "emoji": "✍️",
-            "recherche": "writing notebook pen",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Le soir, écris les trois tâches de demain, confie-les à Dieu dans une courte prière.",
-            "ecran": "Confie-les dans la *prière*",
-            "emoji": "🙏",
-            "recherche": "praying hands notebook",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Puis arrête d'y penser et profite de ta soirée pour te reposer en toute sérénité.",
-            "ecran": "Arrête d'y *penser*",
-            "emoji": "🛑",
-            "recherche": "relaxing home evening",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ne vous inquiétez donc pas du lendemain, chaque jour suffit sa peine pour avancer.",
-            "ecran": "La paix au *travail*",
-            "emoji": "💡",
-            "recherche": "sunset office window",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Travailler sans angoisse"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "foi_inquietude",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgqPWCSzaZo/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261207-2100.mp4"
     },
     {
@@ -6154,6 +5986,13 @@
       "media_id": "18038727377670039",
       "sujet": "foi_sens_travail",
       "url": "https://www.instagram.com/reel/Dgp-JbSOM1A/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-07",
+      "media_id": "18096579608691449",
+      "sujet": "foi_inquietude",
+      "url": "https://www.instagram.com/reel/DgqPWCSzaZo/"
     }
   ]
 }
