@@ -1866,180 +1866,13 @@
       "formule": "Démasquer",
       "id": "20261207-1230",
       "legende": "Les entreprises utilisent ton environnement pour te faire craquer sans que tu le voies.\n\nNous pensons souvent que l'échec vient d'un manque de volonté. En réalité, notre cadre de vie décide pour nous.\n\nPour réussir, rends les bonnes habitudes visibles et faciles, et cache les mauvaises.\n\nQuelle habitude tu vas cacher dès ce soir dans ta maison ? ðŸ åŸº\n\n#psychologie #developpementpersonnel #habitudes #productivite",
+      "media_id": "18090651977312164",
+      "publie_le": "2026-12-07T11:32:20+00:00",
       "quand": "2026-12-07T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "DÃ©masquer",
-            "texte": "Les entreprises utilisent ton environnement pour te faire craquer."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Compter sur ta seule volontÃ© va ruiner tous tes efforts."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu penses que tu manques de discipline ? C'est faux."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "developpementpersonnel",
-          "habitudes",
-          "productivite"
-        ],
-        "legende": "Les entreprises utilisent ton environnement pour te faire craquer sans que tu le voies.\n\nNous pensons souvent que l'échec vient d'un manque de volonté. En réalité, notre cadre de vie décide pour nous.\n\nPour réussir, rends les bonnes habitudes visibles et faciles, et cache les mauvaises.\n\nQuelle habitude tu vas cacher dès ce soir dans ta maison ? ðŸ åŸº",
-        "question": "Quelle habitude tu vas cacher dès ce soir dans ta maison ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Les entreprises utilisent ton environnement pour te faire craquer sans que tu le voies.",
-            "ecran": "Les entreprises te *manipulent* chaque jour",
-            "emoji": "ðŸ”",
-            "recherche": "person looking at phone",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu penses que c'est de ta faute.",
-            "ecran": "Et le pire arrive *bientÃ´t*",
-            "emoji": "â°",
-            "recherche": "stressed person office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Notre environnement influence nos comportements beaucoup plus que notre simple volontÃ©.",
-            "ecran": "Ton cerveau choisit la *facilitÃ©*",
-            "emoji": "ðŸ§ ",
-            "recherche": "brain thinking digital",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Regarde au bureau ou dans ta cuisine. Le paquet de gÃ¢teaux est toujours sous tes yeux.",
-            "ecran": "Le paquet de gÃ¢teaux en *évidence*",
-            "emoji": "ðŸ¯",
-            "recherche": "woman kitchen cookies",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton tÃ©lÃ©phone est posÃ© juste Ã  cÃ´tÃ© de toi sur la table du salon.",
-            "ecran": "Le tÃ©lÃ©phone toujours Ã  *portÃ©e*",
-            "emoji": "ðŸ“±",
-            "recherche": "man smartphone sofa",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au supermarchÃ©, les produits les plus transformÃ©s sont placÃ©s exactement Ã  hauteur de tes yeux.",
-            "ecran": "Au supermarchÃ© tout est *calculÃ©*",
-            "emoji": "ðŸ›ï¸",
-            "recherche": "supermarket aisle shopping",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu te bats contre ton propre cerveau chaque jour et tu finis par t'épuiser pour rien.",
-            "ecran": "Ce n'est pas un manque de *discipline*",
-            "emoji": "ðŸš«",
-            "recherche": "tired worker desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La solution n'est pas de forcer, mais de modifier ton espace de vie pour gagner.",
-            "ecran": "Il faut changer ta *stratégie*",
-            "emoji": "💡",
-            "recherche": "light bulb idea",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Première étape. Rends la bonne habitude visible et facile à mettre en place.",
-            "ecran": "Rends la bonne habitude *visible*",
-            "emoji": "✅",
-            "recherche": "fresh fruit bowl kitchen",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pose une bouteille d'eau ou un bol de fruits directement sur ton bureau.",
-            "ecran": "Mets les fruits sur la *table*",
-            "emoji": "🍎",
-            "recherche": "water bottle desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxième étape. Rends la mauvaise habitude cachée et le plus difficile possible.",
-            "ecran": "Cache la mauvaise habitude *loin*",
-            "emoji": "❌",
-            "recherche": "hiding snacks cupboard",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Range les gÃ¢teaux au fond d'un placard haut et éteins tes notifications le soir.",
-            "ecran": "Range les tentations dans un *placard*",
-            "emoji": "📦",
-            "recherche": "closed wooden cabinet",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Modifie ton environnement pour que ton cerveau choisisse la bonne option sans effort.",
-            "ecran": "Modifie ton environnement pour *réussir*",
-            "emoji": "🎯",
-            "recherche": "target arrow success",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'environnement dÃ©cide"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "environnement",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgpU8zhum4o/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261207-1230.mp4"
     },
     {
@@ -6496,6 +6329,13 @@
       "media_id": "18174703072462483",
       "sujet": "contraste",
       "url": "https://www.instagram.com/reel/DgnqohHo3Pm/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-07",
+      "media_id": "18090651977312164",
+      "sujet": "environnement",
+      "url": "https://www.instagram.com/reel/DgpU8zhum4o/"
     }
   ]
 }
