@@ -1,0 +1,165 @@
+{
+  "accroches": [
+    "L'inflation dans la zone UEMOA est montée à 2,4 % en octobre 2026.",
+    "La BCEAO garde ses taux directeurs inchangés malgré la hausse des prix.",
+    "Les banques de l'UEMOA doivent doubler leur capital avant fin décembre 2026."
+  ],
+  "titre": "UEMOA : la BCEAO maintient ses taux",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Dakar",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "L'inflation *atteint* 2,4 % en octobre",
+      "dit": "L'inflation dans la zone UEMOA est montée à 2,4 % en octobre 2026."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "La BCEAO *maintient* ses taux",
+      "dit": "Le 2 décembre 2026 à Dakar, la BCEAO a choisi de maintenir ses taux directeurs inchangés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une hausse *rapide* des prix",
+      "dit": "La hausse des prix s'accélère, après 0,4 % au deuxième trimestre et 1,5 % au troisième trimestre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Alimentation et *énergie* augmentent",
+      "dit": "Le gouverneur Jean-Claude Kassi Brou explique ce chiffre par la cherté de l'alimentation et de l'énergie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le coût des *transports* grimpe",
+      "dit": "Les carburants plus chers augmentent aussi le coût des transports et perturbent certains marchés locaux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Tension sur le *détroit* d'Ormuz",
+      "dit": "Selon leFaso.net, les tensions dans le détroit d'Ormuz pèsent mondialement sur le marché des hydrocarbures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "1 %",
+        "apres": "3 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La cible de 3 % *presque* atteinte",
+      "dit": "La banque centrale fixe sa cible d'inflation entre 1 % et 3 % et affirme rester attentive à la situation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une croissance *estimée* à 6 %",
+      "dit": "Dans l'ensemble de l'union, la croissance économique devrait toutefois avoisiner 6 % sur l'année 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les crédits *progressent* de 5,8 %",
+      "dit": "Au troisième trimestre, les crédits accordés à l'économie régionale ont progressé de 5,8 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des taux d'intérêt *stables*",
+      "dit": "Les taux des bons du Trésor sont de 5,6 % et ceux des obligations varient entre 6,5 % et 7 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Échéance au *31 décembre* 2026",
+      "dit": "Les banques de l'union ont jusqu'au 31 décembre 2026 pour appliquer le doublement de leur capital minimum."
+    }
+  ]
+}

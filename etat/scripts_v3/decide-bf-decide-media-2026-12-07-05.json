@@ -1,0 +1,166 @@
+{
+  "accroches": [
+    "La plateforme PI-SPI enregistre 250 000 opérations par jour dans l'UEMOA.",
+    "60 % des paiements sur PI-SPI font moins de 8 000 FCFA.",
+    "La plateforme PI-SPI a dépassé 13 milliards FCFA de transactions."
+  ],
+  "titre": "PI-SPI : 250 000 transactions par jour",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Banque centrale des États de l'Afrique de l'Ouest",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "250 000 *opérations* par jour",
+      "dit": "La plateforme PI-SPI enregistre en moyenne 250 000 opérations par jour dans la zone UEMOA."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Banque centrale des États de l'Afrique de l'Ouest",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Bilan *un mois* après",
+      "dit": "Ce bilan intervient un mois après l'avis de la banque centrale entré en vigueur le 2 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "175 *établissements* partenaires",
+      "dit": "Le réseau rassemble 175 participants comme des banques, des microfinances et des payeurs électroniques."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Burkina Faso | Côte d'Ivoire",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "65 millions de *citoyens*",
+      "dit": "Ces services sont accessibles à plus de 65 millions de citoyens répartis dans les huit pays membres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "8 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Gratuit sous *8 000 FCFA*",
+      "dit": "Dans ce système, le seuil de gratuité pour les usagers est fixé à 8 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "60 % des *opérations*",
+      "dit": "Les envois de 8 000 FCFA ou moins représentent d'ailleurs 60 % de l'ensemble des transactions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Faciliter la *inclusivité*",
+      "dit": "Selon la BCEAO, ces chiffres montrent une avancée concrète pour l'inclusion financière régionale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Burkina Faso",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Trésor public *prêt*",
+      "dit": "Au Burkina Faso, le Trésor public répond maintenant aux exigences techniques pour utiliser la plateforme."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Traitement des *réclamations*",
+      "dit": "De son côté, la banque centrale surveille le réseau pour que les réclamations soient traitées rapidement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "13 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": " Plus de *13 milliards FCFA*",
+      "dit": "Au total, la BCEAO annonce une valeur globale déplacée de plus de 13 milliards FCFA."
+    }
+  ]
+}
