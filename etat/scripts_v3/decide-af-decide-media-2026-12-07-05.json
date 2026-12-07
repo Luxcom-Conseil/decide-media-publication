@@ -1,0 +1,175 @@
+{
+  "accroches": [
+    "La Côte d'Ivoire gagne sept places au classement mondial de l'IDH.",
+    "L'indice de développement humain de la Côte d'Ivoire atteint 0,590 en 2026.",
+    "La Côte d'Ivoire se classe première de l'UEMOA pour son IDH."
+  ],
+  "titre": "Développement humain : la Côte d'Ivoire progresse",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abidjan",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La Côte d'Ivoire gagne *sept places*",
+      "dit": "La Côte d'Ivoire gagne sept places et affiche un indice de développement humain de 0,590."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un indice au *plus haut* depuis 1990",
+      "dit": "C'est son plus haut niveau depuis 1990, selon le Rapport mondial sur le développement humain 2026 du PNUD."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le pays se classe *158e*",
+      "dit": "Le pays se classe 158e sur 193 pays et territoires, d'après un communiqué du ministère ivoirien du Plan et du Développement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Premier pays de *l'UEMOA*",
+      "dit": "La Côte d'Ivoire devient ainsi le premier pays de l'UEMOA pour cet indice."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "0,458",
+        "apres": "0,590",
+        "montant": null,
+        "a": "2010",
+        "b": null,
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Une hausse de *28,8 %*",
+      "dit": "Depuis 2010, l'indice est passé de 0,458 à 0,590, soit une hausse de 28,8 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Au-dessus de la *moyenne*",
+      "dit": "La moyenne de l'Afrique subsaharienne s'établit à 0,578, avec un écart de 0,012 point pour la Côte d'Ivoire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'IDH combine *santé* et éducation",
+      "dit": "L'IDH combine la santé, l'éducation et le revenu pour mesurer le développement des nations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'espérance de vie *progresse*",
+      "dit": "Côté santé, l'espérance de vie à la naissance est passée de 61,9 à 62,3 ans depuis 2023."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Douze ans de *scolarisation*",
+      "dit": "Côté éducation, la durée de scolarisation attendue est passée de 11,6 à 12 ans."
+    }
+  ]
+}

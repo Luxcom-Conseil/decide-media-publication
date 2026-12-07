@@ -1,0 +1,171 @@
+{
+  "accroches": [
+    "En Angola les entreprises devront émettre des factures électroniques dès 2027.",
+    "L'Angola obligera les contribuables à transmettre leurs factures en temps réel.",
+    "L'Angola inscrira d'office les contribuables aux factures électroniques fin 2026."
+  ],
+  "titre": "Angola : factures numériques obligatoires",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "En Angola la *facture* devient numérique",
+      "dit": "En Angola les entreprises du régime général et simplifié devront émettre des factures électroniques dès 2027."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Lubango",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Une *annonce* faite à Lubango",
+      "dit": "L'information a été rappelée à Lubango par un responsable de l'Administration générale des impôts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Mettre à jour les *logiciels*",
+      "dit": "Les logiciels de facturation doivent être mis à jour avant cette échéance de janvier 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Logiciel *certifié* par l'AGT",
+      "dit": "Chaque outil utilisé devra figurer sur la liste officielle des logiciels certifiés par l'administration."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Transmettre les *données* en continu",
+      "dit": "De plus les entreprises devront transmettre leurs données fiscales à l'État en temps réel ou presque."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *code QR* ne suffit pas",
+      "dit": "Selon un économiste cité par l'ANGOP un simple code QR sur une feuille ne constitue pas un document numérique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Inscription *automatique* fin 2026",
+      "dit": "L'administration fiscale inscrira d'office le 31 décembre 2026 les contribuables n'ayant pas adhéré."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "janvier 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les grandes *entreprises* déjà soumises",
+      "dit": "De leur côté les grandes entreprises et les fournisseurs de l'État y sont déjà soumis depuis janvier 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Risque de *pénalités* financières",
+      "dit": "Le non respect de cette règle expose les sociétés à des pénalités et invalide leurs factures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Décret *présidentiel* n° 71/25",
+      "dit": "Ce nouveau cadre légal s'appuie directement sur le décret présidentiel numéro 71 25 du 20 mars."
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "accroches": [
+    "8 000 FCFA par jour sont sans frais pour le mobile money.",
+    "Les envois interopérables de l'UEMOA sont gratuits jusqu'à 8 000 FCFA.",
+    "Jusqu'à 8 000 FCFA par jour, l'envoi mobile money est gratuit."
+  ],
+  "titre": "Mobile money : le seuil sans frais",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Jusqu'à *8 000 FCFA* par jour sans frais",
+      "dit": "8 000 FCFA par jour sont sans frais pour le mobile money dans l'UEMOA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un retrait peut coûter *1 %*",
+      "dit": "Selon Sikafinance, les envois interopérables sont gratuits mais un retrait peut coûter jusqu'à 1 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Avis de la *BCEAO*",
+      "dit": "La Banque centrale des États de l'Afrique de l'Ouest évoque ce seuil dans un communiqué du 4 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Entrée en vigueur le *2 novembre*",
+      "dit": "Cette mesure fait suite à l'entrée en vigueur de son avis sur les transactions de monnaie électronique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": "hausse",
+        "avant": null,
+        "apres": null,
+        "montant": "0,80",
+        "a": null,
+        "b": null,
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Frais plafonnés à *0,80 %*",
+      "dit": "Au-delà de ces 8 000 FCFA par jour, les frais des envois sont plafonnés à 0,80 % hors taxes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des *pratiques* variables selon l'opérateur",
+      "dit": "L'application varie selon l'opérateur et certains taxent la totalité du transfert au-delà du seuil."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*250 000* transactions par jour",
+      "dit": "Au 2 décembre, les opérations interopérables atteignaient environ 250 000 transactions quotidiennes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "13000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *13 milliards*",
+      "dit": "Ce volume représentait plus de 13 milliards de FCFA selon les chiffres communiqués."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Près de *60 %* sous le seuil",
+      "dit": "Près de 60 % du volume des opérations reste actuellement sous le seuil de gratuité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er juin 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Nouveautés au *1er juin 2027*",
+      "dit": "À partir du 1er juin 2027, les conditions des transferts entre pays seront alignées sur le national."
+    }
+  ]
+}
