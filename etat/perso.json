@@ -1882,202 +1882,13 @@
       "formule": "Contre-pied",
       "id": "20261207-1830",
       "legende": "Tu crois travailler pour ton patron ? C'est tout l'inverse !\n\nTravailler uniquement pour la reconnaissance du chef ou des collègues mène souvent à la frustration et à l'épuisement. Quand le regard des autres devient notre seule motivation, on perd le sens de notre effort.\n\nEn appliquant le principe de Colossiens 3.23, nous choisissons de faire chaque tâche avec excellence, comme pour le Seigneur. Dédier sa journée dès le matin et soigner même les dossiers invisibles transforme notre quotidien au bureau.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #motivation #viechretienne #developpementpersonnel",
+      "media_id": "18038727377670039",
+      "publie_le": "2026-12-07T17:32:19+00:00",
       "quand": "2026-12-07T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois travailler pour ton patron ? C'est l'inverse."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Travailler juste pour plaire aux hommes détruit ta motivation."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de travailler pour ton chef tant que tu n'as pas vu ça."
-          }
-        ],
-        "hashtags": [
-          "foiettravail",
-          "motivation",
-          "viechretienne",
-          "developpementpersonnel"
-        ],
-        "legende": "Tu crois travailler pour ton patron ? C'est tout l'inverse !\n\nTravailler uniquement pour la reconnaissance du chef ou des collègues mène souvent à la frustration et à l'épuisement. Quand le regard des autres devient notre seule motivation, on perd le sens de notre effort.\n\nEn appliquant le principe de Colossiens 3.23, nous choisissons de faire chaque tâche avec excellence, comme pour le Seigneur. Dédier sa journée dès le matin et soigner même les dossiers invisibles transforme notre quotidien au bureau.\n\nEt toi, comment vis-tu ta foi au travail ?",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu crois travailler pour ton patron ? C'est tout l'inverse !",
-            "ecran": "Tu *crois* travailler pour ton patron ?",
-            "emoji": "🤯",
-            "recherche": "man stressed office desk",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand tu donnes tout uniquement pour qu'un chef te remarque ou te félicite, tu finis vite épuisé.",
-            "ecran": "Le piège du *regard* des autres",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Le patron ne voit pas tes efforts, un collègue prend le crédit, et tu perds le goût de bien faire.",
-            "ecran": "La *frustration* s'installe au bureau",
-            "emoji": "😮‍💨",
-            "recherche": "corporate worker frustrated computer",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est qu'on finit par bâcler les tâches que personne ne surveille.",
-            "ecran": "Et le pire arrive *bientôt*...",
-            "emoji": "🔥",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais si tu changes ton intention au travail, absolument tout ton quotidien prend une autre dimension.",
-            "ecran": "Un *changement* de perspective radical",
-            "emoji": "💡",
-            "recherche": "happy worker light bulb",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Colossiens 3:23 : « Tout ce que vous faites, faites-le de bon coeur, comme pour le Seigneur et non pour des hommes. »",
-            "ecran": "Colossiens 3:23 : « Tout ce que vous faites, faites-le de bon coeur, comme pour le Seigneur et non pour des hommes. »",
-            "emoji": "📖",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Colossiens chapitre 3 verset 23 nous rappelle que ton travail ne dépend plus seulement des hommes.",
-            "ecran": "Ton *vrai* destinataire change tout",
-            "emoji": "🕊️",
-            "recherche": "man looking peaceful window",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu ne remplis plus ce fichier Excel pour plaire au chef, mais comme une offrande pour Dieu.",
-            "ecran": "Même dans la tâche *ingrate*",
-            "emoji": "🧹",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Pour les hommes",
-            "b": "Pour Dieu",
-            "dit": "La motivation humaine s'éteint vite, alors que servir Dieu donne une énergie inépuisable.",
-            "ecran": "Pour qui *travailles*-tu ?",
-            "emoji": "⚖️",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La qualité de ce que tu accomplis devient une question d'intégrité personnelle et de foi.",
-            "ecran": "Retrouve ton *excellence* personnelle",
-            "emoji": "🚀",
-            "recherche": "confident businessman smiling",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici deux réflexes concrets à appliquer dès demain matin dans ton entreprise ou sur ton chantier.",
-            "ecran": "Mon plan d'action : 1. Dédier sa journée | 2. Faire le dur travail | 3. Soigner le caché",
-            "emoji": "📝",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Avant de commencer ta journée, dédie ton travail à Dieu dans une courte prière.",
-            "ecran": "Un : *dédie* ta journée",
-            "emoji": "1️⃣",
-            "recherche": "man morning coffee reflection",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Fais la tâche la plus ingrate avec le même soin que celle qui se voit de tous.",
-            "ecran": "Deux : soigne *l'invisible*",
-            "emoji": "2️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si les critiques arrivent, tu restes serein parce que tu sais pour qui tu travailles vraiment.",
-            "ecran": "Protège ta *paix* intérieure",
-            "emoji": "🛡️",
-            "recherche": "walking in street calm",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton attitude exemplaire finira toujours par inspirer tes collègues autour de toi au quotidien.",
-            "ecran": "Sois une *lumière* exemplaire",
-            "emoji": "✨",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Travailler comme pour Dieu"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "foi_sens_travail",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dgp-JbSOM1A/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-01/20261207-1830.mp4"
     },
     {
@@ -6336,6 +6147,13 @@
       "media_id": "18090651977312164",
       "sujet": "environnement",
       "url": "https://www.instagram.com/reel/DgpU8zhum4o/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-07",
+      "media_id": "18038727377670039",
+      "sujet": "foi_sens_travail",
+      "url": "https://www.instagram.com/reel/Dgp-JbSOM1A/"
     }
   ]
 }
