@@ -5117,6 +5117,794 @@
       "sujet": "bible_talents",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-06/20261213-1830.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261213-2100.jpg",
+      "format": "long",
+      "formule": "Ordre",
+      "id": "20261213-2100",
+      "legende": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça.\n\nLa négligence au quotidien peut peser lourd dans nos projets. La Bible nous rappelle l'importance de la régularité et du travail bien fait.\n\nPrends le temps de choisir une tâche que tu as tendance à expédier et réalise-la aujourd'hui avec un soin particulier, du début à la fin.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #diligence #organisation #travailbienfait #motivationchrétienne",
+      "quand": "2026-12-13T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe au travail te coûte plus cher que tu ne crois."
+          },
+          {
+            "formule": "Démasquer",
+            "texte": "La négligence au quotidien détruit silencieusement tes projets professionnels."
+          }
+        ],
+        "hashtags": [
+          "foiettravail",
+          "diligence",
+          "organisation",
+          "travailbienfait",
+          "motivationchrétienne"
+        ],
+        "legende": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça.\n\nLa négligence au quotidien peut peser lourd dans nos projets. La Bible nous rappelle l'importance de la régularité et du travail bien fait.\n\nPrends le temps de choisir une tâche que tu as tendance à expédier et réalise-la aujourd'hui avec un soin particulier, du début à la fin.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça.",
+            "ecran": "Arrête de *bâcler* tes tâches",
+            "emoji": "🛑",
+            "recherche": "man working frustrated laptop",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qui arrive quand tu négliges les détails.",
+            "ecran": "La *suite* va te surprendre",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La Bible nous parle d'un principe puissant : la main diligente.",
+            "ecran": "Le principe de la *diligence*",
+            "emoji": "📖",
+            "recherche": "opening old book page",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Celui qui agit d'une main lâche s'appauvrit, Mais la main des diligents enrichit.",
+            "ecran": "Proverbes 10.4",
+            "emoji": "📜",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu envoies un e-mail à la va-vite sans relire, ou tu laisses trainer un dossier.",
+            "ecran": "Au *bureau* tous les jours",
+            "emoji": "🏢",
+            "recherche": "office worker typing keyboard",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu réponds à un client sans faire attention, en pensant que ce n'est pas grave.",
+            "ecran": "Dans ton *commerce*",
+            "emoji": "🛍️",
+            "recherche": "person working retail store",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu finis un travail à moitié pour partir plus vite chez toi le soir.",
+            "ecran": "Sur le *chantier*",
+            "emoji": "🛠️",
+            "recherche": "construction worker site",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Chaque petite négligence finit par détruire la confiance qu'on te porte.",
+            "ecran": "L'impact de la *lâcheté*",
+            "emoji": "⚠️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le travail fait avec soin et constance est honoré et porte du fruit.",
+            "ecran": "La valeur du *soin*",
+            "emoji": "✨",
+            "recherche": "hand craftsman detailed work",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici l'astuce concrète à appliquer dès aujourd'hui dans ton travail.",
+            "ecran": "Méthode : Repérer | Exécuter | Finaliser",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Repère une tâche précise que tu as l'habitude de bâcler au quotidien.",
+            "ecran": "Un. *Choisis* une tâche",
+            "emoji": "1️⃣",
+            "recherche": "person writing notebook checklist",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Mets-toi au travail et traite cette tâche jusqu'au bout, avec rigueur.",
+            "ecran": "Deux. Fais-la *en entier*",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Fais-la avec le plus grand soin, sans la remettre à plus tard.",
+            "ecran": "Trois. Sans *reporter*",
+            "emoji": "3️⃣",
+            "recherche": "focused man working laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Transforme chaque petit effort en habitude durable dans ta journée.",
+            "ecran": "Garde la *constance*",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La main des diligents enrichit.",
+            "ecran": "La main des *diligents* enrichit",
+            "emoji": "🎯",
+            "recherche": "success peaceful worker office",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La main diligente"
+      },
+      "statut": "programme",
+      "sujet": "bible_diligence",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261213-2100.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-1230.jpg",
+      "format": "long",
+      "formule": "Démasquer",
+      "id": "20261214-1230",
+      "legende": "Ton travail actuel cache ta prochaine grande promotion.\n\nMême si tu te retrouves dans un poste que tu n'as pas choisi, ne fais pas le strict minimum. L'histoire de Joseph nous montre qu'en travaillant avec sérieux et fidélité, même dans l'ombre d'une prison, les opportunités finissent par s'ouvrir.\n\nFais ton travail d'aujourd'hui comme si c'était déjà le bon poste. La régularité et la rigueur finissent toujours par porter leurs fruits.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #motivationchrétienne #développementpersonnel #inspiration",
+      "quand": "2026-12-14T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Démasquer",
+            "texte": "Ton travail actuel cache ta prochaine grande promotion."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Négliger ton poste actuel détruit ta crédibilité future."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que ton chef ne voit rien ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "foiettravail",
+          "motivationchrétienne",
+          "développementpersonnel",
+          "inspiration"
+        ],
+        "legende": "Ton travail actuel cache ta prochaine grande promotion.\n\nMême si tu te retrouves dans un poste que tu n'as pas choisi, ne fais pas le strict minimum. L'histoire de Joseph nous montre qu'en travaillant avec sérieux et fidélité, même dans l'ombre d'une prison, les opportunités finissent par s'ouvrir.\n\nFais ton travail d'aujourd'hui comme si c'était déjà le bon poste. La régularité et la rigueur finissent toujours par porter leurs fruits.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton travail actuel cache ta prochaine grande promotion. Laisse-moi t'expliquer pourquoi.",
+            "ecran": "Ton travail cache ta *promotion*",
+            "emoji": "👀",
+            "recherche": "man working office phone",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est qu'on attend souvent le job parfait pour commencer à bien travailler.",
+            "ecran": "Ne sous-estime pas *l'ombre*",
+            "emoji": "⚡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dans la Bible, Joseph a été vendu par ses propres frères puis jeté en prison injustement.",
+            "ecran": "L'exemple de *Joseph*",
+            "emoji": "🏛️",
+            "recherche": "ancient prison cell concept",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Il s'est retrouvé coincé dans un endroit qu'il n'avait absolument pas choisi.",
+            "ecran": "Coincé en *prison*",
+            "emoji": "🔒",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourtant, au lieu de se plaindre, il a fait son travail avec un sérieux exemplaire.",
+            "ecran": "Travailler avec *sérieux*",
+            "emoji": "💼",
+            "recherche": "serious worker writing notes",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Résultat ? Le chef de la prison lui a confié la responsabilité de tous les détenus.",
+            "ecran": "On lui *confie* tout",
+            "emoji": "🔑",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Genèse 39.23 : parce que l'Éternel était avec lui.",
+            "ecran": "Genèse 39.23 : parce que l'Éternel était avec lui.",
+            "emoji": "📖",
+            "recherche": "open bible table",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu es peut-être bloqué dans un bureau mal chauffé, à faire des tâches répétitives.",
+            "ecran": "Au *bureau* aujourd'hui",
+            "emoji": "🖥️",
+            "recherche": "tired corporate worker laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ou sur un chantier difficile, avec un chef qui ne te félicite jamais pour tes efforts.",
+            "ecran": "Sur le *chantier*",
+            "emoji": "🏗️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu te dis que ce n'est pas le job de tes rêves, alors tu fais le strict minimum.",
+            "ecran": "Dans le *commerce*",
+            "emoji": "🛍️",
+            "recherche": "retail seller shop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais la foi t'invite à changer complètement de posture dès aujourd'hui.",
+            "ecran": "Changer d'*attitude*",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici le secret pour débloquer ta situation en trois étapes simples.",
+            "ecran": "L'astuce : Fais-le bien | Sois constant | Reste fidèle",
+            "emoji": "💡",
+            "recherche": "lightbulb idea mind",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Dans ce poste non choisi, travaille comme si c'était déjà le poste idéal.",
+            "ecran": "1. Fais comme si *c'était bon*",
+            "emoji": "1️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Sois irréprochable dans les petites choses. La fidélité finit toujours par se remarquer.",
+            "ecran": "2. La *fidélité* se voit",
+            "emoji": "2️⃣",
+            "recherche": "handshake trust business",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Sois fidèle là où tu es.",
+            "ecran": "Sois *fidèle* là où tu es.",
+            "emoji": "✨",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Fidèle même dans l'ombre"
+      },
+      "statut": "programme",
+      "sujet": "bible_joseph",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-1230.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-1830.jpg",
+      "format": "long",
+      "formule": "Contre-pied",
+      "id": "20261214-1830",
+      "legende": "Tu crois bien expliquer ? Ton cerveau te piège complètement.\n\nQuand tu maîtrises un sujet, ton cerveau oublie ce que ça fait de ne pas savoir. Résultat : tu utilises des mots trop compliqués et tu perds ton interlocuteur.\n\nPour éviter ça, fais toujours relire tes messages importants par quelqu'un qui ne connaît pas ton domaine. S'il ne comprend pas, retravaille ton texte.\n\nAs-tu déjà eu du mal à te faire comprendre au travail ?\n\n#psychologie #communication #travail #developpementpersonnel",
+      "quand": "2026-12-14T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois bien expliquer ? Ton cerveau te piégé complètement."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Savoir trop de choses peut gâcher tous tes projets."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe dans tes messages te coûte tes clients."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "communication",
+          "travail",
+          "developpementpersonnel"
+        ],
+        "legende": "Tu crois bien expliquer ? Ton cerveau te piège complètement.\n\nQuand tu maîtrises un sujet, ton cerveau oublie ce que ça fait de ne pas savoir. Résultat : tu utilises des mots trop compliqués et tu perds ton interlocuteur.\n\nPour éviter ça, fais toujours relire tes messages importants par quelqu'un qui ne connaît pas ton domaine. S'il ne comprend pas, retravaille ton texte.\n\nAs-tu déjà eu du mal à te faire comprendre au travail ?",
+        "question": "As-tu déjà eu du mal à te faire comprendre au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu crois bien expliquer ? Ton cerveau te piège complètement. Et c'est un vrai problème.",
+            "ecran": "Tu crois *bien* expliquer ?",
+            "emoji": "😱",
+            "recherche": "confused person laptop",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Regarde bien cette vidéo, le dernier exemple va te surprendre.",
+            "ecran": "Attends la *suite*",
+            "emoji": "⏳",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ça porte sur un principe simple : la malédiction du savoir. Un vrai piège.",
+            "ecran": "La *malédiction* du savoir",
+            "emoji": "🧠",
+            "recherche": "brain mental idea",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand tu sais quelque chose, ton cerveau efface le souvenir de ton ignorance.",
+            "ecran": "Quand tu *sais*",
+            "emoji": "💼",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Du coup, tu n'arrives plus du tout à imaginer ce que c'est de débuter.",
+            "ecran": "Impossible de *comprendre*",
+            "emoji": "📱",
+            "recherche": "person frustrated phone",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, tu emploies du jargon. Tes collègues hoche la tête sans rien capter.",
+            "ecran": "Au *bureau*",
+            "emoji": "🏢",
+            "recherche": "office meeting explaining",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu envoies un message clair pour toi, mais la personne en face est perdue.",
+            "ecran": "Un *message* flou",
+            "emoji": "🛒",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est pour ça que les plus grands experts font souvent de très mauvais profs.",
+            "ecran": "Les *experts* bloquent",
+            "emoji": "🔥",
+            "recherche": "teacher blackboard frustrated",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si l'autre ne comprend pas, le problème ne vient presque jamais de lui.",
+            "ecran": "Ce n'est *pas* eux",
+            "emoji": "❌",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, il existe une méthode très simple pour corriger ce tir.",
+            "ecran": "Le *réflexe* à avoir",
+            "emoji": "💡",
+            "recherche": "light bulb idea",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Fais relire ton texte par un novice. Deux. S'il bloque, simplifie.",
+            "ecran": "Astuce : Fais relire | Écoute le retour | Simplifie tout",
+            "emoji": "✅",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand on te parle chinois, demande poliment une explication avec des mots simples.",
+            "ecran": "Se *protéger*",
+            "emoji": "🎯",
+            "recherche": "two people talking coffee",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si ton interlocuteur ne comprend pas, c'est ton explication qui manque de clarté.",
+            "ecran": "Si ton interlocuteur ne comprend pas, c'est ton explication qui manque de clarté.",
+            "emoji": "📌",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La malédiction du savoir"
+      },
+      "statut": "programme",
+      "sujet": "malediction",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-1830.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-2100.jpg",
+      "format": "long",
+      "formule": "Révélation",
+      "id": "20261214-2100",
+      "legende": "Ce réflexe d'organisation va sauver tes plus grands projets d'équipe.\n\nFace à un projet immense, la pire erreur est de laisser les tâches floues. Quand tout le monde est responsable de tout, personne ne s'occupe de rien.\n\nInspire-toi de la méthode de Néhémie : découpe le travail et donne à chaque personne la partie qui touche directement son domaine ou son quotidien.\n\nEn responsabilisant chacun là où il se sent concerné, tu avances deux fois plus vite sans épuiser ton équipe.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #leadershipchretien #organisation #gestiondeprojet",
+      "quand": "2026-12-14T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Révélation",
+            "texte": "Ce réflexe d'organisation va sauver tes plus grands projets d'équipe."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Porter tout un projet seul va détruire ton équipe et ton énergie."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de déléguer au hasard tant que tu n'as pas vu ça."
+          }
+        ],
+        "hashtags": [
+          "foiettravail",
+          "leadershipchretien",
+          "organisation",
+          "gestiondeprojet"
+        ],
+        "legende": "Ce réflexe d'organisation va sauver tes plus grands projets d'équipe.\n\nFace à un projet immense, la pire erreur est de laisser les tâches floues. Quand tout le monde est responsable de tout, personne ne s'occupe de rien.\n\nInspire-toi de la méthode de Néhémie : découpe le travail et donne à chaque personne la partie qui touche directement son domaine ou son quotidien.\n\nEn responsabilisant chacun là où il se sent concerné, tu avances deux fois plus vite sans épuiser ton équipe.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce réflexe d'organisation va sauver tes plus grands projets d'équipe.",
+            "ecran": "Sauve tes *grands projets* facilement",
+            "emoji": "💡",
+            "recherche": "man leading business team meeting",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qui se passe quand on donne une tâche trop floue à tout le monde.",
+            "ecran": "Et le *pire* arrive après",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, tu as sûrement déjà vu cette réunion où l'on lance un projet géant sans responsable précis.",
+            "ecran": "Au *bureau* c'est le chaos",
+            "emoji": "🏢",
+            "recherche": "office worker confused laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Résultat : chacun pense que le voisin va s'en occuper, l'énergie s'épuise et rien ne s'avance.",
+            "ecran": "Personne ne *s'investit* vraiment",
+            "emoji": "🤦‍♂️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dans la Bible, Néhémie devait rebâtir une muraille immense avec tout un peuple découragé.",
+            "ecran": "Le principe de *Néhémie*",
+            "emoji": "📖",
+            "recherche": "ancient wall construction history",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Sa stratégie a tout changé : il a confié à chaque famille la portion juste devant sa propre maison.",
+            "ecran": "Chacun devant *sa maison*",
+            "emoji": "🧱",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Nous rebâtîmes la muraille, qui fut partout achevée jusqu'à la moitié de sa hauteur. Néhémie chapitre 4 verset 6.",
+            "ecran": "Néhémie chapitre 4 verset 6",
+            "emoji": "📜",
+            "recherche": "open bible light reading",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourquoi ça marche ? Parce que chacun protège naturellement ce qui le touche directement au quotidien.",
+            "ecran": "Impliqué pour son *propre toit*",
+            "emoji": "❤️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si tu gères un chantier, un commerce ou des dossiers, la règle est exactement la même aujourd'hui.",
+            "ecran": "Dans ton *entreprise* aussi",
+            "emoji": "💼",
+            "recherche": "modern office teamwork project",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Donne à chacun la partie du travail qui a du sens pour lui et qui le concerne de près.",
+            "ecran": "Proximité et *responsabilité*",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici les trois étapes : découpe le projet, attribue selon la proximité, et laisse la pleine responsabilité.",
+            "ecran": "Méthode : 1. Découper | 2. Attribuer | 3. Responsabiliser",
+            "emoji": "✅",
+            "recherche": "writing plan checklist desk",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton équipe se sentira valorisée, parce que chacun sait exactement quelle est sa pierre dans l'édifice.",
+            "ecran": "Un sentiment d'*appartenance*",
+            "emoji": "🤝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En tant que leader ou collègue, cela t'évite de tout porter seul sur tes épaules et de t'épuiser.",
+            "ecran": "Évite la *surcharge*",
+            "emoji": "🛡️",
+            "recherche": "tired businessman desk headache",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour un grand projet, découpe-le en portions claires et donne à chacun la sienne, près de ce qui le concerne.",
+            "ecran": "Une *portion claire* pour chacun",
+            "emoji": "💎",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La méthode de Néhémie"
+      },
+      "statut": "programme",
+      "sujet": "bible_nehemie",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-2100.mp4"
     }
   ],
   "publications": [
