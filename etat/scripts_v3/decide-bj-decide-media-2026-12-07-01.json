@@ -1,0 +1,162 @@
+{
+  "accroches": [
+    "38,13 millions FCFA sont prévus pour fixer le permis à points.",
+    "Le Bénin prépare l'arrivée du futur permis de conduire à points.",
+    "Un essai du permis à points est prévu fin 2027 au Bénin."
+  ],
+  "titre": "Nouveau permis à points au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "38,13 millions FCFA pour le *permis*",
+      "dit": "38,13 millions de FCFA sont prévus pour fixer le barème du futur permis à points au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "10 nov 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le Code *promulgué* le 10 novembre",
+      "dit": "Le nouveau Code de la route a été adopté le 26 octobre 2026 et promulgué le 10 novembre par le président."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Agence nationale des transports terrestres",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "L'ANaTT recrute un *cabinet*",
+      "dit": "L'Agence nationale des transports terrestres a reçu l'autorisation de faire appel à un cabinet spécialisé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "38 130 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un budget de *38,13 millions*",
+      "dit": "Une enveloppe de 38,13 millions de FCFA est prévue pour cette mission d'une durée de quatre mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une étude débutée en *2025*",
+      "dit": "Selon le directeur des Transports de l'ANaTT sur Bip Radio, l'étude a commencé depuis l'année 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Fin 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un essai prévu *fin 2027*",
+      "dit": "Une période d'essai du nouveau dispositif pourrait démarrer vers la fin de l'année 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Connexion avec le numéro *NPI*",
+      "dit": "Les usagers se connecteront avec leur numéro NPI à la plateforme SIGPCB pour suivre leur solde."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Perte de *1 à 6 points*",
+      "dit": "Selon la presse local, une contravention coûtera un à deux points, et un délit entre quatre et six points."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Conclusions attendues dans *4 mois*",
+      "dit": "Le barème exact sera arrêté à la fin des travaux du cabinet, attendus dans un délai de quatre mois."
+    }
+  ]
+}
