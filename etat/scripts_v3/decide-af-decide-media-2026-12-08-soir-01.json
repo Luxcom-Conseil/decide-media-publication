@@ -1,0 +1,181 @@
+{
+  "accroches": [
+    "Au Kenya, la justice annule un pacte de 966 milliards FCFA.",
+    "Au Kenya, l'accord de santé avec les États-Unis est annulé.",
+    "Au Kenya, le partage des données de santé avec Washington est bloqué."
+  ],
+  "titre": "Kenya : la justice annule le pacte américain",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Au Kenya, la justice *annule* 966 milliards",
+      "dit": "Au Kenya, la justice a annulé ce mardi l'accord de santé avec les États-Unis de 966 milliards FCFA."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Nairobi",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un *accord* jugé inconstitutionnel",
+      "dit": "Selon l'AFP, la Haute Cour de Nairobi a aussi jugé inconstitutionnel le pacte sur les données de santé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 décembre 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un texte *signé* fin 2025",
+      "dit": "Ce cadre avait été signé à Washington le 4 décembre 2025 pour une durée de cinq ans."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "966 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Washington *promettait* 966 milliards FCFA",
+      "dit": "Les États-Unis promettaient environ 966 milliards FCFA contre le VIH, le paludisme et la tuberculose."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "513 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le Kenya *devait* verser 513 milliards",
+      "dit": "Selon 3News, le Kenya devait ajouter environ 513 milliards FCFA de dépenses nationales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *Constitution* a été violée",
+      "dit": "La juge retient que le texte a violé la Constitution sur la transparence et l'avis du public."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Absence d'*étude* sur les données",
+      "dit": "L'étude d'impact exigée par la loi sur la protection des données n'a pas été réalisée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'argument de l'*État* a été rejeté",
+      "dit": "Le gouvernement parlait d'un accord non contraignant, mais la cour a rejeté cet argument."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *sursis* de 30 jours refusé",
+      "dit": "L'État demandait un délai de 30 jours, mais la justice a refusé ce sursis d'application."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "juillet 2028",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "5 603 *agents* de santé concernés",
+      "dit": "Le ministère voulait intégrer 5 603 agents de santé payés par les États-Unis d'ici juillet 2028."
+    }
+  ]
+}
