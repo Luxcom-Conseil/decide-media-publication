@@ -1,0 +1,160 @@
+{
+  "accroches": [
+    "Les vidangeurs de fosses ont jusqu'au 11 décembre pour se conformer.",
+    "La date limite pour les vidangeurs est repoussée au 11 décembre.",
+    "Un report est accordé aux structures de vidange de fosses septiques."
+  ],
+  "titre": "Vidange de fosses : nouveau délai",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Date limite : *11 décembre*",
+      "dit": "Les vidangeurs de fosses ont jusqu'au 11 décembre pour se conformer au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "11 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Report de la *date limite*",
+      "dit": "La date initiale était fixée au 30 novembre 2026 pour le dépôt des dossiers d'agrément."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Direction générale du développement urbain",
+        "logo": true,
+        "secours": "Bénin"
+      },
+      "ecran": "Annonce de la *DGDU*",
+      "dit": "Cette décision émane de la Direction générale du développement urbain."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "11 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Onze jours *supplémentaires*",
+      "dit": "Ce report offre un délai de onze jours supplémentaires aux entreprises concernées."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Société de gestion des déchets et de la salubrité",
+        "logo": true,
+        "secours": "Bénin"
+      },
+      "ecran": "Dépôt des *dossiers*",
+      "dit": "Les candidatures sont réceptionnées au siège de la Société de gestion des déchets et de la salubrité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Horaires : 8h - *17h30*",
+      "dit": "Les dépôts s'effectuent chaque jour, de 8 heures à 17 heures 30."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "montre"
+      },
+      "fond": null,
+      "ecran": "Liste des *pièces* disponibles",
+      "dit": "La liste des documents exigés est disponible auprès du service déchets liquides de la société."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Cadre : arrêté n° *0382*",
+      "dit": "Cette procédure de mise en conformité est encadrée par l'arrêté numéro 0382 du 4 décembre 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Après le 11 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Clôture définitive le *11 décembre*",
+      "dit": "Après le vendredi 11 décembre 2026, aucun dossier de candidature ne sera plus accepté."
+    }
+  ]
+}

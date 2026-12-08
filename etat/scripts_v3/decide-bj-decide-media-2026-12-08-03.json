@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "16 250 dossiers de titre foncier sont en instance au Bénin.",
+    "Le Bénin veut apurer 16 250 dossiers fonciers en quatre mois.",
+    "13 740 dossiers fonciers attendent un bornage contradictoire au Bénin."
+  ],
+  "titre": "16 250 dossiers fonciers en quatre mois",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "16 250 dossiers fonciers en *attente*",
+      "dit": "16 250 dossiers de titre foncier sont en instance dans les régies foncières du Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Quatre mois pour tout *régulariser*",
+      "dit": "Le Conseil des ministres a demandé de les apurer en quatre mois au plus ce 2 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un stock détaillé par le *gouvernement*",
+      "dit": "Le gouvernement détaille ce stock avec plusieurs types de dossiers en attente."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "13 740 dossiers",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "13 740 dossiers pour un *bornage*",
+      "dit": "D'abord 13 740 dossiers attendent un bornage contradictoire à cause de difficultés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "510 dossiers",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "510 avis de *préemption*",
+      "dit": "Ensuite 510 dossiers attendent un avis de préemption prévu par le Code foncier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 000 dossiers",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "2 000 certificats *d'enregistrement*",
+      "dit": "Enfin 2 000 dossiers concernent des certificats d'enregistrement cadastral."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le bornage pèse le *plus*",
+      "dit": "Le bornage seul pèse ainsi plus de huit dossiers sur dix dans ce passif."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des contraintes techniques et *administratives*",
+      "dit": "Le compte rendu explique ce blocage par des contraintes techniques et administratives."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un traitement collectif et *accéléré*",
+      "dit": "Pour les résorber, le gouvernement veut un traitement collectif avec des équipes locales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "120 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un plafond de 120 *jours*",
+      "dit": "Selon Banouto, ce délai maximal de cent vingt jours est un plafond pour l'ensemble."
+    }
+  ]
+}
