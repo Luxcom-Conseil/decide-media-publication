@@ -1930,180 +1930,13 @@
       "formule": "Enjeu",
       "id": "20261208-1830",
       "legende": "Abandonner trop tôt peut ruiner tous tes efforts. 📉\n\nPour garder ta motivation intacte, la solution est de rendre ta progression bien visible. Divise tes tâches en petites étapes et coche-les une à une.\n\nQuel est le grand projet que tu vas enfin découper dès aujourd'hui ?\n\n#psychologie #motivation #productivite #objectifs",
+      "media_id": "18023359598990209",
+      "publie_le": "2026-12-08T17:32:44+00:00",
       "quand": "2026-12-08T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Enjeu",
-            "texte": "Abandonner trop tôt peut ruiner tous tes efforts."
-          },
-          {
-            "formule": "Liste",
-            "texte": "3 erreurs qui cassent ta motivation chaque jour."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de voir grand tant que tu n'as pas fait ça."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "motivation",
-          "productivite",
-          "objectifs"
-        ],
-        "legende": "Abandonner trop tôt peut ruiner tous tes efforts. 📉\n\nPour garder ta motivation intacte, la solution est de rendre ta progression bien visible. Divise tes tâches en petites étapes et coche-les une à une.\n\nQuel est le grand projet que tu vas enfin découper dès aujourd'hui ?",
-        "question": "Quel est le grand projet que tu vas enfin découper en étapes dès aujourd'hui ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Abandonner trop tôt peut ruiner tous tes efforts.",
-            "ecran": "Abandonner *trop tôt* ruine tes efforts",
-            "emoji": "🔥",
-            "recherche": "man stressed desk",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu passes à côté de la réussite sans le savoir.",
-            "ecran": "Et le pire, c'est la *suite*.",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Plus tu te rapproches d'un but, plus ton cerveau accélère l'effort.",
-            "ecran": "Ton cerveau adore *finir* ce qui est proche.",
-            "emoji": "🧠",
-            "recherche": "brain glowing",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voir ta progression te donne une dose incroyable de motivation pour terminer.",
-            "ecran": "Voir ta *progression* change tout.",
-            "emoji": "📊",
-            "recherche": "chart progress",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu le vois quand tu remplis ta carte de fidélité chez ton commerçant habituel.",
-            "ecran": "Tu le vois au *supermarché*.",
-            "emoji": "🛒",
-            "recherche": "supermarket shopping",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Plus la carte est remplie, plus tu achètes vite pour obtenir ton cadeau.",
-            "ecran": "Plus c'est *proche*, plus tu cours.",
-            "emoji": "🏃",
-            "recherche": "running fast",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au bureau, c'est la même chose pour tes gros dossiers de la semaine.",
-            "ecran": "Au *bureau*, c'est pareil.",
-            "emoji": "💻",
-            "recherche": "office working",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un grand projet sans repère visuel te décourage avant même de commencer.",
-            "ecran": "Le gros *projet* fait peur.",
-            "emoji": "⏳",
-            "recherche": "hourglass timer",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici ton astuce en trois étapes simples pour tromper ton cerveau.",
-            "ecran": "Découpe et *coche* tes étapes",
-            "emoji": "✅",
-            "recherche": "checklist ticking",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un, découpe ton objectif principal en petites tâches très faciles.",
-            "ecran": "Un. Divise ton *objectif*.",
-            "emoji": "1️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux, trace une ligne ou une barre de progression bien visible.",
-            "ecran": "Deux. Rends-le *visible*.",
-            "emoji": "2️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois, coche chaque case validée pour voir ton avancement en direct.",
-            "ecran": "Trois. Coche chaque *case*.",
-            "emoji": "3️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Une barre qui avance donne envie de finir.",
-            "ecran": "Une barre qui avance donne *envie* de finir.",
-            "emoji": "🎯",
-            "recherche": "target dart",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'effet de gradient d'objectif"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "gradient",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgsjAk4BaIb/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261208-1830.mp4"
     },
     {
@@ -6620,6 +6453,13 @@
       "media_id": "17982422472138134",
       "sujet": "foi_repos",
       "url": "https://www.instagram.com/reel/Dgr5xuUCMXc/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-08",
+      "media_id": "18023359598990209",
+      "sujet": "gradient",
+      "url": "https://www.instagram.com/reel/DgsjAk4BaIb/"
     }
   ]
 }
