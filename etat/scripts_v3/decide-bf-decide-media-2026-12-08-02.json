@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "30 000 FCFA ne sont pas offerts à chaque citoyen burkinabè.",
+    "Une fausse annonce promet 30 000 FCFA pour la fête nationale.",
+    "Le message sur 30 000 FCFA pour la fête est faux."
+  ],
+  "titre": "Fête nationale : le faux cadeau",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "30 000 FCFA non *offerts*",
+      "dit": "30 000 FCFA ne sont pas offerts à chaque citoyen burkinabè pour la fête nationale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune source *officielle*",
+      "dit": "Aucune source officielle ne confirme cette information selon un article publié le 30 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "LeFaso.net classe cette *annonce*",
+      "dit": "Le média LeFaso.net classe cette annonce comme fausse et dénonce un message mensonger."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un renvoi vers une *application*",
+      "dit": "Le message qui circule en ligne renvoie vers une application nommée Go Guru."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un jeu de simulation *économique*",
+      "dit": "D'après LeFaso.net, c'est un jeu de simulation économique qui utilise de la monnaie virtuelle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des sommes non *réelles*",
+      "dit": "Les sommes accumulées dans ce jeu ne sont pas des revenus réels et ne peuvent pas être retirées en espèces."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une mise en *garde*",
+      "dit": "Le 20 août 2024, la Présidence du Faso avait déjà publié une mise en garde contre ces messages."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une subvention de *85 000 FCFA*",
+      "dit": "Le 7 décembre 2024, une prétendue subvention de 85 000 FCFA avait aussi été démentie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les canaux *officiels*",
+      "dit": "Les annonces du chef de l'État passent exclusivement par les canaux officiels de la Présidence."
+    }
+  ]
+}

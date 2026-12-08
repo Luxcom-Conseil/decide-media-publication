@@ -1,0 +1,207 @@
+{
+  "accroches": [
+    "Orange double le débit de la fibre sans hausse de prix.",
+    "La formule fibre Accès passe à 100 Mbps pour 14 900 FCFA.",
+    "L'offre fibre pour ménages Laadia coûte 9 900 FCFA par mois."
+  ],
+  "titre": "Fibre Orange : plus de débit au même prix",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Orange *double* le débit sans hausse",
+      "dit": "Depuis le 2 décembre 2026, les abonnés fibre d'Orange au Burkina Faso ont plus de débit sans payer plus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Changement *automatique* sur la facture",
+      "dit": "Selon LeFaso.net, le changement est automatique et ne modifie pas la facture mensuelle des clients."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "50 Mbps",
+        "apres": "100 Mbps",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Accès : 100 Mbps à *14 900 FCFA*",
+      "dit": "La formule Accès à 14 900 FCFA passe de 50 à 100 Mbps, avec 60 minutes et 2 Go inclus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "75 Mbps",
+        "apres": "150 Mbps",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Découverte : 150 Mbps à *19 900 FCFA*",
+      "dit": "La formule Découverte à 19 900 FCFA passe de 75 à 150 Mbps."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "100 Mbps",
+        "apres": "200 Mbps",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Essentiel : 200 Mbps avec *5 Go*",
+      "dit": "La formule Essentiel passe de 100 à 200 Mbps, avec 5 Go de données mobiles en bonus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "200 Mbps",
+        "apres": "300 Mbps",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Elite : 300 Mbps à *29 900 FCFA*",
+      "dit": "La formule Elite à 29 900 FCFA passe de 200 à 300 Mbps, soit une hausse de débit de 50 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "298 FCFA",
+        "apres": "149 FCFA",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le mégabit passe à *149 FCFA*",
+      "dit": "Sur l'offre Accès, le prix du mégabit par seconde passe de 298 FCFA à 149 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 15 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Passer à Elite coûte *15 000 FCFA*",
+      "dit": "Passer de la formule Accès à l'offre Elite coûte 15 000 FCFA de plus pour 200 Mbps de plus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "9 900",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Offre Laadia : *9 900 FCFA* par mois",
+      "dit": "Pour les ménages, l'offre Laadia propose 20 Mbps pour 9 900 FCFA par mois avec une box à 10 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "250 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Business master à *250 000 FCFA*",
+      "dit": "Pour les entreprises, l'offre Business master à 250 000 FCFA garantit une réparation en 24 heures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Rien à faire",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *démarche* à effectuer",
+      "dit": "L'abonné fibre actuel n'a aucune démarche à faire pour bénéficier du nouveau débit."
+    }
+  ]
+}
