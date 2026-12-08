@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "Le Cameroun attend 500 milliards de FCFA en janvier 2027.",
+    "Le gouvernement prévoit de lever 1 400 milliards de FCFA.",
+    "Quatre-cent-cinquante milliards serviront à apurer les dettes de 2026."
+  ],
+  "titre": "Eurobond : 500 milliards en janvier",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le Cameroun attend *500 milliards* en janvier",
+      "dit": "Le Cameroun attend 500 milliards de FCFA dès janvier 2027 pour son retour sur les marchés internationaux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "500 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une émission de *500 milliards* de FCFA",
+      "dit": "Selon EcoMatin, cette première émission obligataire représente environ 762 millions d'euros."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "14-15 déc. 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des rencontres les *14 et 15* décembre",
+      "dit": "Les banques Citi et JPMorgan et la Société Générale accompagneront les autorités les 14 et 15 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une délégation menée par *Louis Paul Motaze*",
+      "dit": "La délégation sera conduite par Louis Paul Motaze et Paul Tasong selon une annonce du 2 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 400 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Objectif : *1 400 milliards* sur l'exercice",
+      "dit": "Le plan de trésorerie prévoit deux autres levées, de 500 milliards en mai et 400 milliards en septembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "450 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Apurer *450 milliards* de restes à payer",
+      "dit": "Ces fonds serviront d'abord à apurer les restes à payer de l'exercice 2026 dès le début de l'année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "200 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Environ *200 milliards* de dette extérieure",
+      "dit": "S'ajoutent environ 200 milliards de FCFA d'échéances de dette extérieure en janvier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "12 ans en 2029",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Allonger la durée à *12 ans*",
+      "dit": "La stratégie vise à porter la durée moyenne de remboursement de la dette à au moins 12 ans d'ici 2029."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *risque* de surendettement",
+      "dit": "Le taux n'est pas connu, et le Comité national de la dette publique signale un risque de surendettement."
+    }
+  ]
+}

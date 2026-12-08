@@ -1,0 +1,181 @@
+{
+  "accroches": [
+    "Il manque 11 milliards de FCFA chaque mois à Socadel.",
+    "La dette globale de Socadel atteint 1 182 milliards de FCFA.",
+    "Le kilowattheure coûte 130 FCFA mais est vendu 86 FCFA."
+  ],
+  "titre": "Socadel accuse 1 182 milliards de dette",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Il manque *11 milliards* par mois",
+      "dit": "Il manque 11 milliards de FCFA chaque mois à Socadel pour couvrir ses besoins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 182 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une dette de *1 182 milliards*",
+      "dit": "L'entreprise publique annonce une dette globale de 1 182 milliards de FCFA au 4 décembre 2026."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ministère de l'Eau et de l'Énergie",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un trou *plus lourd* que prévu",
+      "dit": "Ce chiffre dépasse de 332 milliards l'estimation faite en mars 2026 par le ministère de l'Énergie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "130",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le courant *vendu sous son coût*",
+      "dit": "Selon Socadel, le kilowattheure coûte 130 FCFA à produire mais est vendu 86 FCFA en moyenne."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "11 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*33 milliards* de recettes mensuelles",
+      "dit": "La société perçoit 33 milliards de FCFA de revenus par mois alors qu'il lui en faut 44 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un manque *qui bloque* le réseau",
+      "dit": "Cette insuffisance de trésorerie limite l'achat de combustible et le matériel pour entretenir le réseau."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "93,8 %",
+        "apres": "23,9 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'État *paye très mal* ses factures",
+      "dit": "À fin août 2026, le taux de recouvrement atteignait 23,9 % auprès du secteur public contre 93,8 % dans le privé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "220 700 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*220,7 milliards* d'impayés publics",
+      "dit": "Socadel revendique ainsi 220,7 milliards de FCFA de créances publiques validées non payées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "935,2 M",
+        "apres": "1 004 M",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La dette d'exploitation *augmente*",
+      "dit": "Sa dette d'exploitation est passée de 935,2 milliards en avril à 1 004 milliards de FCFA fin août 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Fin décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Emprunt *de 260 milliards* fin décembre",
+      "dit": "Pour tenir, l'entreprise cherche à signer un prêt bancaire de 260 milliards de FCFA d'ici la fin du mois."
+    }
+  ]
+}

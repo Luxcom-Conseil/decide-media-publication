@@ -1,0 +1,153 @@
+{
+  "accroches": [
+    "Les entreprises publiques ont perdu 70,6 milliards de FCFA en 2025.",
+    "Le déficit des entreprises publiques atteint 70,6 milliards de FCFA.",
+    "La Sonara affiche une perte de 76,2 milliards de FCFA en 2025."
+  ],
+  "titre": "Déficit des entreprises publiques",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Les entreprises publiques ont perdu *70,6 milliards* de FCFA",
+      "dit": "Les entreprises publiques ont perdu 70,6 milliards de FCFA en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un bénéfice en 2024 devenu *déficit* en 2025",
+      "dit": "Ce résultat contraste avec les bénéfices de 83,8 milliards enregistrés en 2024."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le rapport du *ministère* des Finances",
+      "dit": "Le rapport du ministère des Finances porte sur quarante-six des quarante-neuf entreprises publiques."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "76,2 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La Sonara signe la plus lourde *perte*",
+      "dit": "La Société nationale de raffinage signe la plus lourde perte avec 76,2 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des déficits pour la *CDC* et la Sodecoton",
+      "dit": "La CDC et la Sodecoton affichent des déficits de vingt milliards et de 18,6 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La SNH reste la plus *bénéficiaire*",
+      "dit": "À l'inverse, la Société nationale des hydrocarbures reste la plus bénéficiaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le chiffre d'affaires *progresse*",
+      "dit": "Le chiffre d'affaires progresse de 3,6 pour cent pour atteindre 1 700,8 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "301,1 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les charges de personnel en *hausse*",
+      "dit": "Les charges de personnel augmentent de 5,3 pour cent pour s'établir à 301,1 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un soutien accru de *l'État*",
+      "dit": "Cette dégradation intervient malgré la hausse des subventions d'exploitation de l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 406,1 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les dettes fiscales s'accumulent à *1 406,1 milliards*",
+      "dit": "Les dettes fiscales et sociales continuent de s'accumuler pour atteindre 1 406,1 milliards."
+    }
+  ]
+}

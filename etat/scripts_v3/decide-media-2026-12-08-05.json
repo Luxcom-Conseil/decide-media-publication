@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "Le gouvernement camerounais vise une croissance économique de 3,6 % en 2027.",
+    "Le Cameroun vise une croissance économique de 3,6 % en 2027.",
+    "La croissance économique du Cameroun est visée à 3,6 % en 2027."
+  ],
+  "titre": "Croissance 2027 au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Croissance visée à *3,6 %* en 2027",
+      "dit": "Le gouvernement camerounais vise une croissance économique de 3,6 % en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un gain de *0,1 point* en un an",
+      "dit": "Ce chiffre représente un gain de 0,1 point par rapport aux 3,5 % prévus pour l'année 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Annonce par le *Premier ministre*",
+      "dit": "L'information a été donnée par le Premier ministre Joseph Dion Ngute le 3 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Présentation devant les *députés*",
+      "dit": "Cette annonce a eu lieu lors de la présentation du Programme économique, financier, social et culturel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "3,8 %",
+        "apres": "4 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'activité *hors pétrole* soutient l'économie",
+      "dit": "Selon Financial Afrik, cette trajectoire est soutenue par l'activité hors pétrole estimée entre 3,8 % et 4 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un repli *pétrolier* de 15,4 %",
+      "dit": "Cette estimation intervient malgré un repli pétrolier de 15,4 % enregistré sur la même période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "37 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un plan blé de *37 milliards*",
+      "dit": "Le programme parie sur la production locale avec notamment le démarrage d'un plan triennal blé de 37 milliards de francs CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Quatre *abattoirs* industriels mis en service",
+      "dit": "Quatre abattoirs industriels ont également été mis en service à Maroua, Bamenda, Douala et Yaoundé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "20000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le cap de *20 000 PME* visé",
+      "dit": "Côté industrie et emploi, le programme vise la création de 20 000 nouvelles petites et moyennes entreprises."
+    }
+  ]
+}
