@@ -1914,181 +1914,13 @@
       "formule": "Défi",
       "id": "20261208-1230",
       "legende": "Personne ne m'a jamais expliqué ça, et ça a tout changé.\n\nDans notre vie active, il est facile de culpabiliser dès qu'on s'arrête. Pourtant, le repos n'est pas de la paresse : c'est un commandement biblique essentiel pour notre équilibre.\n\nPrends un vrai jour par semaine pour déconnecter totalement et souffler.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #repos #culpabilite #productivite",
+      "media_id": "17982422472138134",
+      "publie_le": "2026-12-08T11:32:39+00:00",
       "quand": "2026-12-08T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Défi",
-            "texte": "Personne ne m'a jamais expliqué ça, et ça a tout changé."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Travailler sept jours sur sept peut détruire ta santé."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que te reposer c'est de la paresse ? C'est faux."
-          }
-        ],
-        "hashtags": [
-          "travail",
-          "foi",
-          "repos",
-          "culpabilite",
-          "productivite"
-        ],
-        "legende": "Personne ne m'a jamais expliqué ça, et ça a tout changé.\n\nDans notre vie active, il est facile de culpabiliser dès qu'on s'arrête. Pourtant, le repos n'est pas de la paresse : c'est un commandement biblique essentiel pour notre équilibre.\n\nPrends un vrai jour par semaine pour déconnecter totalement et souffler.\n\nEt toi, comment vis-tu ta foi au travail ?",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Personne ne m'a jamais expliqué ça, et ça a tout changé dans mon travail.",
-            "ecran": "Personne ne m'a *jamais* expliqué ça.",
-            "emoji": "🔥",
-            "recherche": "man stressed office",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu penses ne jamais pouvoir t'arrêter sans culpabiliser.",
-            "ecran": "Et le pire, c'est la *fatigue*.",
-            "emoji": "⏰",
-            "recherche": "tired worker desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu réponds aux eMails professionnels le soir, le week-end, sans prendre de vraie pause.",
-            "ecran": "Toujours *connecté* au bureau.",
-            "emoji": "💻",
-            "recherche": "phone working late",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au bureau, sur le chantier ou dans ton commerce, tu enchaînes les journées sans répit.",
-            "ecran": "Toujours en train de *courir*.",
-            "emoji": "🏃",
-            "recherche": "busy person walking",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais la foi nous enseigne une autre voie avec le principe du repos voulu par Dieu.",
-            "ecran": "Le principe *biblique* du repos.",
-            "emoji": "📖",
-            "recherche": "reading bible quiet",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Exode 20.9-10 : Tu travailleras six jours, et tu feras tout ton ouvrage.",
-            "ecran": "Exode vingt, versets neuf à dix.",
-            "emoji": "📜",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais le septième jour est le jour du repos de l'Éternel, ton Dieu.",
-            "ecran": "Le septième *jour* de repos.",
-            "emoji": "🛑",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu ne feras aucun ouvrage, car le repos fait partie du commandement.",
-            "ecran": "Tu ne feras *aucun* ouvrage.",
-            "emoji": "🚫",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Comprends bien ceci : ce repos n'est pas de la paresse, c'est un ordre divin.",
-            "ecran": "Ce n'est pas de la *paresse*.",
-            "emoji": "🙏",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici ton astuce pratique pour appliquer cela dès cette semaine sans stress.",
-            "ecran": "Ton plan pour la *semaine*.",
-            "emoji": "✅",
-            "recherche": "calm planning week",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Premièrement, garde chaque semaine un vrai jour sans travail ni mails professionnels.",
-            "ecran": "Un vrai jour *sans* travail.",
-            "emoji": "📅",
-            "recherche": "calendar weekend rest",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxièmement, utilise ce temps précieux pour Dieu, ta famille et ton corps.",
-            "ecran": "Pour Dieu, la *famille* et ton corps.",
-            "emoji": "👨‍👩‍👧‍👦",
-            "recherche": "family walking happy",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Le repos fait partie du commandement, pas de la paresse.",
-            "ecran": "Le repos est un *commandement*.",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Le repos voulu par Dieu"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "foi_repos",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dgr5xuUCMXc/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261208-1230.mp4"
     },
     {
@@ -6781,6 +6613,13 @@
       "media_id": "18096579608691449",
       "sujet": "foi_inquietude",
       "url": "https://www.instagram.com/reel/DgqPWCSzaZo/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-08",
+      "media_id": "17982422472138134",
+      "sujet": "foi_repos",
+      "url": "https://www.instagram.com/reel/Dgr5xuUCMXc/"
     }
   ]
 }
