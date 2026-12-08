@@ -101,7 +101,11 @@
   "https://www.bfmtv.com/economie/patrimoine/retraite/desindexation-des-pensions-ou-suppression-de-l-abattement-voici-les-efforts-auxquels-doivent-s-attendre-les-retraites-en-cas-de-recours-du-gouvernement-au-49-3-ou-aux-ordonnances-pour-le-budget_AV-202612060056.html",
   "https://www.bfmtv.com/economie/economie-social/finances-publiques/la-roumanie-va-demander-l-aide-de-la-grece-pour-ses-finances-publiques-avec-son-deficit-proche-des-8-le-pire-eleve-de-l-ue-veut-s-inspirer-du-spectaculaire-redressement-grec_AN-202612060273.html",
   "https://www.lefigaro.fr/secteur/high-tech/je-n-ai-pas-dormi-pendant-48-heures-immersion-dans-le-cauchemar-des-petites-entreprises-victimes-de-cyberattaques-20261206",
-  "https://www.franceinfo.fr/replay-radio/info-immobilier/credit-immobilier-avec-la-hausse-des-taux-comment-emprunter-avec-methode_8293148.html#xtor=RSS-3-%5Beconomie%5D"
+  "https://www.franceinfo.fr/replay-radio/info-immobilier/credit-immobilier-avec-la-hausse-des-taux-comment-emprunter-avec-methode_8293148.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/la-redistribution-a-evite-a-4-millions-de-personnes-de-vivre-dans-la-pauvrete-en-2024-en-france-hexagonale_8318736.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/environnement/energie/prix-du-gaz-avec-1-000-euros-de-hausse-en-un-an-est-il-avantageux-de-changer-son-contrat_8319030.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-universite-de-brest-dans-le-finistere-victime-d-une-cyberattaque-les-donnees-de-plus-de-30-000-etudiants-et-personnels-divulguees_8318493.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
+  "https://www.franceinfo.fr/economie/commerce/dordogne-une-dizaine-de-commerces-s-appretent-a-fermer-definitivement-leurs-portes-a-bergerac_8318439.html#xtor=RSS-3-%5Beconomie%5D"
  ],
  "journal": [
   {
@@ -817,6 +821,34 @@
    "code": "2b",
    "nom": "actu-2026-12-07-7-2b",
    "url": "https://www.franceinfo.fr/replay-radio/info-immobilier/credit-immobilier-avec-la-hausse-des-taux-comment-emprunter-avec-methode_8293148.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-08",
+   "creneau": 0,
+   "code": "1c",
+   "nom": "actu-2026-12-08-0-1c",
+   "url": "https://www.franceinfo.fr/economie/la-redistribution-a-evite-a-4-millions-de-personnes-de-vivre-dans-la-pauvrete-en-2024-en-france-hexagonale_8318736.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-08",
+   "creneau": 1,
+   "code": "1a",
+   "nom": "actu-2026-12-08-1-1a",
+   "url": "https://www.franceinfo.fr/environnement/energie/prix-du-gaz-avec-1-000-euros-de-hausse-en-un-an-est-il-avantageux-de-changer-son-contrat_8319030.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-08",
+   "creneau": 4,
+   "code": "4b",
+   "nom": "actu-2026-12-08-4-4b",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-universite-de-brest-dans-le-finistere-victime-d-une-cyberattaque-les-donnees-de-plus-de-30-000-etudiants-et-personnels-divulguees_8318493.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D"
+  },
+  {
+   "jour": "2026-12-08",
+   "creneau": 5,
+   "code": "6b",
+   "nom": "actu-2026-12-08-5-6b",
+   "url": "https://www.franceinfo.fr/economie/commerce/dordogne-une-dizaine-de-commerces-s-appretent-a-fermer-definitivement-leurs-portes-a-bergerac_8318439.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ],
  "programmes": [
@@ -1836,6 +1868,27 @@
    "reseau": "youtube",
    "youtube": "-LMcrVxXhFU",
    "heure": "2026-12-07T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-08",
+   "nom": "actu-2026-12-08-0-1c",
+   "reseau": "youtube",
+   "youtube": "gcCmCPgMSlE",
+   "heure": "2026-12-08T07:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-08",
+   "nom": "actu-2026-12-08-4-4b",
+   "reseau": "youtube",
+   "youtube": "5J5TjPqhV1U",
+   "heure": "2026-12-08T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-08",
+   "nom": "actu-2026-12-08-5-6b",
+   "reseau": "youtube",
+   "youtube": "IclTPTxyGqY",
+   "heure": "2026-12-08T18:00:00+01:00"
   }
  ]
 }
