@@ -25246,10 +25246,14 @@
     "youtube": {
       "erreur": "youtube : limite d'envoi du jour atteinte (≈ 10 vidéos/jour) — réessai au prochain passage",
       "lot": "2026-12-08",
-      "maj": "2026-12-08T06:37:40+00:00",
-      "statut": "echec",
+      "maj": "2026-12-08T10:23:16+00:00",
+      "piste": "principale",
+      "post_id": "iyNNDeuJppM",
+      "programme_pour": "2026-12-08T15:30:00+01:00",
+      "statut": "programme",
       "tentatives": 0,
-      "titre": "Moins de bitume neuf, plus de réparations"
+      "titre": "Moins de bitume neuf, plus de réparations",
+      "url": "https://youtu.be/iyNNDeuJppM"
     }
   },
   "decide-media-2026-12-08-08": {
@@ -25307,6 +25311,17 @@
       "tentatives": 0,
       "titre": "Pensions publiques : qui paie le trou",
       "url": "https://publish.buffer.com/channels/6ad88f9c778b240e2f78d689/schedule"
+    },
+    "youtube": {
+      "lot": "2026-12-08",
+      "maj": "2026-12-08T10:33:53+00:00",
+      "piste": "principale",
+      "post_id": "e0QGCltrnkA",
+      "programme_pour": "2026-12-08T18:30:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Pensions publiques : qui paie le trou",
+      "url": "https://youtu.be/e0QGCltrnkA"
     }
   },
   "decide-media-2026-12-08-09": {
@@ -25364,6 +25379,17 @@
       "tentatives": 0,
       "titre": "Les condamnations de l'État pèsent lourd",
       "url": "https://publish.buffer.com/channels/6ad88f9c778b240e2f78d689/schedule"
+    },
+    "youtube": {
+      "lot": "2026-12-08",
+      "maj": "2026-12-08T10:40:28+00:00",
+      "piste": "principale",
+      "post_id": "qMLCVbccKbs",
+      "programme_pour": "2026-12-08T21:15:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Les condamnations de l'État pèsent lourd",
+      "url": "https://youtu.be/qMLCVbccKbs"
     }
   },
   "decide-media-2026-12-08-10": {
@@ -25421,6 +25447,17 @@
       "tentatives": 0,
       "titre": "Les entreprises publiques repassent au rouge",
       "url": "https://publish.buffer.com/channels/6ad88f9c778b240e2f78d689/schedule"
+    },
+    "youtube": {
+      "lot": "2026-12-08",
+      "maj": "2026-12-08T10:45:19+00:00",
+      "piste": "principale",
+      "post_id": "r_TlQshMarM",
+      "programme_pour": "2026-12-09T08:00:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Les entreprises publiques repassent au rouge",
+      "url": "https://youtu.be/r_TlQshMarM"
     }
   }
 }
