@@ -1,0 +1,186 @@
+{
+  "accroches": [
+    "La Tunisie achète l'huile d'olive directement aux petits agriculteurs dès demain.",
+    "L'État tunisien réceptionne l'huile d'olive des producteurs locaux dès ce mercredi.",
+    "La campagne oléicole 2026-2027 démarre avec un achat direct par l'État."
+  ],
+  "titre": "Huile d'olive : achat direct",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Tunisie",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "La Tunisie *achète* l'huile d'olive",
+      "dit": "La Tunisie achète l'huile d'olive directement aux petits agriculteurs dès ce mercredi 9 décembre 2026."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Office national de l'huile Tunisie",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "L'Office *nationale* ouvre ses portes",
+      "dit": "L'Office national de l'huile entame la réception de la récolte dans ses centres régionaux désignés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Lundi, Mercredi, Vendredi",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ouvert *trois* jours par semaine",
+      "dit": "Les agriculteurs peuvent apporter leur production les lundis, mercredis et vendredis, de 8h à 15h."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Entre *100 kg* et 5 tonnes",
+      "dit": "Chaque producteur peut livrer entre 100 kg et 5 tonnes d'huile dans ces centres de collecte."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "artisan",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Les *papiers* nécessaires pour vendre",
+      "dit": "Pour déposer sa marchandise, l'agriculteur doit présenter une attestation officielle de son activité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Identité et *relevé* bancaire exigés",
+      "dit": "Une copie de la carte d'identité et un relevé d'identité bancaire ou postal sont aussi requis."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *récipients* propres obligatoires",
+      "dit": "Les récipients utilisés doivent être propres, en bon état et jamais servis pour stocker des produits chimiques."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Paiement par *virement* bancaire",
+      "dit": "Le règlement des sommes dues par l'Office s'effectue uniquement par virement bancaire ou postal."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Qualité *évaluée* en laboratoire",
+      "dit": "Le prix d'achat dépend de la qualité de l'huile, vérifiée par analyse après le pesage au centre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Trois *catégories* d'huile d'olive",
+      "dit": "Selon La Presse, trois catégories sont prévues, basées notamment sur les cours du marché international."
+    }
+  ]
+}

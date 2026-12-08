@@ -1,0 +1,211 @@
+{
+  "accroches": [
+    "Le Ghana coupe 89 % de ses exportations d'électricité vers ses voisins.",
+    "Le Ghana suspend ses livraisons d'électricité au Burkina Faso et au Bénin.",
+    "Le Ghana réduit son électricité exportée de 370 MW à 40 MW."
+  ],
+  "titre": "Le Ghana coupe le courant à ses voisins",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Le Ghana *coupe* 89 % d'électricité",
+      "dit": "Le Ghana coupe 89 % de ses exportations d'électricité vers ses pays voisins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "370",
+        "apres": "40",
+        "montant": null,
+        "a": "avant",
+        "b": "après",
+        "texte": "MW",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Les livraisons *chutent* de 370 MW",
+      "dit": "Selon les prévisions d'approvisionnement du 2 décembre, Accra ramène les livraisons de 370 MW à 40 MW."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *déficit* de 331 MW",
+      "dit": "Le pays fait face à un déficit de 331 MW aux heures de pointe, exportations comprises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Burkina Faso",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *Burkina* Faso perd 150 MW",
+      "dit": "Le Burkina Faso perd 150 MW, car ses livraisons d'électricité sont suspendues."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Bénin | Togo",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Bénin et Togo *privés* d'électricité",
+      "dit": "De son côté, la Communauté électrique du Bénin, qui dessert aussi le Togo, voit ses 130 MW ramenés à zéro."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "90",
+        "apres": "40",
+        "montant": null,
+        "a": "avant",
+        "b": "après",
+        "texte": "MW",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "La Côte d'Ivoire *perd* 56 %",
+      "dit": "En Côte d'Ivoire, les volumes d'électricité programmés passent de 90 MW à 40 MW, soit 56 % de moins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1 à 2 semaines",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *centrales* en cours de maintenance",
+      "dit": "Selon Ecofin, des centrales sont en maintenance et doivent rouvrir d'ici une à deux semaines."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "18",
+        "apres": "12",
+        "montant": null,
+        "a": "recommandé",
+        "b": "réel",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Une *réserve* sous le seuil",
+      "dit": "Selon la Commission de l'énergie, la marge de réserve est de 12 %, sous le seuil de 18 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "4283",
+        "apres": "4581",
+        "montant": null,
+        "a": "2025",
+        "b": "2026",
+        "texte": "MW",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Un *pic* de demande en hausse",
+      "dit": "L'institution attendait un pic de demande de 4 581 MW en décembre 2026, contre 4 283 MW en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *dépendance* très forte au Burkina",
+      "dit": "En 2025, le Burkina Faso a importé 1 183,5 GWh d'électricité du Ghana, soit 37 % de ses ressources."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Prochains mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Stockage par *batteries* de 200 MW",
+      "dit": "Un premier projet de stockage par batteries de 200 MW doit être achevé dans les prochains mois."
+    }
+  ]
+}

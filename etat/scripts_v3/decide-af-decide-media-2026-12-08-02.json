@@ -1,0 +1,173 @@
+{
+  "accroches": [
+    "Au Cameroun, 300 milliards de FCFA sont prévus pour les carburants en 2027.",
+    "Le Cameroun consacre 300 milliards de FCFA au soutien des carburants en 2027.",
+    "La loi de finances 2027 au Cameroun prévoit 300 milliards pour les carburants."
+  ],
+  "titre": "Carburants au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Au Cameroun, *300 milliards* pour les carburants",
+      "dit": "Au Cameroun, le projet de budget 2027 prévoit 300 milliards de FCFA pour soutenir les prix des carburants."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Cette *somme* représente 0,8 % du PIB",
+      "dit": "Cette enveloppe équivaut à environ 0,8 % du produit intérieur brut nominal projeté pour 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'objectif est de garder *les prix* actuels",
+      "dit": "Selon Ecofin Agency, l'objectif est de préserver le pouvoir d'achat en maintenant les prix à leur niveau."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "840",
+        "a": null,
+        "b": null,
+        "texte": "FCFA",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'essence coûte *840 FCFA* le litre",
+      "dit": "En 2026, l'essence coûte 840 FCFA le litre, le gasoil 828 FCFA et le pétrole lampant 350 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La subvention aux *carburants* augmente",
+      "dit": "La subvention aux carburants était attendue à 253,74 milliards de FCFA à fin 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": "hausse",
+        "avant": null,
+        "apres": null,
+        "montant": "50 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": "FCFA",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un ajout pour les tarifs de *l'électricité*",
+      "dit": "Le projet de budget ajoute 50 milliards de FCFA pour compenser les tarifs de l'électricité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le baril estimé à *87,39 dollars*",
+      "dit": "Le gouvernement retient l'hypothèse d'un baril à 87,39 dollars en 2027, contre 82 dollars en 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 000 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des subventions de *1 000 milliards* en 2022",
+      "dit": "En 2022, les subventions avaient atteint près de 1 000 milliards de FCFA avec le choc pétrolier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le FMI recommande un mécanisme *automatique*",
+      "dit": "Le Fonds monétaire international recommande un mécanisme automatique de fixation des prix."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Assemblée nationale",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'examen du projet par les *députés*",
+      "dit": "L'examen du projet de loi par les députés doit suivre à l'Assemblée nationale."
+    }
+  ]
+}
