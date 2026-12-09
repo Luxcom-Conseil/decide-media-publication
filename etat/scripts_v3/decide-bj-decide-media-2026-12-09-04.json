@@ -1,0 +1,163 @@
+{
+  "accroches": [
+    "Le coton pèse plus d'un tiers des exportations du Bénin.",
+    "Le coton représente 60,2 milliards FCFA des exportations du Bénin.",
+    "37,3 % des exportations du Bénin viennent du coton."
+  ],
+  "titre": "Le coton au cœur des exportations",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Benin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le coton *pèse* plus d'un tiers",
+      "dit": "Le coton représente plus d'un tiers des exportations du Bénin au troisième trimestre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "60,2",
+        "a": null,
+        "b": null,
+        "texte": "milliards FCFA",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "60,2 *milliards* FCFA de ventes",
+      "dit": "Selon l'INStaD, ces ventes de coton ont rapporté 60,2 milliards FCFA sur la période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "161,3 *milliards* FCFA au total",
+      "dit": "Les exportations totales de marchandises du pays atteignent 161,3 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un recul de 21,6 %",
+      "dit": "Ces chiffres marquent un recul de 21,6 % par rapport au deuxième trimestre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Hausse de 76,8 % sur un an",
+      "dit": "Les exportations progressent toutefois de 76,8 % sur un an selon Bénin Web TV."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "575,3",
+        "a": null,
+        "b": null,
+        "texte": "milliards FCFA",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "575,3 *milliards* en importations",
+      "dit": "Les importations s'élèvent à 575,3 milliards FCFA pour le pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "414",
+        "a": null,
+        "b": null,
+        "texte": "milliards FCFA",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Déficit de 414 *milliards*",
+      "dit": "Le déficit commercial atteint 414 milliards FCFA contre 354,4 milliards au trimestre précédent."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "63 893,9 *tonnes* exportées",
+      "dit": "Au total, 63 893,9 tonnes de coton non cardé ont été exportées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "35,1 % vers le *Bangladesh*",
+      "dit": "Le Bangladesh absorbe 35,1 % des ventes, soit 56,7 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "17,8 % vers l'*Inde*",
+      "dit": "L'Inde représente 17,8 % des achats, essentiellement en soja et en fruits à coque."
+    }
+  ]
+}

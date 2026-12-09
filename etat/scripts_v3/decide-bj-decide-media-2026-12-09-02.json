@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "Les livraisons de courant ghanéen baissent de 89 % aux heures de pointe.",
+    "Le Ghana réduit ses exportations d'électricité vers ses voisins dont le Bénin.",
+    "Les livraisons programmées du Ghana passent de 370 MW à 40 MW."
+  ],
+  "titre": "Électricité ghanéenne en baisse",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ghana",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Baisse de 89 % du courant *ghanéen*",
+      "dit": "Les livraisons de courant ghanéen aux heures de pointe baissent de 89 %, selon des projections du ministère."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "370",
+        "apres": "40",
+        "montant": null,
+        "a": "avant",
+        "b": "après",
+        "texte": "MW",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "De 370 à 40 *MW* prévus",
+      "dit": "Les livraisons programmées vers ses voisins sont ainsi passées de 370 mégawatts à 40 mégawatts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des fournitures réduites hors *pointe*",
+      "dit": "Des fournitures réduites restent toutefois possibles en dehors des heures de pointe."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Bénin | Togo",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *Bénin* et le Togo touchés",
+      "dit": "Cette mesure de restriction touche notamment le Bénin et le Togo selon La Nouvelle Tribune."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Zéro mégawatt pour le réseau *commun*",
+      "dit": "Les prévisions de fourniture ont ramené à zéro les 130 mégawatts destinés au réseau commun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Maintenance des centrales au *Ghana*",
+      "dit": "Le ministère ghanéen de l'Énergie lie ces restrictions à la maintenance de certaines centrales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "3 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Interventions en cours le 3 *décembre*",
+      "dit": "Le 3 décembre, Richmond Rockson a indiqué que des interventions étaient en cours sur plusieurs centrales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Récupérer jusqu'à 600 *MW*",
+      "dit": "Leur achèvement devrait permettre de récupérer entre 500 et 600 mégawatts de capacité de production."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1 à 2 semaines",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Délai d'une à deux *semaines*",
+      "dit": "Cette récupération de capacité est attendue dans un délai d'une à deux semaines selon le ministère."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "7302",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Numéro gratuit 7302 de la *SBEE*",
+      "dit": "Le centre de relation client de la SBEE est accessible gratuitement au 7302 pour tout signalement."
+    }
+  ]
+}

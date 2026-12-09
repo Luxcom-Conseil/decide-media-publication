@@ -1,0 +1,182 @@
+{
+  "accroches": [
+    "Un taux unique de taxe foncière s'applique dans 77 communes du Bénin en 2027.",
+    "La loi de finances 2027 fixe la taxe foncière à 4 % et 6 %.",
+    "Les députés béninois ont adopté la loi de finances 2027 le 8 décembre."
+  ],
+  "titre": "Taxe foncière au Bénin en 2027",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Benin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un taux *unique* au Bénin",
+      "dit": "Un taux unique de taxe foncière s'applique dans 77 communes du Bénin en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "4 % pour le *non bâti*",
+      "dit": "Le taux sera de 4 % pour les propriétés non bâties dès l'année prochaine."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "6 % pour le *bâti*",
+      "dit": "Il sera fixé à 6 % pour les propriétés bâties sur l'ensemble du territoire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "8 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Adopté le *8 décembre*",
+      "dit": "Cette mesure figure dans la loi de finances adoptée le 8 décembre par les députés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Modification du *code*",
+      "dit": "Le texte modifie l'article 159 du Code général des impôts selon les médias locaux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Liberté des *communes*",
+      "dit": "Auparavant, chaque conseil communal choisissait son propre taux dans une fourchette précise."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Comparaison avec *avant*",
+      "dit": "Le nouveau taux unique est plus bas ou plus haut selon les communes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "10",
+        "a": null,
+        "b": null,
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prélèvement de *10 %*",
+      "dit": "L'argent de la taxe revient à la commune après un prélèvement de 10 % pour les frais."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Impact sur la *base*",
+      "dit": "L'effet réel pour chaque propriétaire dépendra de la base d'imposition."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 décembre 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Dispense de *majorations*",
+      "dit": "Les contribuables en règle peuvent être dispensés de majorations en payant intégralement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Obligation de *l'IFU*",
+      "dit": "Ce dispositif d'allégement demande une immatriculation préalable au numéro IFU."
+    }
+  ]
+}
