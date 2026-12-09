@@ -2256,10 +2256,14 @@
     "tiktok_buffer": {
       "erreur": "média pas encore en ligne après 300 s : https://luxcom-conseil.github.io/decide-media-publication/2026-12-09/decide-bf-decide-media-2026-12-09-02.mp4",
       "lot": "2026-12-09",
-      "maj": "2026-12-09T08:53:28+00:00",
-      "statut": "echec",
+      "maj": "2026-12-09T11:11:21+00:00",
+      "piste": "principale",
+      "post_id": "6b19375993670c79de176fdf",
+      "programme_pour": "2026-12-09T14:15:00+00:00",
+      "statut": "programme",
       "tentatives": 1,
-      "titre": "Dédougou vise les 500 lits"
+      "titre": "Dédougou vise les 500 lits",
+      "url": "https://publish.buffer.com/channels/6b03621f8541f09ecb6ab6aa/schedule"
     },
     "youtube_bf": {
       "lot": "2026-12-09",
