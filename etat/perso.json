@@ -1994,181 +1994,13 @@
       "formule": "Contre-pied",
       "id": "20261209-2100",
       "legende": "Tu crois que les gens retiennent tout ? C'est l'inverse.\n\nTon cerveau est ainsi fait qu'il juge une expérience entière uniquement sur son intensité maximale et sur sa toute fin. La moyenne des bons moments ne pèse pas lourd face à une conclusion ratée.\n\nPrends l'habitude de soigner la dernière impression que tu laisses, que ce soit en fin de réunion ou lors d'un échange avec un client. C'est ce détail qui restera gravé dans les mémoires.\n\nQuel est le dernier moment qui t'a marqué cette semaine ? 🧠✨\n\n#psychologie #developpementpersonnel #productivite #travail #cerveau",
+      "media_id": "18478238776139919",
+      "publie_le": "2026-12-09T20:02:15+00:00",
       "quand": "2026-12-09T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que les gens retiennent tout ? C'est l'inverse."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Oublier ce détail peut ruiner tous tes efforts au travail."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ton cerveau te ment sur les souvenirs que tu gardes."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "developpementpersonnel",
-          "productivite",
-          "travail",
-          "cerveau"
-        ],
-        "legende": "Tu crois que les gens retiennent tout ? C'est l'inverse.\n\nTon cerveau est ainsi fait qu'il juge une expérience entière uniquement sur son intensité maximale et sur sa toute fin. La moyenne des bons moments ne pèse pas lourd face à une conclusion ratée.\n\nPrends l'habitude de soigner la dernière impression que tu laisses, que ce soit en fin de réunion ou lors d'un échange avec un client. C'est ce détail qui restera gravé dans les mémoires.\n\nQuel est le dernier moment qui t'a marqué cette semaine ? 🧠✨",
-        "question": "Quel est le dernier moment qui t'a marqué cette semaine ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu crois que les gens retiennent tout de toi ? C'est l'inverse.",
-            "ecran": "Tu *crois* tout retenir ? C'est faux.",
-            "emoji": "🧠",
-            "recherche": "man confused thinking",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que ton cerveau choisit ce qu'il garde en mémoire.",
-            "ecran": "Et le *pire*, c'est la fin.",
-            "emoji": "🔥",
-            "recherche": " stressed office worker",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ça s'appelle la règle du pic et de la fin. Retiens bien ce nom.",
-            "ecran": "La *règle* du pic et fin",
-            "emoji": "🎯",
-            "recherche": "target goal success",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Imagine un super week-end entre amis qui se termine par une grosse dispute sur le parking.",
-            "ecran": "Un super *week-end* gâché",
-            "emoji": "🛒",
-            "recherche": "friends arguing outside",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu ne te rappelleras que de la dispute en rentrant chez toi le dimanche soir.",
-            "ecran": "Tu *oublies* le reste",
-            "emoji": "❌",
-            "recherche": "sad person looking away",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au bureau, c'est pareil lors d'une présentation importante devant ton chef ou un client.",
-            "ecran": "En *rendez-vous* professionnel",
-            "emoji": "💼",
-            "recherche": "business meeting presentation",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Peu importe si le début a été moyen, tout se joue sur les dernières minutes.",
-            "ecran": "Tout se *joue* à la fin",
-            "emoji": "⏳",
-            "recherche": "clock ticking time",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Il juge une expérience sur son moment le plus fort et sur sa fin.",
-            "ecran": "Ton *cerveau* fait le tri",
-            "emoji": "💡",
-            "recherche": "idea light bulb",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici comment utiliser cela pour marquer les esprits dès aujourd'hui.",
-            "ecran": "Soigne *tes* fins",
-            "emoji": "✅",
-            "recherche": "checklist success",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Soigne la fin de tes rendez-vous professionnels ou de tes réunions.",
-            "ecran": "Un. Le *rendez-vous*",
-            "emoji": "🤝",
-            "recherche": "shake hands meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Laisse une impression positive au moment de dire au revoir à un client.",
-            "ecran": "Deux. Le *service*",
-            "emoji": "🎁",
-            "recherche": "giving gift service",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Termine toujours tes projets ou tes journées sur une note agréable.",
-            "ecran": "Trois. L'*événement*",
-            "emoji": "✨",
-            "recherche": "celebration happy event",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Soigne la fin d'un rendez-vous ou d'un service. C'est elle dont on se souviendra.",
-            "ecran": "Soigne *toujours* la fin.",
-            "emoji": "📌",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La règle du pic et de la fin"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "pic_fin",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgvY7XaTPSD/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261209-2100.mp4"
     },
     {
@@ -6562,6 +6394,13 @@
       "media_id": "17942538600122292",
       "sujet": "jesus_charpentier",
       "url": "https://www.instagram.com/reel/DgvHvBKPrc8/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-09",
+      "media_id": "18478238776139919",
+      "sujet": "pic_fin",
+      "url": "https://www.instagram.com/reel/DgvY7XaTPSD/"
     }
   ]
 }
