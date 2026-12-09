@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "453,6 milliards de FCFA de condamnations pèsent sur l'État camerounais.",
+    "L'État doit verser 453,6 milliards de FCFA de condamnations financières.",
+    "Le Cameroun cumule 453,6 milliards de FCFA de condamnations judiciaires."
+  ],
+  "titre": "Condamnations de l'État",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaounde",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "453,6 milliards *de FCFA*",
+      "dit": "453,6 milliards de FCFA de condamnations judiciaires pèsent sur l'État camerounais."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "350 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "350 milliards *pour Sundance*",
+      "dit": "En juillet 2026, l'État a été condamné à verser 350 milliards de FCFA à Sundance Resources."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "51 500 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "51,5 milliards *pour Piccini*",
+      "dit": "Une autre condamnation de 51,5 milliards de FCFA a été prononcée en 2026 pour le groupe Piccini."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "89",
+        "apres": "%",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Deux *affaires majeures*",
+      "dit": "Selon le ministère des Finances, ces deux affaires concentrent près de 89 % du montant total."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "361 200 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "160 *procédures en cours*",
+      "dit": "Pour l'exercice 2026, le ministère recense 160 procédures avec 361,2 milliards de FCFA réclamés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "42 400 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le contrat *de Tollcam*",
+      "dit": "Le montant négocié avec Tollcam après la résiliation du contrat atteint 42,4 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5 500 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Risque pour *un pipeline*",
+      "dit": "Pour un pipeline, Petroleum Product Pipeline SA réclame des dépenses évaluées à 5,5 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "19 070 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Hausse *des dotations*",
+      "dit": "Les dotations initiales ont été revues à 19,07 milliards de FCFA en 2024."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5 580 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un budget *de 5,58 milliards*",
+      "dit": "En 2025, le budget prévu pour payer ces condamnations s'est établi à 5,58 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "138 790 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Stock *des impayés*",
+      "dit": "Le stock partiel de condamnations non payées atteignait 138,79 milliards de FCFA."
+    }
+  ]
+}

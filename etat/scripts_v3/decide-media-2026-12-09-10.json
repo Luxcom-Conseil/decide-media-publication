@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "2 325 267 000 FCFA d'économies mensuelles sont attendues grâce à l'audit.",
+    "L'audit des allocations familiales pourrait générer 2,3 milliards de FCFA par mois.",
+    "L'opération AALFA vise les allocations familiales des agents publics."
+  ],
+  "titre": "Audit des allocations familiales",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "2 325 267 000 FCFA d'*économies*",
+      "dit": "2 325 267 000 FCFA d'économies mensuelles sont attendues grâce à l'audit."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "18 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réunion du comité de *pilotage*",
+      "dit": "C'est le résultat d'une réunion du comité de pilotage tenue le 18 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'opération AALFA lancée en *juin*",
+      "dit": "L'opération AALFA a été lancée le 3 juin 2026 pour auditer ces allocations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "6 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "580 856 actes de *naissance*",
+      "dit": "Six mois après, la collecte a rassemblé 580 856 actes de naissance."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "968 275 attendus",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "123 937 allocataires *recensés*",
+      "dit": "Ces actes proviennent de 123 937 allocataires sur 968 275 actes attendus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Repérer les *anomalies*",
+      "dit": "Les documents sont traités pour repérer les doublons et faux actes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Suppression des enfants *concernés*",
+      "dit": "Dès novembre 2026, la suppression de ces dossiers doit générer les économies."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Recevoir les *réclamations*",
+      "dit": "Une équipe dédiée sera constituée pour recevoir les réclamations pendant deux mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Selon le *ministère*",
+      "dit": "Selon le ministère des Finances, ces montants restent pour l'instant un potentiel."
+    }
+  ]
+}

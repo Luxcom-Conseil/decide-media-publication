@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "L'État vise 625 milliards de FCFA de plus pour 2027.",
+    "Le fisc et la douane devraient encaisser moins en 2026.",
+    "L'État devrait manquer 368 milliards de FCFA de recettes en 2026."
+  ],
+  "titre": "Le fisc vise 625 milliards de plus",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "L'État vise *625 milliards* de plus",
+      "dit": "L'État vise 625 milliards de FCFA de plus en recettes pour 2027 au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 368 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Recettes en *baisse* de 368 milliards",
+      "dit": "En 2026, le fisc et la douane devraient encaisser 368 milliards de moins que prévu."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Présentation du *programme* par le Premier ministre",
+      "dit": "Le 3 décembre, le Premier ministre Joseph Dion Ngute a présenté le programme du gouvernement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4 321,5 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Recettes estimées à *4 321,5 milliards*",
+      "dit": "Le ministère estime les recettes fiscales et douanières à environ 4 321,5 milliards de FCFA pour 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "277,7 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un manque de *277,7 milliards* aux impôts",
+      "dit": "Les impôts intérieurs affichent un manque à gagner de 277,7 milliards de FCFA fin 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 152,9 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Douane estimée à *1 152,9 milliards*",
+      "dit": "Pour la douane, les recettes sont désormais estimées à 1 152,9 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Objectif 2027 en *hausse* de 14,5 %",
+      "dit": "Pour 2027, l'objectif monte à près de 4 947 milliards de FCFA, soit une hausse de 14,5 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "200,6 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Nouvelles mesures de *200,6 milliards*",
+      "dit": "Le rendement des nouvelles mesures de la loi de finances 2027 est estimé à 200,6 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Croissance du *PIB* non pétrolier",
+      "dit": "L'exécutif mise notamment sur une croissance nominale de 6,5 % du produit intérieur brut."
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "accroches": [
+    "La puissance garantie de Memve'ele chute à 20 MW en saison sèche.",
+    "EDC prépare une centrale solaire pour appuyer Memve'ele.",
+    "La puissance de Memve'ele passe de 211 à 20 MW."
+  ],
+  "titre": "Memve'ele : le solaire en renfort",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "La puissance chute à *20 MW* en saison sèche",
+      "dit": "La puissance garantie de Memve'ele chute à 20 MW en saison sèche selon EDC."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La centrale ne livre pas toute sa *puissance*",
+      "dit": "La centrale hydroélectrique de Memve'ele ne livre pas toute sa puissance toute l'année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un appel d'offres publié le *4 décembre*",
+      "dit": "Un avis de sollicitation a été publié le 4 décembre 2026 par l'Agence de régulation des marchés publics."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "EDC envisage une centrale *solaire*",
+      "dit": "Face à cette baisse, EDC envisage une centrale solaire photovoltaïque pour compléter l'installation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le ministre a décrit le *problème*",
+      "dit": "Le ministre de l'Eau et de l'Énergie, Gaston Eloundou Essomba, avait décrit le problème à Douala."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Associer deux sources sur le même *site*",
+      "dit": "Ce projet repose sur l'hybridation, qui consiste à associer deux sources d'énergie sur le même site."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le réservoir a une faible *capacité*",
+      "dit": "Le réservoir possède une faible capacité de stockage avec peu de mètres cubes mobilisables."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "25 mai 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le lancement était prévu en *mai*",
+      "dit": "Le lancement de ces deux procédures était initialement prévu le 25 mai 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les études financées en *2027*",
+      "dit": "Ces études préparatoires seront financées sur le budget propre d'EDC pour l'exercice 2027."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "accroches": [
+    "50 % d'impôt en moins sont prévus pour certaines start-ups au Cameroun.",
+    "Un abattement de 50 % de l'IGS est prévu pour les start-ups.",
+    "Le projet de loi de finances 2027 prévoit un abattement fiscal pour les start-ups."
+  ],
+  "titre": "Start-ups : 50 % d'IGS en moins",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "50 % d'impôt *en moins* pour certaines start-ups",
+      "dit": "50 % d'impôt en moins sont prévus pour certaines start-ups au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un abattement de 50 % de *l'IGS*",
+      "dit": "Un abattement de 50 % de l'impôt général synthétique est inscrit dans le texte."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "5 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pendant cinq ans après la *sortie d'incubation*",
+      "dit": "La mesure s'applique pendant cinq ans après la sortie d'incubation des jeunes entreprises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le projet de *loi de finances 2027*",
+      "dit": "Le projet de loi de finances 2027 prévoit cette disposition, selon EcoMatin le 8 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Modification de l'article 124 ter *du code*",
+      "dit": "Le texte modifie l'article 124 ter du Code général des impôts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pour les technologies de *l'information*",
+      "dit": "Les entreprises concernées œuvrent dans les technologies de l'information et de la communication."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Regroupées en *centres de gestion agréés*",
+      "dit": "Elles doivent être regroupées au sein de structures érigées en centres de gestion agréés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Corriger une différence de *traitement fiscal*",
+      "dit": "La mesure vise à corriger une différence de traitement fiscal par rapport au régime du réel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le gouvernement défend le texte *devant les députés*",
+      "dit": "Le gouvernement défend actuellement le texte devant les députés à l'Assemblée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "137",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La plateforme Startup Cameroun *recense 137 start-ups*",
+      "dit": "La plateforme Startup Cameroun recense actuellement 137 start-ups et 47 structures d'accompagnement."
+    }
+  ]
+}
