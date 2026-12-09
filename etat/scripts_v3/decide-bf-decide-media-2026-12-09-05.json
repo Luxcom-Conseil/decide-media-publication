@@ -1,0 +1,177 @@
+{
+  "accroches": [
+    "95,0 % des emplois au Burkina Faso sont informels.",
+    "Au Burkina Faso 95,0 % des emplois restent informels.",
+    "L'agriculture rassemble 44,9 % des emplois au Burkina Faso."
+  ],
+  "titre": "95,0 % d'emplois informels au Burkina Faso",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "95,0 % des *emplois* sont informels",
+      "dit": "Au Burkina Faso, 95,0 % des emplois sont informels, selon l'Institut national de la statistique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "janvier 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un bilan publié en *janvier 2026*",
+      "dit": "Ce résultat vient de la troisième enquête semestrielle sur l'emploi, publiée en janvier 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Absence de *protection* sociale",
+      "dit": "L'institut classe un travail en informel quand l'employeur ne paie pas de protection sociale ou de congés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un taux d'emploi de *68,9 %*",
+      "dit": "L'enquête menée auprès de 3 681 ménages indique un taux d'emploi de 68,9 % pour les 16 ans ou plus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Bobo-Dioulasso | Ouagadougou",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Chômage plus élevé en *ville*",
+      "dit": "Le chômage touche 6,5 % de la main-d'œuvre, avec 10 % à Bobo-Dioulasso et 7,7 % à Ouagadougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "13,1 % des *femmes* au chômage",
+      "dit": "À Bobo-Dioulasso, 13,1 % des femmes sont au chômage, contre 6,5 % des hommes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "99,7 % dans *l'agriculture*",
+      "dit": "L'informalité est presque totale dans l'agriculture à 99,7 %, et dans le commerce à 98,9 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Premier employeur : *l'agriculture*",
+      "dit": "L'agriculture reste le premier employeur du pays avec 44,9 % des emplois du secteur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "66,4 % travaillent à leur *compte*",
+      "dit": "De son côté, le travail indépendant représente 66,4 % des emplois, contre 14,7 % de salariés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Déficit d'emplois de *16,8 %*",
+      "dit": "Le déficit d'emplois inclut les personnes sans emploi voulant travailler : il est de 16,8 % au niveau national."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 au 24 déc. 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Données récoltées en *décembre 2025*",
+      "dit": "Cette étude de l'INSD a été réalisée lors d'une collecte sur le terrain du 4 au 24 décembre 2025."
+    }
+  ]
+}
