@@ -25927,10 +25927,14 @@
     "youtube": {
       "erreur": "youtube : limite d'envoi du jour atteinte (≈ 10 vidéos/jour) — réessai au prochain passage",
       "lot": "2026-12-09",
-      "maj": "2026-12-09T06:58:00+00:00",
-      "statut": "echec",
+      "maj": "2026-12-09T10:47:10+00:00",
+      "piste": "principale",
+      "post_id": "rdiR3z6Kx-E",
+      "programme_pour": "2026-12-09T15:30:00+01:00",
+      "statut": "programme",
       "tentatives": 0,
-      "titre": "Routes : moins de bitume en 2027"
+      "titre": "Routes : moins de bitume en 2027",
+      "url": "https://youtu.be/rdiR3z6Kx-E"
     }
   },
   "decide-media-2026-12-09-08": {
@@ -25988,6 +25992,17 @@
       "tentatives": 0,
       "titre": "Start-ups : 50 % d'IGS en moins",
       "url": "https://publish.buffer.com/channels/6ad88f9c778b240e2f78d689/schedule"
+    },
+    "youtube": {
+      "lot": "2026-12-09",
+      "maj": "2026-12-09T10:51:18+00:00",
+      "piste": "principale",
+      "post_id": "tleX-BpPpEg",
+      "programme_pour": "2026-12-09T18:30:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Start-ups : 50 % d'IGS en moins",
+      "url": "https://youtu.be/tleX-BpPpEg"
     }
   },
   "decide-media-2026-12-09-09": {
@@ -26045,6 +26060,17 @@
       "tentatives": 0,
       "titre": "Agro-industrie : 50 milliards, sans répartition",
       "url": "https://publish.buffer.com/channels/6ad88f9c778b240e2f78d689/schedule"
+    },
+    "youtube": {
+      "lot": "2026-12-09",
+      "maj": "2026-12-09T10:55:35+00:00",
+      "piste": "principale",
+      "post_id": "CExamAOXlhA",
+      "programme_pour": "2026-12-09T21:15:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Agro-industrie : 50 milliards, sans répartition",
+      "url": "https://youtu.be/CExamAOXlhA"
     }
   },
   "decide-media-2026-12-09-10": {
@@ -26102,6 +26128,17 @@
       "tentatives": 0,
       "titre": "Allocations familiales : l'audit se poursuit",
       "url": "https://publish.buffer.com/channels/6ad88f9c778b240e2f78d689/schedule"
+    },
+    "youtube": {
+      "lot": "2026-12-09",
+      "maj": "2026-12-09T11:03:58+00:00",
+      "piste": "principale",
+      "post_id": "BFKKOPJ-tKM",
+      "programme_pour": "2026-12-10T08:00:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Allocations familiales : l'audit se poursuit",
+      "url": "https://youtu.be/BFKKOPJ-tKM"
     }
   }
 }
