@@ -1978,191 +1978,13 @@
       "formule": "Démasquer",
       "id": "20261209-1830",
       "legende": "On te fait croire que ton travail ordinaire ne sert à rien. Mais la vérité est bien différente.\n\nAvant de commencer son ministère, Jésus a travaillé de ses mains comme charpentier. Cela nous rappelle qu'aucun métier honnête n'est trop petit ou sans valeur aux yeux de Dieu.\n\nQue tu sois au bureau, dans un magasin ou sur un chantier, ton travail de tous les jours est un lieu où Dieu est présent. Regarde tes tâches quotidiennes avec un œil nouveau et accomplis-les avec cœur.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #viechretienne #motivationchretienne #travail",
+      "media_id": "17942538600122292",
+      "publie_le": "2026-12-09T17:32:19+00:00",
       "quand": "2026-12-09T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Démasquer",
-            "texte": "On te fait croire que ton travail ordinaire ne sert à rien."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Mépriser ton métier actuel peut bloquer ton épanouissement spirituel."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que le travail spirituel se fait uniquement à l'église ?"
-          }
-        ],
-        "hashtags": [
-          "foiettravail",
-          "viechretienne",
-          "motivationchretienne",
-          "travail"
-        ],
-        "legende": "On te fait croire que ton travail ordinaire ne sert à rien. Mais la vérité est bien différente.\n\nAvant de commencer son ministère, Jésus a travaillé de ses mains comme charpentier. Cela nous rappelle qu'aucun métier honnête n'est trop petit ou sans valeur aux yeux de Dieu.\n\nQue tu sois au bureau, dans un magasin ou sur un chantier, ton travail de tous les jours est un lieu où Dieu est présent. Regarde tes tâches quotidiennes avec un œil nouveau et accomplis-les avec cœur.\n\nEt toi, comment vis-tu ta foi au travail ?",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "On te fait croire que ton travail ordinaire ne sert à rien.",
-            "ecran": "On te *ment* sur ton travail",
-            "emoji": "👀",
-            "recherche": "man working office computer",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est de penser que Dieu s'intéresse uniquement à ce qui se passe le dimanche.",
-            "ecran": "Le piège de la *routine*",
-            "emoji": "🤯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Avant d'enseigner la foule, Jésus a travaillé de ses propres mains pendant des années.",
-            "ecran": "Jésus était *artisan*",
-            "emoji": "🔨",
-            "recherche": "carpenter working wood",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Marc chapitre 6 verset 3 : N'est-ce pas le charpentier, le fils de Marie, le frère de Jacques, de Joses, de Jude et de Simon?",
-            "ecran": "Marc 6:3",
-            "emoji": "📖",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Cela signifie qu'aucun métier honnête n'est trop petit ou insignifiant aux yeux de Dieu.",
-            "ecran": "Aucun métier n'est *trop petit*",
-            "emoji": "💡",
-            "recherche": "street cleaner morning",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Que tu sois au bureau, sur un chantier, dans un commerce ou en réunion.",
-            "ecran": "Dans ton *quotidien*",
-            "emoji": "🏢",
-            "recherche": "business meeting conversation",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Remplir des tableurs, nettoyer des locaux ou répondre au téléphone a une vraie valeur.",
-            "ecran": "Même les tâches *répétitives*",
-            "emoji": "🧹",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton lieu de travail de tous les jours est un endroit où Dieu est pleinement présent avec toi.",
-            "ecran": "Dieu est *présent*",
-            "emoji": "✨",
-            "recherche": "person typing laptop smiling",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici trois étapes simples pour transformer ta vision du travail au quotidien.",
-            "ecran": "Mon conseil : Change de regard | Fais-le avec cœur | Honore Dieu",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Arrête de dévaloriser tes tâches courantes. Chaque geste bien fait honore le Créateur.",
-            "ecran": "Un. Change de *regard*",
-            "emoji": "1️⃣",
-            "recherche": "focused worker artisan",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Avant de commencer ta journée, rappelle-toi que Jésus connaît l'effort du travail manuel.",
-            "ecran": "Deux. Invite sa *présence*",
-            "emoji": "2️⃣",
-            "recherche": "deep breath worker",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Travaille avec intégrité et amour pour tes collègues et tes clients.",
-            "ecran": "Trois. Vise *l'excellence*",
-            "emoji": "3️⃣",
-            "recherche": "handshake office colleagues",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand tu sers les autres par ton métier, tu glorifies Dieu là où il t'a placé.",
-            "ecran": "Servir avec *dignité*",
-            "emoji": "🤝",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Aucun métier honnête n'est trop petit.",
-            "ecran": "Aucun métier honnête n'est trop petit",
-            "emoji": "💎",
-            "recherche": "sunrise city skyline",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Jésus, un artisan"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "jesus_charpentier",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgvHvBKPrc8/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261209-1830.mp4"
     },
     {
@@ -6733,6 +6555,13 @@
       "media_id": "18234046579327895",
       "sujet": "foi_integrite",
       "url": "https://www.instagram.com/reel/DguekaITqj-/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-09",
+      "media_id": "17942538600122292",
+      "sujet": "jesus_charpentier",
+      "url": "https://www.instagram.com/reel/DgvHvBKPrc8/"
     }
   ]
 }
