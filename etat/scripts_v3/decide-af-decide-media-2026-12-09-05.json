@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "En Afrique du Sud, Johannesburg n'a que 8 jours de trésorerie.",
+    "Johannesburg cumule une dette de 487 milliards FCFA.",
+    "Le redressement de Johannesburg pourrait dépasser un mandat municipal."
+  ],
+  "titre": "Johannesburg : crise financière majeure",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Johannesburg",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Johannesburg a *8 jours* de trésorerie",
+      "dit": "En Afrique du Sud, la ville de Johannesburg n'a de réserves de trésorerie que pour huit jours."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "8 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Seulement *8 jours* de fonctionnement",
+      "dit": "Ce délai concerne le paiement des dépenses de fonctionnement courantes de la municipalité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une annonce du *nouveau maire*",
+      "dit": "Cette annonce a été faite ce 8 décembre par le nouveau maire Herman Mashaba, selon Africanews."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "487 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une dette de *487 milliards* FCFA",
+      "dit": "Selon le média, la ville hérite d'une dette accumulée de 487 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "7 260 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Crise d'infrastructure *géante*",
+      "dit": "La crise des infrastructures de la municipalité est estimée à 7 260 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réduire les *dépenses*",
+      "dit": "La priorité affichée par la mairie est de réduire principalement les dépenses superflues."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Recouvrer les *impayés*",
+      "dit": "La municipalité prévoit également de recouvrer les milliards de dettes municipales impayées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Plus d'un mandat",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un redressement *très long*",
+      "dit": "Le maire indique que redresser cette gestion pourrait prendre plus longtemps qu'un seul mandat."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "7 ans après",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Herman Mashaba *de retour*",
+      "dit": "Herman Mashaba redevient le maire de la ville sept ans après son premier mandat."
+    }
+  ]
+}

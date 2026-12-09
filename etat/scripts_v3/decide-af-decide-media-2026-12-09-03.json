@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "Le Kenya a lancé sa production commerciale de pétrole brut.",
+    "Des camions transportent le pétrole kényan vers le port de Mombasa.",
+    "Le Kenya diversifie ses exportations avec le pétrole de Turkana."
+  ],
+  "titre": "Le Kenya lance sa production de pétrole",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Kenya",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le Kenya lance son *pétrole*",
+      "dit": "Le Kenya a lancé sa production commerciale de pétrole brut le 2 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Premiers camions vers *Mombasa*",
+      "dit": "Les premiers camions de brut sont partis du nord-ouest vers le port de Mombasa."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Gisement de South *Lokichar*",
+      "dit": "Le gisement se trouve dans le bassin de South Lokichar, dans le comté de Turkana."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Projet dirigé par *Gulf Energy*",
+      "dit": "Le projet est dirigé par Gulf Energy, une société kényane qui a racheté les parts de Tullow Oil."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Objectif de 20 000 *barils*",
+      "dit": "La production doit démarrer à 20 000 barils par jour avant d'augmenter."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Moins dépendre de *l'agriculture*",
+      "dit": "Selon Africanews, le pays espère ainsi moins dépendre de ses exportations agricoles."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vers une raffinerie *locale*",
+      "dit": "Le président William Ruto ajoute que le pays aura aussi besoin d'une raffinerie locale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Projet de *Dangote Industries*",
+      "dit": "Le Kenya devrait fournir du brut à une raffinerie de Dangote Industries en construction."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plaintes des *habitants*",
+      "dit": "Des habitants du Turkana se plaignent de dégâts sur l'environnement pendant l'exploration."
+    }
+  ]
+}
