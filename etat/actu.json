@@ -105,7 +105,15 @@
   "https://www.franceinfo.fr/economie/la-redistribution-a-evite-a-4-millions-de-personnes-de-vivre-dans-la-pauvrete-en-2024-en-france-hexagonale_8318736.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.franceinfo.fr/environnement/energie/prix-du-gaz-avec-1-000-euros-de-hausse-en-un-an-est-il-avantageux-de-changer-son-contrat_8319030.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-universite-de-brest-dans-le-finistere-victime-d-une-cyberattaque-les-donnees-de-plus-de-30-000-etudiants-et-personnels-divulguees_8318493.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
-  "https://www.franceinfo.fr/economie/commerce/dordogne-une-dizaine-de-commerces-s-appretent-a-fermer-definitivement-leurs-portes-a-bergerac_8318439.html#xtor=RSS-3-%5Beconomie%5D"
+  "https://www.franceinfo.fr/economie/commerce/dordogne-une-dizaine-de-commerces-s-appretent-a-fermer-definitivement-leurs-portes-a-bergerac_8318439.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/transports/une-americaine-depense-1-250-euros-sur-uber-pour-rejoindre-paris-depuis-saint-malo-record-de-la-course-la-plus-chere-en-2026_8320245.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/commerce/pour-depanner-ou-pour-la-pause-du-midi-la-revanche-des-superettes-dans-les-centres-villes_8320293.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.lefigaro.fr/economie/comment-les-escrocs-profitent-du-gout-retrouve-des-francais-pour-la-bourse-et-les-cryptomonnaies-20261208",
+  "https://www.lefigaro.fr/conjoncture/pieces-de-monnaie-victor-hugo-va-remplacer-marianne-sur-les-pieces-d-un-deux-et-cinq-centimes-debut-2027-20261208",
+  "https://www.20minutes.fr/economie/retraite/4268587-20261208-budget-2027-toutes-retraites-revalorisees-abattement-fiscal-legerement-plafonne?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/economie/4268426-20261207-tabac-b-celebre-marque-ocb-signifie-bollore-spoil-oui?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/l-union-europeenne-accuse-meta-de-ne-pas-proteger-les-utilisateurs-de-facebook-et-instagram-contre-les-arnaques-en-ligne_8312832.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
+  "https://www.franceinfo.fr/replay-radio/la-question-des-informes/lfi-veut-construire-400-000-logements-par-an-dont-200-000-logements-publics_8296938.html#xtor=RSS-3-%5Beconomie%5D"
  ],
  "journal": [
   {
@@ -849,6 +857,62 @@
    "code": "6b",
    "nom": "actu-2026-12-08-5-6b",
    "url": "https://www.franceinfo.fr/economie/commerce/dordogne-une-dizaine-de-commerces-s-appretent-a-fermer-definitivement-leurs-portes-a-bergerac_8318439.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-09",
+   "creneau": 0,
+   "code": "1b",
+   "nom": "actu-2026-12-09-0-1b",
+   "url": "https://www.franceinfo.fr/economie/transports/une-americaine-depense-1-250-euros-sur-uber-pour-rejoindre-paris-depuis-saint-malo-record-de-la-course-la-plus-chere-en-2026_8320245.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-09",
+   "creneau": 1,
+   "code": "1c",
+   "nom": "actu-2026-12-09-1-1c",
+   "url": "https://www.franceinfo.fr/economie/commerce/pour-depanner-ou-pour-la-pause-du-midi-la-revanche-des-superettes-dans-les-centres-villes_8320293.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-09",
+   "creneau": 2,
+   "code": "6c",
+   "nom": "actu-2026-12-09-2-6c",
+   "url": "https://www.lefigaro.fr/economie/comment-les-escrocs-profitent-du-gout-retrouve-des-francais-pour-la-bourse-et-les-cryptomonnaies-20261208"
+  },
+  {
+   "jour": "2026-12-09",
+   "creneau": 3,
+   "code": "5a",
+   "nom": "actu-2026-12-09-3-5a",
+   "url": "https://www.lefigaro.fr/conjoncture/pieces-de-monnaie-victor-hugo-va-remplacer-marianne-sur-les-pieces-d-un-deux-et-cinq-centimes-debut-2027-20261208"
+  },
+  {
+   "jour": "2026-12-09",
+   "creneau": 4,
+   "code": "2b",
+   "nom": "actu-2026-12-09-4-2b",
+   "url": "https://www.20minutes.fr/economie/retraite/4268587-20261208-budget-2027-toutes-retraites-revalorisees-abattement-fiscal-legerement-plafonne?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-09",
+   "creneau": 5,
+   "code": "3b",
+   "nom": "actu-2026-12-09-5-3b",
+   "url": "https://www.20minutes.fr/economie/4268426-20261207-tabac-b-celebre-marque-ocb-signifie-bollore-spoil-oui?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-09",
+   "creneau": 6,
+   "code": "4c",
+   "nom": "actu-2026-12-09-6-4c",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/l-union-europeenne-accuse-meta-de-ne-pas-proteger-les-utilisateurs-de-facebook-et-instagram-contre-les-arnaques-en-ligne_8312832.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D"
+  },
+  {
+   "jour": "2026-12-09",
+   "creneau": 7,
+   "code": "2a",
+   "nom": "actu-2026-12-09-7-2a",
+   "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/lfi-veut-construire-400-000-logements-par-an-dont-200-000-logements-publics_8296938.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ],
  "programmes": [
