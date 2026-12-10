@@ -1,0 +1,152 @@
+{
+  "accroches": [
+    "Le Ghana réduit ses ventes d'électricité de 370 à 40 mégawatts.",
+    "Les livraisons ghanéennes d'électricité aux heures de pointe sont arrêtées.",
+    "Le Ghana coupe totalement l'électricité programmée vers le Burkina Faso."
+  ],
+  "titre": "Électricité : le Ghana réduit ses ventes",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Le Ghana *réduit* son électricité",
+      "dit": "Les ventes d'électricité du Ghana vers ses voisins chutent de 370 à 40 mégawatts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "370 MW",
+        "apres": "40 MW",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "De 370 à *40 MW*",
+      "dit": "Selon Wakat Séra, cette baisse s'explique par des travaux de maintenance sur les installations ghanéennes."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Burkina Faso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Livraisons *suspendues* vers le Burkina",
+      "dit": "Les livraisons programmées aux heures de pointe sont arrêtées vers le Burkina Faso, le Bénin et le Togo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*Baisse* de plus de la moitié",
+      "dit": "De son côté, la Côte d'Ivoire subit une baisse de plus de la moitié de ses volumes d'électricité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*150 MW* suspendus à la Sonabel",
+      "dit": "Sikafinance rapporte que les livraisons à la Sonabel, prévues à 150 mégawatts, ont été suspendues."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Priorité à la *consommation* locale",
+      "dit": "Wakat Séra précise que les autorités ghanéennes entendent donner la priorité à leur consommation nationale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "331 MW",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *déficit* de 331 MW",
+      "dit": "Selon Lefaso.net, la Commission de l'énergie du Ghana prévoit un déficit de production de 331 mégawatts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*37 %* de l'électricité burkinabè",
+      "dit": "Sikafinance rappelle que le Burkina a importé 37 % de ses ressources électriques du Ghana en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1 à 2 semaines",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Travaux de *1 à 2 semaines*",
+      "dit": "Selon le ministère ghanéen de l'Énergie, les travaux doivent durer une à deux semaines."
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "accroches": [
+    "Les factures dues par l'État sont inférieures à 100 milliards FCFA.",
+    "Les arriérés d'État sont passés de 400 à 200 milliards FCFA.",
+    "L'État a dépassé son objectif de recouvrement de 100 milliards FCFA."
+  ],
+  "titre": "Burkina Faso : baisse des impayés de l'État",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Les impayés de l'État *baissent* sous 100 milliards",
+      "dit": "Au Burkina Faso, les factures non réglées par l'État représentent un encours inférieur à 100 milliards FCFA."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Annonce officielle ce *7 décembre* 2026",
+      "dit": "Le ministre de l'Économie, Aboubakar Nacanabo, l'a déclaré le lundi 7 décembre 2026 lors d'une cérémonie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des factures datant d'*octobre* 2026",
+      "dit": "Selon le compte rendu publié par Lefaso.net, ces factures impayées les plus anciennes remontent à octobre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les arriérés *divisés* par deux",
+      "dit": "À titre de comparaison, les arriérés de l'État s'élevaient à 400 milliards FCFA il y a deux ans."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "200 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un encours de *200 milliards* l'an dernier",
+      "dit": "L'année dernière, ce montant d'impayés avait déjà reculé pour atteindre environ 200 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "100 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'objectif de recouvrement *dépassé*",
+      "dit": "De plus, l'objectif de recouvrement des recettes est dépassé de près de 100 milliards FCFA en décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 3 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les péages en *hausse* de 3 milliards",
+      "dit": "De son côté, l'Agence de gestion des péages dépasse elle aussi son objectif initial de près de 3 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Loi 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Préparation de la *loi de finances* 2027",
+      "dit": "Parmi les chantiers de fin d'année, le ministère prépare la loi de finances 2027 et l'étude Burkina 2060."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *détails* non précisés par le média",
+      "dit": "Le média Lefaso.net précise toutefois que le total exact des recettes encaissées n'a pas été communiqué."
+    }
+  ]
+}

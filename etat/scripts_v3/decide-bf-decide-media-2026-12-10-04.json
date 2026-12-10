@@ -1,0 +1,151 @@
+{
+  "accroches": [
+    "76 % de vaccins contre la peste animale dans le Koulsé.",
+    "Plus de 61 000 têtes vaccinées dans la commune de Korsimoro.",
+    "Plus de 200 vaches ont été inséminées dans le Koulsé."
+  ],
+  "titre": "Vaccination animale dans le Koulsé",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "76 % contre la *peste* animale",
+      "dit": "Dans la région du Koulsé, la vaccination contre la peste des petits ruminants atteint 76 % à mi-campagne."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "9 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ce bilan est *publié* ce 9 décembre",
+      "dit": "Ce résultat de la campagne animale 2026-2027 a été publié le 9 décembre 2026 par Burkina24."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "50 % contre la maladie de *Newcastle*",
+      "dit": "La région enregistre aussi près de 50 % de réalisation contre la maladie de Newcastle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "200",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de 200 *vaches* inséminées",
+      "dit": "Au même moment, plus de 200 vaches ont été inséminées dans l'ensemble de la région."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des taux *locaux* encore plus forts",
+      "dit": "Les taux locaux sont plus élevés, avec 67 % atteints à Pissila et 70,1 % enregistrés à Imiougou."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Korsimoro",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "61 983 *têtes* vaccinées à Imiougou",
+      "dit": "À Imiougou, dans la commune de Korsimoro, les techniciens comptent 61 983 têtes vaccinées contre la peste."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "8 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *objectifs* dépassés selon le bilan",
+      "dit": "Ce bilan arrêté au 8 décembre 2026 indique que plusieurs cibles initiales ont été dépassées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "14 août 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les *opérations* lancées en août",
+      "dit": "Sur le terrain, la campagne a débuté le 14 août 2026 à Pissila puis le 1er octobre à Imiougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des *accès* difficiles sur le terrain",
+      "dit": "Des difficultés d'accès sont toutefois signalées par les agents à Boala et à Dargo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les techniciens *réclament* du matériel",
+      "dit": "Les techniciens demandent du matériel de conservation au froid, des véhicules et plus de parcs de vaccination."
+    }
+  ]
+}
