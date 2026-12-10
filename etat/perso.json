@@ -5483,6 +5483,558 @@
       "sujet": "regret",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261215-2100.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-10/20261216-1230.jpg",
+      "format": "long",
+      "formule": "Ordre",
+      "id": "20261216-1230",
+      "legende": "Arrête de tout miser sur un seul plan tant que tu n'as pas vu ça.\n\nNotre cerveau préfère croire que tout va se passer comme prévu. Mais s'appuyer sur une seule certitude, c'est prendre un risque énorme au travail comme dans la vie quotidienne.\n\nPour éviter les mauvaises surprises, apprends à raisonner en probabilités. Évalue tes chances réelles, prépare plusieurs scénarios et garde toujours une alternative sous la main.\n\nQuelle est la dernière fois qu'un manque de plan B t'a coûté cher ?\n\n#psychologie #conseils #prisededecision #productivite #organisation",
+      "quand": "2026-12-16T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de tout miser sur un seul plan tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Chercher la certitude absolue peut ruiner tes plus beaux projets."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu penses qu'avoir un plan parfait suffit ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "conseils",
+          "prise de decision",
+          "productivite",
+          "organisation"
+        ],
+        "legende": "Arrête de tout miser sur un seul plan tant que tu n'as pas vu ça.\n\nNotre cerveau préfère croire que tout va se passer comme prévu. Mais s'appuyer sur une seule certitude, c'est prendre un risque énorme au travail comme dans la vie quotidienne.\n\nPour éviter les mauvaises surprises, apprends à raisonner en probabilités. Évalue tes chances réelles, prépare plusieurs scénarios et garde toujours une alternative sous la main.\n\nQuelle est la dernière fois qu'un manque de plan B t'a coûté cher ?",
+        "question": "Quelle est la dernière fois qu'un manque de plan B t'a coûté cher ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Arrête de tout miser sur un seul plan tant que tu n'as pas vu cette vidéo.",
+            "ecran": "Arrête de tout *miser* sur un seul plan !",
+            "emoji": "⚠️",
+            "recherche": "man stressed office computer",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est qu'on fait tous cette erreur sans s'en rendre compte au quotidien.",
+            "ecran": "Le piège de la *certitude*",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce réflexe mental pour éviter les mauvaises surprises, c'est penser en probabilités.",
+            "ecran": "Penser en *probabilités*",
+            "emoji": "🧠",
+            "recherche": "thinking man brain idea",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses décrocher ce poste ou ce contrat, alors tu arrêtes de chercher ailleurs.",
+            "ecran": "Au *bureau*",
+            "emoji": "💼",
+            "recherche": "job interview business office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu prévois d'arriver juste à l'heure au train sans imaginer un seul retard.",
+            "ecran": "Dans les *transports*",
+            "emoji": "🚆",
+            "recherche": "person running train station",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu attends un appel décisif en bloquant toute ta journée sans rien prévoir d'autre.",
+            "ecran": "Sur ton *téléphone*",
+            "emoji": "📱",
+            "recherche": "waiting phone looking screen",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le cerveau adore ce qui est sûr et déteste gérer l'incertitude.",
+            "ecran": "Chercher des *certitudes*",
+            "emoji": "🔍",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Certitude",
+            "b": "Chances",
+            "dit": "Chercher la certitude absolue te fragilise. Raisonner en chances te protège.",
+            "ecran": "Certitude absolue vs Plusieurs scénarios",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour éviter de tout perdre au moindre imprévu, voici l'astuce en trois étapes simples.",
+            "ecran": "Changer de *méthode*",
+            "emoji": "🚀",
+            "recherche": "man writing notebook strategy",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Évalue les chances de réussite de ton plan initial de façon très réaliste.",
+            "ecran": "La méthode : 1. Évalue tes chances | 2. Prépare 3 scénarios | 3. Garde une option B",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Prépare toujours trois scénarios : le cas idéal, le moyen et le pire.",
+            "ecran": "Deux. Plusieurs *scénarios*",
+            "emoji": "📝",
+            "recherche": "planning flowchart whiteboard",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Garde toujours une option B prête à démarrer si le plan principal échoue.",
+            "ecran": "Trois. Une *option B*",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu ne stresses plus quand la situation change car tu avais déjà anticipé la suite.",
+            "ecran": "Sois *prêt* à tout",
+            "emoji": "🎯",
+            "recherche": "relaxed confident businessman",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ne vise pas la certitude, prépare tes scénarios.",
+            "ecran": "Ne vise pas la certitude, prépare tes scénarios.",
+            "emoji": "💬",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Penser en probabilités"
+      },
+      "statut": "programme",
+      "sujet": "probabilites",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-10/20261216-1230.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-10/20261216-1830.jpg",
+      "format": "long",
+      "formule": "Démasquer",
+      "id": "20261216-1830",
+      "legende": "Ton travail au bureau ne devrait pas être une bataille solitaire.\n\nLa Bible nous rappelle l'importance d'avoir un soutien dans nos efforts quotidiens pour éviter l'épuisement et avancer ensemble.\n\nPrends le temps de trouver une personne de confiance avec qui partager tes défis de la semaine.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #entrepreneur #productivite #conseil",
+      "quand": "2026-12-16T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Démasquer",
+            "texte": "Ton travail au bureau ne devrait pas être une bataille solitaire."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Travailler toujours tout seul peut détruire ton énergie."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe change complètement ta vision du travail."
+          }
+        ],
+        "hashtags": [
+          "travail",
+          "foi",
+          "entrepreneur",
+          "productivite",
+          "conseil"
+        ],
+        "legende": "Ton travail au bureau ne devrait pas être une bataille solitaire.\n\nLa Bible nous rappelle l'importance d'avoir un soutien dans nos efforts quotidiens pour éviter l'épuisement et avancer ensemble.\n\nPrends le temps de trouver une personne de confiance avec qui partager tes défis de la semaine.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton travail au bureau ne devrait pas être une bataille solitaire.",
+            "ecran": "Ton *travail* ne devrait pas être solitaire",
+            "emoji": "🏢",
+            "recherche": "man stressed office desk",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire dans tout ça, c'est que tu finis par t'épuiser sans que personne ne le remarque.",
+            "ecran": "Et le pire c'est *l'épuisement*",
+            "emoji": "🔥",
+            "recherche": "tired worker computer",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Il existe pourtant un principe simple et puissant pour traverser les difficultés professionnelles.",
+            "ecran": "Un *principe* change tout",
+            "emoji": "💡",
+            "recherche": "colleagues talking office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail.",
+            "ecran": "Ecclésiaste *4.9-10*",
+            "emoji": "📖",
+            "recherche": "reading book close up",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Car, s'ils tombent, l'un relève son compagnon.",
+            "ecran": "Si l'un *tombe*",
+            "emoji": "🤝",
+            "recherche": "handshake teamwork",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever.",
+            "ecran": "Malheur à *celui* qui est seul",
+            "emoji": "⚠️",
+            "recherche": "lonely man office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, sur un chantier ou dans ton commerce, c'est exactement la même chose.",
+            "ecran": "Dans la *vie* de tous les jours",
+            "emoji": "☕",
+            "recherche": "workers talking site",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand les dossiers s'accumulent et que la pression monte avec le patron, la solitude pèse lourd.",
+            "ecran": "Quand la *charge* est lourde",
+            "emoji": "📉",
+            "recherche": "stressed person paperwork",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici l'astuce : trouve un collègue ou un ami de confiance avec qui faire le point.",
+            "ecran": "Trouve un *partenaire*",
+            "emoji": "✅",
+            "recherche": "colleagues smiling meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Prenez un moment chaque semaine pour parler de vos projets et de vos difficultés professionnelles.",
+            "ecran": "Chaque *semaine*",
+            "emoji": "🗓️",
+            "recherche": "calendar planning office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Cela permet de vider son sac, d'avoir un regard extérieur et de ne plus porter tout sur ses épaules.",
+            "ecran": "Partager *aide* vraiment",
+            "emoji": "🗣️",
+            "recherche": "people conversing table",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail.",
+            "ecran": "Deux *valent* mieux qu'un",
+            "emoji": "🎯",
+            "recherche": "teamwork success modern",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Deux valent mieux qu'un"
+      },
+      "statut": "programme",
+      "sujet": "bible_deux_valent_mieux",
+      "timbre": "habituelle",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-10/20261216-1830.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-10/20261216-2100.jpg",
+      "format": "long",
+      "formule": "Contre-pied",
+      "id": "20261216-2100",
+      "legende": "Tu crois que la foi n'a pas sa place au bureau ? C'est l'inverse.\n\nLe travail occupe une grande partie de nos journées. La Bible nous invite à l'effort et à la dignité, tout en distinguant ceux qui peuvent travailler de ceux qui traversent des difficultés.\n\nPratique l'entraide au quotidien sans tomber dans le piège du jugement facile.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #entrepreneur #salarie #valeurs",
+      "quand": "2026-12-16T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que la foi n'a pas sa place au bureau ? C'est l'inverse."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Mélanger foi et travail peut tout changer dans ta carrière."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce principe oublié dans ton travail change radicalement ton quotidien."
+          }
+        ],
+        "hashtags": [
+          "travail",
+          "foi",
+          "entrepreneur",
+          "salarie",
+          "valeurs"
+        ],
+        "legende": "Tu crois que la foi n'a pas sa place au bureau ? C'est l'inverse.\n\nLe travail occupe une grande partie de nos journées. La Bible nous invite à l'effort et à la dignité, tout en distinguant ceux qui peuvent travailler de ceux qui traversent des difficultés.\n\nPratique l'entraide au quotidien sans tomber dans le piège du jugement facile.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu crois que la foi n'a pas sa place au bureau ? C'est l'inverse.",
+            "ecran": "Tu *crois* que la foi n'a pas sa place ?",
+            "emoji": "🔥",
+            "recherche": "man stressed office",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que beaucoup l'oublient dès le lundi matin.",
+            "ecran": "Et le *pire*, c'est la suite.",
+            "emoji": "⚡",
+            "recherche": "business meeting tired",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Que tu sois au bureau, sur un chantier ou dans le commerce, ton travail compte.",
+            "ecran": "Au *bureau* ou sur le chantier",
+            "emoji": "💼",
+            "recherche": "construction site worker",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "On se retrouve souvent face à des collègues qui rechignent à la tâche.",
+            "ecran": "Fais ta *part* chaque jour",
+            "emoji": "🤝",
+            "recherche": "colleagues talking office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La Bible pose un principe simple sur l'effort et la dignité.",
+            "ecran": "La *Bible* a un principe clair",
+            "emoji": "📖",
+            "recherche": "reading book serious",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "2 Thessaloniciens 3.10 : Si quelqu'un ne veut pas travailler, qu'il ne mange pas non plus.",
+            "ecran": "2 Thessaloniciens 3.10",
+            "emoji": "📜",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "L'apôtre Paul vise ici précisément ceux qui refusent de travailler en comptant sur les autres.",
+            "ecran": "Comprendre le *vrai* sens",
+            "emoji": "🔍",
+            "recherche": "man thinking serious",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Cela ne concerne absolument pas ceux qui veulent travailler mais ne le peuvent pas.",
+            "ecran": "Ceux qui ne *peuvent* pas",
+            "emoji": "❤️",
+            "recherche": "sad person looking window",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici comment appliquer cela concrètement dans ton milieu professionnel.",
+            "ecran": "L'astuce en *deux* étapes",
+            "emoji": "💡",
+            "recherche": "light bulb office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Premièrement, fais ta part avec honnêteté et donne le meilleur de toi-même.",
+            "ecran": "1. Fais ta *part*",
+            "emoji": "✅",
+            "recherche": "happy worker smiling",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deuxièmement, aide activement ceux qui cherchent du travail au lieu de les juger.",
+            "ecran": "2. Aide ceux qui *cherchent*",
+            "emoji": "🤲",
+            "recherche": "helping hand teamwork",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le jugement ne construit rien, l'entraide fraternelle change les situations.",
+            "ecran": "Arrête de *juger*",
+            "emoji": "⚖️",
+            "recherche": "people discussing meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Fais ta part, et aide ceux qui cherchent du travail plutôt que de les juger.",
+            "ecran": "Fais ta *part*",
+            "emoji": "✨",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Travailler pour vivre dignement"
+      },
+      "statut": "programme",
+      "sujet": "bible_travailler",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-10/20261216-2100.mp4"
     }
   ],
   "publications": [
