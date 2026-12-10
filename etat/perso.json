@@ -2010,202 +2010,13 @@
       "formule": "Révélation",
       "id": "20261210-1230",
       "legende": "Ce petit réflexe du soir te coûte plus cher que tu ne crois.\n\nChaque décision que tu prends dans la journée épuise tes réserves d'énergie mentale. Plus les heures passent, plus ton cerveau cherche la facilité, ce qui te pousse aux mauvais choix le soir venu.\n\nPour préserver ton efficacité, prends tes décisions clés dès le matin. Automatise tes repas et tes tenues pour garder ton énergie concentrée sur l'essentiel.\n\nQuelle petite décision vas-tu automatiser dès ce soir ?\n\n#psychologie #productivite #conseil #discipline",
+      "media_id": "18027184781952412",
+      "publie_le": "2026-12-10T11:32:16+00:00",
       "quand": "2026-12-10T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe du soir te coûte plus cher que tu ne crois."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de choisir tes vêtements le matin tant que tu n'as pas vu ça."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que repousser tes choix te fait gagner du temps ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "productivite",
-          "conseil",
-          "discipline"
-        ],
-        "legende": "Ce petit réflexe du soir te coûte plus cher que tu ne crois.\n\nChaque décision que tu prends dans la journée épuise tes réserves d'énergie mentale. Plus les heures passent, plus ton cerveau cherche la facilité, ce qui te pousse aux mauvais choix le soir venu.\n\nPour préserver ton efficacité, prends tes décisions clés dès le matin. Automatise tes repas et tes tenues pour garder ton énergie concentrée sur l'essentiel.\n\nQuelle petite décision vas-tu automatiser dès ce soir ?",
-        "question": "Quelle petite décision vas-tu automatiser dès ce soir ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce petit réflexe du soir te coûte plus cher que tu ne crois.",
-            "ecran": "Ce *réflexe* te coûte très cher",
-            "emoji": "💸",
-            "recherche": "exhausted person shopping online",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est ce qui se passe quand tu rentres du travail.",
-            "ecran": "Et le *pire* arrive après...",
-            "emoji": "⏳",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce phénomène a un nom tout simple : la fatigue décisionnelle.",
-            "ecran": "La *fatigue* décisionnelle",
-            "emoji": "🧠",
-            "recherche": "brain burning animation",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu passes vingt minutes à choisir un film sur ton téléphone sans rien regarder.",
-            "ecran": "Tu *hésites* pendant des heures",
-            "emoji": "📱",
-            "recherche": "person scrolling phone late night",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu commandes du fast-food alors que tu voulais manger équilibré.",
-            "ecran": "Les *mauvais* choix du soir",
-            "emoji": "🍕",
-            "recherche": "fast food delivery box open",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Même choisir ton t-shirt le matin commence à te demander un effort surhumain.",
-            "ecran": "Même s'habiller devient *dur*",
-            "emoji": "👔",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourquoi ton cerveau fait ça ? Parce que chaque décision consomme de l'énergie.",
-            "ecran": "Chaque *choix* vide ta batterie",
-            "emoji": "🪫",
-            "recherche": "low battery icon burning",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Matin",
-            "b": "Soir",
-            "dit": "Plus la journée avance, plus la qualité de tes choix s'effondre.",
-            "ecran": "Qualité de tes *décisions*",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 3,
-            "valeur_b": 1
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Heureusement, tu peux corriger ça dès aujourd'hui avec cette astuce.",
-            "ecran": "Voici la *solution* en 3 étapes",
-            "emoji": "💡",
-            "recherche": "man lightbulb idea",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Prends toutes tes décisions importantes le matin, dès le réveil.",
-            "ecran": "Méthode : 1. Le matin | 2. Automatise | 3. Routine",
-            "emoji": "✅",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Simplifie les petits choix : fixe tes repas et ta tenue la veille.",
-            "ecran": "Deux. *Automatise* le quotidien",
-            "emoji": "🥗",
-            "recherche": "meal prep containers",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Crée une routine stricte pour ne plus avoir à réfléchir aux détails.",
-            "ecran": "Trois. Crée ta *routine*",
-            "emoji": "📅",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand tu fais tes courses le soir, les supermarchés en profitent pour te faire craquer.",
-            "ecran": "Attention aux *pièges* en magasin",
-            "emoji": "🛒",
-            "recherche": "supermarket checkout line candy",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour te protéger, prépare toujours ta liste de courses quand ton esprit est reposé.",
-            "ecran": "Fais une *liste* avant de partir",
-            "emoji": "🛡️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Économise ton énergie pour l'essentiel.",
-            "ecran": "*Économise* ton énergie pour l'essentiel",
-            "emoji": "🎯",
-            "recherche": "focused man looking forward",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La fatigue décisionnelle"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "fatigue_decision",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgxDU7dsv_-/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-03/20261210-1230.mp4"
     },
     {
@@ -6953,6 +6764,13 @@
       "media_id": "18478238776139919",
       "sujet": "pic_fin",
       "url": "https://www.instagram.com/reel/DgvY7XaTPSD/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-10",
+      "media_id": "18027184781952412",
+      "sujet": "fatigue_decision",
+      "url": "https://www.instagram.com/reel/DgxDU7dsv_-/"
     }
   ]
 }
