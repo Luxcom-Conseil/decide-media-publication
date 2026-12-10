@@ -1,0 +1,155 @@
+{
+  "accroches": [
+    "Au Ghana, le budget des routes atteint 8,48 milliards de cedis pour 2027.",
+    "Le Parlement ghanéen a approuvé 8,48 milliards de cedis pour les routes en 2027.",
+    "Le budget routier ghanéen progresse de près de 58 % pour l'année 2027."
+  ],
+  "titre": "Ghana : routes et budget en hausse",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ghana",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le Ghana *dégage* un budget record",
+      "dit": "Au Ghana, le Parlement a approuvé 8,48 milliards de cedis pour les routes en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une *hausse* de près de 58 %",
+      "dit": "Cela représente environ 431 milliards FCFA, soit une hausse de près de 58 % par rapport à 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Seulement 27 % de routes *bitumées*",
+      "dit": "Selon la Banque mondiale en 2026, les routes bitumées ne forment que 27 % des 94 200 km du réseau."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "45",
+        "apres": "37",
+        "montant": null,
+        "a": "2018-2021",
+        "b": "2024",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Un *entretien* qui reste insuffisant",
+      "dit": "Le Fonds routier n'a couvert que 45 % des besoins entre 2018 et 2021, avant de tomber à 37 % en 2024."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "De nouveaux *chantiers* prévus pour 2027",
+      "dit": "Le programme de 2027 prévoit de construire 200 km de routes principales et 25 km de routes urbaines."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "16 ponts",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Seize *ponts* au programme",
+      "dit": "Seize ponts sont également programmés, dont six sur les routes principales et cinq en ville."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *travaux* déjà en cours",
+      "dit": "Des chantiers sont déjà en cours dans le cadre de l'initiative gouvernementale Big Push."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "34 800 km",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de 34 800 km *concernés*",
+      "dit": "L'entretien courant doit couvrir plus de 34 800 km de routes sur l'ensemble du territoire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les ponts de *Dambai* et d'Adawso",
+      "dit": "Parmi ces chantiers figurent notamment les ponts de Dambai et d'Adawso selon Ecofin Agency."
+    }
+  ]
+}

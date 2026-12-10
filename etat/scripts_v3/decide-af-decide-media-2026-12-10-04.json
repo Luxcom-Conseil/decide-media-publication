@@ -1,0 +1,173 @@
+{
+  "accroches": [
+    "Au Maroc, 40 000 tonnes de kérosène sont attendues en provenance de Chine.",
+    "Le Maroc importe pour la première fois du kérosène depuis la Chine.",
+    "Un navire chinois livre du kérosène au Maroc pour soutenir son secteur aérien."
+  ],
+  "titre": "Kérosène chinois pour le Maroc",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Maroc",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Au Maroc, *40 000* tonnes de kérosène",
+      "dit": "Au Maroc, 40 000 tonnes de kérosène sont attendues en provenance de Chine, selon RFI le 9 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Première *importation* de ce genre",
+      "dit": "C'est la première importation de ce genre pour le pays, d'après la même source."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 novembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le navire *Stanwei* a quitté la Chine",
+      "dit": "Le navire Stanwei a quitté le port de Quanzhou le 30 novembre pour rejoindre le royaume chérifien."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Seulement *4 %* des besoins",
+      "dit": "Cette cargaison ne représente que 4 % des besoins annuels marocains en kérosène."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun *prix* mentionné",
+      "dit": "RFI ne mentionne aucun prix concernant cette transaction."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'enjeu est *l'aérien*",
+      "dit": "L'enjeu principal de cette opération concerne le secteur aérien."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2030",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le projet *Aéroports 2030*",
+      "dit": "Le projet Aéroports 2030 vise 80 millions de passagers par an d'ici moins de quatre ans."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Contre 36 millions en *2025*",
+      "dit": "Ce chiffre est à comparer aux un peu plus de 36 millions de passagers enregistrés en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Novembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *accord* signé en novembre",
+      "dit": "Le Maroc et la Chine ont signé en novembre dernier un accord pour renforcer leur collaboration dans l'aviation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*14 liaisons* à venir",
+      "dit": "RFI évoque 14 liaisons à venir dans ce cadre, sans préciser quelles compagnies les opéreront."
+    }
+  ]
+}

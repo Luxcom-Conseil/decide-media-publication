@@ -1,0 +1,134 @@
+{
+  "accroches": [
+    "Au sein de l'UMOA, les États ont mobilisé 11 400,62 milliards de FCFA.",
+    "Les remboursements absorbent 87 % des ressources mobilisées par l'UMOA.",
+    "L'inflation s'est établie à 1,5 % au troisième trimestre 2026."
+  ],
+  "titre": "UMOA : levées et remboursements",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Au sein de l'UMOA, les États ont mobilisé 11 400,62 milliards de *FCFA*.",
+      "dit": "Au sein de l'UMOA, les États ont mobilisé 11 400,62 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "C'est une *hausse* sur un an.",
+      "dit": "C'est 1,59 % de plus sur un an selon Financial Afrik."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Côte d'Ivoire | Sénégal",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La Côte d'Ivoire et le *Sénégal* dominent.",
+      "dit": "La Côte d'Ivoire et le Sénégal concentrent 7 071,66 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Cela représente 62 % du *total*.",
+      "dit": "Cela représente 62 % du total des levées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les remboursements absorbent 87 % des *ressources*.",
+      "dit": "Les remboursements absorbent 87 % des ressources mobilisées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La BCEAO a laissé ses *taux* inchangés.",
+      "dit": "Le 2 décembre, la BCEAO a laissé ses taux inchangés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "3,00",
+        "apres": "5,00",
+        "montant": null,
+        "a": "taux",
+        "b": "prêt",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Le taux principal est à 3,00 *%*.",
+      "dit": "Le principal taux est à 3,00 % et le prêt à 5,00 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'inflation remonte à 1,5 *%*.",
+      "dit": "L'inflation s'est établie à 1,5 % au troisième trimestre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les prix des *produits* alimentaires augmentent.",
+      "dit": "Elle s'explique par la hausse des produits alimentaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La croissance reste robuste à 5,8 *%*.",
+      "dit": "La croissance reste robuste à 5,8 % au troisième trimestre."
+    }
+  ]
+}
