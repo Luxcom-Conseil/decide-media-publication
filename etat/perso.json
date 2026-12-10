@@ -2042,192 +2042,13 @@
       "formule": "Enjeu",
       "id": "20261210-2100",
       "legende": "Vouloir devenir le chef peut détruire ta carrière au bureau.\n\nDans le monde du travail, on pense souvent que diriger signifie imposer son autorité. Pourtant, le modèle biblique inverse totalement cette logique : le vrai leader est celui qui se met au service des autres.\n\nSi tu encadres une équipe, essaie de poser cette simple question chaque semaine à tes collaborateurs : « De quoi as-tu besoin pour bien travailler ? » Tu verras ton impact changer radicalement.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #leadershipchretien #management #viechretienne #conseiltravail",
+      "media_id": "18043931903895895",
+      "publie_le": "2026-12-10T20:02:40+00:00",
       "quand": "2026-12-10T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Enjeu",
-            "texte": "Vouloir devenir le chef peut détruire ta carrière au bureau."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que commander donne de l'autorité ? C'est l'inverse."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce réflexe d'imposer tes choix te coûte plus cher que prévu."
-          }
-        ],
-        "hashtags": [
-          "foiettravail",
-          "leadershipchretien",
-          "management",
-          "viechretienne",
-          "conseiltravail"
-        ],
-        "legende": "Vouloir devenir le chef peut détruire ta carrière au bureau.\n\nDans le monde du travail, on pense souvent que diriger signifie imposer son autorité. Pourtant, le modèle biblique inverse totalement cette logique : le vrai leader est celui qui se met au service des autres.\n\nSi tu encadres une équipe, essaie de poser cette simple question chaque semaine à tes collaborateurs : « De quoi as-tu besoin pour bien travailler ? » Tu verras ton impact changer radicalement.\n\nEt toi, comment vis-tu ta foi au travail ?",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Vouloir devenir le chef peut détruire ta carrière au bureau.",
-            "ecran": "Vouloir *être chef* peut te détruire",
-            "emoji": "😱",
-            "recherche": "man stressed office meeting",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est ce qui se passe quand tu cherches le pouvoir.",
-            "ecran": "La suite va tout *changer*",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu penses qu'un bon manager doit tout imposer et donner des ordres.",
-            "ecran": "Vouloir *tout* contrôler",
-            "emoji": "💼",
-            "recherche": "angry boss shouting office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En réunion, tu coupes la parole pour imposer tes idées à ton équipe.",
-            "ecran": "Des réunions *tensions*",
-            "emoji": "🗣️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Sur le chantier ou au magasin, tu surveilles au lieu de soutenir.",
-            "ecran": "Sur le *terrain*",
-            "emoji": "🚧",
-            "recherche": "construction site manager supervisor",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourtant, dans la Bible, la vraie grandeur se mesure au service rendu.",
-            "ecran": "Diriger en *servant*",
-            "emoji": "📖",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "quiconque veut être grand parmi vous, qu'il soit votre serviteur; et quiconque veut être le premier parmi vous, qu'il soit l'esclave de tous.",
-            "ecran": "Marc 10.43-44",
-            "emoji": "✨",
-            "recherche": "open bible light background",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Dominer",
-            "b": "Servir",
-            "dit": "L'autorité biblique n'est pas une domination, c'est un soutien.",
-            "ecran": "Le vrai *leadership*",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si tu encadres des collaborateurs, transforme ta façon de diriger.",
-            "ecran": "Changer de *posture*",
-            "emoji": "💡",
-            "recherche": "business meeting team support",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici l'action concrète à poser dès cette semaine avec ton équipe.",
-            "ecran": "L'astuce : Demander | Écouter | Aider",
-            "emoji": "📋",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Demande chaque semaine à chacun : De quoi as-tu besoin pour bien travailler ?",
-            "ecran": "La *question* clé",
-            "emoji": "1️⃣",
-            "recherche": "colleagues talking work friendly",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Mets tout en œuvre pour leur faciliter la tâche au quotidien.",
-            "ecran": "Retirer les *obstacles*",
-            "emoji": "2️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En agissant comme un serviteur, tu gagnes leur respect sincère.",
-            "ecran": "Créer de la *confiance*",
-            "emoji": "🤝",
-            "recherche": "happy team handshake success",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour Jésus, l'autorité se mesure au service rendu.",
-            "ecran": "Pour Jésus, l'autorité se mesure au service rendu.",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Diriger en servant"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "jesus_serviteur",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dgx9xdPAWmk/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261210-2100.mp4"
     },
     {
@@ -6599,6 +6420,13 @@
       "media_id": "17900145444527792",
       "sujet": "jesus_repos",
       "url": "https://www.instagram.com/reel/DgxsiUxKt7d/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-10",
+      "media_id": "18043931903895895",
+      "sujet": "jesus_serviteur",
+      "url": "https://www.instagram.com/reel/Dgx9xdPAWmk/"
     }
   ]
 }
