@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "13 066 emplois ont été créés dans les communes en 2026.",
+    "Le gouvernement revendique 13 066 emplois HIMO en 2026.",
+    "11,4 milliards de FCFA ont financé des emplois communaux."
+  ],
+  "titre": "Emplois dans les communes",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Assemblee nationale du Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "13 066 *emplois* créés dans les communes",
+      "dit": "13 066 emplois ont été créés dans les communes en 2026 grâce à des chantiers spécifiques."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le Premier ministre donne le *chiffre*",
+      "dit": "Ce chiffre a été donné à l'Assemblée nationale le 3 décembre 2026 par le Premier ministre Joseph Dion Ngute."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "11 400 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un investissement de *11,4 milliards*",
+      "dit": "Ces travaux représentent un investissement global de 11,4 milliards de FCFA selon le chef du gouvernement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des chantiers à forte *main-d'œuvre*",
+      "dit": "Un chantier de ce type emploie beaucoup de personnes plutôt que d'utiliser des machines."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "870 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Environ 870 000 FCFA par *emploi*",
+      "dit": "En divisant le montant par le nombre d'emplois, on obtient environ 870 000 FCFA de travaux par poste créé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'argent reste dans la *localité*",
+      "dit": "Selon le ministère de l'Économie, 70 à 80 % du budget d'un projet reste dans la localité qui l'accueille."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2020-2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un objectif plus *ancien*",
+      "dit": "Sur la période 2020-2025, les pouvoirs publics ambitionnaient de créer environ 100 000 emplois par cette voie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune donnée sur le *bilan*",
+      "dit": "Aucune donnée ne permet de savoir si cet objectif précédent a finalement été atteint."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le détail par commune *manque*",
+      "dit": "Le Premier ministre n'a nommé ni les communes concernées, ni les salaires, ni la durée des contrats."
+    }
+  ]
+}

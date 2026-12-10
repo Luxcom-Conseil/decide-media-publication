@@ -1,0 +1,173 @@
+{
+  "accroches": [
+    "Le sac de paddy passe à 13 600 FCFA pour les riziculteurs.",
+    "La Semry augmente le prix du paddy à 170 FCFA le kilo.",
+    "Une hausse de 20 FCFA par kilo de paddy décidée par la Semry."
+  ],
+  "titre": "Le prix du paddy augmente",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yagoua",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le sac de paddy à *13 600 FCFA*",
+      "dit": "Le sac de paddy passe à 13 600 FCFA pour les riziculteurs de l'Extrême-Nord selon la Semry."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le kilo passe à *170 FCFA*",
+      "dit": "Le kilogramme passe de 150 à 170 FCFA soit une hausse de 13,3 % selon une note du 7 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une hausse de *1 600 FCFA*",
+      "dit": "Le sac de 80 kg gagne ainsi 1 600 FCFA par rapport au prix appliqué auparavant."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La note signée par *Fissou Kouma*",
+      "dit": "Cette décision a été signée par le directeur général Fissou Kouma d'après le journal Ecomatin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Inciter à payer les *redevances*",
+      "dit": "Cette augmentation a aussi pour objectif d'inciter les producteurs à régler leurs redevances."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La liberté de vente est *maintenue*",
+      "dit": "Cependant le producteur reste entièrement libre de vendre sa récolte à l'acheteur de son choix."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La Semry appartient à *l'État*",
+      "dit": "La société d'expansion et de modernisation de la riziculture de Yagoua appartient entièrement à l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "102 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La redevance à *102 000 FCFA*",
+      "dit": "Pour les producteurs la redevance hydraulique et agricole est fixée à 102 000 FCFA par hectare."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "51 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Soit *51 000 FCFA* par demi-hectare",
+      "dit": "Ce montant s'établit exactement à 51 000 FCFA pour une parcelle d'un demi-hectare pour la saison."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 septembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un préavis de *grève* déposé",
+      "dit": "Le 24 septembre dernier les employés avaient déposé un préavis pour réclamer trois mois d'arriérés."
+    }
+  ]
+}

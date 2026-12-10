@@ -1,0 +1,153 @@
+{
+  "accroches": [
+    "Le Cameroun a exporté 23 751 tonnes de bananes en novembre 2026.",
+    "Les exportations de bananes ont bondi de 28 % en un an.",
+    "Deux filiales réalisent 85 % des exportations de bananes."
+  ],
+  "titre": "Hausse des exportations de bananes",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "23 751 *tonnes* exportées",
+      "dit": "Le Cameroun a exporté 23 751 tonnes de bananes en novembre 2026, selon l'Assobacam."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*Hausse* de 28 %",
+      "dit": "Ce chiffre représente une hausse de 28 pour cent par rapport à novembre 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *mois* en baisse",
+      "dit": "Le mois reste tout de même en dessous d'octobre 2026, qui avait atteint 24 628 tonnes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Trois *producteurs* principaux",
+      "dit": "Trois producteurs réalisent l'essentiel du volume total des ventes à l'international."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*PHP* en tête",
+      "dit": "Les Plantations du haut Penja ont exporté 16 801 tonnes, soit une hausse de 32,2 pour cent."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La *CDBM* progresse",
+      "dit": "La Compagnie des bananes de Mondoni a atteint 3 350 tonnes, avec la même hausse de 32,2 pour cent."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La *CDC* avance",
+      "dit": "La Cameroon Development Corporation, entreprise publique, a expédié 3 600 tonnes de bananes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Près de *85 %* groupés",
+      "dit": "Les deux filiales de la Compagnie fruitière ont envoyé ensemble près de 85 pour cent des ventes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *rachat* en 2025",
+      "dit": "Cette concentration fait suite au rachat des actifs agricoles de Boh Plantations en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *volumes* mesurés",
+      "dit": "Pour le lecteur, ces chiffres mesurent uniquement des volumes et ne donnent pas les prix."
+    }
+  ]
+}

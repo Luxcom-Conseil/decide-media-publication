@@ -1,0 +1,153 @@
+{
+  "accroches": [
+    "3,4 % d'inflation au Cameroun en juillet 2026 selon l'INS.",
+    "L'inflation au Cameroun atteint 3,4 % en juillet 2026.",
+    "Les prix repartent à la hausse au Cameroun en juillet 2026."
+  ],
+  "titre": "Inflation au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Inflation à *3,4 %* en juillet",
+      "dit": "L'inflation au Cameroun s'établit à 3,4 % sur un an en juillet 2026, contre 3,0 % en juin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Hausse de *0,4 point* en un mois",
+      "dit": "Cette information provient de l'Institut national de la statistique, dans une note publiée le 28 août."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "28 août 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Note publiée le *28 août*",
+      "dit": "L'écart est de 0,4 point en un seul mois, le taux de mai s'établissant pour sa part à 2,7 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le taux annuel *compare* les prix",
+      "dit": "Le taux annuel compare ainsi les prix d'un mois à ceux constatés un an plus tôt."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Hausse de *0,6 %* en juillet",
+      "dit": "Sur le seul mois de juillet, les prix à la consommation finale des ménages ont augmenté de 0,6 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "2,6",
+        "apres": "2,6",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Moyenne stable à *2,6 %*",
+      "dit": "Le taux d'inflation moyen sur les douze derniers mois reste stable à 2,6 % selon l'institut."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Au-dessus du *seuil* communautaire",
+      "dit": "Ce niveau reste inférieur au seuil communautaire de 3 % fixé dans la zone Cemac."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "103400",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un panier de *103 400 FCFA*",
+      "dit": "Un panier de 100 000 FCFA en juillet 2025 coûtait environ 103 400 FCFA un an plus tard."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les produits *alimentaires* en cause",
+      "dit": "L'INS attribue cette remontée principalement aux produits alimentaires et aux produits frais."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "10 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Dernière note en date du *10 décembre*",
+      "dit": "La dernière note affichée sur le site de l'institut le 10 décembre porte seulement sur juillet."
+    }
+  ]
+}
