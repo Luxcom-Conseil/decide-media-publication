@@ -12,7 +12,7 @@ rien n'entre dans un Short sans être passé par la banque. La banque se remplit
 
 Les sources permises et leurs conditions sont dans sources/videos_sources.yaml : une source inactive, une licence non
 libre lue dans les métadonnées, un média (télévision) sont refusés. L'extrait est coupé court (MAX_DUREE), recadré en
-vertical 1080 x 1920 et muet : le crédit le dit (« recadrée, sans son »), comme le demande CC BY 4.0.
+vertical 720 x 1280 (agrandi au rendu, sous le voile sombre : 4 fois plus léger dans le dépôt) et muet : le crédit le dit (« recadrée, sans son »), comme le demande CC BY 4.0.
 yt-dlp n'est utile qu'ici, sur le PC : il n'est pas dans requirements.txt (pip install yt-dlp).
 """
 from __future__ import annotations
@@ -186,7 +186,7 @@ def _telecharger(info: dict, dossier: Path) -> Path:
 
 def extraire(url: str, source: str, debut: float, duree: float, theme: str, montre: str, lieu: str,
              date: str | None, personnes: str, marque: str | None = None, producteur: bool = False, generique: bool = False) -> dict:
-    """Coupe [debut, debut + duree] de la vidéo, la recadre en 1080 x 1920 sans son et l'ajoute à banque_videos."""
+    """Coupe [debut, debut + duree] de la vidéo, la recadre en 720 x 1280 sans son et l'ajoute à banque_videos."""
     if theme not in THEMES:
         raise Refus(f"thème inconnu : {theme} ({', '.join(THEMES)})")
     if personnes not in PERSONNES:
@@ -210,8 +210,8 @@ def extraire(url: str, source: str, debut: float, duree: float, theme: str, mont
     with tempfile.TemporaryDirectory() as tmp:
         brut = _telecharger(info, Path(tmp))
         subprocess.run([_ffmpeg(), "-v", "error", "-y", "-ss", str(debut), "-i", str(brut), "-t", str(duree), "-an",
-                        "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,format=yuv420p",
-                        "-c:v", "libx264", "-preset", "slow", "-crf", "27", "-movflags", "+faststart", str(cible)], check=True)
+                        "-vf", "scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,fps=30,format=yuv420p",
+                        "-c:v", "libx264", "-preset", "slow", "-crf", "30", "-movflags", "+faststart", str(cible)], check=True)
     entree = {"theme": theme, "fichier": cible.relative_to(BANQUE).as_posix(), "montre": montre, "lieu": lieu,
               "date": date or info.get("date"), "annee": annee, "personnes": personnes, "marque": marque,
               "generique": generique, "source": source, "auteur": info["auteur"], "licence": info["licence"], "page": info["page"],
