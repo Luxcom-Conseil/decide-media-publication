@@ -2074,214 +2074,13 @@
       "formule": "Ordre",
       "id": "20261211-1830",
       "legende": "Arrête de tout reporter tant que tu n'as pas vu ça.\n\nToutes ces tâches non finies tournent en boucle dans ta tête et t'empêchent de te détendre. Ton cerveau déteste laisser une action en suspend.\n\nPour contrer ça, applique ces deux réflexes : commence une tâche pendant 5 minutes pour enclencher l'envie de la finir, et note tout ce qu'il reste à faire le soir sur un papier pour soulager ton esprit.\n\nAs-tu tendance à trop penser au travail le soir ?\n\n#psychologie #productivite #mental #conseilsvie #organisation",
+      "media_id": "18082635740740972",
+      "publie_le": "2026-12-11T17:32:58+00:00",
       "quand": "2026-12-11T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de tout reporter tant que tu n'as pas vu ça."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe du soir te coûte un sommeil précieux."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois manquer de volonté ? C'est tout l'inverse."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "productivite",
-          "mental",
-          "conseilsvie",
-          "organisation"
-        ],
-        "legende": "Arrête de tout reporter tant que tu n'as pas vu ça.\n\nToutes ces tâches non finies tournent en boucle dans ta tête et t'empêchent de te détendre. Ton cerveau déteste laisser une action en suspend.\n\nPour contrer ça, applique ces deux réflexes : commence une tâche pendant 5 minutes pour enclencher l'envie de la finir, et note tout ce qu'il reste à faire le soir sur un papier pour soulager ton esprit.\n\nAs-tu tendance à trop penser au travail le soir ?",
-        "question": "As-tu tendance à trop penser au travail le soir ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Arrête de tout reporter tant que tu n'as pas vu ça. Ça détruit ta concentration.",
-            "ecran": "*Arrête* de tout reporter maintenant",
-            "emoji": "🛑",
-            "recherche": "person procrastinating laptop desk",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est ce qui se passe dans ta tête juste avant de t'endormir.",
-            "ecran": "Le *pire* arrive ce soir",
-            "emoji": "🔥",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce phénomène a un nom bien précis : on l'appelle l'effet Zeigarnik.",
-            "ecran": "L'effet *Zeigarnik*",
-            "emoji": "🧠",
-            "recherche": "brain animation glowing thought",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En clair : une tâche inachevée occupe beaucoup plus ton esprit qu'une tâche enfin terminée.",
-            "ecran": "Une *tension* mentale permanente",
-            "emoji": "⚡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand tu laisses un travail en cours, ton cerveau crée une boucle ouverte. Il reste sous tension.",
-            "ecran": "Ton cerveau reste *ouvert*",
-            "emoji": "🔓",
-            "recherche": "stressed man working office evening",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "C'est pour ça que tu repenses à ce rapport non fini pendant ton dîner ou dans les transports.",
-            "ecran": "Tu penses au *bureau* chez toi",
-            "emoji": "💻",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "C'est aussi pour ça qu'un simple mail non répondu te hante toute la soirée sur ton canapé.",
-            "ecran": "Ces *messages* sans réponse",
-            "emoji": "📱",
-            "recherche": "woman checking phone couch bed",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau dépense une énergie folle à garder ces dossiers ouverts en arrière-plan.",
-            "ecran": "Ta batterie mentale *s'épuise*",
-            "emoji": "🔋",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Non fini",
-            "b": "Terminé",
-            "dit": "Une tâche inachevée tourne en boucle, alors qu'une tâche finie libère totalement ton esprit.",
-            "ecran": "Charge mentale selon l'état",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 3,
-            "valeur_b": 1
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais la bonne nouvelle, c'est que tu peux utiliser ce piège à ton avantage dès aujourd'hui.",
-            "ecran": "Utilise le piège à ton *avantage*",
-            "emoji": "💡",
-            "recherche": "smiling man writing notebook idea",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Pour te mettre au travail, force-toi à commencer juste 5 minutes. Rien de plus.",
-            "ecran": "Un. *Commence* juste 5 minutes",
-            "emoji": "1️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Une fois l'action lancée, la boucle est ouverte. Ton esprit ressent le besoin naturel de la finir.",
-            "ecran": "Ton cerveau veut *terminer*",
-            "emoji": "🧲",
-            "recherche": "focused woman writing notes laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Avant de couper le soir, note précisément sur un papier ce qu'il te reste à faire.",
-            "ecran": "Deux. *Note* tout ce qui reste",
-            "emoji": "2️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En posant ces étapes par écrit, ton cerveau considère la tâche sous contrôle et se détend enfin.",
-            "ecran": "Ferme la *boucle* sur papier",
-            "emoji": "📝",
-            "recherche": "closing notebook hand desk sunset",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En gros : démarre 5 minutes pour te lancer, et note tout sur papier le soir pour couper.",
-            "ecran": "La méthode anti-stress : 5 min pour démarrer | Tout noter le soir | Couper l'esprit",
-            "emoji": "📋",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour libérer ton esprit le soir, commence le jour et écris la suite.",
-            "ecran": "Pour *libérer* ton esprit le soir, commence le jour et écris la suite.",
-            "emoji": "🎯",
-            "recherche": "peaceful man relaxed sunset outside",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'effet Zeigarnik"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "zeigarnik",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dg0RZ9AA4Fa/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261211-1830.mp4"
     },
     {
@@ -7825,6 +7624,13 @@
       "media_id": "17910601038601865",
       "sujet": "preuve_sociale",
       "url": "https://www.instagram.com/reel/DgzoMsjhuIh/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-11",
+      "media_id": "18082635740740972",
+      "sujet": "zeigarnik",
+      "url": "https://www.instagram.com/reel/Dg0RZ9AA4Fa/"
     }
   ]
 }
