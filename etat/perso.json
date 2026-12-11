@@ -2058,180 +2058,13 @@
       "formule": "Liste",
       "id": "20261211-1230",
       "legende": "3 choses que tu fais au bureau en suivant les autres sans t'en rendre compte.\n\nAu travail, nous avons tendance à reproduire ce que font nos collègues en pensant que c'est la bonne option. C'est ce qu'on appelle la preuve sociale.\n\nPour éviter de tomber dans ce piège, apprenez à faire une pause et à questionner les choix collectifs avant de signer ou de valider un projet.\n\nAs tu déjà validé un choix au travail juste pour faire comme tout le monde ?\n\n#psychologie #travail #carriere #biaiscognitif",
+      "media_id": "17910601038601865",
+      "publie_le": "2026-12-11T11:32:44+00:00",
       "quand": "2026-12-11T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Liste",
-            "texte": "3 choses que tu fais au bureau en suivant les autres."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Suivre tes collègues aveuglément peut ruiner tes projets."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu penses choisir par toi même au travail ? C'est faux."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "carriere",
-          "biais cognitif"
-        ],
-        "legende": "3 choses que tu fais au bureau en suivant les autres sans t'en rendre compte.\n\nAu travail, nous avons tendance à reproduire ce que font nos collègues en pensant que c'est la bonne option. C'est ce qu'on appelle la preuve sociale.\n\nPour éviter de tomber dans ce piège, apprenez à faire une pause et à questionner les choix collectifs avant de signer ou de valider un projet.\n\nAs tu déjà validé un choix au travail juste pour faire comme tout le monde ?",
-        "question": "As tu déjà validé un choix au travail juste pour faire comme tout le monde ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "3 choses que tu fais au bureau en suivant les autres sans t'en rendre compte.",
-            "ecran": "3 choses que *tu* fais au bureau",
-            "emoji": "📋",
-            "recherche": "office workers meeting",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu penses que c'est ton idée. Attends de voir la suite.",
-            "ecran": "Et le pire arrive *bientôt*",
-            "emoji": "🔥",
-            "recherche": "stressed office worker",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ça s'appelle la preuve sociale. On suit ce que font les autres.",
-            "ecran": "La *preuve* sociale",
-            "emoji": "🧠",
-            "recherche": "group meeting brainstorming",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour ton cerveau, ce qui est populaire paraît tout de suite bon et sûr.",
-            "ecran": "Populaire égale *bon*",
-            "emoji": "✅",
-            "recherche": "people smiling office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Premier piège, la machine à café. Tu prends le même fournisseur que tout le monde.",
-            "ecran": "Premier *piège*",
-            "emoji": "☕",
-            "recherche": "office coffee break",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxième piège, en réunion. Tu valides un projet juste parce que les autres approuvent.",
-            "ecran": "Deuxième *piège*",
-            "emoji": "💻",
-            "recherche": "business meeting table",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Troisième piège, la méthode de travail. Tu fais comme l'ancien sans chercher à comprendre.",
-            "ecran": "Troisième *piège*",
-            "emoji": "📁",
-            "recherche": "man working desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourquoi ton cerveau fait ça ? Pour économiser de l'énergie et éviter de réfléchir.",
-            "ecran": "Pourquoi ton cerveau *fait ça*",
-            "emoji": "📉",
-            "recherche": "tired worker desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici comment t'en sortir en deux étapes très simples dès demain matin.",
-            "ecran": "Comment *réagir*",
-            "emoji": "💡",
-            "recherche": "thinking man office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Repère quand tu adoptes un avis juste parce que le groupe le partage.",
-            "ecran": "Étape *un*",
-            "emoji": "🎯",
-            "recherche": "focused worker",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Demande toi si cette foule a vraiment raison ou si elle suit juste la tendance.",
-            "ecran": "Étape *deux*",
-            "emoji": "🔍",
-            "recherche": "looking documents",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un avis client vaut souvent plus qu'un long argument.",
-            "ecran": "Un *avis* vaut plus",
-            "emoji": "⭐",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Devant la foule, demande toi si elle a raison ou si elle suit juste les autres.",
-            "ecran": "Pense par *toi même*",
-            "emoji": "🛡️",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La preuve sociale au travail"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "preuve_sociale",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DgzoMsjhuIh/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261211-1230.mp4"
     },
     {
@@ -7985,6 +7818,13 @@
       "media_id": "18043931903895895",
       "sujet": "jesus_serviteur",
       "url": "https://www.instagram.com/reel/Dgx9xdPAWmk/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-11",
+      "media_id": "17910601038601865",
+      "sujet": "preuve_sociale",
+      "url": "https://www.instagram.com/reel/DgzoMsjhuIh/"
     }
   ]
 }
