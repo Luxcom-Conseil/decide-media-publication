@@ -2090,159 +2090,13 @@
       "formule": "Liste",
       "id": "20261211-2100",
       "legende": "3 signes que tu devrais arrêter de forcer au travail aujourd'hui. Parfois, on s'épuise à vouloir réussir par nos propres forces, alors qu'on a juste besoin d'une nouvelle direction.\n\nPierre a vécu ce moment de découragement total après une nuit blanche de travail inutile. Il n'a pas recommencé par orgueil, mais en acceptant de changer sa façon de faire.\n\nLa clé ? Prier pour demander la sagesse, écouter un bon conseil autour de soi, et relancer une dernière fois, mais avec une stratégie différente. Ne laisse pas l'épuisement dicter ta vie.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏\n\n#foi #travail #developpementpersonnel #courage #reussite",
+      "media_id": "18119604014088710",
+      "publie_le": "2026-12-11T20:02:29+00:00",
       "quand": "2026-12-11T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Liste",
-            "texte": "3 signes que tu devrais *arrêter* de forcer au travail aujourd'hui."
-          },
-          {
-            "formule": "Défi",
-            "texte": "Personne ne m'a expliqué ça, et ça a tout changé au travail."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que travailler plus dur est la solution ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "foi",
-          "travail",
-          "developpementpersonnel",
-          "courage",
-          "reussite"
-        ],
-        "legende": "3 signes que tu devrais arrêter de forcer au travail aujourd'hui. Parfois, on s'épuise à vouloir réussir par nos propres forces, alors qu'on a juste besoin d'une nouvelle direction.\n\nPierre a vécu ce moment de découragement total après une nuit blanche de travail inutile. Il n'a pas recommencé par orgueil, mais en acceptant de changer sa façon de faire.\n\nLa clé ? Prier pour demander la sagesse, écouter un bon conseil autour de soi, et relancer une dernière fois, mais avec une stratégie différente. Ne laisse pas l'épuisement dicter ta vie.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "3 signes que tu devrais arrêter de forcer au travail aujourd'hui. Et la troisième est capitale.",
-            "ecran": "3 signes que tu devrais *arrêter* de forcer",
-            "emoji": "🛑",
-            "recherche": "man stressed office",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Tu as bossé dur toute la semaine sur ton projet, mais le résultat est toujours à zéro.",
-            "ecran": "Échec malgré tous *tes efforts*",
-            "emoji": "📉",
-            "recherche": "working late office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Tu te sens totalement vidé. Tu as tout essayé, toutes les méthodes, et rien ne décolle.",
-            "ecran": "Tu es *épuisé* et frustré",
-            "emoji": "😫",
-            "recherche": "woman tired desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Le pire, c'est que tu continues à faire exactement la même chose. Ça, c'est l'épuisement total.",
-            "ecran": "Tu tournes en *rond*",
-            "emoji": "🔄",
-            "recherche": "frustrated businessman",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pierre, dans la Bible, était exactement dans ce cas. Il avait pêché toute la nuit sans rien prendre.",
-            "ecran": "L'exemple de *Pierre*",
-            "emoji": "📖",
-            "recherche": "fishing boat calm",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Simon lui répondit : Maître, nous avons travaillé toute la nuit sans rien prendre ; mais, sur ta parole, je jetterai le filet.",
-            "ecran": "Luc 5.5 : *Sur ta parole*...",
-            "emoji": "⚓",
-            "recherche": "sunset sea calm",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Il était fatigué, mais il a choisi d'écouter au lieu de s'obstiner par fierté ou par peur.",
-            "ecran": "Ne pas agir par *orgueil*",
-            "emoji": "💡",
-            "recherche": "man thinking listen",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici comment faire : Prie d'abord. Écoute un bon conseil. Puis relance une seule fois, mais différemment.",
-            "ecran": "3 étapes pour *recommencer* : Prie | Écoute | Relance",
-            "emoji": "🎯",
-            "recherche": "man talking to colleague",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si ton patron ou ton collègue te dit que c'est bloqué, ne force pas le même mur. Cherche une autre porte.",
-            "ecran": "Changer ta *méthode*",
-            "emoji": "🛠️",
-            "recherche": "office meeting team",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Parfois, la réussite ne dépend pas de tes heures supplémentaires, mais de ton humilité à changer de tactique.",
-            "ecran": "Lâche prise *maintenant*",
-            "emoji": "🙏",
-            "recherche": "praying hands light",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Sur ta parole, je jetterai le filet.",
-            "ecran": "Sur ta parole, *je jetterai* le filet",
-            "emoji": "✅",
-            "recherche": "open hand palm",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Recommencer sur sa Parole"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "foi_recommencer",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dg0igi8BbLQ/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261211-1230.mp4"
     },
     {
@@ -7631,6 +7485,13 @@
       "media_id": "18082635740740972",
       "sujet": "zeigarnik",
       "url": "https://www.instagram.com/reel/Dg0RZ9AA4Fa/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-11",
+      "media_id": "18119604014088710",
+      "sujet": "foi_recommencer",
+      "url": "https://www.instagram.com/reel/Dg0igi8BbLQ/"
     }
   ]
 }
