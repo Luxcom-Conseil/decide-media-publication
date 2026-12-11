@@ -2053,168 +2053,6 @@
     },
     {
       "angle": "",
-      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261211-1230.jpg",
-      "format": "long",
-      "formule": "Liste",
-      "id": "20261211-1230",
-      "legende": "3 signes que tu devrais arrêter de forcer au travail aujourd'hui. Parfois, on s'épuise à vouloir réussir par nos propres forces, alors qu'on a juste besoin d'une nouvelle direction.\n\nPierre a vécu ce moment de découragement total après une nuit blanche de travail inutile. Il n'a pas recommencé par orgueil, mais en acceptant de changer sa façon de faire.\n\nLa clé ? Prier pour demander la sagesse, écouter un bon conseil autour de soi, et relancer une dernière fois, mais avec une stratégie différente. Ne laisse pas l'épuisement dicter ta vie.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏\n\n#foi #travail #developpementpersonnel #courage #reussite",
-      "quand": "2026-12-11T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Liste",
-            "texte": "3 signes que tu devrais *arrêter* de forcer au travail aujourd'hui."
-          },
-          {
-            "formule": "Défi",
-            "texte": "Personne ne m'a expliqué ça, et ça a tout changé au travail."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que travailler plus dur est la solution ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "foi",
-          "travail",
-          "developpementpersonnel",
-          "courage",
-          "reussite"
-        ],
-        "legende": "3 signes que tu devrais arrêter de forcer au travail aujourd'hui. Parfois, on s'épuise à vouloir réussir par nos propres forces, alors qu'on a juste besoin d'une nouvelle direction.\n\nPierre a vécu ce moment de découragement total après une nuit blanche de travail inutile. Il n'a pas recommencé par orgueil, mais en acceptant de changer sa façon de faire.\n\nLa clé ? Prier pour demander la sagesse, écouter un bon conseil autour de soi, et relancer une dernière fois, mais avec une stratégie différente. Ne laisse pas l'épuisement dicter ta vie.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "3 signes que tu devrais arrêter de forcer au travail aujourd'hui. Et la troisième est capitale.",
-            "ecran": "3 signes que tu devrais *arrêter* de forcer",
-            "emoji": "🛑",
-            "recherche": "man stressed office",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Tu as bossé dur toute la semaine sur ton projet, mais le résultat est toujours à zéro.",
-            "ecran": "Échec malgré tous *tes efforts*",
-            "emoji": "📉",
-            "recherche": "working late office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Tu te sens totalement vidé. Tu as tout essayé, toutes les méthodes, et rien ne décolle.",
-            "ecran": "Tu es *épuisé* et frustré",
-            "emoji": "😫",
-            "recherche": "woman tired desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Le pire, c'est que tu continues à faire exactement la même chose. Ça, c'est l'épuisement total.",
-            "ecran": "Tu tournes en *rond*",
-            "emoji": "🔄",
-            "recherche": "frustrated businessman",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pierre, dans la Bible, était exactement dans ce cas. Il avait pêché toute la nuit sans rien prendre.",
-            "ecran": "L'exemple de *Pierre*",
-            "emoji": "📖",
-            "recherche": "fishing boat calm",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Simon lui répondit : Maître, nous avons travaillé toute la nuit sans rien prendre ; mais, sur ta parole, je jetterai le filet.",
-            "ecran": "Luc 5.5 : *Sur ta parole*...",
-            "emoji": "⚓",
-            "recherche": "sunset sea calm",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Il était fatigué, mais il a choisi d'écouter au lieu de s'obstiner par fierté ou par peur.",
-            "ecran": "Ne pas agir par *orgueil*",
-            "emoji": "💡",
-            "recherche": "man thinking listen",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici comment faire : Prie d'abord. Écoute un bon conseil. Puis relance une seule fois, mais différemment.",
-            "ecran": "3 étapes pour *recommencer* : Prie | Écoute | Relance",
-            "emoji": "🎯",
-            "recherche": "man talking to colleague",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si ton patron ou ton collègue te dit que c'est bloqué, ne force pas le même mur. Cherche une autre porte.",
-            "ecran": "Changer ta *méthode*",
-            "emoji": "🛠️",
-            "recherche": "office meeting team",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Parfois, la réussite ne dépend pas de tes heures supplémentaires, mais de ton humilité à changer de tactique.",
-            "ecran": "Lâche prise *maintenant*",
-            "emoji": "🙏",
-            "recherche": "praying hands light",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Sur ta parole, je jetterai le filet.",
-            "ecran": "Sur ta parole, *je jetterai* le filet",
-            "emoji": "✅",
-            "recherche": "open hand palm",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Recommencer sur sa Parole"
-      },
-      "statut": "programme",
-      "sujet": "foi_recommencer",
-      "timbre": "conseil",
-      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261211-1230.mp4"
-    },
-    {
-      "angle": "",
       "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261211-1830.jpg",
       "format": "long",
       "formule": "Ordre",
@@ -2432,12 +2270,174 @@
     },
     {
       "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261211-1230.jpg",
+      "format": "long",
+      "formule": "Liste",
+      "id": "20261211-2100",
+      "legende": "3 signes que tu devrais arrêter de forcer au travail aujourd'hui. Parfois, on s'épuise à vouloir réussir par nos propres forces, alors qu'on a juste besoin d'une nouvelle direction.\n\nPierre a vécu ce moment de découragement total après une nuit blanche de travail inutile. Il n'a pas recommencé par orgueil, mais en acceptant de changer sa façon de faire.\n\nLa clé ? Prier pour demander la sagesse, écouter un bon conseil autour de soi, et relancer une dernière fois, mais avec une stratégie différente. Ne laisse pas l'épuisement dicter ta vie.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏\n\n#foi #travail #developpementpersonnel #courage #reussite",
+      "quand": "2026-12-11T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Liste",
+            "texte": "3 signes que tu devrais *arrêter* de forcer au travail aujourd'hui."
+          },
+          {
+            "formule": "Défi",
+            "texte": "Personne ne m'a expliqué ça, et ça a tout changé au travail."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que travailler plus dur est la solution ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "foi",
+          "travail",
+          "developpementpersonnel",
+          "courage",
+          "reussite"
+        ],
+        "legende": "3 signes que tu devrais arrêter de forcer au travail aujourd'hui. Parfois, on s'épuise à vouloir réussir par nos propres forces, alors qu'on a juste besoin d'une nouvelle direction.\n\nPierre a vécu ce moment de découragement total après une nuit blanche de travail inutile. Il n'a pas recommencé par orgueil, mais en acceptant de changer sa façon de faire.\n\nLa clé ? Prier pour demander la sagesse, écouter un bon conseil autour de soi, et relancer une dernière fois, mais avec une stratégie différente. Ne laisse pas l'épuisement dicter ta vie.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "3 signes que tu devrais arrêter de forcer au travail aujourd'hui. Et la troisième est capitale.",
+            "ecran": "3 signes que tu devrais *arrêter* de forcer",
+            "emoji": "🛑",
+            "recherche": "man stressed office",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Tu as bossé dur toute la semaine sur ton projet, mais le résultat est toujours à zéro.",
+            "ecran": "Échec malgré tous *tes efforts*",
+            "emoji": "📉",
+            "recherche": "working late office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Tu te sens totalement vidé. Tu as tout essayé, toutes les méthodes, et rien ne décolle.",
+            "ecran": "Tu es *épuisé* et frustré",
+            "emoji": "😫",
+            "recherche": "woman tired desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Le pire, c'est que tu continues à faire exactement la même chose. Ça, c'est l'épuisement total.",
+            "ecran": "Tu tournes en *rond*",
+            "emoji": "🔄",
+            "recherche": "frustrated businessman",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pierre, dans la Bible, était exactement dans ce cas. Il avait pêché toute la nuit sans rien prendre.",
+            "ecran": "L'exemple de *Pierre*",
+            "emoji": "📖",
+            "recherche": "fishing boat calm",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Simon lui répondit : Maître, nous avons travaillé toute la nuit sans rien prendre ; mais, sur ta parole, je jetterai le filet.",
+            "ecran": "Luc 5.5 : *Sur ta parole*...",
+            "emoji": "⚓",
+            "recherche": "sunset sea calm",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Il était fatigué, mais il a choisi d'écouter au lieu de s'obstiner par fierté ou par peur.",
+            "ecran": "Ne pas agir par *orgueil*",
+            "emoji": "💡",
+            "recherche": "man thinking listen",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici comment faire : Prie d'abord. Écoute un bon conseil. Puis relance une seule fois, mais différemment.",
+            "ecran": "3 étapes pour *recommencer* : Prie | Écoute | Relance",
+            "emoji": "🎯",
+            "recherche": "man talking to colleague",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si ton patron ou ton collègue te dit que c'est bloqué, ne force pas le même mur. Cherche une autre porte.",
+            "ecran": "Changer ta *méthode*",
+            "emoji": "🛠️",
+            "recherche": "office meeting team",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Parfois, la réussite ne dépend pas de tes heures supplémentaires, mais de ton humilité à changer de tactique.",
+            "ecran": "Lâche prise *maintenant*",
+            "emoji": "🙏",
+            "recherche": "praying hands light",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Sur ta parole, je jetterai le filet.",
+            "ecran": "Sur ta parole, *je jetterai* le filet",
+            "emoji": "✅",
+            "recherche": "open hand palm",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Recommencer sur sa Parole"
+      },
+      "statut": "programme",
+      "sujet": "foi_recommencer",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261211-1230.mp4"
+    },
+    {
+      "angle": "",
       "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-05/20261211-2100.jpg",
       "format": "long",
       "formule": "Démasquer",
-      "id": "20261211-2100",
+      "id": "20261212-1230",
       "legende": "Les patrons cachent souvent comment ils gèrent vraiment la pression au travail.\n\nQuand les dossiers s'accumulent et que la fatigue pèse au bureau, on a tendance à vouloir tout porter d'un coup. La Bible nous invite à changer de regard avec un principe simple.\n\nChaque matin, demande la force pour la journée qui commence, pas pour toute l'année.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #psychologie #encouragement #productivite",
-      "quand": "2026-12-11T21:00:00+01:00",
+      "quand": "2026-12-12T12:30:00+01:00",
       "script": {
         "accroches": [
           {
@@ -2624,396 +2624,6 @@
       "sujet": "foi_force",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-05/20261211-2100.mp4"
-    },
-    {
-      "angle": "",
-      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-05/20261212-1230.jpg",
-      "format": "long",
-      "formule": "Contre-pied",
-      "id": "20261212-1230",
-      "legende": "Tu crois que le travail est une punition ? C'est l'inverse.\n\nDans la Bible, le travail existe avant la faute. Dans le jardin d'Eden, l'homme avait deja pour mission de cultiver et de garder ce qui lui etait confie.\n\nChaque matin, ton bureau, ton magasin ou ton chantier est un endroit ou tu peux honorer Dieu. Demande-toi simplement ce que ton activite fait grandir et ce qu'elle protege au quotidien.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #entrepreneurchretien #motivationchretienne #viechretienne #travail",
-      "quand": "2026-12-12T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que le travail est une punition ? C'est l'inverse."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Detester ton travail est en train de detruire ta foi."
-          },
-          {
-            "formule": "Revelation",
-            "texte": "Ce mauvais reflexe le lundi matin te coute ton epanouissement."
-          }
-        ],
-        "hashtags": [
-          "foiettravail",
-          "entrepreneurchretien",
-          "motivationchretienne",
-          "viechretienne",
-          "travail"
-        ],
-        "legende": "Tu crois que le travail est une punition ? C'est l'inverse.\n\nDans la Bible, le travail existe avant la faute. Dans le jardin d'Eden, l'homme avait deja pour mission de cultiver et de garder ce qui lui etait confie.\n\nChaque matin, ton bureau, ton magasin ou ton chantier est un endroit ou tu peux honorer Dieu. Demande-toi simplement ce que ton activite fait grandir et ce qu'elle protege au quotidien.\n\nEt toi, comment vis-tu ta foi au travail ?",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu crois que le travail est une punition ? C'est l'inverse.",
-            "ecran": "Le travail *n'est pas* une punition",
-            "emoji": "🤯",
-            "recherche": "man tired office desk",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est ce qu'on s'imagine tous le lundi matin en allant au bureau.",
-            "ecran": "Et le *pire*, c'est ta pensee du lundi",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu te dis peut-etre que travailler est une consequence du peche, un fardeau a porter.",
-            "ecran": "Metro, boulot, *souffrance* ?",
-            "emoji": "🏢",
-            "recherche": "man commuting bus sad",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu comptes les heures en reunion, tu attends le week-end comme une liberation.",
-            "ecran": "Subir ses *heures* de bureau",
-            "emoji": "⏰",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais dans la Bible, le travail existe avant la faute. Il fait partie de ta vocation.",
-            "ecran": "Le travail existait *avant* la faute",
-            "emoji": "📖",
-            "recherche": "opening holy bible",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "L'Eternel Dieu prit l'homme, et le placa dans le jardin d'Eden pour le cultiver et pour le garder.",
-            "ecran": "Genese 2.15",
-            "emoji": "🌱",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Avant meme le moindre probleme dans l'humanite, Dieu a donne une mission noble a l'homme.",
-            "ecran": "Une mission *divine* au quotidien",
-            "emoji": "💡",
-            "recherche": "nature green garden sunlight",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton chantier, ton magasin ou ton bureau, c'est le jardin ou Dieu t'a place.",
-            "ecran": "Ton bureau est ton *jardin*",
-            "emoji": "💼",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Travailler n'est pas une punition, c'est une facon de participer a la creation.",
-            "ecran": "Créer et *proteger* au quotidien",
-            "emoji": "🛠️",
-            "recherche": "people working office team",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand tu fais bien ton travail, tu prends soin des autres et tu honores Dieu.",
-            "ecran": "Servir tes *collegues* et clients",
-            "emoji": "🤝",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici l'astuce simple pour changer ta vision des choses chaque matin.",
-            "ecran": "Changer de *regard* dès demain",
-            "emoji": "🎯",
-            "recherche": "man smiling looking out window",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Demande-toi deux choses concrètes avant de commencer ta journee.",
-            "ecran": "Mission : Cultiver | Guarder | Honorer",
-            "emoji": "📋",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Qu'est-ce que ton travail fait grandir aujourd'hui autour de toi ?",
-            "ecran": "Un. Que fais-tu *grandir* ?",
-            "emoji": "1️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Qu'est-ce que ton travail protege dans la vie de tes clients ou collegues ?",
-            "ecran": "Deux. Que vas-tu *proteger* ?",
-            "emoji": "2️⃣",
-            "recherche": "business meeting handshake",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Cultiver et garder : demande-toi ce que ton travail fait grandir et ce qu'il protege.",
-            "ecran": "Cultiver et *garder*",
-            "emoji": "✨",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Le travail avant la chute"
-      },
-      "statut": "programme",
-      "sujet": "bible_eden",
-      "timbre": "conseil",
-      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-05/20261212-1230.mp4"
-    },
-    {
-      "angle": "",
-      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-06/20261212-1830.jpg",
-      "format": "long",
-      "formule": "Révélation",
-      "id": "20261212-1830",
-      "legende": "Ce petit réflexe au travail change toute ta vie professionnelle.\n\nLa Bible nous invite à observer la fourmi qui travaille sans chef ni inspecteur et prépare son avenir avec constance.\n\nApplique cette sagesse au quotidien dans ton bureau ou sur ton chantier.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #sagesse #productivite #entrepreneur",
-      "quand": "2026-12-12T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe au travail change toute ta vie pro."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Attendre d'être surveillé pour bien travailler détruit ta valeur."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de travailler au ralenti quand le patron n'est pas là."
-          }
-        ],
-        "hashtags": [
-          "travail",
-          "foi",
-          "sagesse",
-          "productivite",
-          "entrepreneur"
-        ],
-        "legende": "Ce petit réflexe au travail change toute ta vie professionnelle.\n\nLa Bible nous invite à observer la fourmi qui travaille sans chef ni inspecteur et prépare son avenir avec constance.\n\nApplique cette sagesse au quotidien dans ton bureau ou sur ton chantier.\n\nEt toi, comment vis-tu ta foi au travail ?",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce petit réflexe au travail change toute ta vie professionnelle.",
-            "ecran": "Ce *petit* réflexe change tout",
-            "emoji": "🐜",
-            "recherche": "man working office serious",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est la suite parce que tu perds ton temps chaque jour.",
-            "ecran": "Et le pire, c'est la *suite*.",
-            "emoji": "👀",
-            "recherche": "person looking at watch",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Regarde ce qui se passe quand tu es seul à ton bureau ou sur le chantier.",
-            "ecran": "Au *bureau* chaque jour",
-            "emoji": "💼",
-            "recherche": "office worker computer",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu sors ton téléphone dès que le chef a le dos tourné pour souffler un peu.",
-            "ecran": "Le piège du *téléphone*",
-            "emoji": "📱",
-            "recherche": "person using smartphone work",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu attends qu'on te surveille pour donner le meilleur de toi-même au travail.",
-            "ecran": "Le temps *perdu*",
-            "emoji": "⏳",
-            "recherche": "clock ticking time",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La Bible nous donne une sagesse incroyable sur ce sujet précis.",
-            "ecran": "Le principe *biblique*",
-            "emoji": "💡",
-            "recherche": "open book pages",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Va vers la fourmi, paresseux; Considère ses voies, et deviens sage.",
-            "ecran": "Proverbes 6 : 6-8",
-            "emoji": "📖",
-            "recherche": "bible reading calm",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Elle n'a ni chef, ni inspecteur, ni maître pour lui dire quoi faire.",
-            "ecran": "Sans *inspecteur*",
-            "emoji": "🌿",
-            "recherche": "ant macro grass",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Elle prépare en été sa nourriture et amasse pendant la moisson de quoi manger.",
-            "ecran": "Préparer *l'été*",
-            "emoji": "☀️",
-            "recherche": "summer harvest field",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici comment appliquer cela concrètement dans ton travail dès aujourd'hui.",
-            "ecran": "Agis sans *attendre*",
-            "emoji": "✅",
-            "recherche": "businessman smiling success",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Première étape, travaille sans attendre qu'on vienne te surveiller pour avancer.",
-            "ecran": "Travaille sans *surveillance*",
-            "emoji": "🛠️",
-            "recherche": "worker focused tools",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxième étape, mets de côté pendant les bonnes périodes pour affronter les mois difficiles.",
-            "ecran": "Mets de *côté*",
-            "emoji": "💰",
-            "recherche": "saving money jar",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Travaille sans attendre qu'on te surveille et prépare l'avenir avec sagesse.",
-            "ecran": "La sagesse de la *fourmi*",
-            "emoji": "🎯",
-            "recherche": "professional target success",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La leçon de la fourmi"
-      },
-      "statut": "programme",
-      "sujet": "bible_fourmi",
-      "timbre": "conseil",
-      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-06/20261212-1830.mp4"
     },
     {
       "angle": "",
@@ -3406,217 +3016,44 @@
     },
     {
       "angle": "",
-      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-06/20261213-1830.jpg",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-05/20261212-1230.jpg",
       "format": "long",
-      "formule": "Liste",
+      "formule": "Contre-pied",
       "id": "20261213-1830",
-      "legende": "3 choses que tu fais sans t'en rendre compte quand tu caches tes talents au travail.\n\nDieu nous donne des capacités uniques pour accomplir notre mission, pas pour les laisser de côté par peur du regard des autres.\n\nPrends un moment pour identifier un don que tu n'exploites pas encore dans ton milieu professionnel et cherche une façon simple de l'utiliser.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏✨\n\n#foi #travail #talent #developpementpersonnel #chretiens",
+      "legende": "Tu crois que le travail est une punition ? C'est l'inverse.\n\nDans la Bible, le travail existe avant la faute. Dans le jardin d'Eden, l'homme avait deja pour mission de cultiver et de garder ce qui lui etait confie.\n\nChaque matin, ton bureau, ton magasin ou ton chantier est un endroit ou tu peux honorer Dieu. Demande-toi simplement ce que ton activite fait grandir et ce qu'elle protege au quotidien.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #entrepreneurchretien #motivationchretienne #viechretienne #travail",
       "quand": "2026-12-13T18:30:00+01:00",
       "script": {
         "accroches": [
           {
-            "formule": "Liste",
-            "texte": "3 choses que tu fais sans t'en rendre compte quand tu caches tes talents au travail."
+            "formule": "Contre-pied",
+            "texte": "Tu crois que le travail est une punition ? C'est l'inverse."
           },
           {
             "formule": "Enjeu",
-            "texte": "Enterrer tes compétences au travail peut bloquer toute ta progression professionnelle."
+            "texte": "Detester ton travail est en train de detruire ta foi."
           },
           {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que ta foi doit rester à la maison ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "foi",
-          "travail",
-          "talent",
-          "developpementpersonnel",
-          "chretiens"
-        ],
-        "legende": "3 choses que tu fais sans t'en rendre compte quand tu caches tes talents au travail.\n\nDieu nous donne des capacités uniques pour accomplir notre mission, pas pour les laisser de côté par peur du regard des autres.\n\nPrends un moment pour identifier un don que tu n'exploites pas encore dans ton milieu professionnel et cherche une façon simple de l'utiliser.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏✨",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "3 choses que tu fais sans t'en rendre compte quand tu caches tes talents au travail.",
-            "ecran": "3 *choses* que tu fais sans t'en rendre compte",
-            "emoji": "3",
-            "recherche": "man stressed office",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est la troisième erreur que font beaucoup de salariés chrétiens.",
-            "ecran": "Et le pire, *c'est* la troisième.",
-            "emoji": "📈",
-            "recherche": "person working desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Premièrement, tu gardes tes capacités pour toi seul, par peur de te mettre en avant.",
-            "ecran": "Tu *gardes* tout pour toi.",
-            "emoji": "💼",
-            "recherche": "business meeting room",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxièmement, tu n'oses pas proposer de nouvelles idées en réunion par timidité.",
-            "ecran": "Tu *oses* pas proposer.",
-            "emoji": "🤫",
-            "recherche": "serious meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Troisièmement, tu fuis les nouvelles responsabilités en pensant que tu n'es pas capable.",
-            "ecran": "Tu *fuis* les responsabilités.",
-            "emoji": "😨",
-            "recherche": "worried worker",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Dieu confie des capacités pour qu'on les fasse fructifier, pas pour les enterrer par peur.",
-            "ecran": "Dieu *confie* des capacités.",
-            "emoji": "💡",
-            "recherche": "light bulb office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Matthieu 25.21 : Son maître lui dit: C'est bien, bon et fidèle serviteur.",
-            "ecran": "Matthieu *25.21* : Son maître lui dit...",
-            "emoji": "📖",
-            "recherche": "reading bible",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu as été fidèle en peu de chose, je te confierai beaucoup, entre dans la joie de ton maître.",
-            "ecran": "Tu as été *fidèle* en peu.",
-            "emoji": "🤝",
-            "recherche": "handshake office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici l'astuce pour changer cela dès aujourd'hui dans ton travail au quotidien.",
-            "ecran": "Note un *don* caché.",
-            "emoji": "✍️",
-            "recherche": "writing notebook",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Note un don que tu n'utilises pas au travail et trouve une occasion concrète.",
-            "ecran": "Trouve une *occasion*.",
-            "emoji": "🔍",
-            "recherche": "searching files",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trouve une occasion concrète de t'en servir dès ce mois-ci avec tes collègues.",
-            "ecran": "Sers-t'en *ce* mois-ci.",
-            "emoji": "🚀",
-            "recherche": "team success",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Dieu confie des capacités pour qu'on les fasse fructifier, pas pour les enterrer par peur.",
-            "ecran": "Fais *fructifier* tes talents.",
-            "emoji": "✅",
-            "recherche": "confident worker",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La parabole des talents"
-      },
-      "statut": "programme",
-      "sujet": "bible_talents",
-      "timbre": "conseil",
-      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-06/20261213-1830.mp4"
-    },
-    {
-      "angle": "",
-      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261213-2100.jpg",
-      "format": "long",
-      "formule": "Ordre",
-      "id": "20261213-2100",
-      "legende": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça.\n\nLa négligence au quotidien peut peser lourd dans nos projets. La Bible nous rappelle l'importance de la régularité et du travail bien fait.\n\nPrends le temps de choisir une tâche que tu as tendance à expédier et réalise-la aujourd'hui avec un soin particulier, du début à la fin.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #diligence #organisation #travailbienfait #motivationchrétienne",
-      "quand": "2026-12-13T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe au travail te coûte plus cher que tu ne crois."
-          },
-          {
-            "formule": "Démasquer",
-            "texte": "La négligence au quotidien détruit silencieusement tes projets professionnels."
+            "formule": "Revelation",
+            "texte": "Ce mauvais reflexe le lundi matin te coute ton epanouissement."
           }
         ],
         "hashtags": [
           "foiettravail",
-          "diligence",
-          "organisation",
-          "travailbienfait",
-          "motivationchrétienne"
+          "entrepreneurchretien",
+          "motivationchretienne",
+          "viechretienne",
+          "travail"
         ],
-        "legende": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça.\n\nLa négligence au quotidien peut peser lourd dans nos projets. La Bible nous rappelle l'importance de la régularité et du travail bien fait.\n\nPrends le temps de choisir une tâche que tu as tendance à expédier et réalise-la aujourd'hui avec un soin particulier, du début à la fin.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "legende": "Tu crois que le travail est une punition ? C'est l'inverse.\n\nDans la Bible, le travail existe avant la faute. Dans le jardin d'Eden, l'homme avait deja pour mission de cultiver et de garder ce qui lui etait confie.\n\nChaque matin, ton bureau, ton magasin ou ton chantier est un endroit ou tu peux honorer Dieu. Demande-toi simplement ce que ton activite fait grandir et ce qu'elle protege au quotidien.\n\nEt toi, comment vis-tu ta foi au travail ?",
         "question": "Et toi, comment vis-tu ta foi au travail ?",
         "scenes": [
           {
             "a": null,
             "b": null,
-            "dit": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça.",
-            "ecran": "Arrête de *bâcler* tes tâches",
-            "emoji": "🛑",
-            "recherche": "man working frustrated laptop",
+            "dit": "Tu crois que le travail est une punition ? C'est l'inverse.",
+            "ecran": "Le travail *n'est pas* une punition",
+            "emoji": "🤯",
+            "recherche": "man tired office desk",
             "type": "accroche",
             "valeur_a": null,
             "valeur_b": null
@@ -3624,8 +3061,8 @@
           {
             "a": null,
             "b": null,
-            "dit": "Et le pire, c'est ce qui arrive quand tu négliges les détails.",
-            "ecran": "La *suite* va te surprendre",
+            "dit": "Et le pire, c'est ce qu'on s'imagine tous le lundi matin en allant au bureau.",
+            "ecran": "Et le *pire*, c'est ta pensee du lundi",
             "emoji": "👀",
             "recherche": null,
             "type": "texte",
@@ -3635,32 +3072,10 @@
           {
             "a": null,
             "b": null,
-            "dit": "La Bible nous parle d'un principe puissant : la main diligente.",
-            "ecran": "Le principe de la *diligence*",
-            "emoji": "📖",
-            "recherche": "opening old book page",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Celui qui agit d'une main lâche s'appauvrit, Mais la main des diligents enrichit.",
-            "ecran": "Proverbes 10.4",
-            "emoji": "📜",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu envoies un e-mail à la va-vite sans relire, ou tu laisses trainer un dossier.",
-            "ecran": "Au *bureau* tous les jours",
+            "dit": "Tu te dis peut-etre que travailler est une consequence du peche, un fardeau a porter.",
+            "ecran": "Metro, boulot, *souffrance* ?",
             "emoji": "🏢",
-            "recherche": "office worker typing keyboard",
+            "recherche": "man commuting bus sad",
             "type": "texte",
             "valeur_a": null,
             "valeur_b": null
@@ -3668,31 +3083,9 @@
           {
             "a": null,
             "b": null,
-            "dit": "Tu réponds à un client sans faire attention, en pensant que ce n'est pas grave.",
-            "ecran": "Dans ton *commerce*",
-            "emoji": "🛍️",
-            "recherche": "person working retail store",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu finis un travail à moitié pour partir plus vite chez toi le soir.",
-            "ecran": "Sur le *chantier*",
-            "emoji": "🛠️",
-            "recherche": "construction worker site",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Chaque petite négligence finit par détruire la confiance qu'on te porte.",
-            "ecran": "L'impact de la *lâcheté*",
-            "emoji": "⚠️",
+            "dit": "Tu comptes les heures en reunion, tu attends le week-end comme une liberation.",
+            "ecran": "Subir ses *heures* de bureau",
+            "emoji": "⏰",
             "recherche": null,
             "type": "texte",
             "valeur_a": null,
@@ -3701,193 +3094,21 @@
           {
             "a": null,
             "b": null,
-            "dit": "Le travail fait avec soin et constance est honoré et porte du fruit.",
-            "ecran": "La valeur du *soin*",
-            "emoji": "✨",
-            "recherche": "hand craftsman detailed work",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici l'astuce concrète à appliquer dès aujourd'hui dans ton travail.",
-            "ecran": "Méthode : Repérer | Exécuter | Finaliser",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Repère une tâche précise que tu as l'habitude de bâcler au quotidien.",
-            "ecran": "Un. *Choisis* une tâche",
-            "emoji": "1️⃣",
-            "recherche": "person writing notebook checklist",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Mets-toi au travail et traite cette tâche jusqu'au bout, avec rigueur.",
-            "ecran": "Deux. Fais-la *en entier*",
-            "emoji": "2️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Fais-la avec le plus grand soin, sans la remettre à plus tard.",
-            "ecran": "Trois. Sans *reporter*",
-            "emoji": "3️⃣",
-            "recherche": "focused man working laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Transforme chaque petit effort en habitude durable dans ta journée.",
-            "ecran": "Garde la *constance*",
-            "emoji": "🛡️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La main des diligents enrichit.",
-            "ecran": "La main des *diligents* enrichit",
-            "emoji": "🎯",
-            "recherche": "success peaceful worker office",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La main diligente"
-      },
-      "statut": "programme",
-      "sujet": "bible_diligence",
-      "timbre": "conseil",
-      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261213-2100.mp4"
-    },
-    {
-      "angle": "",
-      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-1230.jpg",
-      "format": "long",
-      "formule": "Démasquer",
-      "id": "20261214-1230",
-      "legende": "Ton travail actuel cache ta prochaine grande promotion.\n\nMême si tu te retrouves dans un poste que tu n'as pas choisi, ne fais pas le strict minimum. L'histoire de Joseph nous montre qu'en travaillant avec sérieux et fidélité, même dans l'ombre d'une prison, les opportunités finissent par s'ouvrir.\n\nFais ton travail d'aujourd'hui comme si c'était déjà le bon poste. La régularité et la rigueur finissent toujours par porter leurs fruits.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #motivationchrétienne #développementpersonnel #inspiration",
-      "quand": "2026-12-14T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Démasquer",
-            "texte": "Ton travail actuel cache ta prochaine grande promotion."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Négliger ton poste actuel détruit ta crédibilité future."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que ton chef ne voit rien ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "foiettravail",
-          "motivationchrétienne",
-          "développementpersonnel",
-          "inspiration"
-        ],
-        "legende": "Ton travail actuel cache ta prochaine grande promotion.\n\nMême si tu te retrouves dans un poste que tu n'as pas choisi, ne fais pas le strict minimum. L'histoire de Joseph nous montre qu'en travaillant avec sérieux et fidélité, même dans l'ombre d'une prison, les opportunités finissent par s'ouvrir.\n\nFais ton travail d'aujourd'hui comme si c'était déjà le bon poste. La régularité et la rigueur finissent toujours par porter leurs fruits.\n\nEt toi, comment vis-tu ta foi au travail ?",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton travail actuel cache ta prochaine grande promotion. Laisse-moi t'expliquer pourquoi.",
-            "ecran": "Ton travail cache ta *promotion*",
-            "emoji": "👀",
-            "recherche": "man working office phone",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est qu'on attend souvent le job parfait pour commencer à bien travailler.",
-            "ecran": "Ne sous-estime pas *l'ombre*",
-            "emoji": "⚡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Dans la Bible, Joseph a été vendu par ses propres frères puis jeté en prison injustement.",
-            "ecran": "L'exemple de *Joseph*",
-            "emoji": "🏛️",
-            "recherche": "ancient prison cell concept",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Il s'est retrouvé coincé dans un endroit qu'il n'avait absolument pas choisi.",
-            "ecran": "Coincé en *prison*",
-            "emoji": "🔒",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourtant, au lieu de se plaindre, il a fait son travail avec un sérieux exemplaire.",
-            "ecran": "Travailler avec *sérieux*",
-            "emoji": "💼",
-            "recherche": "serious worker writing notes",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Résultat ? Le chef de la prison lui a confié la responsabilité de tous les détenus.",
-            "ecran": "On lui *confie* tout",
-            "emoji": "🔑",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Genèse 39.23 : parce que l'Éternel était avec lui.",
-            "ecran": "Genèse 39.23 : parce que l'Éternel était avec lui.",
+            "dit": "Mais dans la Bible, le travail existe avant la faute. Il fait partie de ta vocation.",
+            "ecran": "Le travail existait *avant* la faute",
             "emoji": "📖",
-            "recherche": "open bible table",
+            "recherche": "opening holy bible",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "L'Eternel Dieu prit l'homme, et le placa dans le jardin d'Eden pour le cultiver et pour le garder.",
+            "ecran": "Genese 2.15",
+            "emoji": "🌱",
+            "recherche": null,
             "type": "citation",
             "valeur_a": null,
             "valeur_b": null
@@ -3895,54 +3116,65 @@
           {
             "a": null,
             "b": null,
-            "dit": "Tu es peut-être bloqué dans un bureau mal chauffé, à faire des tâches répétitives.",
-            "ecran": "Au *bureau* aujourd'hui",
-            "emoji": "🖥️",
-            "recherche": "tired corporate worker laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ou sur un chantier difficile, avec un chef qui ne te félicite jamais pour tes efforts.",
-            "ecran": "Sur le *chantier*",
-            "emoji": "🏗️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu te dis que ce n'est pas le job de tes rêves, alors tu fais le strict minimum.",
-            "ecran": "Dans le *commerce*",
-            "emoji": "🛍️",
-            "recherche": "retail seller shop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais la foi t'invite à changer complètement de posture dès aujourd'hui.",
-            "ecran": "Changer d'*attitude*",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici le secret pour débloquer ta situation en trois étapes simples.",
-            "ecran": "L'astuce : Fais-le bien | Sois constant | Reste fidèle",
+            "dit": "Avant meme le moindre probleme dans l'humanite, Dieu a donne une mission noble a l'homme.",
+            "ecran": "Une mission *divine* au quotidien",
             "emoji": "💡",
-            "recherche": "lightbulb idea mind",
+            "recherche": "nature green garden sunlight",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton chantier, ton magasin ou ton bureau, c'est le jardin ou Dieu t'a place.",
+            "ecran": "Ton bureau est ton *jardin*",
+            "emoji": "💼",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Travailler n'est pas une punition, c'est une facon de participer a la creation.",
+            "ecran": "Créer et *proteger* au quotidien",
+            "emoji": "🛠️",
+            "recherche": "people working office team",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand tu fais bien ton travail, tu prends soin des autres et tu honores Dieu.",
+            "ecran": "Servir tes *collegues* et clients",
+            "emoji": "🤝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici l'astuce simple pour changer ta vision des choses chaque matin.",
+            "ecran": "Changer de *regard* dès demain",
+            "emoji": "🎯",
+            "recherche": "man smiling looking out window",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Demande-toi deux choses concrètes avant de commencer ta journee.",
+            "ecran": "Mission : Cultiver | Guarder | Honorer",
+            "emoji": "📋",
+            "recherche": null,
             "type": "liste",
             "valeur_a": null,
             "valeur_b": null
@@ -3950,8 +3182,8 @@
           {
             "a": null,
             "b": null,
-            "dit": "Un. Dans ce poste non choisi, travaille comme si c'était déjà le poste idéal.",
-            "ecran": "1. Fais comme si *c'était bon*",
+            "dit": "Un. Qu'est-ce que ton travail fait grandir aujourd'hui autour de toi ?",
+            "ecran": "Un. Que fais-tu *grandir* ?",
             "emoji": "1️⃣",
             "recherche": null,
             "type": "texte",
@@ -3961,10 +3193,10 @@
           {
             "a": null,
             "b": null,
-            "dit": "Deux. Sois irréprochable dans les petites choses. La fidélité finit toujours par se remarquer.",
-            "ecran": "2. La *fidélité* se voit",
+            "dit": "Deux. Qu'est-ce que ton travail protege dans la vie de tes clients ou collegues ?",
+            "ecran": "Deux. Que vas-tu *proteger* ?",
             "emoji": "2️⃣",
-            "recherche": "handshake trust business",
+            "recherche": "business meeting handshake",
             "type": "texte",
             "valeur_a": null,
             "valeur_b": null
@@ -3972,8 +3204,8 @@
           {
             "a": null,
             "b": null,
-            "dit": "Sois fidèle là où tu es.",
-            "ecran": "Sois *fidèle* là où tu es.",
+            "dit": "Cultiver et garder : demande-toi ce que ton travail fait grandir et ce qu'il protege.",
+            "ecran": "Cultiver et *garder*",
             "emoji": "✨",
             "recherche": null,
             "type": "citation",
@@ -3981,12 +3213,12 @@
             "valeur_b": null
           }
         ],
-        "titre": "Fidèle même dans l'ombre"
+        "titre": "Le travail avant la chute"
       },
       "statut": "programme",
-      "sujet": "bible_joseph",
+      "sujet": "bible_eden",
       "timbre": "conseil",
-      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-1230.mp4"
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-05/20261212-1230.mp4"
     },
     {
       "angle": "",
@@ -4173,238 +3405,44 @@
     },
     {
       "angle": "",
-      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-2100.jpg",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-06/20261212-1830.jpg",
       "format": "long",
       "formule": "Révélation",
       "id": "20261214-2100",
-      "legende": "Ce réflexe d'organisation va sauver tes plus grands projets d'équipe.\n\nFace à un projet immense, la pire erreur est de laisser les tâches floues. Quand tout le monde est responsable de tout, personne ne s'occupe de rien.\n\nInspire-toi de la méthode de Néhémie : découpe le travail et donne à chaque personne la partie qui touche directement son domaine ou son quotidien.\n\nEn responsabilisant chacun là où il se sent concerné, tu avances deux fois plus vite sans épuiser ton équipe.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #leadershipchretien #organisation #gestiondeprojet",
+      "legende": "Ce petit réflexe au travail change toute ta vie professionnelle.\n\nLa Bible nous invite à observer la fourmi qui travaille sans chef ni inspecteur et prépare son avenir avec constance.\n\nApplique cette sagesse au quotidien dans ton bureau ou sur ton chantier.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #sagesse #productivite #entrepreneur",
       "quand": "2026-12-14T21:00:00+01:00",
       "script": {
         "accroches": [
           {
             "formule": "Révélation",
-            "texte": "Ce réflexe d'organisation va sauver tes plus grands projets d'équipe."
+            "texte": "Ce petit réflexe au travail change toute ta vie pro."
           },
           {
             "formule": "Enjeu",
-            "texte": "Porter tout un projet seul va détruire ton équipe et ton énergie."
+            "texte": "Attendre d'être surveillé pour bien travailler détruit ta valeur."
           },
           {
             "formule": "Ordre",
-            "texte": "Arrête de déléguer au hasard tant que tu n'as pas vu ça."
-          }
-        ],
-        "hashtags": [
-          "foiettravail",
-          "leadershipchretien",
-          "organisation",
-          "gestiondeprojet"
-        ],
-        "legende": "Ce réflexe d'organisation va sauver tes plus grands projets d'équipe.\n\nFace à un projet immense, la pire erreur est de laisser les tâches floues. Quand tout le monde est responsable de tout, personne ne s'occupe de rien.\n\nInspire-toi de la méthode de Néhémie : découpe le travail et donne à chaque personne la partie qui touche directement son domaine ou son quotidien.\n\nEn responsabilisant chacun là où il se sent concerné, tu avances deux fois plus vite sans épuiser ton équipe.\n\nEt toi, comment vis-tu ta foi au travail ?",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce réflexe d'organisation va sauver tes plus grands projets d'équipe.",
-            "ecran": "Sauve tes *grands projets* facilement",
-            "emoji": "💡",
-            "recherche": "man leading business team meeting",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est ce qui se passe quand on donne une tâche trop floue à tout le monde.",
-            "ecran": "Et le *pire* arrive après",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au bureau, tu as sûrement déjà vu cette réunion où l'on lance un projet géant sans responsable précis.",
-            "ecran": "Au *bureau* c'est le chaos",
-            "emoji": "🏢",
-            "recherche": "office worker confused laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Résultat : chacun pense que le voisin va s'en occuper, l'énergie s'épuise et rien ne s'avance.",
-            "ecran": "Personne ne *s'investit* vraiment",
-            "emoji": "🤦‍♂️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Dans la Bible, Néhémie devait rebâtir une muraille immense avec tout un peuple découragé.",
-            "ecran": "Le principe de *Néhémie*",
-            "emoji": "📖",
-            "recherche": "ancient wall construction history",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Sa stratégie a tout changé : il a confié à chaque famille la portion juste devant sa propre maison.",
-            "ecran": "Chacun devant *sa maison*",
-            "emoji": "🧱",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Nous rebâtîmes la muraille, qui fut partout achevée jusqu'à la moitié de sa hauteur. Néhémie chapitre 4 verset 6.",
-            "ecran": "Néhémie chapitre 4 verset 6",
-            "emoji": "📜",
-            "recherche": "open bible light reading",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourquoi ça marche ? Parce que chacun protège naturellement ce qui le touche directement au quotidien.",
-            "ecran": "Impliqué pour son *propre toit*",
-            "emoji": "❤️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si tu gères un chantier, un commerce ou des dossiers, la règle est exactement la même aujourd'hui.",
-            "ecran": "Dans ton *entreprise* aussi",
-            "emoji": "💼",
-            "recherche": "modern office teamwork project",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Donne à chacun la partie du travail qui a du sens pour lui et qui le concerne de près.",
-            "ecran": "Proximité et *responsabilité*",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici les trois étapes : découpe le projet, attribue selon la proximité, et laisse la pleine responsabilité.",
-            "ecran": "Méthode : 1. Découper | 2. Attribuer | 3. Responsabiliser",
-            "emoji": "✅",
-            "recherche": "writing plan checklist desk",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton équipe se sentira valorisée, parce que chacun sait exactement quelle est sa pierre dans l'édifice.",
-            "ecran": "Un sentiment d'*appartenance*",
-            "emoji": "🤝",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En tant que leader ou collègue, cela t'évite de tout porter seul sur tes épaules et de t'épuiser.",
-            "ecran": "Évite la *surcharge*",
-            "emoji": "🛡️",
-            "recherche": "tired businessman desk headache",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour un grand projet, découpe-le en portions claires et donne à chacun la sienne, près de ce qui le concerne.",
-            "ecran": "Une *portion claire* pour chacun",
-            "emoji": "💎",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La méthode de Néhémie"
-      },
-      "statut": "programme",
-      "sujet": "bible_nehemie",
-      "timbre": "conseil",
-      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-2100.mp4"
-    },
-    {
-      "angle": "",
-      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261215-1230.jpg",
-      "format": "long",
-      "formule": "Défi",
-      "id": "20261215-1230",
-      "legende": "Personne ne m'a expliqué que mon travail servait ma foi. On croit souvent à tort qu'il faut diviser sa vie en deux.\n\nMais ton métier n'est pas un obstacle. Que tu sois entrepreneur ou salarié, ton lieu de travail est le terrain où tu incarnes tes valeurs par ton excellence et ton intégrité.\n\nComme Paul qui était faiseur de tentes, utilise ton quotidien pour témoigner.\n\nEt toi, comment vis-tu ta foi au travail ? ✨\n\n#travail #foi #developpementpersonnel #valeurs #carriere",
-      "quand": "2026-12-15T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Défi",
-            "texte": "Personne ne m'a expliqué que mon travail servait ma foi."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que ton travail empêche ta foi ? C'est l'inverse."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe dans ton travail change toute ta vie."
+            "texte": "Arrête de travailler au ralenti quand le patron n'est pas là."
           }
         ],
         "hashtags": [
           "travail",
           "foi",
-          "developpementpersonnel",
-          "valeurs",
-          "carriere"
+          "sagesse",
+          "productivite",
+          "entrepreneur"
         ],
-        "legende": "Personne ne m'a expliqué que mon travail servait ma foi. On croit souvent à tort qu'il faut diviser sa vie en deux.\n\nMais ton métier n'est pas un obstacle. Que tu sois entrepreneur ou salarié, ton lieu de travail est le terrain où tu incarnes tes valeurs par ton excellence et ton intégrité.\n\nComme Paul qui était faiseur de tentes, utilise ton quotidien pour témoigner.\n\nEt toi, comment vis-tu ta foi au travail ? ✨",
+        "legende": "Ce petit réflexe au travail change toute ta vie professionnelle.\n\nLa Bible nous invite à observer la fourmi qui travaille sans chef ni inspecteur et prépare son avenir avec constance.\n\nApplique cette sagesse au quotidien dans ton bureau ou sur ton chantier.\n\nEt toi, comment vis-tu ta foi au travail ?",
         "question": "Et toi, comment vis-tu ta foi au travail ?",
         "scenes": [
           {
             "a": null,
             "b": null,
-            "dit": "Personne ne m'a expliqué que mon travail servait ma foi. Et le pire, c'est que ça bloque ton épanouissement total au quotidien.",
-            "ecran": "Ton *travail* sert ta foi",
-            "emoji": "🤔",
-            "recherche": "stressed worker office",
+            "dit": "Ce petit réflexe au travail change toute ta vie professionnelle.",
+            "ecran": "Ce *petit* réflexe change tout",
+            "emoji": "🐜",
+            "recherche": "man working office serious",
             "type": "accroche",
             "valeur_a": null,
             "valeur_b": null
@@ -4412,10 +3450,21 @@
           {
             "a": null,
             "b": null,
-            "dit": "On pense souvent qu'il faut choisir entre sa carrière et ses convictions. Mais c'est une erreur de voir les choses comme ça.",
-            "ecran": "Le mythe de la *séparation*",
+            "dit": "Et le pire, c'est la suite parce que tu perds ton temps chaque jour.",
+            "ecran": "Et le pire, c'est la *suite*.",
+            "emoji": "👀",
+            "recherche": "person looking at watch",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Regarde ce qui se passe quand tu es seul à ton bureau ou sur le chantier.",
+            "ecran": "Au *bureau* chaque jour",
             "emoji": "💼",
-            "recherche": "confused employee",
+            "recherche": "office worker computer",
             "type": "texte",
             "valeur_a": null,
             "valeur_b": null
@@ -4423,10 +3472,10 @@
           {
             "a": null,
             "b": null,
-            "dit": "Regarde l'apôtre Paul. Il n'était pas juste prédicateur, il était faiseur de tentes. Il travaillait dur de ses mains chaque jour.",
-            "ecran": "L'exemple de *Paul*",
-            "emoji": "🛠️",
-            "recherche": "carpenter workshop",
+            "dit": "Tu sors ton téléphone dès que le chef a le dos tourné pour souffler un peu.",
+            "ecran": "Le piège du *téléphone*",
+            "emoji": "📱",
+            "recherche": "person using smartphone work",
             "type": "texte",
             "valeur_a": null,
             "valeur_b": null
@@ -4434,10 +3483,32 @@
           {
             "a": null,
             "b": null,
-            "dit": "Actes 18.3 : et, comme il avait le même métier, il demeura chez eux et y travailla: ils étaient faiseurs de tentes.",
-            "ecran": "Actes 18.3",
+            "dit": "Tu attends qu'on te surveille pour donner le meilleur de toi-même au travail.",
+            "ecran": "Le temps *perdu*",
+            "emoji": "⏳",
+            "recherche": "clock ticking time",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La Bible nous donne une sagesse incroyable sur ce sujet précis.",
+            "ecran": "Le principe *biblique*",
+            "emoji": "💡",
+            "recherche": "open book pages",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Va vers la fourmi, paresseux; Considère ses voies, et deviens sage.",
+            "ecran": "Proverbes 6 : 6-8",
             "emoji": "📖",
-            "recherche": null,
+            "recherche": "bible reading calm",
             "type": "citation",
             "valeur_a": null,
             "valeur_b": null
@@ -4445,10 +3516,10 @@
           {
             "a": null,
             "b": null,
-            "dit": "Imagine Paul sur son chantier ou dans son atelier. Il ne s'arrêtait pas pour faire autre chose, il travaillait avec application.",
-            "ecran": "Le travail est *concret*",
-            "emoji": "🏗️",
-            "recherche": "construction site worker",
+            "dit": "Elle n'a ni chef, ni inspecteur, ni maître pour lui dire quoi faire.",
+            "ecran": "Sans *inspecteur*",
+            "emoji": "🌿",
+            "recherche": "ant macro grass",
             "type": "texte",
             "valeur_a": null,
             "valeur_b": null
@@ -4456,10 +3527,10 @@
           {
             "a": null,
             "b": null,
-            "dit": "C'est pareil pour toi aujourd'hui. Que tu sois devant un ordinateur à Paris ou sur un chantier, ton travail est ton terrain.",
-            "ecran": "Ton *terrain* est là",
-            "emoji": "🏢",
-            "recherche": "modern office building",
+            "dit": "Elle prépare en été sa nourriture et amasse pendant la moisson de quoi manger.",
+            "ecran": "Préparer *l'été*",
+            "emoji": "☀️",
+            "recherche": "summer harvest field",
             "type": "texte",
             "valeur_a": null,
             "valeur_b": null
@@ -4467,43 +3538,10 @@
           {
             "a": null,
             "b": null,
-            "dit": "Si tu gères des dossiers, ton sérieux est ton témoignage. Si tu es face à un patron difficile, ta patience est ton message.",
-            "ecran": "L'attitude *compte*",
-            "emoji": "🎯",
-            "recherche": "business meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "On sépare souvent trop le sacré du profane. Mais ton métier n'est pas un obstacle. C'est le lieu où tu incarnes tes valeurs.",
-            "ecran": "Intègre ta *foi*",
-            "emoji": "💡",
-            "recherche": "thinking person",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici comment vivre ça concrètement. Un, vise l'excellence dans tout ce que tu fais, sans chercher les raccourcis faciles.",
-            "ecran": "3 conseils *pratiques* | Excellence | Confiance | Intégrité",
+            "dit": "Voici comment appliquer cela concrètement dans ton travail dès aujourd'hui.",
+            "ecran": "Agis sans *attendre*",
             "emoji": "✅",
-            "recherche": "typing fast",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux, sois une personne de confiance. Quand ton collègue est en difficulté, ta présence et ton aide changent toute l'ambiance.",
-            "ecran": "Sois une personne de *confiance*",
-            "emoji": "🤝",
-            "recherche": "colleagues helping",
+            "recherche": "businessman smiling success",
             "type": "texte",
             "valeur_a": null,
             "valeur_b": null
@@ -4511,10 +3549,10 @@
           {
             "a": null,
             "b": null,
-            "dit": "Trois, garde ton intégrité, même quand personne ne regarde. C'est là que la différence se voit vraiment entre tes collègues.",
-            "ecran": "Garde ton *intégrité*",
-            "emoji": "🛡️",
-            "recherche": "honest professional",
+            "dit": "Première étape, travaille sans attendre qu'on vienne te surveiller pour avancer.",
+            "ecran": "Travaille sans *surveillance*",
+            "emoji": "🛠️",
+            "recherche": "worker focused tools",
             "type": "texte",
             "valeur_a": null,
             "valeur_b": null
@@ -4522,10 +3560,10 @@
           {
             "a": null,
             "b": null,
-            "dit": "Ne te dis plus que ton travail est une perte de temps pour ta foi. C'est ton atelier, c'est là que tu construis ton caractère.",
-            "ecran": "Ne perds pas de *temps*",
-            "emoji": "⏳",
-            "recherche": "clock time passing",
+            "dit": "Deuxième étape, mets de côté pendant les bonnes périodes pour affronter les mois difficiles.",
+            "ecran": "Mets de *côté*",
+            "emoji": "💰",
+            "recherche": "saving money jar",
             "type": "texte",
             "valeur_a": null,
             "valeur_b": null
@@ -4533,72 +3571,62 @@
           {
             "a": null,
             "b": null,
-            "dit": "Tu n'as pas besoin de quitter ton poste pour servir. Ta manière de traiter tes collègues, c'est déjà une forme de service.",
-            "ecran": "Ta mission est *actuelle*",
-            "emoji": "🚀",
-            "recherche": "handshake professional",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton métier n'est pas un obstacle à ta foi : vis-la là où tu travailles, par ta manière de travailler.",
-            "ecran": "Vis ta *foi* au travail",
-            "emoji": "✨",
-            "recherche": null,
+            "dit": "Travaille sans attendre qu'on te surveille et prépare l'avenir avec sagesse.",
+            "ecran": "La sagesse de la *fourmi*",
+            "emoji": "🎯",
+            "recherche": "professional target success",
             "type": "citation",
             "valeur_a": null,
             "valeur_b": null
           }
         ],
-        "titre": "Ton travail est ton terrain"
+        "titre": "La leçon de la fourmi"
       },
       "statut": "programme",
-      "sujet": "bible_paul_tentes",
+      "sujet": "bible_fourmi",
       "timbre": "conseil",
-      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261215-1230.mp4"
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-06/20261212-1830.mp4"
     },
     {
       "angle": "",
-      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261215-1830.jpg",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-06/20261213-1830.jpg",
       "format": "long",
-      "formule": "Enjeu",
-      "id": "20261215-1830",
-      "legende": "Sous-payer ton travail ou tes employés peut détruire ta bénédiction.\n\nDans le monde professionnel, la fausse modestie nous pousse parfois à sous-évaluer notre propre temps. D'un autre côté, la négligence nous conduit à retarder le paiement de ceux qui nous aident.\n\nÊtre payé à sa juste valeur n'est pas une honte, c'est un droit. Et payer les autres dignement et à temps est un devoir de justice.\n\nAppliquons l'équité et le respect dans nos finances quotidiennes.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #entrepreneuriatchretien #ethiqueautravail #conseilsvie",
-      "quand": "2026-12-15T18:30:00+01:00",
+      "formule": "Liste",
+      "id": "20261215-1230",
+      "legende": "3 choses que tu fais sans t'en rendre compte quand tu caches tes talents au travail.\n\nDieu nous donne des capacités uniques pour accomplir notre mission, pas pour les laisser de côté par peur du regard des autres.\n\nPrends un moment pour identifier un don que tu n'exploites pas encore dans ton milieu professionnel et cherche une façon simple de l'utiliser.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏✨\n\n#foi #travail #talent #developpementpersonnel #chretiens",
+      "quand": "2026-12-15T12:30:00+01:00",
       "script": {
         "accroches": [
           {
+            "formule": "Liste",
+            "texte": "3 choses que tu fais sans t'en rendre compte quand tu caches tes talents au travail."
+          },
+          {
             "formule": "Enjeu",
-            "texte": "Sous-payer ton travail ou tes employés peut détruire ta bénédiction."
+            "texte": "Enterrer tes compétences au travail peut bloquer toute ta progression professionnelle."
           },
           {
-            "formule": "Ordre",
-            "texte": "Arrête de brader ton travail tant que tu n'as pas vu ça."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce mauvais réflexe avec ton salaire te coûte plus cher que prévu."
+            "formule": "Contre-pied",
+            "texte": "Tu crois que ta foi doit rester à la maison ? C'est l'inverse."
           }
         ],
         "hashtags": [
-          "foiettravail",
-          "entrepreneuriatchretien",
-          "ethiqueautravail",
-          "conseilsvie"
+          "foi",
+          "travail",
+          "talent",
+          "developpementpersonnel",
+          "chretiens"
         ],
-        "legende": "Sous-payer ton travail ou tes employés peut détruire ta bénédiction.\n\nDans le monde professionnel, la fausse modestie nous pousse parfois à sous-évaluer notre propre temps. D'un autre côté, la négligence nous conduit à retarder le paiement de ceux qui nous aident.\n\nÊtre payé à sa juste valeur n'est pas une honte, c'est un droit. Et payer les autres dignement et à temps est un devoir de justice.\n\nAppliquons l'équité et le respect dans nos finances quotidiennes.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "legende": "3 choses que tu fais sans t'en rendre compte quand tu caches tes talents au travail.\n\nDieu nous donne des capacités uniques pour accomplir notre mission, pas pour les laisser de côté par peur du regard des autres.\n\nPrends un moment pour identifier un don que tu n'exploites pas encore dans ton milieu professionnel et cherche une façon simple de l'utiliser.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏✨",
         "question": "Et toi, comment vis-tu ta foi au travail ?",
         "scenes": [
           {
             "a": null,
             "b": null,
-            "dit": "Sous-payer ton propre travail ou tes employés peut détruire ta bénédiction au quotidien.",
-            "ecran": "Sous-payer ton travail *détruit* ta bénédiction",
-            "emoji": "😱",
-            "recherche": "stressed man office worker",
+            "dit": "3 choses que tu fais sans t'en rendre compte quand tu caches tes talents au travail.",
+            "ecran": "3 *choses* que tu fais sans t'en rendre compte",
+            "emoji": "3",
+            "recherche": "man stressed office",
             "type": "accroche",
             "valeur_a": null,
             "valeur_b": null
@@ -4606,10 +3634,10 @@
           {
             "a": null,
             "b": null,
-            "dit": "Et le pire, c'est ce qu'on fait souvent par fausse modestie ou cupidité.",
-            "ecran": "Et le pire arrive *après*",
-            "emoji": "👀",
-            "recherche": null,
+            "dit": "Et le pire, c'est la troisième erreur que font beaucoup de salariés chrétiens.",
+            "ecran": "Et le pire, *c'est* la troisième.",
+            "emoji": "📈",
+            "recherche": "person working desk",
             "type": "texte",
             "valeur_a": null,
             "valeur_b": null
@@ -4617,21 +3645,54 @@
           {
             "a": null,
             "b": null,
-            "dit": "La Bible pose pourtant un principe extrêmement clair pour notre travail de tous les jours.",
-            "ecran": "Un principe *fondamental*",
+            "dit": "Premièrement, tu gardes tes capacités pour toi seul, par peur de te mettre en avant.",
+            "ecran": "Tu *gardes* tout pour toi.",
+            "emoji": "💼",
+            "recherche": "business meeting room",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deuxièmement, tu n'oses pas proposer de nouvelles idées en réunion par timidité.",
+            "ecran": "Tu *oses* pas proposer.",
+            "emoji": "🤫",
+            "recherche": "serious meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Troisièmement, tu fuis les nouvelles responsabilités en pensant que tu n'es pas capable.",
+            "ecran": "Tu *fuis* les responsabilités.",
+            "emoji": "😨",
+            "recherche": "worried worker",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dieu confie des capacités pour qu'on les fasse fructifier, pas pour les enterrer par peur.",
+            "ecran": "Dieu *confie* des capacités.",
+            "emoji": "💡",
+            "recherche": "light bulb office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Matthieu 25.21 : Son maître lui dit: C'est bien, bon et fidèle serviteur.",
+            "ecran": "Matthieu *25.21* : Son maître lui dit...",
             "emoji": "📖",
-            "recherche": "reading bible holy book",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Luc chapitre 10 verset 7 : car l'ouvrier mérite son salaire.",
-            "ecran": "Luc 10.7 : car l'ouvrier mérite son salaire.",
-            "emoji": "📜",
-            "recherche": null,
+            "recherche": "reading bible",
             "type": "citation",
             "valeur_a": null,
             "valeur_b": null
@@ -4639,98 +3700,10 @@
           {
             "a": null,
             "b": null,
-            "dit": "Tu travailles dur au bureau, sur un chantier, ou dans ton propre commerce.",
-            "ecran": "Dans la *vie réelle*",
-            "emoji": "💼",
-            "recherche": "office worker meeting laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourtant, tu n'oses pas fixer un prix juste par peur de déranger les autres.",
-            "ecran": "Honte de *demander* ?",
-            "emoji": "😳",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Penser qu'être chrétien signifie travailler gratuitement ou brader son temps est une erreur.",
-            "ecran": "La fausse *humilité*",
-            "emoji": "🙈",
-            "recherche": "sad worker desk head in hands",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ou alors, tu es patron et tu fais traîner le paiement de tes prestataires ou employés.",
-            "ecran": "Retarder la *paie*",
-            "emoji": "💸",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Être payé équitablement pour ton effort n'a absolument rien de honteux.",
-            "ecran": "Ce n'est pas *honteux*",
-            "emoji": "⚖️",
-            "recherche": "handshake business deal",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et rémunérer les autres à leur juste valeur et à temps est un devoir spirituel.",
-            "ecran": "Un devoir de *justice*",
+            "dit": "Tu as été fidèle en peu de chose, je te confierai beaucoup, entre dans la joie de ton maître.",
+            "ecran": "Tu as été *fidèle* en peu.",
             "emoji": "🤝",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Retard",
-            "b": "Paiement juste",
-            "dit": "Le respect du travail crée l'abondance, alors que la retenue injuste détruit la confiance.",
-            "ecran": "La juste *valeur*",
-            "emoji": "📊",
-            "recherche": "financial scale balance concept",
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici deux étapes très simples pour appliquer ce principe au quotidien.",
-            "ecran": "2 astuces : Fixe un prix juste | Paie toujours à temps",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Ose réclamer un prix juste pour ton travail sans culpabiliser.",
-            "ecran": "Un. Ose *demander*",
-            "emoji": "1️⃣",
-            "recherche": "confident businessman speaking",
+            "recherche": "handshake office",
             "type": "texte",
             "valeur_a": null,
             "valeur_b": null
@@ -4738,10 +3711,10 @@
           {
             "a": null,
             "b": null,
-            "dit": "Deux. Honore tes engagements en payant immédiatement ceux qui ont travaillé pour toi.",
-            "ecran": "Deux. Paie *à temps*",
-            "emoji": "2️⃣",
-            "recherche": null,
+            "dit": "Voici l'astuce pour changer cela dès aujourd'hui dans ton travail au quotidien.",
+            "ecran": "Note un *don* caché.",
+            "emoji": "✍️",
+            "recherche": "writing notebook",
             "type": "texte",
             "valeur_a": null,
             "valeur_b": null
@@ -4749,21 +3722,43 @@
           {
             "a": null,
             "b": null,
-            "dit": "L'ouvrier mérite son salaire.",
-            "ecran": "L'ouvrier mérite son *salaire*",
-            "emoji": "⭐",
-            "recherche": "positive work environment smiling",
+            "dit": "Note un don que tu n'utilises pas au travail et trouve une occasion concrète.",
+            "ecran": "Trouve une *occasion*.",
+            "emoji": "🔍",
+            "recherche": "searching files",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trouve une occasion concrète de t'en servir dès ce mois-ci avec tes collègues.",
+            "ecran": "Sers-t'en *ce* mois-ci.",
+            "emoji": "🚀",
+            "recherche": "team success",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dieu confie des capacités pour qu'on les fasse fructifier, pas pour les enterrer par peur.",
+            "ecran": "Fais *fructifier* tes talents.",
+            "emoji": "✅",
+            "recherche": "confident worker",
             "type": "citation",
             "valeur_a": null,
             "valeur_b": null
           }
         ],
-        "titre": "L'ouvrier mérite son salaire"
+        "titre": "La parabole des talents"
       },
       "statut": "programme",
-      "sujet": "bible_salaire",
+      "sujet": "bible_talents",
       "timbre": "conseil",
-      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261215-1830.mp4"
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-06/20261213-1830.mp4"
     },
     {
       "angle": "",
@@ -5134,12 +4129,1017 @@
     },
     {
       "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261213-2100.jpg",
+      "format": "long",
+      "formule": "Ordre",
+      "id": "20261216-1830",
+      "legende": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça.\n\nLa négligence au quotidien peut peser lourd dans nos projets. La Bible nous rappelle l'importance de la régularité et du travail bien fait.\n\nPrends le temps de choisir une tâche que tu as tendance à expédier et réalise-la aujourd'hui avec un soin particulier, du début à la fin.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #diligence #organisation #travailbienfait #motivationchrétienne",
+      "quand": "2026-12-16T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe au travail te coûte plus cher que tu ne crois."
+          },
+          {
+            "formule": "Démasquer",
+            "texte": "La négligence au quotidien détruit silencieusement tes projets professionnels."
+          }
+        ],
+        "hashtags": [
+          "foiettravail",
+          "diligence",
+          "organisation",
+          "travailbienfait",
+          "motivationchrétienne"
+        ],
+        "legende": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça.\n\nLa négligence au quotidien peut peser lourd dans nos projets. La Bible nous rappelle l'importance de la régularité et du travail bien fait.\n\nPrends le temps de choisir une tâche que tu as tendance à expédier et réalise-la aujourd'hui avec un soin particulier, du début à la fin.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça.",
+            "ecran": "Arrête de *bâcler* tes tâches",
+            "emoji": "🛑",
+            "recherche": "man working frustrated laptop",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qui arrive quand tu négliges les détails.",
+            "ecran": "La *suite* va te surprendre",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La Bible nous parle d'un principe puissant : la main diligente.",
+            "ecran": "Le principe de la *diligence*",
+            "emoji": "📖",
+            "recherche": "opening old book page",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Celui qui agit d'une main lâche s'appauvrit, Mais la main des diligents enrichit.",
+            "ecran": "Proverbes 10.4",
+            "emoji": "📜",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu envoies un e-mail à la va-vite sans relire, ou tu laisses trainer un dossier.",
+            "ecran": "Au *bureau* tous les jours",
+            "emoji": "🏢",
+            "recherche": "office worker typing keyboard",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu réponds à un client sans faire attention, en pensant que ce n'est pas grave.",
+            "ecran": "Dans ton *commerce*",
+            "emoji": "🛍️",
+            "recherche": "person working retail store",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu finis un travail à moitié pour partir plus vite chez toi le soir.",
+            "ecran": "Sur le *chantier*",
+            "emoji": "🛠️",
+            "recherche": "construction worker site",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Chaque petite négligence finit par détruire la confiance qu'on te porte.",
+            "ecran": "L'impact de la *lâcheté*",
+            "emoji": "⚠️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le travail fait avec soin et constance est honoré et porte du fruit.",
+            "ecran": "La valeur du *soin*",
+            "emoji": "✨",
+            "recherche": "hand craftsman detailed work",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici l'astuce concrète à appliquer dès aujourd'hui dans ton travail.",
+            "ecran": "Méthode : Repérer | Exécuter | Finaliser",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Repère une tâche précise que tu as l'habitude de bâcler au quotidien.",
+            "ecran": "Un. *Choisis* une tâche",
+            "emoji": "1️⃣",
+            "recherche": "person writing notebook checklist",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Mets-toi au travail et traite cette tâche jusqu'au bout, avec rigueur.",
+            "ecran": "Deux. Fais-la *en entier*",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Fais-la avec le plus grand soin, sans la remettre à plus tard.",
+            "ecran": "Trois. Sans *reporter*",
+            "emoji": "3️⃣",
+            "recherche": "focused man working laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Transforme chaque petit effort en habitude durable dans ta journée.",
+            "ecran": "Garde la *constance*",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La main des diligents enrichit.",
+            "ecran": "La main des *diligents* enrichit",
+            "emoji": "🎯",
+            "recherche": "success peaceful worker office",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La main diligente"
+      },
+      "statut": "programme",
+      "sujet": "bible_diligence",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261213-2100.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-1230.jpg",
+      "format": "long",
+      "formule": "Démasquer",
+      "id": "20261217-2100",
+      "legende": "Ton travail actuel cache ta prochaine grande promotion.\n\nMême si tu te retrouves dans un poste que tu n'as pas choisi, ne fais pas le strict minimum. L'histoire de Joseph nous montre qu'en travaillant avec sérieux et fidélité, même dans l'ombre d'une prison, les opportunités finissent par s'ouvrir.\n\nFais ton travail d'aujourd'hui comme si c'était déjà le bon poste. La régularité et la rigueur finissent toujours par porter leurs fruits.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #motivationchrétienne #développementpersonnel #inspiration",
+      "quand": "2026-12-17T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Démasquer",
+            "texte": "Ton travail actuel cache ta prochaine grande promotion."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Négliger ton poste actuel détruit ta crédibilité future."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que ton chef ne voit rien ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "foiettravail",
+          "motivationchrétienne",
+          "développementpersonnel",
+          "inspiration"
+        ],
+        "legende": "Ton travail actuel cache ta prochaine grande promotion.\n\nMême si tu te retrouves dans un poste que tu n'as pas choisi, ne fais pas le strict minimum. L'histoire de Joseph nous montre qu'en travaillant avec sérieux et fidélité, même dans l'ombre d'une prison, les opportunités finissent par s'ouvrir.\n\nFais ton travail d'aujourd'hui comme si c'était déjà le bon poste. La régularité et la rigueur finissent toujours par porter leurs fruits.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton travail actuel cache ta prochaine grande promotion. Laisse-moi t'expliquer pourquoi.",
+            "ecran": "Ton travail cache ta *promotion*",
+            "emoji": "👀",
+            "recherche": "man working office phone",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est qu'on attend souvent le job parfait pour commencer à bien travailler.",
+            "ecran": "Ne sous-estime pas *l'ombre*",
+            "emoji": "⚡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dans la Bible, Joseph a été vendu par ses propres frères puis jeté en prison injustement.",
+            "ecran": "L'exemple de *Joseph*",
+            "emoji": "🏛️",
+            "recherche": "ancient prison cell concept",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Il s'est retrouvé coincé dans un endroit qu'il n'avait absolument pas choisi.",
+            "ecran": "Coincé en *prison*",
+            "emoji": "🔒",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourtant, au lieu de se plaindre, il a fait son travail avec un sérieux exemplaire.",
+            "ecran": "Travailler avec *sérieux*",
+            "emoji": "💼",
+            "recherche": "serious worker writing notes",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Résultat ? Le chef de la prison lui a confié la responsabilité de tous les détenus.",
+            "ecran": "On lui *confie* tout",
+            "emoji": "🔑",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Genèse 39.23 : parce que l'Éternel était avec lui.",
+            "ecran": "Genèse 39.23 : parce que l'Éternel était avec lui.",
+            "emoji": "📖",
+            "recherche": "open bible table",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu es peut-être bloqué dans un bureau mal chauffé, à faire des tâches répétitives.",
+            "ecran": "Au *bureau* aujourd'hui",
+            "emoji": "🖥️",
+            "recherche": "tired corporate worker laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ou sur un chantier difficile, avec un chef qui ne te félicite jamais pour tes efforts.",
+            "ecran": "Sur le *chantier*",
+            "emoji": "🏗️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu te dis que ce n'est pas le job de tes rêves, alors tu fais le strict minimum.",
+            "ecran": "Dans le *commerce*",
+            "emoji": "🛍️",
+            "recherche": "retail seller shop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais la foi t'invite à changer complètement de posture dès aujourd'hui.",
+            "ecran": "Changer d'*attitude*",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici le secret pour débloquer ta situation en trois étapes simples.",
+            "ecran": "L'astuce : Fais-le bien | Sois constant | Reste fidèle",
+            "emoji": "💡",
+            "recherche": "lightbulb idea mind",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Dans ce poste non choisi, travaille comme si c'était déjà le poste idéal.",
+            "ecran": "1. Fais comme si *c'était bon*",
+            "emoji": "1️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Sois irréprochable dans les petites choses. La fidélité finit toujours par se remarquer.",
+            "ecran": "2. La *fidélité* se voit",
+            "emoji": "2️⃣",
+            "recherche": "handshake trust business",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Sois fidèle là où tu es.",
+            "ecran": "Sois *fidèle* là où tu es.",
+            "emoji": "✨",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Fidèle même dans l'ombre"
+      },
+      "statut": "programme",
+      "sujet": "bible_joseph",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-1230.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-2100.jpg",
+      "format": "long",
+      "formule": "Révélation",
+      "id": "20261218-1230",
+      "legende": "Ce réflexe d'organisation va sauver tes plus grands projets d'équipe.\n\nFace à un projet immense, la pire erreur est de laisser les tâches floues. Quand tout le monde est responsable de tout, personne ne s'occupe de rien.\n\nInspire-toi de la méthode de Néhémie : découpe le travail et donne à chaque personne la partie qui touche directement son domaine ou son quotidien.\n\nEn responsabilisant chacun là où il se sent concerné, tu avances deux fois plus vite sans épuiser ton équipe.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #leadershipchretien #organisation #gestiondeprojet",
+      "quand": "2026-12-18T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Révélation",
+            "texte": "Ce réflexe d'organisation va sauver tes plus grands projets d'équipe."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Porter tout un projet seul va détruire ton équipe et ton énergie."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de déléguer au hasard tant que tu n'as pas vu ça."
+          }
+        ],
+        "hashtags": [
+          "foiettravail",
+          "leadershipchretien",
+          "organisation",
+          "gestiondeprojet"
+        ],
+        "legende": "Ce réflexe d'organisation va sauver tes plus grands projets d'équipe.\n\nFace à un projet immense, la pire erreur est de laisser les tâches floues. Quand tout le monde est responsable de tout, personne ne s'occupe de rien.\n\nInspire-toi de la méthode de Néhémie : découpe le travail et donne à chaque personne la partie qui touche directement son domaine ou son quotidien.\n\nEn responsabilisant chacun là où il se sent concerné, tu avances deux fois plus vite sans épuiser ton équipe.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce réflexe d'organisation va sauver tes plus grands projets d'équipe.",
+            "ecran": "Sauve tes *grands projets* facilement",
+            "emoji": "💡",
+            "recherche": "man leading business team meeting",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qui se passe quand on donne une tâche trop floue à tout le monde.",
+            "ecran": "Et le *pire* arrive après",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, tu as sûrement déjà vu cette réunion où l'on lance un projet géant sans responsable précis.",
+            "ecran": "Au *bureau* c'est le chaos",
+            "emoji": "🏢",
+            "recherche": "office worker confused laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Résultat : chacun pense que le voisin va s'en occuper, l'énergie s'épuise et rien ne s'avance.",
+            "ecran": "Personne ne *s'investit* vraiment",
+            "emoji": "🤦‍♂️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dans la Bible, Néhémie devait rebâtir une muraille immense avec tout un peuple découragé.",
+            "ecran": "Le principe de *Néhémie*",
+            "emoji": "📖",
+            "recherche": "ancient wall construction history",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Sa stratégie a tout changé : il a confié à chaque famille la portion juste devant sa propre maison.",
+            "ecran": "Chacun devant *sa maison*",
+            "emoji": "🧱",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Nous rebâtîmes la muraille, qui fut partout achevée jusqu'à la moitié de sa hauteur. Néhémie chapitre 4 verset 6.",
+            "ecran": "Néhémie chapitre 4 verset 6",
+            "emoji": "📜",
+            "recherche": "open bible light reading",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourquoi ça marche ? Parce que chacun protège naturellement ce qui le touche directement au quotidien.",
+            "ecran": "Impliqué pour son *propre toit*",
+            "emoji": "❤️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si tu gères un chantier, un commerce ou des dossiers, la règle est exactement la même aujourd'hui.",
+            "ecran": "Dans ton *entreprise* aussi",
+            "emoji": "💼",
+            "recherche": "modern office teamwork project",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Donne à chacun la partie du travail qui a du sens pour lui et qui le concerne de près.",
+            "ecran": "Proximité et *responsabilité*",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici les trois étapes : découpe le projet, attribue selon la proximité, et laisse la pleine responsabilité.",
+            "ecran": "Méthode : 1. Découper | 2. Attribuer | 3. Responsabiliser",
+            "emoji": "✅",
+            "recherche": "writing plan checklist desk",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton équipe se sentira valorisée, parce que chacun sait exactement quelle est sa pierre dans l'édifice.",
+            "ecran": "Un sentiment d'*appartenance*",
+            "emoji": "🤝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En tant que leader ou collègue, cela t'évite de tout porter seul sur tes épaules et de t'épuiser.",
+            "ecran": "Évite la *surcharge*",
+            "emoji": "🛡️",
+            "recherche": "tired businessman desk headache",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour un grand projet, découpe-le en portions claires et donne à chacun la sienne, près de ce qui le concerne.",
+            "ecran": "Une *portion claire* pour chacun",
+            "emoji": "💎",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La méthode de Néhémie"
+      },
+      "statut": "programme",
+      "sujet": "bible_nehemie",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-2100.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261215-1230.jpg",
+      "format": "long",
+      "formule": "Défi",
+      "id": "20261219-1830",
+      "legende": "Personne ne m'a expliqué que mon travail servait ma foi. On croit souvent à tort qu'il faut diviser sa vie en deux.\n\nMais ton métier n'est pas un obstacle. Que tu sois entrepreneur ou salarié, ton lieu de travail est le terrain où tu incarnes tes valeurs par ton excellence et ton intégrité.\n\nComme Paul qui était faiseur de tentes, utilise ton quotidien pour témoigner.\n\nEt toi, comment vis-tu ta foi au travail ? ✨\n\n#travail #foi #developpementpersonnel #valeurs #carriere",
+      "quand": "2026-12-19T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Défi",
+            "texte": "Personne ne m'a expliqué que mon travail servait ma foi."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que ton travail empêche ta foi ? C'est l'inverse."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe dans ton travail change toute ta vie."
+          }
+        ],
+        "hashtags": [
+          "travail",
+          "foi",
+          "developpementpersonnel",
+          "valeurs",
+          "carriere"
+        ],
+        "legende": "Personne ne m'a expliqué que mon travail servait ma foi. On croit souvent à tort qu'il faut diviser sa vie en deux.\n\nMais ton métier n'est pas un obstacle. Que tu sois entrepreneur ou salarié, ton lieu de travail est le terrain où tu incarnes tes valeurs par ton excellence et ton intégrité.\n\nComme Paul qui était faiseur de tentes, utilise ton quotidien pour témoigner.\n\nEt toi, comment vis-tu ta foi au travail ? ✨",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Personne ne m'a expliqué que mon travail servait ma foi. Et le pire, c'est que ça bloque ton épanouissement total au quotidien.",
+            "ecran": "Ton *travail* sert ta foi",
+            "emoji": "🤔",
+            "recherche": "stressed worker office",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "On pense souvent qu'il faut choisir entre sa carrière et ses convictions. Mais c'est une erreur de voir les choses comme ça.",
+            "ecran": "Le mythe de la *séparation*",
+            "emoji": "💼",
+            "recherche": "confused employee",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Regarde l'apôtre Paul. Il n'était pas juste prédicateur, il était faiseur de tentes. Il travaillait dur de ses mains chaque jour.",
+            "ecran": "L'exemple de *Paul*",
+            "emoji": "🛠️",
+            "recherche": "carpenter workshop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Actes 18.3 : et, comme il avait le même métier, il demeura chez eux et y travailla: ils étaient faiseurs de tentes.",
+            "ecran": "Actes 18.3",
+            "emoji": "📖",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Imagine Paul sur son chantier ou dans son atelier. Il ne s'arrêtait pas pour faire autre chose, il travaillait avec application.",
+            "ecran": "Le travail est *concret*",
+            "emoji": "🏗️",
+            "recherche": "construction site worker",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est pareil pour toi aujourd'hui. Que tu sois devant un ordinateur à Paris ou sur un chantier, ton travail est ton terrain.",
+            "ecran": "Ton *terrain* est là",
+            "emoji": "🏢",
+            "recherche": "modern office building",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si tu gères des dossiers, ton sérieux est ton témoignage. Si tu es face à un patron difficile, ta patience est ton message.",
+            "ecran": "L'attitude *compte*",
+            "emoji": "🎯",
+            "recherche": "business meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "On sépare souvent trop le sacré du profane. Mais ton métier n'est pas un obstacle. C'est le lieu où tu incarnes tes valeurs.",
+            "ecran": "Intègre ta *foi*",
+            "emoji": "💡",
+            "recherche": "thinking person",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici comment vivre ça concrètement. Un, vise l'excellence dans tout ce que tu fais, sans chercher les raccourcis faciles.",
+            "ecran": "3 conseils *pratiques* | Excellence | Confiance | Intégrité",
+            "emoji": "✅",
+            "recherche": "typing fast",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux, sois une personne de confiance. Quand ton collègue est en difficulté, ta présence et ton aide changent toute l'ambiance.",
+            "ecran": "Sois une personne de *confiance*",
+            "emoji": "🤝",
+            "recherche": "colleagues helping",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois, garde ton intégrité, même quand personne ne regarde. C'est là que la différence se voit vraiment entre tes collègues.",
+            "ecran": "Garde ton *intégrité*",
+            "emoji": "🛡️",
+            "recherche": "honest professional",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ne te dis plus que ton travail est une perte de temps pour ta foi. C'est ton atelier, c'est là que tu construis ton caractère.",
+            "ecran": "Ne perds pas de *temps*",
+            "emoji": "⏳",
+            "recherche": "clock time passing",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu n'as pas besoin de quitter ton poste pour servir. Ta manière de traiter tes collègues, c'est déjà une forme de service.",
+            "ecran": "Ta mission est *actuelle*",
+            "emoji": "🚀",
+            "recherche": "handshake professional",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton métier n'est pas un obstacle à ta foi : vis-la là où tu travailles, par ta manière de travailler.",
+            "ecran": "Vis ta *foi* au travail",
+            "emoji": "✨",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Ton travail est ton terrain"
+      },
+      "statut": "programme",
+      "sujet": "bible_paul_tentes",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261215-1230.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261215-1830.jpg",
+      "format": "long",
+      "formule": "Enjeu",
+      "id": "20261220-2100",
+      "legende": "Sous-payer ton travail ou tes employés peut détruire ta bénédiction.\n\nDans le monde professionnel, la fausse modestie nous pousse parfois à sous-évaluer notre propre temps. D'un autre côté, la négligence nous conduit à retarder le paiement de ceux qui nous aident.\n\nÊtre payé à sa juste valeur n'est pas une honte, c'est un droit. Et payer les autres dignement et à temps est un devoir de justice.\n\nAppliquons l'équité et le respect dans nos finances quotidiennes.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #entrepreneuriatchretien #ethiqueautravail #conseilsvie",
+      "quand": "2026-12-20T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Enjeu",
+            "texte": "Sous-payer ton travail ou tes employés peut détruire ta bénédiction."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de brader ton travail tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce mauvais réflexe avec ton salaire te coûte plus cher que prévu."
+          }
+        ],
+        "hashtags": [
+          "foiettravail",
+          "entrepreneuriatchretien",
+          "ethiqueautravail",
+          "conseilsvie"
+        ],
+        "legende": "Sous-payer ton travail ou tes employés peut détruire ta bénédiction.\n\nDans le monde professionnel, la fausse modestie nous pousse parfois à sous-évaluer notre propre temps. D'un autre côté, la négligence nous conduit à retarder le paiement de ceux qui nous aident.\n\nÊtre payé à sa juste valeur n'est pas une honte, c'est un droit. Et payer les autres dignement et à temps est un devoir de justice.\n\nAppliquons l'équité et le respect dans nos finances quotidiennes.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Sous-payer ton propre travail ou tes employés peut détruire ta bénédiction au quotidien.",
+            "ecran": "Sous-payer ton travail *détruit* ta bénédiction",
+            "emoji": "😱",
+            "recherche": "stressed man office worker",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qu'on fait souvent par fausse modestie ou cupidité.",
+            "ecran": "Et le pire arrive *après*",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La Bible pose pourtant un principe extrêmement clair pour notre travail de tous les jours.",
+            "ecran": "Un principe *fondamental*",
+            "emoji": "📖",
+            "recherche": "reading bible holy book",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Luc chapitre 10 verset 7 : car l'ouvrier mérite son salaire.",
+            "ecran": "Luc 10.7 : car l'ouvrier mérite son salaire.",
+            "emoji": "📜",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu travailles dur au bureau, sur un chantier, ou dans ton propre commerce.",
+            "ecran": "Dans la *vie réelle*",
+            "emoji": "💼",
+            "recherche": "office worker meeting laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourtant, tu n'oses pas fixer un prix juste par peur de déranger les autres.",
+            "ecran": "Honte de *demander* ?",
+            "emoji": "😳",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Penser qu'être chrétien signifie travailler gratuitement ou brader son temps est une erreur.",
+            "ecran": "La fausse *humilité*",
+            "emoji": "🙈",
+            "recherche": "sad worker desk head in hands",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ou alors, tu es patron et tu fais traîner le paiement de tes prestataires ou employés.",
+            "ecran": "Retarder la *paie*",
+            "emoji": "💸",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Être payé équitablement pour ton effort n'a absolument rien de honteux.",
+            "ecran": "Ce n'est pas *honteux*",
+            "emoji": "⚖️",
+            "recherche": "handshake business deal",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et rémunérer les autres à leur juste valeur et à temps est un devoir spirituel.",
+            "ecran": "Un devoir de *justice*",
+            "emoji": "🤝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Retard",
+            "b": "Paiement juste",
+            "dit": "Le respect du travail crée l'abondance, alors que la retenue injuste détruit la confiance.",
+            "ecran": "La juste *valeur*",
+            "emoji": "📊",
+            "recherche": "financial scale balance concept",
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici deux étapes très simples pour appliquer ce principe au quotidien.",
+            "ecran": "2 astuces : Fixe un prix juste | Paie toujours à temps",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Ose réclamer un prix juste pour ton travail sans culpabiliser.",
+            "ecran": "Un. Ose *demander*",
+            "emoji": "1️⃣",
+            "recherche": "confident businessman speaking",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Honore tes engagements en payant immédiatement ceux qui ont travaillé pour toi.",
+            "ecran": "Deux. Paie *à temps*",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "L'ouvrier mérite son salaire.",
+            "ecran": "L'ouvrier mérite son *salaire*",
+            "emoji": "⭐",
+            "recherche": "positive work environment smiling",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'ouvrier mérite son salaire"
+      },
+      "statut": "programme",
+      "sujet": "bible_salaire",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261215-1830.mp4"
+    },
+    {
+      "angle": "",
       "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-10/20261216-1830.jpg",
       "format": "long",
       "formule": "Démasquer",
-      "id": "20261216-1830",
+      "id": "20261221-1230",
       "legende": "Ton travail au bureau ne devrait pas être une bataille solitaire.\n\nLa Bible nous rappelle l'importance d'avoir un soutien dans nos efforts quotidiens pour éviter l'épuisement et avancer ensemble.\n\nPrends le temps de trouver une personne de confiance avec qui partager tes défis de la semaine.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #entrepreneur #productivite #conseil",
-      "quand": "2026-12-16T18:30:00+01:00",
+      "quand": "2026-12-21T12:30:00+01:00",
       "script": {
         "accroches": [
           {
@@ -5310,9 +5310,9 @@
       "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-10/20261216-2100.jpg",
       "format": "long",
       "formule": "Contre-pied",
-      "id": "20261216-2100",
+      "id": "20261222-1830",
       "legende": "Tu crois que la foi n'a pas sa place au bureau ? C'est l'inverse.\n\nLe travail occupe une grande partie de nos journées. La Bible nous invite à l'effort et à la dignité, tout en distinguant ceux qui peuvent travailler de ceux qui traversent des difficultés.\n\nPratique l'entraide au quotidien sans tomber dans le piège du jugement facile.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #entrepreneur #salarie #valeurs",
-      "quand": "2026-12-16T21:00:00+01:00",
+      "quand": "2026-12-22T18:30:00+01:00",
       "script": {
         "accroches": [
           {

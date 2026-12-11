@@ -474,9 +474,10 @@ def planifier(cfg: dict, log, maintenant: datetime | None = None, chemin: Path =
         local = quand.astimezone(tz)
         jour, k = local.date().toordinal(), horaires.index(local.strftime("%H:%M"))
         role = (k - jour) % 3  # 0 et 1 = travail, 2 = ordinaire (bilan du 30/11) ; plus de format court
-        # travail et foi (30/11) : une fois les sujets « travail » traités, les deux Reels travail du jour passent aux
-        # sujets de SUJETS_FOI, dans leur ordre ; quand ils sont tous traités, ils redeviennent des Reels sous l'angle travail
-        foi = prochain_foi(publies) if role < 2 and prochain_travail(publies)[1] else None
+        # travail et foi (30/11) : une fois les sujets « travail » traités, un des deux Reels travail du jour passe aux
+        # sujets de SUJETS_FOI, dans leur ordre ; quand ils sont tous traités, il redevient un Reel sous l'angle travail.
+        # Deux par jour du 7 au 10/12 : la portée du compte est tombée de 344 à 86 comptes par jour, retour à un (11/12)
+        foi = prochain_foi(publies) if role == 0 and prochain_travail(publies)[1] else None
         sujet, angle = foi or (prochain_travail(publies) if role < 2 else prochain(publies))
         publies.append(sujet[0])
         plan.append({"id": quand.strftime("%Y%m%d-%H%M"), "quand": quand.isoformat(), "sujet": sujet[0], "angle": angle,
