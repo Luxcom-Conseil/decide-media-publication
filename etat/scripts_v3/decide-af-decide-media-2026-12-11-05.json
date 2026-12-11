@@ -1,0 +1,142 @@
+{
+  "accroches": [
+    "Au Togo, les Africains entre sans visa pour un mois.",
+    "En Afrique, 50,6 % des voyages exigent encore un visa préalable.",
+    "Un Africain voyage sans visa dans 30,5 % des pays africains."
+  ],
+  "titre": "Libre circulation en Afrique",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Un Africain voyage *sans visa* dans 30,5 % des cas",
+      "dit": "En Afrique, un citoyen peut voyager sans visa dans 30,5 % des pays du continent, un record."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La part *sans visa* progresse",
+      "dit": "Cette part sans visa était de 28,2 % en 2025, selon la Banque africaine de développement et l'Union africaine."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *visa préalable* exige encore 50,6 %",
+      "dit": "Cependant, 50,6 % des déplacements nécessitent toujours une autorisation d'entrée avant le départ."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Togo",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le Togo *ouvre ses frontieres*",
+      "dit": "Le Togo effectue la plus forte progression et rejoint le Bénin, la Gambie et le Rwanda à la première place."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*30 jours* sans visa au Togo",
+      "dit": "Ces quatre pays permettent une entrée sans visa, avec un séjour allant jusqu'à 30 jours au Togo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "18 pays *ameliorent* leur score",
+      "dit": "Au total, dix-huit pays africains ont amélioré leur ouverture sur l'année écoulée, tandis que six ont régressé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "37 pays *proposent* le visa electronique",
+      "dit": "De plus, 37 pays du continent proposent désormais un visa électronique, contre neuf seulement en 2016."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *reciprocite* atteint 22,1 %",
+      "dit": "En revanche, la réciprocité complète entre deux pays ne concerne encore que 22,1 % des paires d'États."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 ratifications sur 15",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *traite africain* manque de soutiens",
+      "dit": "Le protocole de l'Union africaine sur la libre circulation compte actuellement 4 ratifications sur 15 requises."
+    }
+  ]
+}

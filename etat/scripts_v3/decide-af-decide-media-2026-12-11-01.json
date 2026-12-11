@@ -1,0 +1,177 @@
+{
+  "accroches": [
+    "En Égypte, l'inflation urbaine est montée à 14,3 % en novembre 2026.",
+    "En Égypte, les prix des légumes ont bondi de 40,5 % en un an.",
+    "L'Égypte a augmenté le prix des carburants d'environ 10 % en décembre."
+  ],
+  "titre": "Égypte : l'inflation repart à 14,3 %",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "En Égypte, l'inflation *monte* à 14,3 %",
+      "dit": "En Égypte, l'inflation annuelle dans les villes est montée à 14,3 % en novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'inflation *s'accélère* après trois mois",
+      "dit": "Ce chiffre publié par l'agence CAPMAS fait suite à un taux de 12,7 % enregistré en octobre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Sur tout le pays, elle *atteint* 14,1 %",
+      "dit": "Sur l'ensemble du pays, l'inflation annuelle est passée de 12 % à 14,1 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 4,8 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les légumes *coûtent* 4,8 % de plus",
+      "dit": "Sur le seul mois de novembre, les prix moyens ont progressé de 1,7 % selon BusinessDay."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 3,6 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les produits laitiers et œufs *augmentent*",
+      "dit": "En un mois, les produits laitiers, le fromage et les œufs ont augmenté de 3,6 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 40,5 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les légumes *bondissent* sur un an",
+      "dit": "Sur un an, le Rio Times relève que les légumes coûtent 40,5 % de plus qu'en novembre 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 22,2 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le logement et l'énergie *grimpent*",
+      "dit": "Le poste logement, eau, électricité, gaz et carburant a bondi de 22,2 % sur la même période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 10 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les carburants *augmentent* en décembre",
+      "dit": "De son côté, le ministère du Pétrole a relevé d'environ 10 % les prix des carburants en décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un impact *attendu* dans les chiffres",
+      "dit": "Cette hausse n'est pas comprise dans le chiffre de novembre et jouera sur ceux de décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Fitch *prévoyait* 12,3 % d'inflation moyenne",
+      "dit": "En octobre, l'agence Fitch prévoyait 12,3 % d'inflation moyenne sur l'exercice s'achevant en juin 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "17 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Décision de la banque centrale *ce jeudi*",
+      "dit": "La banque centrale d'Égypte doit rendre sa prochaine décision sur ses taux le jeudi 17 décembre."
+    }
+  ]
+}
