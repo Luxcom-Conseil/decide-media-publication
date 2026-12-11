@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "500 professionnels sont habilités à exercer l'expertise comptable au Cameroun.",
+    "L'ONECCA lance un code QR pour vérifier les documents comptables.",
+    "Le Cameroun figure sur la liste grise du GAFI depuis 2023."
+  ],
+  "titre": "Un code QR pour les experts-comptables",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Douala",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "500 professionnels *habilités* au Cameroun",
+      "dit": "L'Ordre national des experts-comptables du Cameroun compte environ 500 professionnels habilités."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une campagne pour *vérifier* les documents",
+      "dit": "L'institution a présenté le 9 décembre 2026 à Douala la campagne nommée Vérifiez, selon EcoMatin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un code *QR* sur chaque document",
+      "dit": "Cette initiative place un code QR unique sur les documents générés sur la plateforme myOnecca."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un contrôle en *quelques* secondes",
+      "dit": "L'objectif est de permettre aux banques et aux entreprises de contrôler l'authenticité des pièces."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Contacter l'Ordre en *cas* de doute",
+      "dit": "Si le document n'est pas reconnu lors du scan, l'Ordre recommande de contacter ses services."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 mars 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le tableau des *membres* en ligne",
+      "dit": "L'organisme prévoit de mettre en ligne l'intégralité du tableau de ses membres d'ici au 31 mars 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "juin 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une formation contre le *blanchiment*",
+      "dit": "Tous les membres devront aussi être formés à la lutte contre le blanchiment d'argent d'ici fin juin 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le pays sur la liste *grise*",
+      "dit": "Le Cameroun figure sur la liste grise du Groupe d'action financière depuis le mois de juin 2023."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Lutter contre l'exercice *illégal*",
+      "dit": "La campagne vise précisément l'exercice illégal de la profession dans le secteur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un bilan annuel *prévu*",
+      "dit": "L'Ordre, présidé par David Fotso, prévoit de publier chaque année un bilan de cette lutte."
+    }
+  ]
+}

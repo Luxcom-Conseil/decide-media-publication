@@ -1,0 +1,149 @@
+{
+  "accroches": [
+    "Un timbre de 5 FCFA par bouteille est prévu en 2027.",
+    "Le projet de loi de finances 2027 instaure un timbre fiscal.",
+    "Les canettes de boisson auront un timbre de 5 FCFA."
+  ],
+  "titre": "Boissons : le timbre à 5 FCFA",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Un timbre de *5 FCFA* par bouteille.",
+      "dit": "Un droit de timbre de 5 FCFA est prévu sur chaque bouteille ou canette de boisson mise à la consommation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Application dès *janvier 2027*.",
+      "dit": "Selon le journal EcoMatin, cette mesure pourrait entrer en vigueur dès janvier 2027 au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Payé par le *consommateur*.",
+      "dit": "Ce timbre est payé par le consommateur et collecté directement par les fabricants ou les importateurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le timbre s'applique à *chaque* unité.",
+      "dit": "Le montant serait de 5 FCFA par unité, quelle que soit la contenance de la boisson concernée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Suppression de *l'abattement* de 10 %.",
+      "dit": "Pour les sodas, le projet supprime l'abattement de 10 % appliqué à la base de calcul des droits d'accises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "7 500 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Objectif de *7,5 milliards* par an.",
+      "dit": "L'exécutif tablait de son côté sur au moins 7,5 milliards de FCFA de recettes supplémentaires par an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Inquiétude des *brasseurs* locaux.",
+      "dit": "De leur côté, les brasseurs s'inquiètent des répercussions de ces différentes mesures fiscales sur leurs ventes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "27 novembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Courrier au président le *27 novembre*.",
+      "dit": "Dans une lettre de six pages adressée le 27 novembre au président Paul Biya, le syndicat a exprimé ses craintes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Hausse selon les *revendeurs*.",
+      "dit": "Pour le consommateur, la hausse en rayon dépendra finalement des brasseurs et des revendeurs concernés."
+    }
+  ]
+}

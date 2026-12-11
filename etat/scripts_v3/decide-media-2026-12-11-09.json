@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "La BEAC n'a accordé aucune validation au projet Ndollè City.",
+    "Ndollè City n'a reçu aucune approbation de la BEAC.",
+    "La BEAC rejette tout accord avec le projet Ndollè City."
+  ],
+  "titre": "Ndollè City : mise au point de la BEAC",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Banque des Etats de l'Afrique centrale",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Aucune validation de la *BEAC* pour Ndollè City",
+      "dit": "La Banque des États de l'Afrique centrale n'a accordé aucune approbation au projet Ndollè City."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un projet de *1 600* hectares au Cameroun",
+      "dit": "Ce projet, porté par IMPEX Trading au Cameroun, doit couvrir une superficie de 1 600 hectares."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "mi-décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La pose de la *pierre* reportée",
+      "dit": "La pose de première pierre est désormais reprogrammée à la mi-décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *insuffisances* relevées par la banque",
+      "dit": "La BEAC relève des insuffisances sur l'origine des fonds et l'identification des investisseurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *500* pages de documents transmis",
+      "dit": "De son côté, IMPEX Trading dit avoir transmis plus de 500 pages de documents complémentaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "6 500 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un droit de tirage de *6 500* milliards",
+      "dit": "En juillet 2025, le promoteur annonçait un droit de tirage de 6 500 milliards de francs CFA par an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le montant effectivement *libéré* reste inconnu",
+      "dit": "Selon le site Investir au Cameroun, le montant effectivement libéré n'a pas pu être établi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "12 octobre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Rupture des accords avec *Génie* Building",
+      "dit": "Le consortium a annoncé le 12 octobre 2026 la rupture de ses accords avec l'entreprise Génie Building."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "300 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une convention de *300* milliards signée",
+      "dit": "Une convention de 300 milliards de francs CFA avait été signée entre les deux acteurs en décembre 2025."
+    }
+  ]
+}

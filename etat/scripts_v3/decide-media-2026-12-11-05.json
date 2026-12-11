@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "Le marché du porc valait 231 milliards de FCFA en 2024 au Cameroun.",
+    "La production nationale de viande de porc a atteint 49 000 tonnes en 2023.",
+    "Le premier salon international du porc s'est ouvert à Yaoundé."
+  ],
+  "titre": "Siporc 2026 : la filière porcine",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Musée national de Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le marché vaut *231 milliards*",
+      "dit": "Le marché du porc valait 231 milliards de FCFA en 2024 au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "46 000",
+        "apres": "49 000",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La production *progresse* de 7 %",
+      "dit": "La production nationale est passée de 46 000 tonnes en 2022 à près de 49 000 tonnes en 2023."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ouverture du premier *salon*",
+      "dit": "Le premier salon international du porc s'est ouvert à Yaoundé, sur l'esplanade du Musée national."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Inauguration par le *ministre*",
+      "dit": "Le ministre de l'Élevage, le Dr Taïga, a inauguré cet événement axé sur l'import-substitution."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le *Centre* concentre le marché",
+      "dit": "Le Centre, le Littoral et l'Ouest concentrent près de 71 % de ce marché."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "3 500",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un kilo à *3 500* francs",
+      "dit": "Dans ces régions, le prix du kilo atteint 3 500 francs, contre 1 400 francs dans l'Extrême-Nord."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "9 pourcent par an",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une consommation en *hausse*",
+      "dit": "La consommation progresse d'environ 9 % par an selon les chiffres de la filière."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Freins et *défis* du secteur",
+      "dit": "La peste porcine et le coût de l'alimentation restent les principaux freins signalés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un secteur très *informel*",
+      "dit": "L'abattage et la transformation sur place demeurent largement informels au Cameroun."
+    }
+  ]
+}

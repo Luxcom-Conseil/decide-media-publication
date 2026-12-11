@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "60 milliards de FCFA sont programmés pour la SNI en 2027.",
+    "Les entreprises ciblées par les 60 milliards de la SNI sont inconnues.",
+    "La SNI n'a versé aucun dividende à l'État depuis dix ans."
+  ],
+  "titre": "60 milliards de FCFA pour la SNI",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "SNI",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "60 milliards de FCFA pour la *SNI*",
+      "dit": "60 milliards de FCFA sont programmés pour la SNI en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "50000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "50 milliards pour acheter des *parts*",
+      "dit": "Selon le ministère de l'Économie, 50 milliards servent à acheter des parts dans des entreprises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "10000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "10 milliards pour la *réhabilitation*",
+      "dit": "Dix autres milliards sont réservés à la réhabilitation d'entreprises non financières."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *entreprise* citée",
+      "dit": "Cependant, les documents officiels ne désignent aucune des sociétés ciblées par ces financements."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le *capital* de la SNI augmente",
+      "dit": "La SNI doit augmenter son capital de 200 milliards sur quatre ans via le budget public."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *retards* constatés",
+      "dit": "Les rapports budgétaires de septembre 2026 soulignent toutefois un retard dans la mobilisation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Gestion de *38 entreprises*",
+      "dit": "La SNI détient déjà des parts dans 38 entreprises pour le compte de l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Geovic, Cimencam et la *SABC*",
+      "dit": "Ces participations incluent notamment Geovic, Cimencam et la SABC."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Zéro *dividende* reversé",
+      "dit": "La juridiction financière indique que la SNI n'a versé aucun dividende à l'État depuis dix ans."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "9700000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "9,7 milliards de *report* créditeur",
+      "dit": "Son report à nouveau créditeur est actuellement estimé à 9,7 milliards de FCFA."
+    }
+  ]
+}

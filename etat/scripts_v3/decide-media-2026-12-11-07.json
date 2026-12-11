@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "18 mois d'attente sont nécessaires pour un projet BAD au Cameroun.",
+    "La BAD enregistre 18 mois d'attente avant un décaissement au Cameroun.",
+    "Un projet approuvé par la BAD attend 18 mois avant son décaissement."
+  ],
+  "titre": "Prêts BAD : 18 mois d'attente",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Kribi",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "18 *mois* d'attente pour la BAD",
+      "dit": "Au Cameroun, un projet approuvé par la Banque africaine de développement attend en moyenne 18 mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ce *délai* a été mesuré à Kribi",
+      "dit": "Ce chiffre a été communiqué lors de la revue du portefeuille tenue du 23 au 27 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "21",
+        "apres": "18",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *moyenne* est passée à 18 mois",
+      "dit": "Le délai moyen est ainsi passé de 21 à 18 mois entre juillet et novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "12 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'objectif de la *banque* est de 12 mois",
+      "dit": "Malgré cette baisse de trois mois, le délai reste supérieur à l'objectif fixé par l'institution."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "12 *mois* séparent l'approbation de l'accord",
+      "dit": "Selon Cameroun24, 12 mois séparent l'approbation d'un projet de la signature de son accord."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "16 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "16 *mois* sont nécessaires avant l'entrée en vigueur",
+      "dit": "De plus, 16 mois sont nécessaires avant son entrée en vigueur, contre cinq mois attendus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "265000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "265 *milliards* de FCFA en attente de signature",
+      "dit": "En juillet, six opérations totalisant près de 265 milliards de FCFA attendaient encore leurs accords."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1647000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "31 *opérations* pour 1 647 milliards de FCFA",
+      "dit": "Le portefeuille actif compte désormais 31 opérations, pour 1 647 milliards de FCFA d'engagements."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "55 *pour cent* des fonds vont aux transports",
+      "dit": "Dans le détail, 55 % de ces fonds sont consacrés aux transports et 19 % à l'énergie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "90 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un programme d'accélération de *90 jours*",
+      "dit": "Un programme d'accélération de 90 jours doit démarrer en janvier 2027 pour corriger ces lenteurs."
+    }
+  ]
+}
