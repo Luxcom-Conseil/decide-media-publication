@@ -496,9 +496,9 @@ class Montage:
             raise ValueError("aucune piste audio")
         filtres.append("".join(etiquettes) + f"amix=inputs={len(etiquettes)}:normalize=0:duration=longest,atrim=0:{duree:.3f},"
                        f"apad=whole_dur={duree:.3f}[out]")
-        script = self.dir / "mix.txt"
-        script.write_text(";\n".join(filtres), encoding="utf-8")
-        r = subprocess.run([ffmpeg, "-y", "-v", "error", *entrees, "-filter_complex_script", str(script), "-map", "[out]",
+        # filtre passé en argument : -filter_complex_script n'existe plus dans le ffmpeg 8 d'imageio-ffmpeg sous Linux
+        # (GitHub, 02-11/12/2026 : tous les Shorts Burkina repassaient sur Remotion, « Unrecognized option »)
+        r = subprocess.run([ffmpeg, "-y", "-v", "error", *entrees, "-filter_complex", ";".join(filtres), "-map", "[out]",
                             "-ar", "48000", "-ac", "2", str(self.assets / "son.wav")],
                            capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600)
         if r.returncode != 0:
