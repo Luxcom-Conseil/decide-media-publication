@@ -516,8 +516,13 @@ def dans_banque(theme: str | None, lieu: str | None, pris: set[str], n: int = 2)
     if not f.exists():
         return []
     voulus = _mots(lieu or "")
+    pays = (lieu or "Cameroun").strip()
     choisis = []
     for e in json.loads(f.read_text(encoding="utf-8")):
+        # 11/12/2026 : des plans de Douala dans le Short burkinabè du 11-Décembre. Un extrait sans champ « pays » est
+        # camerounais (toute la banque l'était) ; il n'illustre qu'un article du même pays.
+        if (e.get("pays") or "Cameroun") != pays:
+            continue
         if not e.get("generique") or e["fichier"] in pris or e["personnes"] not in ("aucune", "loin", "foule") or e.get("marque"):
             continue
         if e["theme"] == theme or (voulus and voulus <= _mots(e["lieu"]) and e["theme"] == "ville_habitat"):

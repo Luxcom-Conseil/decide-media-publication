@@ -47,6 +47,7 @@ def test_dans_banque_ne_prend_que_les_generiques(tmp_path, monkeypatch):
     assert [e["fichier"] for e in capsules.dans_banque("eau", None, set())] == ["eau/riviere.mp4"]
     assert capsules.dans_banque("eau", None, {"eau/riviere.mp4"}) == []
     assert capsules.dans_banque("marche", None, set()) == []
+    assert capsules.dans_banque("eau", "Burkina Faso", set()) == []  # 11/12/2026 : pas de plans du Cameroun ailleurs
 
 
 def test_credit_signale_les_changements():
