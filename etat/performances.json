@@ -1,22 +1,22 @@
 {
- "maj": "2026-12-10T16:24+00:00",
- "jour": "2026-12-10",
+ "maj": "2026-12-11T17:41+00:00",
+ "jour": "2026-12-11",
  "lecture": "Classement des 14 derniers jours. sujets_forts / sujets_faibles : vues cumulées de tous les réseaux par titre. top[].commentaires_du_public : ce que demande le public sous les vidéos TikTok les plus commentées ; facebook_commentees[].commentaires_du_public : la même chose sous les vidéos de la Page Facebook qui ont au moins 2 commentaires (texte brut des internautes : des questions à traiter avec des sources, jamais des faits).",
  "reseaux": {
   "x": {
    "depuis_le_debut": {
-    "publies": 376,
-    "vues": 1535,
-    "moyenne": 4,
+    "publies": 387,
+    "vues": 1924,
+    "moyenne": 5,
     "mediane": 3,
     "reactions": 30,
     "commentaires": 3,
     "partages": 2
    },
    "7_derniers_jours": {
-    "publies": 69,
-    "vues": 103,
-    "moyenne": 1,
+    "publies": 71,
+    "vues": 468,
+    "moyenne": 7,
     "mediane": 1,
     "reactions": 0,
     "commentaires": 0,
@@ -24,18 +24,18 @@
    },
    "7_jours_avant": {
     "publies": 65,
-    "vues": 296,
-    "moyenne": 5,
-    "mediane": 3,
+    "vues": 292,
+    "moyenne": 4,
+    "mediane": 2,
     "reactions": 0,
     "commentaires": 1,
-    "partages": 1
+    "partages": 0
    }
   },
   "linkedin": {
    "depuis_le_debut": {
-    "publies": 386,
-    "vues": 2009,
+    "publies": 397,
+    "vues": 2022,
     "moyenne": 5,
     "mediane": 1,
     "reactions": 40,
@@ -43,8 +43,8 @@
     "partages": 0
    },
    "7_derniers_jours": {
-    "publies": 71,
-    "vues": 92,
+    "publies": 73,
+    "vues": 68,
     "moyenne": 1,
     "mediane": 0,
     "reactions": 1,
@@ -52,8 +52,8 @@
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 66,
-    "vues": 383,
+    "publies": 65,
+    "vues": 402,
     "moyenne": 6,
     "mediane": 2,
     "reactions": 7,
@@ -63,56 +63,56 @@
   },
   "tiktok": {
    "depuis_le_debut": {
-    "publies": 386,
-    "vues": 318401,
-    "moyenne": 825,
-    "mediane": 286,
-    "reactions": 13478,
-    "commentaires": 567,
-    "partages": 1514
+    "publies": 397,
+    "vues": 322473,
+    "moyenne": 812,
+    "mediane": 289,
+    "reactions": 13643,
+    "commentaires": 569,
+    "partages": 1525
    },
    "7_derniers_jours": {
-    "publies": 69,
-    "vues": 51562,
-    "moyenne": 747,
-    "mediane": 330,
-    "reactions": 1657,
-    "commentaires": 88,
-    "partages": 237
+    "publies": 71,
+    "vues": 36762,
+    "moyenne": 518,
+    "mediane": 310,
+    "reactions": 1269,
+    "commentaires": 43,
+    "partages": 110
    },
    "7_jours_avant": {
-    "publies": 66,
-    "vues": 30687,
-    "moyenne": 465,
-    "mediane": 292,
-    "reactions": 1552,
-    "commentaires": 28,
-    "partages": 71
+    "publies": 65,
+    "vues": 47456,
+    "moyenne": 730,
+    "mediane": 309,
+    "reactions": 1986,
+    "commentaires": 73,
+    "partages": 207
    }
   },
   "youtube": {
    "depuis_le_debut": {
-    "publies": 397,
-    "vues": 16596,
+    "publies": 408,
+    "vues": 17117,
     "moyenne": 42,
     "mediane": 14,
-    "reactions": 62,
+    "reactions": 63,
     "commentaires": 12,
     "partages": 0
    },
    "7_derniers_jours": {
-    "publies": 70,
-    "vues": 1372,
-    "moyenne": 20,
-    "mediane": 10,
-    "reactions": 8,
+    "publies": 73,
+    "vues": 1544,
+    "moyenne": 21,
+    "mediane": 11,
+    "reactions": 7,
     "commentaires": 0,
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 66,
-    "vues": 766,
-    "moyenne": 12,
+    "publies": 64,
+    "vues": 720,
+    "moyenne": 11,
     "mediane": 7,
     "reactions": 4,
     "commentaires": 0,
@@ -121,8 +121,8 @@
   },
   "facebook": {
    "depuis_le_debut": {
-    "publies": 347,
-    "vues": 251,
+    "publies": 358,
+    "vues": 253,
     "moyenne": 1,
     "mediane": 0,
     "reactions": 68,
@@ -130,8 +130,8 @@
     "partages": 0
    },
    "7_derniers_jours": {
-    "publies": 70,
-    "vues": 12,
+    "publies": 73,
+    "vues": 14,
     "moyenne": 0,
     "mediane": 0,
     "reactions": 1,
@@ -139,7 +139,7 @@
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 66,
+    "publies": 64,
     "vues": 1,
     "moyenne": 0,
     "mediane": 0,
@@ -154,10 +154,10 @@
    "titre": "Le cash coûtera 1 % de plus",
    "date": "2026-12-03",
    "lien": "https://www.tiktok.com/@decide_media/video/7714972979788188948?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 13753,
-   "reactions": 381,
+   "vues": 13876,
+   "reactions": 386,
    "commentaires": 40,
-   "partages": 110,
+   "partages": 111,
    "visionnage_s": 22.41,
    "reseau": "tiktok",
    "commentaires_du_public": [
@@ -168,17 +168,17 @@
     },
     {
      "texte": "ils vont sauf que mettre un policier derrière chaque camerounais",
-     "jaime": 14,
+     "jaime": 16,
      "reponses": 1
     },
     {
      "texte": "Magie noire , taxe sur les portes monnaie électronique, taxe sur ton argent liquide, mettez la taxe sur la respiration une fois, foutaise",
-     "jaime": 13,
+     "jaime": 15,
      "reponses": 1
     },
     {
      "texte": "qu'on nous taxe l'air noorhhh",
-     "jaime": 2,
+     "jaime": 3,
      "reponses": 0
     },
     {
@@ -207,22 +207,12 @@
      "reponses": 0
     },
     {
-     "texte": "Yess Kamaloun",
-     "jaime": 1,
-     "reponses": 0
-    },
-    {
      "texte": "Mes les salaire ne change pas ? 😂😂😂",
      "jaime": 1,
      "reponses": 0
     },
     {
-     "texte": "mince seigneur 🙌🙌💔",
-     "jaime": 1,
-     "reponses": 0
-    },
-    {
-     "texte": "on a fait quoi au bon Dieu mm ds ce pays ?",
+     "texte": "Yess Kamaloun",
      "jaime": 1,
      "reponses": 0
     },
@@ -237,7 +227,17 @@
      "reponses": 0
     },
     {
+     "texte": "on a fait quoi au bon Dieu mm ds ce pays ?",
+     "jaime": 1,
+     "reponses": 0
+    },
+    {
      "texte": "Tsuip.😏",
+     "jaime": 1,
+     "reponses": 0
+    },
+    {
+     "texte": "mince seigneur 🙌🙌💔",
      "jaime": 1,
      "reponses": 0
     },
@@ -272,7 +272,7 @@
      "reponses": 0
     },
     {
-     "texte": "humm",
+     "texte": "Nous allons seulement payés par MOMO oh OM 🤣😂🤣",
      "jaime": 0,
      "reponses": 0
     },
@@ -287,17 +287,17 @@
      "reponses": 0
     },
     {
+     "texte": "allons votez oooooh",
+     "jaime": 0,
+     "reponses": 0
+    },
+    {
      "texte": "voilà notre pays",
      "jaime": 0,
      "reponses": 0
     },
     {
-     "texte": "Nous allons seulement payés par MOMO oh OM 🤣😂🤣",
-     "jaime": 0,
-     "reponses": 0
-    },
-    {
-     "texte": "allons votez oooooh",
+     "texte": "humm",
      "jaime": 0,
      "reponses": 0
     },
@@ -322,51 +322,51 @@
    "titre": "Jeunes : 275 000 FCFA, clôture mercredi",
    "date": "2026-12-06",
    "lien": "https://www.tiktok.com/@decide_media/video/7716178995573804289?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 8718,
-   "reactions": 200,
-   "commentaires": 12,
-   "partages": 46,
-   "visionnage_s": 13.69,
+   "vues": 9619,
+   "reactions": 224,
+   "commentaires": 14,
+   "partages": 55,
+   "visionnage_s": 13.57,
    "reseau": "tiktok"
   },
   {
    "titre": "Mines : retrait annoncé de 74 permis",
    "date": "2026-12-01",
    "lien": "https://www.tiktok.com/@decide_media/video/7714300357844733205?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 8438,
+   "vues": 8469,
    "reactions": 436,
    "commentaires": 3,
    "partages": 51,
-   "visionnage_s": 19.27,
+   "visionnage_s": 13.05,
    "reseau": "tiktok"
   },
   {
    "titre": "Liquidité : les banques demandent davantage",
    "date": "2026-12-06",
    "lien": "https://www.tiktok.com/@decide_media/video/7716225424266661141?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 3123,
-   "reactions": 69,
+   "vues": 3141,
+   "reactions": 71,
    "commentaires": 2,
    "partages": 5,
-   "visionnage_s": 16.98,
+   "visionnage_s": 16.97,
    "reseau": "tiktok"
   },
   {
    "titre": "Paris sportifs : 5 % pour l'État",
    "date": "2026-12-05",
    "lien": "https://www.tiktok.com/@decide_media/video/7715760994437369094?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 2608,
+   "vues": 2622,
    "reactions": 72,
    "commentaires": 13,
    "partages": 1,
-   "visionnage_s": 14.86,
+   "visionnage_s": 14.87,
    "reseau": "tiktok"
   },
   {
    "titre": "Contournement : deux accords à signer",
    "date": "2026-12-02",
    "lien": "https://www.tiktok.com/@decide_media/video/7714806827330096402?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 2090,
+   "vues": 2092,
    "reactions": 73,
    "commentaires": 0,
    "partages": 0,
@@ -377,44 +377,44 @@
    "titre": "Oignon : un sac à 100 000",
    "date": "2026-12-05",
    "lien": "https://www.tiktok.com/@decide_media/video/7715919972463070484?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1567,
+   "vues": 1584,
    "reactions": 57,
    "commentaires": 2,
    "partages": 22,
-   "visionnage_s": 15.6,
+   "visionnage_s": 15.59,
    "reseau": "tiktok"
   },
   {
    "titre": "Crédits virés sans le bon signataire Des virements de crédits de 4,48 milliards de FCFA ont été…",
    "date": "2026-12-03",
    "lien": "https://www.tiktok.com/@decide_media/video/7715089007570472193?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1398,
+   "vues": 1401,
    "reactions": 37,
    "commentaires": 0,
    "partages": 22,
-   "visionnage_s": 26.55,
+   "visionnage_s": 26.54,
    "reseau": "tiktok"
   },
   {
    "titre": "Un rail centrafricain vers Kribi",
    "date": "2026-12-03",
    "lien": "https://www.tiktok.com/@decide_media/video/7715112232811498758?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1251,
-   "reactions": 47,
+   "vues": 1258,
+   "reactions": 48,
    "commentaires": 3,
    "partages": 5,
-   "visionnage_s": 18.86,
+   "visionnage_s": 18.87,
    "reseau": "tiktok"
   },
   {
    "titre": "Le fisc veut lire vos publications",
    "date": "2026-12-04",
    "lien": "https://www.tiktok.com/@decide_media/video/7715413575602343176?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1095,
+   "vues": 1102,
    "reactions": 25,
    "commentaires": 0,
    "partages": 4,
-   "visionnage_s": 14.49,
+   "visionnage_s": 14.65,
    "reseau": "tiktok"
   }
  ],
@@ -422,112 +422,119 @@
  "sujets_forts": [
   {
    "titre": "Le cash coûtera 1 % de plus",
-   "vues": 13759,
+   "vues": 13883,
    "reseaux": {
-    "x": 1,
+    "x": 2,
     "linkedin": 2,
-    "tiktok": 13753,
+    "tiktok": 13876,
     "youtube": 3,
     "facebook": 0
    }
   },
   {
    "titre": "Jeunes : 275 000 FCFA, clôture mercredi",
-   "vues": 8745,
+   "vues": 9646,
    "reseaux": {
     "x": 5,
     "linkedin": 1,
-    "tiktok": 8718,
+    "tiktok": 9619,
     "youtube": 20,
     "facebook": 1
    }
   },
   {
    "titre": "Mines : retrait annoncé de 74 permis",
-   "vues": 8460,
+   "vues": 8496,
    "reseaux": {
     "x": 1,
     "linkedin": 1,
-    "tiktok": 8438,
-    "youtube": 20,
+    "tiktok": 8469,
+    "youtube": 25,
     "facebook": 0
    }
   },
   {
    "titre": "Liquidité : les banques demandent davantage",
-   "vues": 3129,
+   "vues": 3150,
    "reseaux": {
     "x": 1,
     "linkedin": 1,
-    "tiktok": 3123,
-    "youtube": 3,
+    "tiktok": 3141,
+    "youtube": 6,
     "facebook": 1
    }
   },
   {
    "titre": "Paris sportifs : 5 % pour l'État",
-   "vues": 2632,
+   "vues": 2648,
    "reseaux": {
-    "x": 9,
+    "x": 10,
     "linkedin": 2,
-    "tiktok": 2608,
-    "youtube": 13,
+    "tiktok": 2622,
+    "youtube": 14,
     "facebook": 0
    }
   },
   {
    "titre": "Contournement : deux accords à signer",
-   "vues": 2128,
+   "vues": 2130,
    "reseaux": {
     "x": 2,
     "linkedin": 3,
-    "tiktok": 2090,
+    "tiktok": 2092,
     "youtube": 33,
     "facebook": 0
    }
   },
   {
    "titre": "Oignon : un sac à 100 000",
-   "vues": 1630,
+   "vues": 1648,
    "reseaux": {
     "x": 1,
     "linkedin": 1,
-    "tiktok": 1567,
-    "youtube": 61,
+    "tiktok": 1584,
+    "youtube": 62,
     "facebook": 0
    }
   },
   {
    "titre": "Crédits virés sans le bon signataire Des virements de crédits de 4,48 milliards de FCFA ont été…",
-   "vues": 1398,
+   "vues": 1401,
    "reseaux": {
-    "tiktok": 1398
+    "tiktok": 1401
    }
   },
   {
    "titre": "Un rail centrafricain vers Kribi",
-   "vues": 1278,
+   "vues": 1287,
    "reseaux": {
     "x": 0,
-    "linkedin": 7,
-    "tiktok": 1251,
+    "linkedin": 9,
+    "tiktok": 1258,
     "youtube": 20,
     "facebook": 0
    }
   },
   {
    "titre": "Le fisc veut lire vos publications",
-   "vues": 1102,
+   "vues": 1110,
    "reseaux": {
-    "x": 2,
+    "x": 3,
     "linkedin": 0,
-    "tiktok": 1095,
+    "tiktok": 1102,
     "youtube": 5,
     "facebook": 0
    }
   }
  ],
  "sujets_faibles": [
+  {
+   "titre": "Start-ups : 50 % d'IGS en moins Certaines start-ups des technologies de l'information et de la…",
+   "vues": 0,
+   "reseaux": {
+    "x": 0
+   }
+  },
   {
    "titre": "Fintechs : une retenue de 5,5 %",
    "vues": 1,
@@ -556,37 +563,12 @@
    }
   },
   {
-   "titre": "Orange mise sur la 4G rurale",
-   "vues": 2,
-   "reseaux": {
-    "linkedin": 2,
-    "youtube": 0,
-    "facebook": 0
-   }
-  },
-  {
    "titre": "La dette absorbe 43,5 % des recettes",
    "vues": 3,
    "reseaux": {
     "linkedin": 1,
     "youtube": 2,
     "facebook": 0
-   }
-  },
-  {
-   "titre": "Subventions étudiantes : comment ça marche",
-   "vues": 4,
-   "reseaux": {
-    "linkedin": 0,
-    "youtube": 4,
-    "facebook": 0
-   }
-  },
-  {
-   "titre": "Renaprov : un cours, pas une garantie Renaprov Finance, établissement camerounais de microfinance,…",
-   "vues": 4,
-   "reseaux": {
-    "x": 4
    }
   },
   {
@@ -597,21 +579,40 @@
    }
   },
   {
-   "titre": "Camtel : 854 225 cartes SIM commandées",
+   "titre": "Subventions étudiantes : comment ça marche",
    "vues": 5,
    "reseaux": {
-    "linkedin": 3,
-    "youtube": 2,
+    "linkedin": 0,
+    "youtube": 5,
     "facebook": 0
    }
   },
   {
-   "titre": "La dette mange 43,5 % des recettes",
-   "vues": 5,
+   "titre": "Camtel : 854 225 cartes SIM commandées",
+   "vues": 6,
    "reseaux": {
-    "x": 1,
+    "linkedin": 3,
+    "youtube": 3,
+    "facebook": 0
+   }
+  },
+  {
+   "titre": "Crédits virés sans le bon signataire",
+   "vues": 6,
+   "reseaux": {
+    "x": 0,
     "linkedin": 0,
-    "youtube": 4,
+    "youtube": 6,
+    "facebook": 0
+   }
+  },
+  {
+   "titre": "Le Grand Nord cherche son courant",
+   "vues": 7,
+   "reseaux": {
+    "x": 2,
+    "linkedin": 3,
+    "youtube": 2,
     "facebook": 0
    }
   }
