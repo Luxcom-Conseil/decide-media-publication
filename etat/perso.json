@@ -2052,6 +2052,189 @@
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261210-2100.mp4"
     },
     {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261211-1230.jpg",
+      "format": "long",
+      "formule": "Liste",
+      "id": "20261211-1230",
+      "legende": "3 choses que tu fais au bureau en suivant les autres sans t'en rendre compte.\n\nAu travail, nous avons tendance à reproduire ce que font nos collègues en pensant que c'est la bonne option. C'est ce qu'on appelle la preuve sociale.\n\nPour éviter de tomber dans ce piège, apprenez à faire une pause et à questionner les choix collectifs avant de signer ou de valider un projet.\n\nAs tu déjà validé un choix au travail juste pour faire comme tout le monde ?\n\n#psychologie #travail #carriere #biaiscognitif",
+      "quand": "2026-12-11T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Liste",
+            "texte": "3 choses que tu fais au bureau en suivant les autres."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Suivre tes collègues aveuglément peut ruiner tes projets."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu penses choisir par toi même au travail ? C'est faux."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "carriere",
+          "biais cognitif"
+        ],
+        "legende": "3 choses que tu fais au bureau en suivant les autres sans t'en rendre compte.\n\nAu travail, nous avons tendance à reproduire ce que font nos collègues en pensant que c'est la bonne option. C'est ce qu'on appelle la preuve sociale.\n\nPour éviter de tomber dans ce piège, apprenez à faire une pause et à questionner les choix collectifs avant de signer ou de valider un projet.\n\nAs tu déjà validé un choix au travail juste pour faire comme tout le monde ?",
+        "question": "As tu déjà validé un choix au travail juste pour faire comme tout le monde ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "3 choses que tu fais au bureau en suivant les autres sans t'en rendre compte.",
+            "ecran": "3 choses que *tu* fais au bureau",
+            "emoji": "📋",
+            "recherche": "office workers meeting",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu penses que c'est ton idée. Attends de voir la suite.",
+            "ecran": "Et le pire arrive *bientôt*",
+            "emoji": "🔥",
+            "recherche": "stressed office worker",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ça s'appelle la preuve sociale. On suit ce que font les autres.",
+            "ecran": "La *preuve* sociale",
+            "emoji": "🧠",
+            "recherche": "group meeting brainstorming",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour ton cerveau, ce qui est populaire paraît tout de suite bon et sûr.",
+            "ecran": "Populaire égale *bon*",
+            "emoji": "✅",
+            "recherche": "people smiling office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Premier piège, la machine à café. Tu prends le même fournisseur que tout le monde.",
+            "ecran": "Premier *piège*",
+            "emoji": "☕",
+            "recherche": "office coffee break",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deuxième piège, en réunion. Tu valides un projet juste parce que les autres approuvent.",
+            "ecran": "Deuxième *piège*",
+            "emoji": "💻",
+            "recherche": "business meeting table",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Troisième piège, la méthode de travail. Tu fais comme l'ancien sans chercher à comprendre.",
+            "ecran": "Troisième *piège*",
+            "emoji": "📁",
+            "recherche": "man working desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourquoi ton cerveau fait ça ? Pour économiser de l'énergie et éviter de réfléchir.",
+            "ecran": "Pourquoi ton cerveau *fait ça*",
+            "emoji": "📉",
+            "recherche": "tired worker desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici comment t'en sortir en deux étapes très simples dès demain matin.",
+            "ecran": "Comment *réagir*",
+            "emoji": "💡",
+            "recherche": "thinking man office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Repère quand tu adoptes un avis juste parce que le groupe le partage.",
+            "ecran": "Étape *un*",
+            "emoji": "🎯",
+            "recherche": "focused worker",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Demande toi si cette foule a vraiment raison ou si elle suit juste la tendance.",
+            "ecran": "Étape *deux*",
+            "emoji": "🔍",
+            "recherche": "looking documents",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un avis client vaut souvent plus qu'un long argument.",
+            "ecran": "Un *avis* vaut plus",
+            "emoji": "⭐",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Devant la foule, demande toi si elle a raison ou si elle suit juste les autres.",
+            "ecran": "Pense par *toi même*",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La preuve sociale au travail"
+      },
+      "statut": "programme",
+      "sujet": "preuve_sociale",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261211-1230.mp4"
+    },
+    {
       "angle": "",
       "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-04/20261211-1830.jpg",
       "format": "long",
@@ -2624,6 +2807,201 @@
       "sujet": "foi_force",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-05/20261211-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261212-1830.jpg",
+      "format": "long",
+      "formule": "Révélation",
+      "id": "20261212-1830",
+      "legende": "Cette façon d'organiser tes projets bloque secrètement ton avancement professionnel.\n\nAu lieu d'éparpiller ton énergie dans des tâches tièdes et moyennes, adopte la stratégie de l'haltère. Il s'agit de combiner une base professionnelle très sûre avec une petite part de projets audacieux.\n\nEn éliminant le juste milieu inutile, tu protèges ta carrière tout en te donnant les moyens de vous faire remarquer.\n\nAs-tu tendance à rester dans des projets moyens ou oses-tu parfois poser un pari audacieux au travail ?\n\n#productivite #travail #gestiondutemps #carrieres #efficacite",
+      "quand": "2026-12-12T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Révélation",
+            "texte": "Cette façon d'organiser tes projets bloque secrètement ton avancement professionnel."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Rester dans le milieu tiède risque de ruiner tes ambitions."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de disperser ton énergie au travail sans appliquer ceci."
+          }
+        ],
+        "hashtags": [
+          "productivite",
+          "travail",
+          "gestiondu temps",
+          "carrieres",
+          "efficacite"
+        ],
+        "legende": "Cette façon d'organiser tes projets bloque secrètement ton avancement professionnel.\n\nAu lieu d'éparpiller ton énergie dans des tâches tièdes et moyennes, adopte la stratégie de l'haltère. Il s'agit de combiner une base professionnelle très sûre avec une petite part de projets audacieux.\n\nEn éliminant le juste milieu inutile, tu protèges ta carrière tout en te donnant les moyens de vous faire remarquer.\n\nAs-tu tendance à rester dans des projets moyens ou oses-tu parfois poser un pari audacieux au travail ?",
+        "question": "As-tu tendance à rester dans des projets moyens ou oses-tu parfois poser un pari audacieux au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Cette façon d'organiser tes projets bloque secrètement ton avancement professionnel.",
+            "ecran": "Cette habitude *bloque* ton avancement professionnel",
+            "emoji": "😱",
+            "recherche": "man stressed office laptop",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses bien faire, mais le pire est dans la façon dont tu gères tes efforts.",
+            "ecran": "Le *pire* est à venir",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce concept puissant s'appelle la stratégie de l'haltère.",
+            "ecran": "La *stratégie* de l'haltère",
+            "emoji": "🧠",
+            "recherche": "brain mental focus concept",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, tu passes tes journées sur des projets tièdes qui ne rapportent rien.",
+            "ecran": "Tu t'épuises au *milieu*",
+            "emoji": "💼",
+            "recherche": "bored worker desk office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu réponds à des mails et tu assistes à des réunions sans grand impact.",
+            "ecran": "Trop de tâches *ordinaires*",
+            "emoji": "📧",
+            "recherche": "man checking emails laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu n'oses pas proposer de nouvelles idées par peur de rater ce quotidien.",
+            "ecran": "Zéro *prise* de risque",
+            "emoji": "📉",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau adore la zone intermédiaire parce qu'elle semble rassurante et sans danger.",
+            "ecran": "Le piège du *compromis*",
+            "emoji": "⚡",
+            "recherche": "confused businessman sitting desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Milieu tiède",
+            "b": "Méthode haltère",
+            "dit": "Mais mélanger la sécurité et l'audace au même endroit détruit ton énergie.",
+            "ecran": "Le *milieu* tiède contre l'haltère",
+            "emoji": "⚖️",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La solution consiste à supprimer ce milieu tiède pour créer deux blocs distincts.",
+            "ecran": "Construis deux *blocs*",
+            "emoji": "💡",
+            "recherche": "creative thinking business man",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici l'astuce. Un. Assure une base extrêmement solide avec ce qui marche à coup sûr.",
+            "ecran": "La méthode : Socle très *sûr* | Paris *audacieux*",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est ton socle de sécurité au travail. Personne ne peut te le reprocher.",
+            "ecran": "Un socle *incassable*",
+            "emoji": "🛡️",
+            "recherche": "confident employee working office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Réserve une petite part de ton temps pour tenter des projets très ambitieux.",
+            "ecran": "Quelques paris *audacieux*",
+            "emoji": "🚀",
+            "recherche": "startup innovation idea office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si le pari échoue, ton socle te protège. S'il réussit, ta carrière explose.",
+            "ecran": "Tente sans *tout* risquer",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Garde l'essentiel de ton énergie sur ce qui marche, et réserve une petite part à l'essai de nouvelles choses.",
+            "ecran": "Sécurise l'essentiel, *ose* le reste",
+            "emoji": "📌",
+            "recherche": "man writing notebook desk",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La stratégie de l'haltère"
+      },
+      "statut": "programme",
+      "sujet": "haltere",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261212-1830.mp4"
     },
     {
       "angle": "",
@@ -3221,6 +3599,407 @@
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-05/20261212-1230.mp4"
     },
     {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261213-2100.jpg",
+      "format": "long",
+      "formule": "Ordre",
+      "id": "20261213-2100",
+      "legende": "Arrête de fixer sur cette critique au travail tant que tu n'as pas vu ça.\n\nAu bureau, notre cerveau a la fâcheuse habitude d'accorder beaucoup plus de poids à un reproche qu'à tous les compliments reçus dans la journée. C'est le biais de négativité.\n\nPour rééquilibrer ta perception, prends l'habitude chaque soir de noter trois choses positives qui se sont déroulées au travail. Tu verras rapidement la différence sur ton stress.\n\nTu as plutôt tendance à ruminer une remarque ou à passer à autre chose ?\n\n#psychologie #vieautravail #conseilscarriere #bienetreautravail #developpementpersonnel",
+      "quand": "2026-12-13T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de fixer sur cette critique au travail tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que tes collègues te jugent ? C'est ton cerveau qui te piège."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe après une réunion te gâche la vie sans que tu le saches."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "vieautravail",
+          "conseilscarriere",
+          "bienetreautravail",
+          "developpementpersonnel"
+        ],
+        "legende": "Arrête de fixer sur cette critique au travail tant que tu n'as pas vu ça.\n\nAu bureau, notre cerveau a la fâcheuse habitude d'accorder beaucoup plus de poids à un reproche qu'à tous les compliments reçus dans la journée. C'est le biais de négativité.\n\nPour rééquilibrer ta perception, prends l'habitude chaque soir de noter trois choses positives qui se sont déroulées au travail. Tu verras rapidement la différence sur ton stress.\n\nTu as plutôt tendance à ruminer une remarque ou à passer à autre chose ?",
+        "question": "Tu as plutôt tendance à ruminer une remarque ou à passer à autre chose ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Arrête de fixer sur cette critique au travail tant que tu n'as pas vu ça.",
+            "ecran": "Arrête de *fixer* sur cette critique",
+            "emoji": "🛑",
+            "recherche": "stressed office worker phone",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu as eu dix remarques positives aujourd'hui, mais tu ne penses qu'à ce seul reproche.",
+            "ecran": "Un détail *gâche* tout",
+            "emoji": "😱",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est une réaction automatique. On appelle ça le biais de négativité.",
+            "ecran": "Le *biais* de négativité",
+            "emoji": "🧠",
+            "recherche": "brain animation graphic",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton chef félicite tout le monde, puis ajoute une petite remarque sur ton rapport.",
+            "ecran": "En *réunion* d'équipe",
+            "emoji": "💬",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dans le métro le soir, tu rumines ce détail au lieu de savourer ton succès.",
+            "ecran": "Dans les *transports*",
+            "emoji": "🚗",
+            "recherche": "pensive man subway europe",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un collègue répond de manière un peu sèche et tu t'imagines déjà le pire scénario.",
+            "ecran": "Devant tes *emails*",
+            "emoji": "📧",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Critique",
+            "b": "Compliment",
+            "dit": "Ton cerveau accorde naturellement beaucoup plus d'importance au négatif qu'au positif.",
+            "ecran": "Le *poids* dans ta tête",
+            "emoji": "⚖️",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est son moyen de te protéger des dangers, mais au bureau, ça te fatigue inutilement.",
+            "ecran": "Un réflexe de *survie*",
+            "emoji": "🛡️",
+            "recherche": "tired employee desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, tu peux rééquilibrer les choses très simplement chaque soir.",
+            "ecran": "Reprends le *contrôle*",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici l'astuce concrète à appliquer dès ce soir chez toi.",
+            "ecran": "3 victoires : Note | Analyse | Savoure",
+            "emoji": "📋",
+            "recherche": "man writing notebook evening",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Prends un carnet et note trois choses qui se sont bien passées dans ta journée.",
+            "ecran": "Étape *Un*",
+            "emoji": "1️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Même de petites réussites, comme un dossier bouclé ou un café sympa entre collègues.",
+            "ecran": "Étape *Deux*",
+            "emoji": "2️⃣",
+            "recherche": "coworkers laughing coffee office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Fais cet exercice régulièrement pour forcer ton esprit à voir l'ensemble.",
+            "ecran": "Étape *Trois*",
+            "emoji": "3️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Une critique ne résume pas toute ta journée.",
+            "ecran": "Une critique ne *résume* pas toute ta journée",
+            "emoji": "🎯",
+            "recherche": "confident man walking office",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le biais de négativité au travail"
+      },
+      "statut": "programme",
+      "sujet": "negativite",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261213-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261214-1230.jpg",
+      "format": "long",
+      "formule": "Démasquer",
+      "id": "20261214-1230",
+      "legende": "Les collègues toxiques utilisent ce piège sur toi tous les jours.\n\nAu travail, on prend souvent en exemple celui qui a décroché une promotion avec une méthode risquée. Mais on oublie tous ceux qui ont tenté exactement la même chose et qui ont échoué en silence.\n\nAvant de copier une réussite brillante au bureau, prends du recul et demande-toi combien de personnes ont essayé la même méthode sans jamais y arriver.\n\nAs-tu déjà vu quelqu'un réussir au bureau juste par pure chance ?\n\n#psychologie #travail #carriere #entrepreneuriat #conseil",
+      "quand": "2026-12-14T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Démasquer",
+            "texte": "Les collègues toxiques utilisent ce piège sur toi tous les jours."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Copier ce collègue star peut ruiner ta carrière au bureau."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que suivre les meilleurs t'assure de réussir ? C'est faux."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "carriere",
+          "entrepreneuriat",
+          "conseil"
+        ],
+        "legende": "Les collègues toxiques utilisent ce piège sur toi tous les jours.\n\nAu travail, on prend souvent en exemple celui qui a décroché une promotion avec une méthode risquée. Mais on oublie tous ceux qui ont tenté exactement la même chose et qui ont échoué en silence.\n\nAvant de copier une réussite brillante au bureau, prends du recul et demande-toi combien de personnes ont essayé la même méthode sans jamais y arriver.\n\nAs-tu déjà vu quelqu'un réussir au bureau juste par pure chance ?",
+        "question": "As-tu déjà vu quelqu'un réussir au bureau juste par pure chance ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Les collègues toxiques utilisent ce piège sur toi tous les jours.",
+            "ecran": "Les collègues *toxiques* t'utilisent",
+            "emoji": "😱",
+            "recherche": "office worker speaking presentation",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu tombes dedans sans t'en rendre compte.",
+            "ecran": "Et le pire *arrive*",
+            "emoji": "🚨",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce piège invisible, c'est le biais du survivant.",
+            "ecran": "Le *biais* du survivant",
+            "emoji": "🧠",
+            "recherche": "man thinking office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, on te montre toujours ce collègue qui a réussi un coup d'éclat.",
+            "ecran": "Le collègue *parfait*",
+            "emoji": "💼",
+            "recherche": "businessman smiling presentation",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Il a pris un risque énorme, sa méthode a marché, et tout le monde l'applaudit.",
+            "ecran": "Il prend des *risques*",
+            "emoji": "🏆",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais ton cerveau oublie un détail capital.",
+            "ecran": "Ce qu'on te *cache*",
+            "emoji": "👥",
+            "recherche": "shadowy office workers",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Réussites",
+            "b": "Échecs masqués",
+            "dit": "On regarde seulement celui qui a réussi, jamais ceux qui ont échoué.",
+            "ecran": "Visibles contre *Invisibles*",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dix autres employés ont tenté exactement la même chose et ont fini placardisés.",
+            "ecran": "Dix autres ont *échoué*",
+            "emoji": "📉",
+            "recherche": "sad employee desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Parce qu'on ne parle jamais de ceux qui ne sont plus là pour raconter.",
+            "ecran": "Tu ne vois que les *gagnants*",
+            "emoji": "🙈",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Alors tu écoutes les conseils d'un seul gagnant et tu prends des risques inutiles.",
+            "ecran": "Des conseils *dangereux*",
+            "emoji": "🗣️",
+            "recherche": "business meeting discussion",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici comment éviter ce piège la prochaine fois au travail.",
+            "ecran": "L'astuce : Cherche les invisibles | Évalue les échecs | Décide avec recul",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Avant d'imiter un succès, demande-toi combien ont essayé sans réussir.",
+            "ecran": "Un. Pose la bonne *question*",
+            "emoji": "1️⃣",
+            "recherche": "woman thinking at computer",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Sépare le vrai talent des simples circonstances favorables.",
+            "ecran": "Deux. Analyse la *chance*",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En gardant ça en tête, tu ne te feras plus jamais manipuler par des histoires parfaites.",
+            "ecran": "Protège tes *projets*",
+            "emoji": "🛡️",
+            "recherche": "confident worker walking",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ne copie pas une réussite sans compter les échecs invisibles.",
+            "ecran": "Ne copie pas une *réussite* sans compter les échecs invisibles.",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le biais du survivant"
+      },
+      "statut": "programme",
+      "sujet": "survivant",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261214-1230.mp4"
+    },
+    {
       "angle": "",
       "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-1830.jpg",
       "format": "long",
@@ -3759,6 +4538,212 @@
       "sujet": "bible_talents",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-06/20261213-1830.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261215-1830.jpg",
+      "format": "long",
+      "formule": "Enjeu",
+      "id": "20261215-1830",
+      "legende": "Être trop sûr de toi au travail peut détruire ta carrière.\n\nQuand on débute sur un sujet ou dans un nouveau poste, notre cerveau nous fait croire qu'on maîtrise tout. C'est l'effet Dunning-Kruger. En réalité, plus on apprend, plus on réalise l'immensité de ce qu'on ignore.\n\nPour éviter cette erreur au bureau, garde cette règle simple : plus tu te sens certain d'avoir raison sur un sujet nouveau, plus tu dois consulter un collègue expérimenté.\n\nAs-tu déjà remarqué cette fausse confiance chez toi ou chez un collègue ?\n\n#psychologie #travail #entreprise #carrieres #developpementpersonnel",
+      "quand": "2026-12-15T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Enjeu",
+            "texte": "Être trop sûr de toi au travail peut détruire ta carrière."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit manque d'humilité au bureau te coûte ton avenir."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois tout maîtriser au travail ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "entreprise",
+          "carrieres",
+          "developpementpersonnel"
+        ],
+        "legende": "Être trop sûr de toi au travail peut détruire ta carrière.\n\nQuand on débute sur un sujet ou dans un nouveau poste, notre cerveau nous fait croire qu'on maîtrise tout. C'est l'effet Dunning-Kruger. En réalité, plus on apprend, plus on réalise l'immensité de ce qu'on ignore.\n\nPour éviter cette erreur au bureau, garde cette règle simple : plus tu te sens certain d'avoir raison sur un sujet nouveau, plus tu dois consulter un collègue expérimenté.\n\nAs-tu déjà remarqué cette fausse confiance chez toi ou chez un collègue ?",
+        "question": "As-tu déjà remarqué cette fausse confiance chez toi ou chez un collègue ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Être trop sûr de toi au travail peut détruire ta carrière.",
+            "ecran": "Trop *sûr* de toi ?",
+            "emoji": "🚨",
+            "recherche": "stressed businessman office",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est qu'on tombe tous dans ce piège sans le savoir.",
+            "ecran": "Le *danger* caché",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce mécanisme psychologique s'appelle l'effet Dunning-Kruger.",
+            "ecran": "L'effet *Dunning-Kruger*",
+            "emoji": "🧠",
+            "recherche": "brain animation concept",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand tu débutes sur un sujet, ta confiance grimpe très vite en flèche.",
+            "ecran": "Confiance vs *Compétence*",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu lances un projet au bureau après deux jours de recherche.",
+            "ecran": "Un nouveau *projet*",
+            "emoji": "💻",
+            "recherche": "man working laptop office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu donnes ton avis avec assurance en réunion devant ton équipe.",
+            "ecran": "Tu penses tout *savoir*",
+            "emoji": "🗣️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau te piège car tu n'as pas conscience de ce que tu ignores.",
+            "ecran": "Ce qu'on ne *voit* pas",
+            "emoji": "🙈",
+            "recherche": "confused employee meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Débutant",
+            "b": "Expert",
+            "dit": "À l'inverse, un collègue expérimenté doute souvent beaucoup plus.",
+            "ecran": "Débutant vs *Expert*",
+            "emoji": "⚖️",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Plus on en sait, plus on voit toute la complexité des choses.",
+            "ecran": "Les experts *doutent*",
+            "emoji": "🤐",
+            "recherche": "thinking professional portrait",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, il existe une méthode simple pour ne plus te faire piéger.",
+            "ecran": "Comment *l'éviter* ?",
+            "emoji": "🛑",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici les trois étapes pour protéger ta carrière au quotidien.",
+            "ecran": "L'astuce : Douter | Demander l'avis | Valider",
+            "emoji": "💡",
+            "recherche": "checklist notebook work",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Quand tu te sens ultra confiant, prends du recul immédiatement.",
+            "ecran": "Étape *Un*",
+            "emoji": "1️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Va poser des questions à un collègue senior sur le sujet.",
+            "ecran": "Étape *Deux*",
+            "emoji": "2️⃣",
+            "recherche": "two colleagues talking corporate",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Écoute ses retours sans chercher à te justifier tout de suite.",
+            "ecran": "Étape *Trois*",
+            "emoji": "3️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Moins tu en sais, plus tu es sûr de toi.",
+            "ecran": "Moins tu en sais, plus tu es sûr de toi.",
+            "emoji": "🎯",
+            "recherche": "wise businessman wisdom",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'effet Dunning-Kruger"
+      },
+      "statut": "programme",
+      "sujet": "dunning_kruger",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261215-1830.mp4"
     },
     {
       "angle": "",
@@ -4332,6 +5317,577 @@
       "sujet": "bible_diligence",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261213-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261216-2100.jpg",
+      "format": "long",
+      "formule": "Contre-pied",
+      "id": "20261216-2100",
+      "legende": "Tu crois que le résultat prouve si ton choix était bon ? C est une erreur fréquente au travail.\n\nUne bonne décision peut parfois mal tourner par pure malchance, tout comme une mauvaise stratégie peut réussir par chance. Pour progresser sans casser ta confiance, change de méthode.\n\nAprès coup, juge toujours ta décision sur les informations que tu avais au moment précis de choisir, et non sur l issue finale.\n\nTe juges tu trop sévèrement quand un projet rate à cause de la malchance ? 👇\n\n#psychologie #travail #carriere #developpementpersonnel",
+      "quand": "2026-12-16T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que le résultat prouve si ton choix était bon ?"
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Juger tes décisions sur le résultat final va détruire ta confiance."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Une mauvaise décision peut très bien réussir par pure chance."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "carriere",
+          "developpementpersonnel"
+        ],
+        "legende": "Tu crois que le résultat prouve si ton choix était bon ? C est une erreur fréquente au travail.\n\nUne bonne décision peut parfois mal tourner par pure malchance, tout comme une mauvaise stratégie peut réussir par chance. Pour progresser sans casser ta confiance, change de méthode.\n\nAprès coup, juge toujours ta décision sur les informations que tu avais au moment précis de choisir, et non sur l issue finale.\n\nTe juges tu trop sévèrement quand un projet rate à cause de la malchance ? 👇",
+        "question": "Te juges tu trop sévèrement quand un projet rate à cause de la malchance ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu crois que le résultat final prouve si ton choix au travail était bon ?",
+            "ecran": "Tu *crois* que le résultat compte ?",
+            "emoji": "❌",
+            "recherche": "frustrated office worker",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu te trompes complètement sur toute la ligne.",
+            "ecran": "Et le *pire*, c'est la suite.",
+            "emoji": "😱",
+            "recherche": "stressed employee desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand un projet de bureau rate, tu penses tout de suite que tu as mal agi.",
+            "ecran": "Regarde *bien* comment tu penses.",
+            "emoji": "🧠",
+            "recherche": "thinking man office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourtant, une excellente décision peut très bien mal tourner à cause de la malchance.",
+            "ecran": "Pourtant, la *chance* existe aussi.",
+            "emoji": "📉",
+            "recherche": "bad news laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et inversement, une décision prise au hasard peut très bien réussir par chance.",
+            "ecran": "L'inverse *existe* aussi.",
+            "emoji": "🎯",
+            "recherche": "lucky success office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Imagine ton collègue qui prend un risque énorme sans aucune analyse sérieuse.",
+            "ecran": "Imagine avec ton *collègue*.",
+            "emoji": "💼",
+            "recherche": "colleagues talking desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et par un pur coup de chance, son dossier est validé et tout le monde l'acclame.",
+            "ecran": "Et il gagne le *gros* lot.",
+            "emoji": "💰",
+            "recherche": "happy celebration office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Est ce que cela fait pour autant de son choix initial une bonne décision professionnelle ?",
+            "ecran": "Est-ce un *bon* choix ?",
+            "emoji": "🤔",
+            "recherche": "thinking serious man",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Absolument pas. Il faut séparer la qualité du choix de la chance finale.",
+            "ecran": "La *vraie* différence est là.",
+            "emoji": "⚖️",
+            "recherche": "scales of justice",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici la méthode simple pour juger honnêtement ton travail après coup.",
+            "ecran": "Voici comment *faire* vraiment.",
+            "emoji": "📊",
+            "recherche": "data analysis office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Premièrement, analyse uniquement les informations que tu avais au moment de choisir.",
+            "ecran": "Regarde les *infos*.",
+            "emoji": "✅",
+            "recherche": "looking at documents",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deuxièmement, retire mentalement le résultat final de ton analyse pour rester objectif.",
+            "ecran": "Oublie la *fin*.",
+            "emoji": "🔍",
+            "recherche": "magnifying glass paper",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Troisièmement, demande toi si ton raisonnement logique était solide avec ces données.",
+            "ecran": "Valide la *méthode*.",
+            "emoji": "💡",
+            "recherche": "idea lightbulb office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Juge toujours ta décision sur les informations que tu avais au moment de choisir.",
+            "ecran": "Juge ta *décision*, pas le résultat.",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Juger la décision et non le résultat"
+      },
+      "statut": "programme",
+      "sujet": "journal_decision",
+      "timbre": "habituelle",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261216-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261217-1230.jpg",
+      "format": "long",
+      "formule": "Révélation",
+      "id": "20261217-1230",
+      "legende": "Ce petit réflexe au bureau te coûte ta prochaine promotion.\n\nAu travail, nous pensons être objectifs. Pourtant, notre cerveau utilise une seule qualité visible pour juger l'ensemble des compétences d'une personne.\n\nUn collègue à l'aise à l'oral paraîtra souvent plus efficace, tandis qu'un profil discret risque d'être sous-estimé. C'est l'effet de halo.\n\nPour éviter ce piège, sépare chaque critère d'évaluation et apporte une attention particulière aux premières secondes d'une rencontre.\n\nAs-tu déjà mal jugé un collègue à cause de son comportement au début ?\n\n#psychologie #travail #management #carrieres",
+      "quand": "2026-12-17T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe au bureau te coûte ta prochaine promotion."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Avoir trop d'assurance au travail peut gâcher ton vrai potentiel."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de juger tes collègues tant que tu n'as pas vu ça."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "management",
+          "carrieres"
+        ],
+        "legende": "Ce petit réflexe au bureau te coûte ta prochaine promotion.\n\nAu travail, nous pensons être objectifs. Pourtant, notre cerveau utilise une seule qualité visible pour juger l'ensemble des compétences d'une personne.\n\nUn collègue à l'aise à l'oral paraîtra souvent plus efficace, tandis qu'un profil discret risque d'être sous-estimé. C'est l'effet de halo.\n\nPour éviter ce piège, sépare chaque critère d'évaluation et apporte une attention particulière aux premières secondes d'une rencontre.\n\nAs-tu déjà mal jugé un collègue à cause de son comportement au début ?",
+        "question": "As-tu déjà mal jugé un collègue à cause de son comportement au début ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce petit réflexe inconscient au bureau te coûte peut-être ta prochaine promotion.",
+            "ecran": "Ce *réflexe* bloque ta promotion",
+            "emoji": "😱",
+            "recherche": "office worker stressed desk",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses juger tes collègues avec objectivité, mais la suite va te prouver l'inverse.",
+            "ecran": "La suite va te *surprendre*",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En psychologie, ce piège s'appelle tout simplement l'effet de halo.",
+            "ecran": "Voici *l'effet de halo*",
+            "emoji": "🧠",
+            "recherche": "brain network psychology concept",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau prend une seule qualité visible et colore tout le reste de la personne.",
+            "ecran": "Un détail *colore* tout",
+            "emoji": "👔",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un collègue très à l'aise à l'oral semble immédiatement plus compétent qu'il ne l'est.",
+            "ecran": "L'assurance masque l'incompétence",
+            "emoji": "💼",
+            "recherche": "confident businessman presentation meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "À l'inverse, un employé discret sera perçu comme moins rigoureux, même s'il est brillant.",
+            "ecran": "Le timide paraît *moins pro*",
+            "emoji": "🤐",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un retard de cinq minutes le premier jour peut te faire passer pour un brouillon pendant un an.",
+            "ecran": "Le piège du *retard*",
+            "emoji": "⏰",
+            "recherche": "man looking at watch late office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Première impression",
+            "b": "Vrais résultats",
+            "dit": "La première impression compte trois fois plus dans l'esprit de ton manager que tes vrais résultats.",
+            "ecran": "L'impact de la *première impression*",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourquoi le cerveau fait ça ? Parce qu'il adore aller au plus vite pour économiser son énergie.",
+            "ecran": "Pourquoi le cerveau *triche*",
+            "emoji": "💻",
+            "recherche": "thinking slow motion close up",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, tu peux tourner ce mécanisme à ton avantage dès aujourd'hui.",
+            "ecran": "Comment te *protéger*",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Soigne ta première impression à fond. Deux. Évalue tes collaborateurs critère par critère.",
+            "ecran": "3 étapes : Soigne le départ | Sépare les critères | Reste neutre",
+            "emoji": "✅",
+            "recherche": "person writing checklist board",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ne confonds plus la ponctualité, le style vestimentaire et la qualité réelle du travail.",
+            "ecran": "Juge *chaque point* séparément",
+            "emoji": "📝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et si tu dois passer un entretien, prépare soigneusement tes dix premières secondes.",
+            "ecran": "Quand on te *juge*",
+            "emoji": "🤝",
+            "recherche": "job interview handshake corporate",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Car ton interlocuteur aura déjà pris sa décision avant même que tu n'aies développé tes arguments.",
+            "ecran": "L'image *précède* le talent",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La première impression colore toute la toile.",
+            "ecran": "La première impression *colore* toute la toile",
+            "emoji": "🌟",
+            "recherche": "portrait confident professional smiling",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'effet de halo au travail"
+      },
+      "statut": "programme",
+      "sujet": "halo",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261217-1230.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261217-1830.jpg",
+      "format": "long",
+      "formule": "Défi",
+      "id": "20261217-1830",
+      "legende": "Personne ne m'a expliqué ça, et ça a changé mes discussions.\n\nOn veut toujours avoir le dernier mot en réunion ou en famille. Le problème, c'est qu'on écoute pour répondre et non pour comprendre.\n\nLa solution est simple : avant de contredire ton interlocuteur, reformule sa pensée jusqu'à ce qu'il valide ton résumé.\n\nQuelle est la dernière discussion qui a mal tourné au travail ?\n\n#psychologie #communication #travail #developpementpersonnel",
+      "quand": "2026-12-17T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Défi",
+            "texte": "Personne ne m'a expliqué ça, et ça a changé mes discussions."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Mal comprendre les autres peut détruire toutes tes relations professionnelles."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois avoir raison face à l'autre ? C'est souvent l'inverse."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "communication",
+          "travail",
+          "developpementpersonnel"
+        ],
+        "legende": "Personne ne m'a expliqué ça, et ça a changé mes discussions.\n\nOn veut toujours avoir le dernier mot en réunion ou en famille. Le problème, c'est qu'on écoute pour répondre et non pour comprendre.\n\nLa solution est simple : avant de contredire ton interlocuteur, reformule sa pensée jusqu'à ce qu'il valide ton résumé.\n\nQuelle est la dernière discussion qui a mal tourné au travail ?",
+        "question": "Quelle est la dernière discussion qui a mal tourné au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Personne ne m'a jamais expliqué ça, et ça a tout changé dans mes discussions.",
+            "ecran": "Personne ne m'a *expliqué* ça !",
+            "emoji": "🔥",
+            "recherche": "man talking seriously",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est qu'on passe notre temps à s'embrouiller pour rien au bureau.",
+            "ecran": "Et le pire, c'est la *suite*.",
+            "emoji": "🧠",
+            "recherche": "office argument stressed",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "On comprend beaucoup mieux un sujet quand on sait expliquer l'avis opposé.",
+            "ecran": "Écouter pour *comprendre* vraiment.",
+            "emoji": "💬",
+            "recherche": "people talking meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En réunion, quand quelqu'un critique ton idée, ton premier réflexe est de couper la parole.",
+            "ecran": "Le piège du *débat* stérile.",
+            "emoji": "📉",
+            "recherche": "business meeting tension",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "On écoute juste pour trouver la faille et prouver qu'on a raison.",
+            "ecran": "On écoute pour *répondre*.",
+            "emoji": "❌",
+            "recherche": "frustrated man working",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourtant, la vraie force est de formuler la meilleure version de l'avis en face.",
+            "ecran": "La meilleure *version* d'en face.",
+            "emoji": "💡",
+            "recherche": "thinking man office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici l'astuce exacte à tester dès demain pour calmer toutes les tensions.",
+            "ecran": "Une *astuce* simple à tester.",
+            "emoji": "🎯",
+            "recherche": "confident man smiling",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Avant de contredire quelqu'un, laisse le temps de tout exposer sans l'interrompre.",
+            "ecran": "Écouter sans couper.",
+            "emoji": "✅",
+            "recherche": "listening carefully",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ensuite, résume son point de vue avec tes propres mots et beaucoup de calme.",
+            "ecran": "Résumer son point.",
+            "emoji": "🔄",
+            "recherche": "explaining to colleague",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Continue jusqu'à ce qu'il te dise clairement oui, c'est exactement ça.",
+            "ecran": "Obtenir le *oui*.",
+            "emoji": "🤝",
+            "recherche": "handshake agreement",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "À ce moment précis, la discussion change totalement de dynamique et devient constructive.",
+            "ecran": "Tout change à ce *moment*.",
+            "emoji": "🚀",
+            "recherche": "happy team working",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Avant de contredire quelqu'un, résume son point de vue jusqu'à ce qu'il te dise oui.",
+            "ecran": "Résume pour *convaincre*.",
+            "emoji": "✨",
+            "recherche": "smiling professional",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Comprendre l'avis contraire"
+      },
+      "statut": "programme",
+      "sujet": "steelman",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261217-1830.mp4"
     },
     {
       "angle": "",
@@ -5134,12 +6690,13 @@
     },
     {
       "angle": "",
-      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-10/20261216-1830.jpg",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261221-1230-r.jpg",
       "format": "long",
       "formule": "Démasquer",
       "id": "20261221-1230",
       "legende": "Ton travail au bureau ne devrait pas être une bataille solitaire.\n\nLa Bible nous rappelle l'importance d'avoir un soutien dans nos efforts quotidiens pour éviter l'épuisement et avancer ensemble.\n\nPrends le temps de trouver une personne de confiance avec qui partager tes défis de la semaine.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #entrepreneur #productivite #conseil",
       "quand": "2026-12-21T12:30:00+01:00",
+      "refait_le": "2026-12-11T00:59:17+00:00",
       "script": {
         "accroches": [
           {
@@ -5302,8 +6859,8 @@
       },
       "statut": "programme",
       "sujet": "bible_deux_valent_mieux",
-      "timbre": "habituelle",
-      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-10/20261216-1830.mp4"
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261221-1230-r.mp4"
     },
     {
       "angle": "",
