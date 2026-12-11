@@ -9,6 +9,11 @@ rien n'entre dans un Short sans être passé par la banque. La banque se remplit
     python -m agent.capsules extraire <url> --debut 12 --duree 8 --theme port_aeroport \\
         --montre "porte-conteneurs à quai" --lieu "Douala, Littoral" --date 2023-05-04 --personnes aucune
     python -m agent.capsules planche banque_videos/port_aeroport/xxx.mp4  # 10 images pour vérifier ce qu'il montre
+    python -m agent.capsules reperer carburant sante                    # planches des vidéos jamais vues, par thème
+    python -m agent.capsules reperer commons                            # tout Commons filmé au Cameroun (Wiki Loves Africa)
+
+Pour enrichir la banque : « reperer » un thème, regarder ses planches (etat/reperage/<thème>/), puis « extraire »
+les passages sans visage reconnaissable, sans marque ni texte incrusté, au lieu certain.
 
 Les sources permises et leurs conditions sont dans sources/videos_sources.yaml : une source inactive, une licence non
 libre lue dans les métadonnées, un média (télévision) sont refusés. L'extrait est coupé court (MAX_DUREE), recadré en
@@ -83,38 +88,66 @@ YTDLP = {"quiet": True, "no_warnings": True, "noprogress": True, "js_runtimes": 
 
 # ---------------------------------------------------------------- recherche
 
-def chercher_commons(requete: str, n: int = 15) -> list[dict]:
-    """Vidéos de Wikimedia Commons sous licence libre dont le titre contient l'essentiel des mots de la requête."""
+def _commons(params: dict, voulus: set[str] | None = None) -> list[dict]:
+    """Fichiers vidéo libres d'une requête à l'API de Commons, avec leur description (ce que montre la vidéo, où)."""
     r = requests.get(API, headers=ENTETES, timeout=30, params={
-        "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{requete} filetype:video",
-        "gsrnamespace": 6, "gsrlimit": n, "prop": "imageinfo", "iiprop": "url|extmetadata|mime|size"})
+        "action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|extmetadata|mime|size", **params})
     r.raise_for_status()
-    voulus = _mots(requete)
     sortie = []
     for p in sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0)):
         info = (p.get("imageinfo") or [{}])[0]
         meta = info.get("extmetadata") or {}
         licence = _texte(meta, "LicenseShortName")
-        if not LICENCES.match(licence) or not info.get("url"):
+        if not LICENCES.match(licence) or not info.get("url") or not (info.get("mime") or "").startswith(("video/", "application/ogg")):
             continue
         titre = p.get("title", "").removeprefix("File:")
         if voulus and len(voulus & _mots(titre)) < max(1, len(voulus) // 2):
             continue
-        sortie.append({"source": "commons", "url": info["url"], "page": info.get("descriptionurl"), "titre": titre,
+        sortie.append({"source": "commons", "url": info["url"].split("?")[0], "page": info.get("descriptionurl"), "titre": titre,
                        "auteur": _texte(meta, "Artist") or "auteur inconnu", "licence": licence,
                        "duree": info.get("duration"), "taille": [info.get("width"), info.get("height")],
-                       "date": _texte(meta, "DateTimeOriginal")[:10] or None})
+                       "date": _texte(meta, "DateTimeOriginal")[:10] or None,
+                       "description": _texte(meta, "ImageDescription")[:300]})
     return sortie
 
 
-def chercher_youtube_cc(requete: str, n: int = 10) -> list[dict]:
-    """Vidéos YouTube filtrées « Creative Commons », licence confirmée vidéo par vidéo dans ses métadonnées."""
+def chercher_commons(requete: str, n: int = 15) -> list[dict]:
+    """Vidéos de Wikimedia Commons sous licence libre dont le titre contient l'essentiel des mots de la requête."""
+    return _commons({"generator": "search", "gsrsearch": f"{requete} filetype:video", "gsrnamespace": 6, "gsrlimit": n},
+                    _mots(requete))
+
+
+def categorie_commons(categorie: str, n: int = 500) -> list[dict]:
+    """Toutes les vidéos libres d'une catégorie de Commons : le concours Wiki Loves Africa range ses vidéos par pays
+    et par année (« Images from Wiki Loves Africa 2023 in Cameroon »), une mine d'images filmées par les habitants."""
+    sortie, suite = [], {}
+    while len(sortie) < n:
+        params = {"generator": "categorymembers", "gcmtitle": f"Category:{categorie}", "gcmtype": "file",
+                  "gcmlimit": 50, **suite}
+        r = requests.get(API, headers=ENTETES, timeout=30, params={"action": "query", "format": "json", "prop": "info", **params})
+        r.raise_for_status()
+        j = r.json()
+        titres = [p["title"] for p in (j.get("query") or {}).get("pages", {}).values()
+                  if p["title"].lower().endswith((".webm", ".ogv", ".ogg", ".mpg", ".mpeg"))]
+        if titres:
+            sortie += _commons({"titles": "|".join(titres)})
+        if "continue" not in j:
+            break
+        suite = {"gcmcontinue": j["continue"]["gcmcontinue"]}
+    return sortie[:n]
+
+
+def chercher_youtube_cc(requete: str, n: int = 10, garder=None) -> list[dict]:
+    """Vidéos YouTube filtrées « Creative Commons », licence confirmée vidéo par vidéo dans ses métadonnées.
+    garder(titre) écarte d'avance les titres hors sujet : chaque vidéo lue est une requête, et YouTube bloque vite."""
     yt_dlp = _ytdlp()
     url = f"https://www.youtube.com/results?search_query={requests.utils.quote(requete)}&sp={YOUTUBE_CC}"
     with yt_dlp.YoutubeDL({**YTDLP, "extract_flat": True, "playlistend": n}) as y:
         liste = y.extract_info(url, download=False).get("entries") or []
     sortie = []
     for e in liste[:n]:
+        if garder and not garder(e.get("title") or ""):
+            continue
         try:
             sortie.append(infos(e.get("url") or f"https://www.youtube.com/watch?v={e['id']}", "youtube_cc"))
         except Refus:
@@ -126,8 +159,8 @@ def infos(url: str, source: str) -> dict:
     """Métadonnées d'une vidéo (titre, auteur, licence, durée), après contrôle de la source et de la licence."""
     s = source_active(source)
     if source == "commons":
-        nom = urlparse(url).path.rsplit("/", 1)[-1]
-        trouve = [c for c in chercher_commons(requests.utils.unquote(nom).rsplit(".", 1)[0], 5) if c["url"] == url or c["page"] == url]
+        nom = requests.utils.unquote(urlparse(url).path.rsplit("/", 1)[-1]).removeprefix("File:")
+        trouve = _commons({"titles": f"File:{nom}"})
         if not trouve:
             raise Refus("fichier Commons introuvable ou licence non libre")
         return trouve[0]
@@ -229,6 +262,184 @@ def planche(fichier: Path) -> Path:
     return sortie
 
 
+# ---------------------------------------------------------------- repérage
+
+REPERAGE = RACINE / "etat" / "reperage"  # hors dépôt (etat/*) : planches de travail, pas des extraits
+# Requêtes par thème : lieux et objets que l'on voit, en français et en anglais (le Nord-Ouest et le Sud-Ouest
+# filment en anglais). Un mot de marque (Eneo, Tradex) trouve les bonnes images, mais l'extrait n'en garde aucune.
+REQUETES = {
+    "agriculture": ["cacao Cameroun", "cocoa farm Cameroon", "plantation café Cameroun", "banane plantain Cameroun",
+                    "maïs champ Cameroun", "agriculture Cameroun drone"],
+    "bois_foret": ["forêt Cameroun drone", "Cameroon rainforest", "scierie Cameroun", "grumes Cameroun"],
+    "carburant": ["station service Cameroun", "station essence Douala", "fuel station Cameroon", "Sonara Limbe",
+                  "carburant Cameroun", "zoua zoua"],
+    "eau": ["Sanaga fleuve", "chutes Ekom Nkam", "Wouri fleuve", "forage eau Cameroun", "borehole Cameroon",
+            "inondation Douala", "Lobé chutes Kribi"],
+    "education": ["école Cameroun", "school Cameroon", "université Yaoundé", "University of Buea",
+                  "salle de classe Cameroun", "lycée Cameroun"],
+    "electricite": ["barrage Nachtigal", "Lom Pangar", "Song Loulou", "barrage Memve'ele", "Cameroon dam",
+                    "ligne haute tension Cameroun", "électricité Cameroun"],
+    "elevage": ["élevage bovins Cameroun", "cattle Cameroon", "Ngaoundéré bétail", "zébus Adamaoua",
+                "poulailler Cameroun", "poultry farm Cameroon", "élevage porc Cameroun"],
+    "institutions": ["Assemblée nationale Yaoundé", "Palais des congrès Yaoundé", "Yaoundé centre administratif",
+                     "Palais de l'Unité", "Yaoundé drone"],
+    "marche": ["marché Mokolo Yaoundé", "marché Mfoundi", "marché central Douala", "marché Sandaga Douala",
+               "market Cameroon", "marché Bafoussam"],
+    "peche": ["pêche Kribi", "fishing Cameroon", "pêcheurs Limbé", "pirogues Cameroun", "poisson fumé Cameroun",
+              "port de pêche Youpwé"],
+    "port_aeroport": ["port de Kribi", "Kribi deep sea port", "port autonome de Douala", "aéroport Douala",
+                      "aéroport Nsimalen", "Douala port containers"],
+    "sante": ["hôpital Cameroun", "hospital Cameroon", "centre de santé Cameroun", "hôpital Laquintinie",
+              "pharmacie Cameroun", "hôpital général Yaoundé"],
+    "solaire": ["panneaux solaires Cameroun", "solar Cameroon", "centrale solaire Guider", "centrale solaire Maroua",
+                "solar panels Cameroon village"],
+    "transport": ["route Cameroun drone", "autoroute Yaoundé Nsimalen", "Camrail train", "gare Douala",
+                  "moto taxi Douala", "bus Cameroun agence voyage", "embouteillage Douala"],
+    "travail": ["chantier Cameroun", "construction Douala", "artisan Cameroun", "atelier couture Douala",
+                "menuiserie Cameroun", "garage mécanique Douala"],
+    "ville_habitat": ["Kribi drone", "Bafoussam drone", "Garoua drone", "Limbé drone", "Buea drone",
+                      "Bamenda drone", "Ngaoundéré drone", "Bertoua drone", "Maroua drone", "Ebolowa drone"],
+}
+# Un titre qui ne nomme ni le pays ni un de ses lieux renvoie presque toujours ailleurs (Gabon, Côte d'Ivoire, musique)
+LIEUX_CM = {"cameroun", "cameroon", "camerun", "camerún", "kamerun", "douala", "yaounde", "yaoundé", "kribi", "limbe",
+            "limbé", "buea", "bafoussam", "garoua", "maroua", "ngaoundere", "ngaoundéré", "bertoua", "ebolowa", "bamenda",
+            "dschang", "kumba", "edea", "édéa", "nkongsamba", "adamaoua", "sanaga", "wouri", "nachtigal", "mbalmayo",
+            "foumban", "guider", "tiko", "mamfe", "batouri", "sangmelima", "sangmélima", "mokolo", "camrail"}
+DUREE_REPERAGE = (8, 1800)
+
+
+def au_cameroun(titre: str) -> bool:
+    return bool(_mots(titre) & {m for l in LIEUX_CM for m in _mots(l)})  # au-delà de 30 min : conférences, émissions, rarement des images à couper
+
+
+def _vus() -> set[str]:
+    f = REPERAGE / "vus.json"
+    return set(json.loads(f.read_text(encoding="utf-8"))) if f.exists() else set()
+
+
+def _flux(info: dict) -> tuple[str, dict]:
+    """Adresse directe d'une version légère de la vidéo, pour en tirer des images sans la télécharger."""
+    if info["source"] == "commons":
+        return info["url"], ENTETES
+    yt_dlp = _ytdlp()
+    with yt_dlp.YoutubeDL({**YTDLP, "format": "wv*[height>=240]/wv*/w"}) as y:
+        i = y.extract_info(info["url"], download=False)
+    return i["url"], i.get("http_headers") or {}
+
+
+def planche_source(info: dict, sortie: Path, n: int = 12) -> list[float]:
+    """n images réparties sur toute la vidéo source, l'instant écrit sous chacune : de quoi choisir --debut."""
+    from concurrent.futures import ThreadPoolExecutor
+    from PIL import Image, ImageDraw
+    duree = float(info.get("duree") or 0)
+    instants = [round(duree * (0.03 + 0.92 * k / (n - 1))) for k in range(n)]
+    with tempfile.TemporaryDirectory() as tmp:
+        if info["source"] == "commons":  # webm de Commons : la lecture à distance ne sait pas y sauter, on le prend
+            url, h = str(_telecharger(info, Path(tmp))), ""
+        else:
+            url, entetes = _flux(info)
+            h = "".join(f"{k}: {v}\r\n" for k, v in entetes.items())
+        def image(k: int) -> Path | None:
+            p = Path(tmp) / f"i{k:02d}.png"
+            r = subprocess.run([_ffmpeg(), "-v", "error", "-y", *(["-headers", h] if h else []), "-ss", str(instants[k]),
+                                "-i", url, "-frames:v", "1", "-vf", "scale=-2:200", str(p)], capture_output=True, timeout=90)
+            return p if r.returncode == 0 and p.exists() else None
+        with ThreadPoolExecutor(6) as ex:
+            images = list(ex.map(image, range(n)))
+        ims = [Image.open(p) if p else Image.new("RGB", (356, 200)) for p in images]
+        w = max(i.width for i in ims)
+        cols = 4
+        planche_ = Image.new("RGB", (w * cols, 222 * ((n + cols - 1) // cols)), "black")
+        d = ImageDraw.Draw(planche_)
+        for k, im in enumerate(ims):
+            x, y = (k % cols) * w, (k // cols) * 222
+            planche_.paste(im, (x, y))
+            d.text((x + 4, y + 204), f"{instants[k]} s", fill="white")
+        sortie.parent.mkdir(parents=True, exist_ok=True)
+        planche_.save(sortie)
+    return instants
+
+
+def reperer(theme: str, n: int = 8, requetes: list[str] | None = None) -> list[dict]:
+    """Cherche des vidéos libres pour un thème (Commons et YouTube CC, licence lue) et fait une planche de chaque
+    vidéo jamais vue, dans etat/reperage/<thème>/. Rien n'entre dans la banque : on regarde les planches, puis on
+    lance « extraire » sur les passages retenus. Les vidéos vues ne reviennent plus (etat/reperage/vus.json)."""
+    if theme not in THEMES:
+        raise Refus(f"thème inconnu : {theme}")
+    vus = _vus()
+    index = json.loads((BANQUE / "index.json").read_text(encoding="utf-8")) if (BANQUE / "index.json").exists() else []
+    vus |= {e["page"] for e in index}
+    trouves: dict[str, dict] = {}
+    bloque = False  # YouTube demande de se connecter : on ne lui envoie plus rien (pas de cookies de compte)
+    for q in requetes or REQUETES[theme]:
+        for chercher in (chercher_commons, chercher_youtube_cc):
+            if chercher is chercher_youtube_cc and bloque:
+                continue
+            try:
+                res = chercher(q, n) if chercher is chercher_commons else chercher(q, n, au_cameroun)
+            except Exception as e:  # une recherche qui échoue (429 de Commons) ne bloque pas les autres
+                print(f"  {chercher.__name__} « {q} » : {str(e)[:80]}", file=sys.stderr)
+                bloque = bloque or "not a bot" in str(e)
+                continue
+            for c in res:
+                if not au_cameroun(c["titre"] or ""):
+                    continue
+                d = float(c.get("duree") or 0)
+                if c["page"] not in vus and c["page"] not in trouves and DUREE_REPERAGE[0] <= d <= DUREE_REPERAGE[1]:
+                    trouves[c["page"]] = {**c, "requete": q}
+    return _planches(theme, trouves)
+
+
+CATEGORIES_CM = ["Videos from Cameroon", *[f"Images from Wiki Loves Africa {a} in Cameroon" for a in range(2014, 2031)]]
+
+
+def reperer_commons(n: int = 500) -> list[dict]:
+    """Toutes les vidéos libres de Commons filmées au Cameroun, sans thème fixé d'avance : catégories du pays et du
+    concours Wiki Loves Africa, plus la recherche dans les descriptions (le titre d'un fichier ne dit souvent rien).
+    Planches dans etat/reperage/commons/ ; le thème se choisit en les regardant."""
+    vus = _vus() | {e["page"] for e in (json.loads((BANQUE / "index.json").read_text(encoding="utf-8"))
+                                        if (BANQUE / "index.json").exists() else [])}
+    trouves: dict[str, dict] = {}
+    lots = [lambda k=k: categorie_commons(k, n) for k in CATEGORIES_CM]
+    lots += [lambda q=q: _commons({"generator": "search", "gsrsearch": f"{q} filetype:video", "gsrnamespace": 6,
+                                   "gsrlimit": 50}) for q in ("Cameroon", "Cameroun", "Douala", "Yaoundé", "Bafoussam",
+                                                              "Garoua", "Kribi", "Bamenda", "Buea", "Maroua", "Ngaoundéré")]
+    for lot in lots:
+        try:
+            res = lot()
+        except Exception as e:
+            print(f"  commons : {str(e)[:80]}", file=sys.stderr)
+            continue
+        for c in res:
+            d = float(c.get("duree") or 0)
+            if (c["page"] not in vus and c["page"] not in trouves and DUREE_REPERAGE[0] <= d <= DUREE_REPERAGE[1]
+                    and au_cameroun(f"{c['titre']} {c.get('description', '')}")):
+                trouves[c["page"]] = c
+    return _planches("commons", trouves)
+
+
+def _planches(nom: str, trouves: dict[str, dict]) -> list[dict]:
+    dossier = REPERAGE / nom
+    f = REPERAGE / f"{nom}.json"
+    deja = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+    nouveaux = []
+    for c in trouves.values():
+        num = len(deja) + len(nouveaux) + 1
+        try:
+            c["instants"] = planche_source(c, dossier / f"{num:03d}.png")
+        except Exception as e:
+            print(f"  planche impossible ({c['titre'][:50]}) : {str(e)[:80]}", file=sys.stderr)
+            continue
+        c["planche"] = f"{num:03d}.png"
+        nouveaux.append(c)
+        print(f"{num:03d}  {c['source']:10} {int(float(c.get('duree') or 0)):5d} s  {c['auteur'][:25]:25}  {c['titre'][:70]}", flush=True)
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps(deja + nouveaux, ensure_ascii=False, indent=1), encoding="utf-8")
+    (REPERAGE / "vus.json").write_text(json.dumps(sorted(_vus() | {c["page"] for c in nouveaux}), ensure_ascii=False, indent=0),
+                                        encoding="utf-8")
+    return nouveaux
+
+
 # ---------------------------------------------------------------- choix pour un Short
 
 def dans_banque(theme: str | None, lieu: str | None, pris: set[str], n: int = 2) -> list[dict]:
@@ -273,6 +484,11 @@ def main(argv: list[str] | None = None) -> None:
     x.add_argument("--producteur", action="store_true", help="YouTube : la chaîne a filmé elle-même ces images")
     v = sp.add_parser("planche")
     v.add_argument("fichier", type=Path)
+    r = sp.add_parser("reperer", help="planches de vidéos libres jamais vues, par thème, dans etat/reperage/ ; "
+                      "« commons » : toutes les vidéos de Commons filmées au Cameroun")
+    r.add_argument("themes", nargs="+", choices=(*THEMES, "commons"))
+    r.add_argument("--n", type=int, default=8, help="résultats lus par requête et par source")
+    r.add_argument("--requete", action="append", help="remplace les requêtes prévues pour ce thème")
     a = p.parse_args(argv)
     try:
         if a.cmd == "chercher":
@@ -292,6 +508,11 @@ def main(argv: list[str] | None = None) -> None:
                 raise Refus("précise --source")
             print(json.dumps(extraire(a.url, source, a.debut, a.duree, a.theme, a.montre, a.lieu, a.date, a.personnes, a.marque, a.producteur, a.generique),
                              ensure_ascii=False, indent=1))
+        elif a.cmd == "reperer":
+            for t in a.themes:
+                print(f"== {t}")
+                nouveaux = reperer_commons() if t == "commons" else reperer(t, a.n, a.requete)
+                print(f"   {len(nouveaux)} vidéo(s) à regarder dans {REPERAGE / t}")
         else:
             print(planche(a.fichier))
     except Refus as e:

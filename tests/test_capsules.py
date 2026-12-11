@@ -52,3 +52,31 @@ def test_dans_banque_ne_prend_que_les_generiques(tmp_path, monkeypatch):
 def test_credit_signale_les_changements():
     c = capsules.credit({"source": "commons", "auteur": "Minette Lontsie", "licence": "CC BY-SA 4.0"}, "Bepanda, Douala", "2020")
     assert c == "Images : Bepanda, Douala, 2020 · Minette Lontsie / Wikimedia Commons · CC BY-SA 4.0 · recadrées, sans son"
+
+
+def test_reperer_ne_montre_que_les_videos_jamais_vues(tmp_path, monkeypatch):
+    banque, rep = tmp_path / "banque", tmp_path / "reperage"
+    banque.mkdir()
+    (banque / "index.json").write_text(json.dumps([{"page": "p/dans-banque"}]), encoding="utf-8")
+    monkeypatch.setattr(capsules, "BANQUE", banque)
+    monkeypatch.setattr(capsules, "REPERAGE", rep)
+
+    def video(page, duree=120, titre="Hôpital de Douala"):
+        return {"source": "youtube_cc", "url": page, "page": page, "titre": titre, "auteur": "a", "licence": "CC BY 3.0",
+                "duree": duree}
+    monkeypatch.setattr(capsules, "chercher_commons", lambda q, n: [video("p/dans-banque"), video("p/trop-longue", 7200),
+                                                                   video("p/ailleurs", titre="Hôpital de Libreville")])
+    monkeypatch.setattr(capsules, "chercher_youtube_cc", lambda q, n, garder=None: [video("p/nouvelle"), video("p/nouvelle")])
+    monkeypatch.setattr(capsules, "planche_source", lambda c, sortie: [0, 60])
+    assert [c["page"] for c in capsules.reperer("sante", requetes=["hôpital"])] == ["p/nouvelle"]
+    assert capsules.reperer("sante", requetes=["hôpital"]) == []  # déjà vue : ne revient pas
+    assert json.loads((rep / "sante.json").read_text(encoding="utf-8"))[0]["planche"] == "001.png"
+
+
+def test_chaque_theme_a_ses_requetes():
+    assert set(capsules.REQUETES) == set(capsules.THEMES)
+
+
+def test_au_cameroun():
+    assert capsules.au_cameroun("Marché Mokolo, Yaoundé") and capsules.au_cameroun("Kribi deep sea port")
+    assert not capsules.au_cameroun("Stations d'essence à Bamako")
