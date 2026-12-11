@@ -1,0 +1,186 @@
+{
+  "accroches": [
+    "Le permis de construire s'obtient désormais en ligne au Burkina Faso.",
+    "La demande de permis de construire passe par Internet au Burkina Faso.",
+    "Le permis de construire est désormais délivré en 15 jours ouvrables."
+  ],
+  "titre": "Permis de construire en ligne au Burkina",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Permis de construire *en ligne*",
+      "dit": "Le permis de construire s'obtient désormais en ligne au Burkina Faso."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "*3 plateformes* lancées à Ouagadougou",
+      "dit": "Le 10 décembre 2026, le gouvernement a lancé trois nouvelles plateformes numériques à Ouagadougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Traité en *15 jours* maximum",
+      "dit": "Le portail e-acte construction traite les demandes de permis dans un délai maximal de 15 jours ouvrables."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "7 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Validité de *7 ans*",
+      "dit": "Selon le ministre de la Construction, la validité du permis de construire passe de cinq à sept ans."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*6 actes* disponibles en ligne",
+      "dit": "Ce site gère aussi les demandes de modification, de restauration, de démolition et de conformité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Agrément en *30 jours*",
+      "dit": "De son côté, la plateforme e-agréments traite les dossiers professionnels en 30 jours ouvrables."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Annuaire des *opérateurs agréés*",
+      "dit": "Le public peut y consulter la liste officielle des architectes, géomètres et entrepreneurs agrées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Signalement des *chantiers illégaux*",
+      "dit": "Une troisième plateforme permet de signaler les constructions irrégulières ou le non-respect de la sécurité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vérification *sur le terrain*",
+      "dit": "L'Office national du contrôle des aménagements vérifie chaque signalement avant d'intervenir."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Logiciels créés *en interne*",
+      "dit": "La direction des systèmes d'information du ministère a développé l'ensemble de ces outils."
+    }
+  ]
+}

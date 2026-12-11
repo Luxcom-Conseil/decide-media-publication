@@ -1,0 +1,173 @@
+{
+  "accroches": [
+    "30 424 usagers ont été verbalisés pour défaut de casque au Burkina Faso.",
+    "30 424 usagers sans casque ont été verbalisés au Burkina Faso.",
+    "Le Burkina Faso a verbalisé 30 424 usagers sans casque."
+  ],
+  "titre": "Casque : la tête avant l'amende",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "30 424 usagers *verbalisés* sans casque",
+      "dit": "30 424 usagers qui ne portaient pas de casque ont été verbalisés au Burkina Faso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 octobre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Bilan au *31 octobre* 2026",
+      "dit": "Ce bilan s'arrête au 31 octobre 2026 selon les chiffres de la police rapportés par Sidwaya."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er octobre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'opération *Bouclier* tête durcie",
+      "dit": "La phase répressive de l'opération Bouclier tête durcie a débuté le 1er octobre sur le territoire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "42 448 usagers *contrôlés*",
+      "dit": "La police a contrôlé 42 448 usagers au total pendant cette période de vérification."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "99 371 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "99 371 000 F CFA *d'amendes*",
+      "dit": "Les amendes forfaitaires ont permis de recouvrer 99 371 000 F CFA au profit du Trésor public."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "10 027",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "10 027 engins en *fourrière*",
+      "dit": "Dix mille vingt-sept engins ont été mis en fourrière pour absence de casque et non-paiement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "19 973 accidents en *2025*",
+      "dit": "Le ministère de la Sécurité indique que l'année 2025 a compté 19 973 accidents et 1 002 décès."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "80",
+        "apres": "62",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Moins de cas *graves*",
+      "dit": "Au CHU de Bogodogo, les traumatisés crâniens sont passés de 80 à 62 en octobre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "89,36 % de *respect*",
+      "dit": "Selon la police, 89,36 % des usagers respectent la mesure à l'échelle nationale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "6 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des casques dès 6 000 *F CFA*",
+      "dit": "Un commerçant cité par l'article vend des casques de 6 000 à 30 000 F CFA."
+    }
+  ]
+}

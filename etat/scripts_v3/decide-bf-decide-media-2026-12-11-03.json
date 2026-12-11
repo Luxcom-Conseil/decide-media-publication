@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "60 restaurateurs de rue ont reçu 683 000 FCFA d'équipements à Ouagadougou.",
+    "Un soutien de 41 millions de FCFA cible la restauration de rue.",
+    "8 habitants sur 10 mangent au moins un repas dehors chaque jour."
+  ],
+  "titre": "Equipements pour la cuisine de rue",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "683 000 FCFA d'équipements par *restaurateur*",
+      "dit": "Ce 8 décembre 2026, 60 restaurateurs de rue de Ouagadougou ont reçu des équipements à l'hôtel de ville."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "683 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un kit estimé à *683 000 FCFA*",
+      "dit": "Selon LeFaso.net, chaque kit remis a une valeur moyenne estimée à 683 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "41 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un soutien total de *41 millions*",
+      "dit": "Cette opération représente un appui matériel total d'environ 41 millions de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des formations aux bonnes *pratiques*",
+      "dit": "Ces 60 commerçants ont également suivi une formation aux bonnes pratiques d'hygiène."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *projet* mené par la FAO",
+      "dit": "Le projet est mené par la FAO, la commune et l'ONG Aide au développement endogène."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *financement* du Luxembourg",
+      "dit": "Le ministère de la Santé coordonne l'action et le Grand-Duché de Luxembourg la finance."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Deux *sites* retenus en ville",
+      "dit": "Les bénéficiaires travaillent autour du marché de Rood-Woko et sur l'avenue du Conseil de l'Entente."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *profil* de 148 personnes",
+      "dit": "Une étude préalable de la direction de la planification a identifié 148 restaurateurs sur le terrain."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Quatre *catégories* de repas",
+      "dit": "L'initiative cible les plats chauds, les grillades, ainsi que les boissons chaudes et fraîches."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "8 sur 10 *mangent* dehors",
+      "dit": "Selon la mairie, environ huit personnes sur dix prennent au moins un repas par jour hors du domicile."
+    }
+  ]
+}

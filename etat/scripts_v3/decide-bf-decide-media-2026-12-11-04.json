@@ -1,0 +1,166 @@
+{
+  "accroches": [
+    "45 millions FCFA de produits vétérinaires frauduleux ont été saisis.",
+    "96 cartons de médicaments vétérinaires ont été saisis à Bobo-Dioulasso.",
+    "Des médicaments frauduleux étaient cachés sous des casiers de bière."
+  ],
+  "titre": "Saisie de produits vétérinaires frauduleux",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bobo-Dioulasso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "45 millions FCFA de *produits* saisis",
+      "dit": "45 millions de FCFA de produits vétérinaires frauduleux ont été saisis à Bobo-Dioulasso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "26 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Saisie effectuée le *26 novembre*",
+      "dit": "L'opération a été menée le 26 novembre 2026 par la Brigade d'Enquêtes et de Recherches de l'Ouest."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "96 cartons et *450 kg* interceptés",
+      "dit": "Les agents ont intercepté 96 cartons pesant au total 450 kg de marchandise."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bobo-Dioulasso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Information publiée par la *CNLF*",
+      "dit": "La Coordination nationale de lutte contre la fraude a rendu cette saisie publique ce 10 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Action sur *renseignement*",
+      "dit": "Selon la CNLF, les forces de contrôle ont agi après avoir reçu un renseignement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Cachés sous la *bière*",
+      "dit": "Les cartons saisis étaient dissimulés sous des casiers de bière dans un camion."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "En provenance du *Mali*",
+      "dit": "Le chauffeur a déclaré avoir chargé ces produits à Solenzo depuis la frontière malienne."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun *document* justificatif",
+      "dit": "Le transporteur ne possédait aucun document justificatif pour ce chargement de produits."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Lutte contre la *contrebande*",
+      "dit": "L'organisme officiel souligne la vigilance de ses équipes face à ces réseaux d'infiltrations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Nature des *produits* non précisée",
+      "dit": "Les journaux locaux ne mentionnent pas la nature exacte des produits ni l'existence d'une arrestation."
+    }
+  ]
+}
