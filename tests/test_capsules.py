@@ -80,3 +80,10 @@ def test_chaque_theme_a_ses_requetes():
 def test_au_cameroun():
     assert capsules.au_cameroun("Marché Mokolo, Yaoundé") and capsules.au_cameroun("Kribi deep sea port")
     assert not capsules.au_cameroun("Stations d'essence à Bamako")
+
+
+def test_pixabay_exige_une_page_pixabay(monkeypatch):
+    monkeypatch.setattr(capsules, "_pixabay", lambda params: [{"page": params["id"]}])
+    with pytest.raises(capsules.Refus):
+        capsules.infos("https://exemple.com/videos/id-123/", "pixabay")
+    assert capsules.infos("https://pixabay.com/videos/id-166796/", "pixabay")["page"] == "166796"

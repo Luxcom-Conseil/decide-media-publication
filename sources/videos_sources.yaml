@@ -24,6 +24,18 @@ sources:
     licences: [CC BY 3.0]
     credit: "{auteur} / YouTube · CC BY 3.0"
 
+  pixabay:
+    nom: Pixabay (vidéos)
+    niveau: 1
+    actif: true
+    acces: api_pixabay            # clé gratuite PIXABAY_API_KEY (déjà dans .env et les Secrets du dépôt)
+    licences: [Pixabay Content License]
+    # https://pixabay.com/service/license-summary/ : usage gratuit, modification permise, crédit facultatif (on crédite
+    # quand même) ; personnes reconnaissables, marques et œuvres de tiers hors licence. Le lieu n'est qu'un mot clé posé
+    # par l'auteur : il se vérifie sur la planche. Écarté des Shorts en automatique le 02/11/2026 (« permis moto » avait
+    # donné un moteur de bateau) : ici, seul un extrait vérifié à l'œil entre dans la banque.
+    credit: "{auteur} / Pixabay"
+
   commission_europeenne:
     nom: Service audiovisuel de la Commission européenne
     niveau: 1

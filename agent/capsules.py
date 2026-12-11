@@ -11,6 +11,7 @@ rien n'entre dans un Short sans être passé par la banque. La banque se remplit
     python -m agent.capsules planche banque_videos/port_aeroport/xxx.mp4  # 10 images pour vérifier ce qu'il montre
     python -m agent.capsules reperer carburant sante                    # planches des vidéos jamais vues, par thème
     python -m agent.capsules reperer commons                            # tout Commons filmé au Cameroun (Wiki Loves Africa)
+    python -m agent.capsules reperer pixabay                            # tout Pixabay marqué Cameroun (clé PIXABAY_API_KEY)
 
 Pour enrichir la banque : « reperer » un thème, regarder ses planches (etat/reperage/<thème>/), puis « extraire »
 les passages sans visage reconnaissable, sans marque ni texte incrusté, au lieu certain.
@@ -137,6 +138,40 @@ def categorie_commons(categorie: str, n: int = 500) -> list[dict]:
     return sortie[:n]
 
 
+PIXABAY_API = "https://pixabay.com/api/videos/"
+
+
+def _cle_pixabay() -> str:
+    import os
+    if not os.environ.get("PIXABAY_API_KEY"):
+        from .__main__ import _charger_env
+        _charger_env(str(RACINE / ".env"))
+    cle = os.environ.get("PIXABAY_API_KEY")
+    if not cle:
+        raise Refus("Pixabay : clé PIXABAY_API_KEY absente (.env)")
+    return cle
+
+
+def _pixabay(params: dict) -> list[dict]:
+    """Vidéos Pixabay d'une requête. Les mots clés (posés par l'auteur) tiennent lieu de description : ils disent où."""
+    r = requests.get(PIXABAY_API, timeout=30, params={"key": _cle_pixabay(), "per_page": 200, **params})
+    r.raise_for_status()
+    sortie = []
+    for h in r.json().get("hits", []):
+        v = next((h["videos"][k] for k in ("large", "medium", "small") if (h["videos"].get(k) or {}).get("url")), None)
+        if not v:
+            continue
+        sortie.append({"source": "pixabay", "url": v["url"], "page": h["pageURL"], "titre": h["tags"],
+                       "auteur": h.get("user") or "auteur inconnu", "licence": "Pixabay Content License",
+                       "duree": h.get("duration"), "taille": [v.get("width"), v.get("height")], "date": None,
+                       "description": h["tags"]})
+    return sortie
+
+
+def chercher_pixabay(requete: str, n: int = 50) -> list[dict]:
+    return _pixabay({"q": requete[:100]})[:n]
+
+
 def chercher_youtube_cc(requete: str, n: int = 10, garder=None) -> list[dict]:
     """Vidéos YouTube filtrées « Creative Commons », licence confirmée vidéo par vidéo dans ses métadonnées.
     garder(titre) écarte d'avance les titres hors sujet : chaque vidéo lue est une requête, et YouTube bloque vite."""
@@ -163,6 +198,14 @@ def infos(url: str, source: str) -> dict:
         trouve = _commons({"titles": f"File:{nom}"})
         if not trouve:
             raise Refus("fichier Commons introuvable ou licence non libre")
+        return trouve[0]
+    if source == "pixabay":
+        m = re.search(r"(\d+)/?$", urlparse(url).path)
+        if not (urlparse(url).hostname or "").endswith("pixabay.com") or not m:
+            raise Refus("donne la page de la vidéo Pixabay (https://pixabay.com/videos/...-123456/)")
+        trouve = _pixabay({"id": m.group(1)})
+        if not trouve:
+            raise Refus("vidéo Pixabay introuvable")
         return trouve[0]
     hote = urlparse(url).hostname or ""
     if source == "commission_europeenne" and not hote.endswith("europa.eu"):
@@ -202,9 +245,9 @@ def credit(info: dict, lieu: str, annee: str) -> str:
 
 
 def _telecharger(info: dict, dossier: Path) -> Path:
-    if info["source"] == "commons":  # fichier direct
+    if info["source"] in ("commons", "pixabay"):  # fichier direct
         sortie = dossier / ("source" + Path(urlparse(info["url"]).path).suffix)
-        with requests.get(info["url"], headers=ENTETES, timeout=120, stream=True) as r:
+        with requests.get(info["url"], headers=ENTETES if info["source"] == "commons" else {}, timeout=120, stream=True) as r:
             r.raise_for_status()
             with open(sortie, "wb") as f:
                 for bloc in r.iter_content(1 << 20):
@@ -321,6 +364,8 @@ def _flux(info: dict) -> tuple[str, dict]:
     """Adresse directe d'une version légère de la vidéo, pour en tirer des images sans la télécharger."""
     if info["source"] == "commons":
         return info["url"], ENTETES
+    if info["source"] == "pixabay":  # mp4 direct : ffmpeg y saute à distance
+        return info["url"], {}
     yt_dlp = _ytdlp()
     with yt_dlp.YoutubeDL({**YTDLP, "format": "wv*[height>=240]/wv*/w"}) as y:
         i = y.extract_info(info["url"], download=False)
@@ -361,7 +406,7 @@ def planche_source(info: dict, sortie: Path, n: int = 12) -> list[float]:
 
 
 def reperer(theme: str, n: int = 8, requetes: list[str] | None = None) -> list[dict]:
-    """Cherche des vidéos libres pour un thème (Commons et YouTube CC, licence lue) et fait une planche de chaque
+    """Cherche des vidéos libres pour un thème (Commons, Pixabay et YouTube CC, licence lue) et fait une planche de chaque
     vidéo jamais vue, dans etat/reperage/<thème>/. Rien n'entre dans la banque : on regarde les planches, puis on
     lance « extraire » sur les passages retenus. Les vidéos vues ne reviennent plus (etat/reperage/vus.json)."""
     if theme not in THEMES:
@@ -372,11 +417,11 @@ def reperer(theme: str, n: int = 8, requetes: list[str] | None = None) -> list[d
     trouves: dict[str, dict] = {}
     bloque = False  # YouTube demande de se connecter : on ne lui envoie plus rien (pas de cookies de compte)
     for q in requetes or REQUETES[theme]:
-        for chercher in (chercher_commons, chercher_youtube_cc):
+        for chercher in (chercher_commons, chercher_pixabay, chercher_youtube_cc):
             if chercher is chercher_youtube_cc and bloque:
                 continue
             try:
-                res = chercher(q, n) if chercher is chercher_commons else chercher(q, n, au_cameroun)
+                res = chercher(q, n, au_cameroun) if chercher is chercher_youtube_cc else chercher(q, n)
             except Exception as e:  # une recherche qui échoue (429 de Commons) ne bloque pas les autres
                 print(f"  {chercher.__name__} « {q} » : {str(e)[:80]}", file=sys.stderr)
                 bloque = bloque or "not a bot" in str(e)
@@ -416,6 +461,28 @@ def reperer_commons(n: int = 500) -> list[dict]:
                     and au_cameroun(f"{c['titre']} {c.get('description', '')}")):
                 trouves[c["page"]] = c
     return _planches("commons", trouves)
+
+
+def reperer_pixabay() -> list[dict]:
+    """Toutes les vidéos Pixabay dont les mots clés nomment le Cameroun ou une de ses villes (une trentaine fin 2026,
+    dont des races de moutons « Cameroon sheep » filmées ailleurs : le lieu se vérifie sur la planche)."""
+    vus = _vus() | {e["page"] for e in (json.loads((BANQUE / "index.json").read_text(encoding="utf-8"))
+                                        if (BANQUE / "index.json").exists() else [])}
+    trouves: dict[str, dict] = {}
+    for q in ("Cameroon", "Cameroun", "Douala", "Yaoundé", "Kribi", "Limbe", "Buea", "Bamenda", "Bafoussam", "Garoua",
+              "Maroua", "Ngaoundéré", "Edea", "Sanaga"):
+        try:
+            res = chercher_pixabay(q, 200)
+        except Refus:
+            raise
+        except Exception as e:
+            print(f"  pixabay « {q} » : {str(e)[:80]}", file=sys.stderr)
+            continue
+        for c in res:
+            d = float(c.get("duree") or 0)
+            if c["page"] not in vus and c["page"] not in trouves and DUREE_REPERAGE[0] <= d and au_cameroun(c["titre"]):
+                trouves[c["page"]] = c
+    return _planches("pixabay", trouves)
 
 
 def _planches(nom: str, trouves: dict[str, dict]) -> list[dict]:
@@ -486,7 +553,7 @@ def main(argv: list[str] | None = None) -> None:
     v.add_argument("fichier", type=Path)
     r = sp.add_parser("reperer", help="planches de vidéos libres jamais vues, par thème, dans etat/reperage/ ; "
                       "« commons » : toutes les vidéos de Commons filmées au Cameroun")
-    r.add_argument("themes", nargs="+", choices=(*THEMES, "commons"))
+    r.add_argument("themes", nargs="+", choices=(*THEMES, "commons", "pixabay"))
     r.add_argument("--n", type=int, default=8, help="résultats lus par requête et par source")
     r.add_argument("--requete", action="append", help="remplace les requêtes prévues pour ce thème")
     a = p.parse_args(argv)
@@ -501,9 +568,12 @@ def main(argv: list[str] | None = None) -> None:
                     res += chercher_commons(a.requete)
                 elif s == "youtube_cc":
                     res += chercher_youtube_cc(a.requete)
+                elif s == "pixabay":
+                    res += chercher_pixabay(a.requete)
             print(json.dumps(res, ensure_ascii=False, indent=1))
         elif a.cmd == "extraire":
-            source = a.source or ("commons" if "wikimedia.org" in a.url else "youtube_cc" if "youtu" in a.url else None)
+            source = a.source or ("commons" if "wikimedia.org" in a.url else "youtube_cc" if "youtu" in a.url
+                                 else "pixabay" if "pixabay.com" in a.url else None)
             if not source:
                 raise Refus("précise --source")
             print(json.dumps(extraire(a.url, source, a.debut, a.duree, a.theme, a.montre, a.lieu, a.date, a.personnes, a.marque, a.producteur, a.generique),
@@ -511,7 +581,8 @@ def main(argv: list[str] | None = None) -> None:
         elif a.cmd == "reperer":
             for t in a.themes:
                 print(f"== {t}")
-                nouveaux = reperer_commons() if t == "commons" else reperer(t, a.n, a.requete)
+                nouveaux = (reperer_commons() if t == "commons" else reperer_pixabay() if t == "pixabay"
+                            else reperer(t, a.n, a.requete))
                 print(f"   {len(nouveaux)} vidéo(s) à regarder dans {REPERAGE / t}")
         else:
             print(planche(a.fichier))
