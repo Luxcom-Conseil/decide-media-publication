@@ -2138,191 +2138,13 @@
       "formule": "Défi",
       "id": "20261212-2100",
       "legende": "Personne ne m'a jamais expliqué ça, et ça a complètement changé ma façon de voir les relations.\n\nOn pense souvent que pour réussir ou plaire, il faut être irréprochable. Pourtant, la perfection crée une distance.\n\nEn montrant une petite faiblesse maîtrisée, tu deviens tout de suite plus humain et tu inspires davantage confiance.\n\nQuelle est la dernière petite gaffe qui t'a rendu plus sympathique aux yeux des autres ?\n\n#psychologie #confiance #developpement #travail",
+      "media_id": "18019213376994462",
+      "publie_le": "2026-12-12T20:02:47+00:00",
       "quand": "2026-12-12T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Défi",
-            "texte": "Personne ne m'a jamais expliqué ça, et ça a tout changé pour moi."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que la perfection séduit ? C'est tout l'inverse."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit défaut te fait perdre des contrats sans que tu le saches."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "confiance",
-          "developpement",
-          "travail"
-        ],
-        "legende": "Personne ne m'a jamais expliqué ça, et ça a complètement changé ma façon de voir les relations.\n\nOn pense souvent que pour réussir ou plaire, il faut être irréprochable. Pourtant, la perfection crée une distance.\n\nEn montrant une petite faiblesse maîtrisée, tu deviens tout de suite plus humain et tu inspires davantage confiance.\n\nQuelle est la dernière petite gaffe qui t'a rendu plus sympathique aux yeux des autres ?",
-        "question": "Quelle est la dernière petite gaffe qui t'a rendu plus sympathique aux yeux des autres ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Personne ne m'a jamais expliqué ça, et ça a complètement changé ma façon de voir les relations.",
-            "ecran": "Personne ne m'a *jamais* expliqué ça !",
-            "emoji": "🔥",
-            "recherche": "man surprised phone",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire dans tout ça, c'est que tu penses encore que pour plaire tu dois être parfait en tout.",
-            "ecran": "Et le pire, c'est la *suite*.",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La vérité, c'est qu'une personne trop parfaite met mal à l'aise et crée une distance invisible.",
-            "ecran": "La perfection crée une *distance*.",
-            "emoji": "🧠",
-            "recherche": "thinking person office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En psychologie, ça porte un nom très simple, on appelle cela l'effet de la gaffe.",
-            "ecran": "Ça s'appelle l'effet de la *gaffe*.",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Imagine au bureau. Tu arrives en réunion avec ta chemise légèrement froissée ou tu renverses ton café.",
-            "ecran": "Tu rates ton café au *bureau*.",
-            "emoji": "☕",
-            "recherche": "office worker coffee spill",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu penses immédiatement que ton patron ou tes collègues vont te juger incompétent et perdre confiance.",
-            "ecran": "Tu te dis que c'est *terrible*.",
-            "emoji": "📉",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "C'est exactement le contraire qui se produit. Ton petit défaut te rend tout de suite plus humain.",
-            "ecran": "En fait, c'est *l'inverse*.",
-            "emoji": "💡",
-            "recherche": "smiling colleague",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Une personne compétente devient tout de suite beaucoup plus sympathique quand elle montre une petite faiblesse.",
-            "ecran": "On aime les gens *faibles*.",
-            "emoji": "🤝",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si tu vends un service ou un produit, afficher une petite limite change totalement la perception du client.",
-            "ecran": "Même en tant qu'*entrepreneur*.",
-            "emoji": "🛒",
-            "recherche": "business meeting desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici comment l'utiliser pour inspirer davantage confiance dès aujourd'hui sans perdre ta crédibilité.",
-            "ecran": "L'astuce en trois *étapes*.",
-            "emoji": "✅",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Premièrement, garde ton niveau d'expertise et montre que tu maîtrises ton sujet principal.",
-            "ecran": "Un, reste *compétent*.",
-            "emoji": "1️⃣",
-            "recherche": "person working laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxièmement, n'aie pas peur d'avouer un petit défaut ou une limite non bloquante.",
-            "ecran": "Deux, avoue une *faiblesse*.",
-            "emoji": "2️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Troisièmement, ose dire par exemple je ne suis pas le moins cher, mais la qualité est là.",
-            "ecran": "Trois, assume ton *prix*.",
-            "emoji": "3️⃣",
-            "recherche": "handshake business",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Rappelle toi bien de ceci. La perfection rapproche moins que l'authenticité d'un petit défaut.",
-            "ecran": "La perfection rapproche *moins*.",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'effet de la gaffe"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "pratfall",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dg3HWR9AZNU/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-06/20261212-2100.mp4"
     },
     {
@@ -7538,6 +7360,13 @@
       "media_id": "18103388906100321",
       "sujet": "haltere",
       "url": "https://www.instagram.com/reel/Dg22HmmhoLm/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-12",
+      "media_id": "18019213376994462",
+      "sujet": "pratfall",
+      "url": "https://www.instagram.com/reel/Dg3HWR9AZNU/"
     }
   ]
 }
