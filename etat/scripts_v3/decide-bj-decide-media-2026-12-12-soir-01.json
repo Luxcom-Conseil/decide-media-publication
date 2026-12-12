@@ -1,0 +1,147 @@
+{
+  "accroches": [
+    "Fitch a relevé la note souveraine du Bénin de B+ à BB-.",
+    "Le Bénin atteint la note financière BB- selon Fitch Ratings.",
+    "La note du Bénin monte à BB- avec perspective stable."
+  ],
+  "titre": "Le Bénin obtient la note financière BB-",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le Bénin *obtient* la note BB-",
+      "dit": "Ce vendredi 11 décembre, Fitch Ratings a relevé la note du Bénin de B+ à BB-."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Bénin",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une note de *confiance* financière",
+      "dit": "Cette note souveraine mesure la capacité d'un État à rembourser ses dettes financières."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Fitch Ratings",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Alignement des *trois* agences",
+      "dit": "Moody's, Standard & Poor's et Fitch situent désormais le pays au même niveau d'évaluation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Croissance du PIB à *7,8 %*",
+      "dit": "Selon l'agence, la croissance réelle du PIB béninois devrait atteindre 7,8 % en 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Déficit sous la *norme* UEMOA",
+      "dit": "Le déficit public est resté sous le plafond de 3 % de l'UEMOA en 2024 et 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "50",
+        "apres": "50",
+        "montant": null,
+        "a": "dette",
+        "b": "PIB",
+        "texte": "% du PIB",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Dette publique à *50 %*",
+      "dit": "La dette publique représentait 50 % du produit intérieur brut à la fin de l'année 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "9 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Durée de remboursement *longue*",
+      "dit": "La maturité moyenne des emprunts dépasse neuf ans avec un taux d'intérêt moyen de 3,4 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Baisse du *déficit* courant",
+      "dit": "Le déficit courant doit passer de 5,3 % du PIB en 2025 à 4,1 % d'ici 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Conditions d'*emprunt* réduites",
+      "dit": "Cette note peut faire baisser les taux d'intérêt demandés lors des prochains emprunts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *freins* économiques persistent",
+      "dit": "Fitch souligne toutefois des risques sécuritaires et un faible revenu par habitant."
+    }
+  ]
+}
