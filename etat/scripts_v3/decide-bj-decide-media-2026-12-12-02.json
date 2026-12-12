@@ -1,0 +1,185 @@
+{
+  "accroches": [
+    "20 bourses d'études en Chine sont ouvertes aux Béninois.",
+    "La Chine offre 20 bourses d'études aux pays membres de l'OCI.",
+    "Les boursiers bénéficient d'une prise en charge et d'un logement en Chine."
+  ],
+  "titre": "20 bourses pour la Chine",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "20 *bourses* en Chine",
+      "dit": "Vingt bourses d'études en Chine sont ouvertes aux candidats béninois pour l'année 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Offre de l'OCI pour la *Chine*",
+      "dit": "Cette offre s'adresse aux ressortissants des États membres de l'Organisation de la coopération islamique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prise en charge du *logement*",
+      "dit": "La bourse couvre les frais de formation, le logement, l'assurance santé et une allocation de vie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Billets d'avion à *charge*",
+      "dit": "En revanche, les billets d'avion internationaux restent entièrement à la charge de l'étudiant."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Du *licence* au doctorat",
+      "dit": "Selon La Nouvelle Tribune, les postes concernent la licence, le master, le doctorat et la recherche."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Moins de 25 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Limite de *25 ans* en licence",
+      "dit": "L'âge maximal requis est fixé à moins de 25 ans pour s'inscrire en licence."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Moins de 35 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Limite de *35 ans* en master",
+      "dit": "Pour le master, la limite s'élève à 35 ans, et atteint 40 ans pour le doctorat."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Maitrise du *chinois* ou anglais",
+      "dit": "La maîtrise du chinois ou de l'anglais constitue une condition obligatoire d'admission."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Candidature via *Campus China*",
+      "dit": "Le dossier se dépose en ligne sur la plateforme officielle Campus China avec le code 6821."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ministère des affaires étrangères Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Envoi d'un *email* à la DGCI",
+      "dit": "Le candidat transmet ses informations personnelles à la Direction générale de la coopération internationale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "19 et 20 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Test CSCA les *19 et 20 décembre*",
+      "dit": "Pour la licence, le test CSCA se déroule les 19 et 20 décembre 2026."
+    }
+  ]
+}

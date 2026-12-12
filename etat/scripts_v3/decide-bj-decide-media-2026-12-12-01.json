@@ -1,0 +1,147 @@
+{
+  "accroches": [
+    "Le fisc fixe le 20 décembre pour reverser les impôts retenus.",
+    "Les impôts retenus et non versés sont contrôlés dès le 20 décembre.",
+    "Non-reversement d'impôt : contrôles et sanctions dès le 20 décembre."
+  ],
+  "titre": "Rejet d'impôts non reversés au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Direction générale des impôts Bénin",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Dernier *délai* fixé au 20 décembre",
+      "dit": "Au Bénin, la Direction générale des impôts fixe au 20 décembre le dernier délai pour payer les retenues."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "20 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Début des *contrôles* le 20 décembre",
+      "dit": "Dans un communiqué du 11 décembre, l'administration annonce des contrôles à partir du 20 décembre."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Université d'Abomey-Calavi",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Services publics et *ONG* visés",
+      "dit": "Sont visés les services publics, agences de l'État, universités, hôpitaux, ONG et associations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Retenues *non versées* à l'État",
+      "dit": "Le fisc constate que certaines structures ne prélèvent pas les impôts ou gardent les sommes au lieu de les verser."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "TVA retenue à *40%* ou *100%*",
+      "dit": "Le rappel concerne la TVA retenue à 40 % ou 100 % sur les paiements faits aux fournisseurs et prestataires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "AIB, IRF et *ITS* concernés",
+      "dit": "Sont aussi visés l'acompte sur bénéfices, l'impôt foncier, l'impôt sur les salaires et les non-résidents."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Poursuites et *sanctions* prévues",
+      "dit": "Le non-reversement expose à des rappels de droits, des sanctions fiscales et des poursuites pénales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Justificatif requis pour la *TVA*",
+      "dit": "Selon Bénin Web TV, un fournisseur doit montrer la quittance du client pour déduire la TVA retenue."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Assistance téléphonique au *133*",
+      "dit": "Le montant total n'est pas précisé et la Direction répond aux questions des usagers au 133."
+    }
+  ]
+}

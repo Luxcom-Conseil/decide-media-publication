@@ -1,0 +1,167 @@
+{
+  "accroches": [
+    "Le port de Cotonou a manutentionné 12,1 millions de tonnes de marchandises.",
+    "Chaque navire transportait en moyenne 18 797 tonnes au port de Cotonou.",
+    "Les exportations du port de Cotonou ont augmenté de 18,9 %."
+  ],
+  "titre": "Des navires plus lourds à Cotonou",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Port of Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "12,1 millions de *tonnes* à Cotonou",
+      "dit": "À fin septembre 2026, le port de Cotonou a manutentionné 12,1 millions de tonnes de marchandises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un trafic en *hausse* de 10,7 %",
+      "dit": "Un an plus tôt, le trafic atteignait 10,94 millions de tonnes, soit une augmentation de 10,7 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "644 *navires* commerciaux accueillis",
+      "dit": "Selon le Port autonome de Cotonou, le nombre de navires commerciaux est passé de 629 à 644."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "17390",
+        "apres": "18797",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "tonnes par navire",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "18 797 *tonnes* par navire",
+      "dit": "Chaque escale pèse donc plus lourd, avec environ 18 797 tonnes par navire contre 17 390 un an plus tôt."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "+18,9 % d'*exportations*",
+      "dit": "Les exportations tirent la hausse. Elles atteignent 4 221 159 tonnes, en progression de 18,9 %."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Glo-Djigbé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La *zone* industrielle de Glo-Djigbé",
+      "dit": "Le port relie cette progression à la montée en puissance de la zone industrielle de Glo-Djigbé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des *importations* en hausse de 8,3 %",
+      "dit": "De leur côté, les importations progressent de 8,3 % pour s'établir à 6 629 568 tonnes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les *travaux* publics et la consommation",
+      "dit": "Cette reprise est portée par les besoins de l'État en équipements et la demande des ménages."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "850952",
+        "apres": "803466",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "tonnes transbordées",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Le *transbordement* baisse de 5,6 %",
+      "dit": "Seul le transbordement est en recul, atteignant 803 466 tonnes contre 850 952 tonnes l'an dernier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "115 600 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "115,6 milliards FCFA de *travaux*",
+      "dit": "Pour accompagner cette croissance, un programme prévoit 115,6 milliards de FCFA hors taxes de travaux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2021-2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "1 400 mètres de *quais* rénovés",
+      "dit": "Ce plan d'ici 2026 comprend la réfection de 1 400 mètres de quais au nord du port."
+    }
+  ]
+}
