@@ -1,0 +1,144 @@
+{
+  "accroches": [
+    "365 millions de litres de gasoil sont sortis frauduleusement du Burkina en juin.",
+    "730 millions de litres de gasoil pourraient sortir frauduleusement d'ici la fin de l'année.",
+    "70 milliards F CFA de perte pour le budget selon la Primature."
+  ],
+  "titre": "Fraude au gasoil au Burkina Faso",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Koudougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "365 millions de litres *frauduleux*",
+      "dit": "365 millions de litres de gasoil sont sortis frauduleusement du Burkina en juin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Jusqu'à 730 millions de *litres*",
+      "dit": "Ce chiffre pourrait atteindre 730 millions de litres d'ici la fin de l'année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "70 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "70 milliards F CFA de *perte*",
+      "dit": "La perte pour le budget est estimée à environ 70 milliards F CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le litre passe à *750* F CFA",
+      "dit": "Depuis le 10 août, le prix du litre est passé de 675 à 750 F CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Atelier de *sensibilisation* à Koudougou",
+      "dit": "Du 7 au 8 décembre, la SONABHY a tenu un atelier de sensibilisation à Koudougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Quatrième étape de la *campagne*",
+      "dit": "C'était la quatrième étape de sa campagne après Komsilga, Bobo-Dioulasso et Tenkodogo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Contrebande et *siphonnage* au programme",
+      "dit": "Les échanges ont notamment porté sur la contrebande et le siphonnage."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Lutte contre la *fraude*",
+      "dit": "La lutte contre la fraude ne doit pas être envisagée uniquement sous l'angle de la répression."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "11 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Rapporté par Lefaso.net le *11* décembre",
+      "dit": "L'information a été rapportée par Lefaso.net le 11 décembre."
+    }
+  ]
+}
