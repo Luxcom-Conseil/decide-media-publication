@@ -91,7 +91,9 @@ lots:
   dossier_drive: 1T_1QBeDbS1GIgHY2UsZsNnN3wJu5Cmwa   # « Article DECIDE MEDIA - Quotidien »
   # 5 articles par jour (protocole 2.0, décision de Stéphane du 02/11/2026) :
   # facebook = 5 visuels ; facebook_shorts = les 5 Shorts en vidéo sur la Page (10 posts/jour)
-  reseaux: [facebook, youtube, facebook_shorts, x_buffer, linkedin_buffer, tiktok_buffer]   # sans accès : ignoré
+  # Facebook (visuels et Shorts) et X arrêtés le 12/12/2026 à la demande de Stéphane (« on y reviendra peut-être
+  # plus tard ») : pour reprendre, remettre facebook, facebook_shorts et x_buffer dans la liste.
+  reseaux: [youtube, linkedin_buffer, tiktok_buffer]   # sans accès : ignoré
   max_par_lot:
     youtube: 10                # limite d'envoi constatée le 21/10 : 10 vidéos/jour ; au-delà, réessai le lendemain
     facebook_shorts: 10        # 5 actualités + 3 dossiers + réponses, 10 au plus (protocole 2.2)
