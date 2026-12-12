@@ -1,0 +1,179 @@
+{
+  "accroches": [
+    "En Tunisie, la production d'huile d'olive chute de 40 %.",
+    "La Tunisie prévoit une chute de 40 % de sa production d'huile.",
+    "En Tunisie, 97 % des oliveraies ne sont pas irriguées."
+  ],
+  "titre": "Tunisie : l'huile d'olive recule de 40 %",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "En Tunisie, l'huile d'olive *chute* de 40 %",
+      "dit": "En Tunisie, la production d'huile d'olive chute de 40 % pour la saison 2026-2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "500000",
+        "apres": "300000",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "tonnes",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "La récolte passe à *300 000 tonnes*",
+      "dit": "La Banque centrale de Tunisie prévoit environ 300 000 tonnes, contre 500 000 tonnes la saison précédente."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Certains producteurs redoutent *-50 %*",
+      "dit": "Selon Ecofin, certains producteurs redoutent même un recul de la récolte pouvant atteindre 50 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "5 saisons",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un retour à la *moyenne* habituelle",
+      "dit": "Cette prévision ramène la récolte au niveau de la moyenne des cinq dernières années, établie à 303 000 tonnes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'été 2026 a été *historiquement chaud*",
+      "dit": "Selon l'Institut de météorologie, l'été 2026 a été le plus chaud depuis 1950, avec 30,4 °C de moyenne."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*97 %* des oliveraies sans irrigation",
+      "dit": "D'après l'Institut de l'olivier, environ 97 % des oliveraies tunisiennes ne sont pas irriguées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 40 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La main-d'œuvre *coûte* plus cher",
+      "dit": "De son côté, le producteur Tawfiq Shaban indique que le coût de la main-d'œuvre peut augmenter jusqu'à 40 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 040 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*1 040 milliards FCFA* de recettes",
+      "dit": "Selon Africanews, la campagne précédente avait rapporté un record d'environ 1 040 milliards FCFA à l'export."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 960",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'État achète à *1 960 FCFA* le kilo",
+      "dit": "Depuis le 9 décembre, l'Office national de l'huile achète l'huile extra vierge à 1 960 FCFA le kilo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "56 700 tonnes",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'UE maintient un *quota sans douane*",
+      "dit": "Selon Ecofin, l'Union européenne maintient son quota annuel de 56 700 tonnes d'huile sans droits de douane."
+    }
+  ]
+}

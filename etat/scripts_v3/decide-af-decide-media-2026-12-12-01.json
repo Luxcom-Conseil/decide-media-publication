@@ -1,0 +1,171 @@
+{
+  "accroches": [
+    "Au Sénégal, le FMI conditionne un prêt de 1 330 milliards FCFA au budget 2027.",
+    "Au Sénégal, le FMI attend le vote du budget pour débloquer 2,2 milliards de dollars.",
+    "Au Sénégal, 13 milliards de dollars de dettes ont été mal déclarées sous l'ancien régime."
+  ],
+  "titre": "Sénégal : le FMI conditionne son prêt",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Un prêt de *1 330 milliards* FCFA conditionné",
+      "dit": "Au Sénégal, le FMI conditionne un prêt de 1 330 milliards FCFA au vote du budget 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un prêt de *2,2 milliards* de dollars",
+      "dit": "Le programme de financement prévu par le FMI s'élève à 2,2 milliards de dollars sur trois ans."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "10 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Point de presse du *FMI* le 10 décembre",
+      "dit": "Ce jeudi 10 décembre, la porte-parole du Fonds Julie Kozack s'est exprimée lors d'un point de presse."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'accord exige *l'approbation* du conseil",
+      "dit": "Selon Sikafinance, l'accord des services ne vaut pas approbation du conseil d'administration du FMI."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "19 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Budget rectificatif *2026* signé par décret",
+      "dit": "Le budget rectificatif 2026 est entré en vigueur par décret le 19 novembre dernier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les députés ont *rejeté* le budget rectificatif",
+      "dit": "Auparavant, les députés avaient rejeté ce projet de budget rectificatif 2026 à l'Assemblée."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ministère des Finances du Sénégal",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Retrait demandé pour le *budget 2027*",
+      "dit": "Selon le ministère des Finances citant Reuters, une commission a demandé le retrait du texte 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "13 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*13 milliards* de dettes mal déclarées",
+      "dit": "En 2024, des dettes non déclarées de l'ancien gouvernement ont été découvertes selon des analystes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Sénégal",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Demande de traitement via le *Cadre commun*",
+      "dit": "Le Sénégal a aussi demandé un traitement de sa dette au titre du Cadre commun du G20."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Date inconnue",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *date* fixée pour l'examen",
+      "dit": "La date du vote du budget 2027 et celle de l'examen par le FMI restent encore inconnues."
+    }
+  ]
+}

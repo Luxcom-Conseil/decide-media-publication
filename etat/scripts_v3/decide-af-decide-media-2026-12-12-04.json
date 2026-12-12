@@ -1,0 +1,172 @@
+{
+  "accroches": [
+    "Au Nigeria, les soignants obtiennent une hausse de salaire de 30 %.",
+    "Au Nigeria, un accord accorde 30 % d'augmentation aux professionnels de santé.",
+    "Au Nigeria, une grève de 84 jours débouche sur 30 % d'augmentation."
+  ],
+  "titre": "Nigeria : 30 % de hausse pour les soignants",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Au Nigeria, les soignants *obtiennent* 30 %",
+      "dit": "Au Nigeria, le gouvernement et trois syndicats ont conclu une hausse provisoire de 30 % des salaires de base."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une application dès le *1er janvier 2027*",
+      "dit": "Cette revalorisation entrera en vigueur dès le 1er janvier 2027 pour l'ensemble du personnel de santé."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abuja",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un accord *conclu* le 8 décembre",
+      "dit": "L'accord a été signé ce mardi 8 décembre à Abuja avec les principales associations médicales du pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "25",
+        "apres": "50",
+        "montant": null,
+        "a": "État",
+        "b": "Syndicats",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "L'État proposait *25 %*, les syndicats 50 %",
+      "dit": "Le gouvernement proposait 25 % de hausse au départ, tandis que les syndicats réclamaient 50 % d'augmentation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 août 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *négociations* ouvertes en août 2025",
+      "dit": "Selon Premium Times, les discussions avaient été lancées lors de l'installation du comité en août 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *mesure* intérimaire selon la NMA",
+      "dit": "D'après Ecofin, la mesure reste soumise à une révision globale de la classification des emplois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *progrès* pour la profession",
+      "dit": "Le président de la NMA, Afekhide Omoti, précise qu'il s'agit d'un progrès et non d'un aboutissement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La question des *impôts* sur la table",
+      "dit": "De leur côté, les soignants contestent la fiscalité appliquée à leurs différentes indemnités de fonction."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "84 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *grève* massive fin 2025",
+      "dit": "Ce mouvement fait suite à une grève nationale de 84 jours déclenchée en novembre 2025 par la JOHESU."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 heures",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Signature du *protocole* sous 24 heures",
+      "dit": "Un protocole d'accord officiel doit être signé dans les 24 heures pour sceller cet engagement."
+    }
+  ]
+}

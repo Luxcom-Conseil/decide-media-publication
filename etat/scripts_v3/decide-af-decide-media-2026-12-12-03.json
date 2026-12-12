@@ -1,0 +1,172 @@
+{
+  "accroches": [
+    "Au Ghana, le premier forage du nord est repoussé à 2027.",
+    "Au Ghana, la production nationale de pétrole a chuté de 47,8 %.",
+    "Au Ghana, un forage reprend au nord 50 ans après Shell."
+  ],
+  "titre": "Ghana : nouveau forage pétrolier au nord",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Ghana : le forage au *nord* repoussé",
+      "dit": "Au Ghana, le premier forage pétrolier dans le bassin voltaïen est désormais prévu pour début 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er trimestre 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Début des *travaux* en 2027",
+      "dit": "Selon Ecofin, l'opération initiale était programmée pour le dernier trimestre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un puits *foré* à Chegu",
+      "dit": "Le puits d'exploration TUA-1X sera creusé à Chegu, dans le district de Mion."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ghana National Petroleum Corporation",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Un projet mené par *GNPC* Explorco",
+      "dit": "GNPC Explorco conduit ce projet aux côtés de la compagnie pétrolière nationale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "50 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Premier puits depuis *50 ans*",
+      "dit": "Il s'agit des premiers travaux d'exploration dans cette zone du nord depuis le dernier puits foré par Shell."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *piste* de 13,5 kilomètres",
+      "dit": "Les aménagements comprennent une piste d'accès de 13,5 kilomètres, une plateforme et un camp de base."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "2019",
+        "apres": "2025",
+        "montant": null,
+        "a": "2019",
+        "b": "2025",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "La production *chute* de 47,8 %",
+      "dit": "Selon le PIAC, la production nationale de pétrole a baissé de 47,8 % entre 2019 et 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "37 300 000",
+        "a": null,
+        "b": null,
+        "texte": "barils",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "37,3 millions de *barils*",
+      "dit": "Le volume annuel est ainsi tombé à 37,3 millions de barils pour l'ensemble du pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Toute la production en *offshore*",
+      "dit": "Toute l'extraction ghanéenne provient aujourd'hui de trois ensembles de gisements en mer."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *découverte* garantie",
+      "dit": "La direction de la GNPC rappelle que préparer un forage ne garantit pas la présence de pétrole."
+    }
+  ]
+}
