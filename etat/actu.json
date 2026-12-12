@@ -113,7 +113,15 @@
   "https://www.20minutes.fr/economie/retraite/4268587-20261208-budget-2027-toutes-retraites-revalorisees-abattement-fiscal-legerement-plafonne?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/economie/4268426-20261207-tabac-b-celebre-marque-ocb-signifie-bollore-spoil-oui?at_medium=display&at_campaign=149",
   "https://www.franceinfo.fr/internet/securite-sur-internet/l-union-europeenne-accuse-meta-de-ne-pas-proteger-les-utilisateurs-de-facebook-et-instagram-contre-les-arnaques-en-ligne_8312832.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
-  "https://www.franceinfo.fr/replay-radio/la-question-des-informes/lfi-veut-construire-400-000-logements-par-an-dont-200-000-logements-publics_8296938.html#xtor=RSS-3-%5Beconomie%5D"
+  "https://www.franceinfo.fr/replay-radio/la-question-des-informes/lfi-veut-construire-400-000-logements-par-an-dont-200-000-logements-publics_8296938.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-sur-100-euros-depenses-en-supermarche-reste-t-il-vraiment-deux-euros-de-marge-pour-la-grande-distribution_8321922.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.20minutes.fr/economie/4269104-20261210-inflation-prix-reference-gaz-va-encore-augmenter-janvier-12-euros-plus-facture?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/environnement/crise-climatique/la-tendance-ne-va-pas-s-inverser-pourquoi-les-tarifs-des-assurances-habitation-vont-continuer-a-flamber-sous-l-effet-du-rechauffement-climatique_8324991.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/decouverte/noel/je-ne-saurais-meme-pas-vous-dire-ou-il-a-ete-fabrique-les-dessous-de-nos-decorations-de-noel_8325882.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.bfmtv.com/economie/economie-social/union-europeenne/le-premier-pays-au-monde-a-mettre-en-uvre-un-impot-sur-la-fortune-des-ultra-riches-la-hongrie-va-instaurer-une-taxe-zucman-visant-ses-grandes-fortunes-et-c-est-la-droite-qui-le-fait_AN-202612120053.html",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-cnil-met-en-demeure-le-ministere-de-l-action-et-des-comptes-publics-pour-manquements-apres-le-piratage-du-fisc-cet-ete_8323149.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
+  "https://www.franceinfo.fr/faits-divers/dans-le-puy-de-dome-un-faux-gendarme-depouille-un-retraite-de-ses-lingots-d-or-le-prejudice-depasse-450-000-euros_8325435.html#xtor=RSS-3-%5Bfaits-divers%5D",
+  "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-comment-sebastien-lecornu-a-t-il-obtenu-la-non-censure-du-rn_8325903.html#xtor=RSS-3-%5Beconomie%5D"
  ],
  "journal": [
   {
@@ -913,6 +921,62 @@
    "code": "2a",
    "nom": "actu-2026-12-09-7-2a",
    "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/lfi-veut-construire-400-000-logements-par-an-dont-200-000-logements-publics_8296938.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-12",
+   "creneau": 0,
+   "code": "1c",
+   "nom": "actu-2026-12-12-0-1c",
+   "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-sur-100-euros-depenses-en-supermarche-reste-t-il-vraiment-deux-euros-de-marge-pour-la-grande-distribution_8321922.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-12",
+   "creneau": 1,
+   "code": "1a",
+   "nom": "actu-2026-12-12-1-1a",
+   "url": "https://www.20minutes.fr/economie/4269104-20261210-inflation-prix-reference-gaz-va-encore-augmenter-janvier-12-euros-plus-facture?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-12",
+   "creneau": 2,
+   "code": "6b",
+   "nom": "actu-2026-12-12-2-6b",
+   "url": "https://www.franceinfo.fr/environnement/crise-climatique/la-tendance-ne-va-pas-s-inverser-pourquoi-les-tarifs-des-assurances-habitation-vont-continuer-a-flamber-sous-l-effet-du-rechauffement-climatique_8324991.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-12",
+   "creneau": 3,
+   "code": "5c",
+   "nom": "actu-2026-12-12-3-5c",
+   "url": "https://www.franceinfo.fr/decouverte/noel/je-ne-saurais-meme-pas-vous-dire-ou-il-a-ete-fabrique-les-dessous-de-nos-decorations-de-noel_8325882.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-12",
+   "creneau": 4,
+   "code": "2a",
+   "nom": "actu-2026-12-12-4-2a",
+   "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/le-premier-pays-au-monde-a-mettre-en-uvre-un-impot-sur-la-fortune-des-ultra-riches-la-hongrie-va-instaurer-une-taxe-zucman-visant-ses-grandes-fortunes-et-c-est-la-droite-qui-le-fait_AN-202612120053.html"
+  },
+  {
+   "jour": "2026-12-12",
+   "creneau": 5,
+   "code": "4b",
+   "nom": "actu-2026-12-12-5-4b",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-cnil-met-en-demeure-le-ministere-de-l-action-et-des-comptes-publics-pour-manquements-apres-le-piratage-du-fisc-cet-ete_8323149.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D"
+  },
+  {
+   "jour": "2026-12-12",
+   "creneau": 6,
+   "code": "3b",
+   "nom": "actu-2026-12-12-6-3b",
+   "url": "https://www.franceinfo.fr/faits-divers/dans-le-puy-de-dome-un-faux-gendarme-depouille-un-retraite-de-ses-lingots-d-or-le-prejudice-depasse-450-000-euros_8325435.html#xtor=RSS-3-%5Bfaits-divers%5D"
+  },
+  {
+   "jour": "2026-12-12",
+   "creneau": 7,
+   "code": "2c",
+   "nom": "actu-2026-12-12-7-2c",
+   "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-comment-sebastien-lecornu-a-t-il-obtenu-la-non-censure-du-rn_8325903.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ],
  "programmes": [
@@ -1953,6 +2017,27 @@
    "reseau": "youtube",
    "youtube": "IclTPTxyGqY",
    "heure": "2026-12-08T18:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-12",
+   "nom": "actu-2026-12-12-1-1a",
+   "reseau": "youtube",
+   "youtube": "3vVqsLV0Ms4",
+   "heure": "2026-12-12T11:09:00+01:00"
+  },
+  {
+   "jour": "2026-12-12",
+   "nom": "actu-2026-12-12-4-2a",
+   "reseau": "youtube",
+   "youtube": "5CxAM0vavPU",
+   "heure": "2026-12-12T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-12",
+   "nom": "actu-2026-12-12-6-3b",
+   "reseau": "youtube",
+   "youtube": "Ln_TsQVQpxo",
+   "heure": "2026-12-12T19:30:00+01:00"
   }
  ]
 }
