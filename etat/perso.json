@@ -5776,6 +5776,396 @@
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-2100.mp4"
     },
     {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-12/20261218-1830.jpg",
+      "format": "long",
+      "formule": "Ordre",
+      "id": "20261218-1830",
+      "legende": "Arrête de stresser pour tes erreurs au bureau tant que tu n'as pas vu ça.\n\nOn a tous l'impression que nos moindres faux pas au travail sont épiés et jugés par tout le monde. En réalité, le cerveau nous joue des tours et surestime grandement le regard des autres.\n\nLa prochaine fois que tu doutes, souffle un bon coup. Tes collègues pensent surtout à eux et à leurs propres dossiers.\n\nQuelle est la dernière erreur qui te hante encore au travail ?\n\n#psychologie #travail #confiance #stress #carriere",
+      "quand": "2026-12-18T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de stresser pour tes erreurs au bureau tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Croire que tout le monde regarde tes fautes peut détruire ta confiance."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit stress au travail te coûte beaucoup trop d'énergie pour rien."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "confiance",
+          "stress",
+          "carriere"
+        ],
+        "legende": "Arrête de stresser pour tes erreurs au bureau tant que tu n'as pas vu ça.\n\nOn a tous l'impression que nos moindres faux pas au travail sont épiés et jugés par tout le monde. En réalité, le cerveau nous joue des tours et surestime grandement le regard des autres.\n\nLa prochaine fois que tu doutes, souffle un bon coup. Tes collègues pensent surtout à eux et à leurs propres dossiers.\n\nQuelle est la dernière erreur qui te hante encore au travail ?",
+        "question": "Quelle est la dernière erreur qui te hante encore au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Arrête de stresser pour tes erreurs au bureau tant que tu n'as pas vu ça.",
+            "ecran": "Arrête de *stresser* pour tes erreurs",
+            "emoji": "😰",
+            "recherche": "man stressed office",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu penses que tout le monde a vu ta gaffe.",
+            "ecran": "Et le pire c'est *la suite*",
+            "emoji": "🔥",
+            "recherche": "office meeting tension",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ça s'appelle l'effet projecteur. Ton cerveau te joue un sacré tour.",
+            "ecran": "Le piège de *ton cerveau*",
+            "emoji": "💡",
+            "recherche": "thinking man office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu te dis que tes collègues jugent ton travail ou ta dernière présentation ratée.",
+            "ecran": "Une *fausse* impression",
+            "emoji": "💻",
+            "recherche": "working on laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En réunion, tu paniques pour une petite phrase maladroite que tu as dite.",
+            "ecran": "La *réalité* est ailleurs",
+            "emoji": "☕",
+            "recherche": "coffee break office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La vérité, c'est que tes collègues sont beaucoup trop occupés par leurs propres soucis.",
+            "ecran": "Chacun pense à *soi*",
+            "emoji": "🧠",
+            "recherche": "busy office workers",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ils n'ont absolument rien remarqué de ton petit bafouillage de tout à l'heure.",
+            "ecran": "Personne ne *remarque*",
+            "emoji": "📉",
+            "recherche": "stressed employee desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Même s'ils l'ont vu sur le moment, c'est déjà complètement oublié de leur tête.",
+            "ecran": "Déjà *oublié*",
+            "emoji": "⏰",
+            "recherche": "looking at watch",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici comment faire pour calmer ce stress inutile dès demain matin au travail.",
+            "ecran": "Reprends le *contrôle*",
+            "emoji": "🎯",
+            "recherche": "business target success",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Premièrement, respire un grand coup et relativise l'impact réel de ton erreur.",
+            "ecran": "La *méthode*",
+            "emoji": "✅",
+            "recherche": "smiling professional",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deuxièmement, dis toi bien que tout le monde est centré sur ses propres projets.",
+            "ecran": "Pense aux *autres*",
+            "emoji": "🤝",
+            "recherche": "team handshake",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Troisièmement, avance et passe à la suite sans ressasser ton petit faux pas.",
+            "ecran": "Passe à *autre chose*",
+            "emoji": "🚀",
+            "recherche": "walking forward office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La prochaine fois que tu as honte d'une petite erreur, rappelle-toi que la plupart des gens l'ont déjà oubliée.",
+            "ecran": "La plupart des gens ont *oublié*.",
+            "emoji": "✨",
+            "recherche": "confident person office",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'effet projecteur au travail"
+      },
+      "statut": "programme",
+      "sujet": "projecteur",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-12/20261218-1830.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-12/20261218-2100.jpg",
+      "format": "long",
+      "formule": "Démasquer",
+      "id": "20261218-2100",
+      "legende": "Ton cerveau te trompe sur tes décisions de tous les jours.\n\nSous l'émotion ou le stress, nous prenons souvent des décisions basées sur l'instant présent. Pourtant, un choix peut sembler génial maintenant et catastrophique plus tard.\n\nLa méthode 10-10-10 permet de reprendre le contrôle. Avant de réagir ou de céder, demande-toi simplement ce que tu penseras de cette décision dans 10 minutes, dans 10 mois et dans 10 ans.\n\nQuelle est la dernière décision impulsive que tu as regrettée ?\n\n#psychologie #decisions #productivite #conseilsvie #developpementpersonnel",
+      "quand": "2026-12-18T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Démasquer",
+            "texte": "Ton cerveau te trompe sur tes décisions de tous les jours."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Prendre tes décisions sous l'impulsion peut détruire tes projets."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce réflexe d'impulsion te coûte bien plus cher que tu ne le penses."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "decisions",
+          "productivite",
+          "conseilsvie",
+          "developpementpersonnel"
+        ],
+        "legende": "Ton cerveau te trompe sur tes décisions de tous les jours.\n\nSous l'émotion ou le stress, nous prenons souvent des décisions basées sur l'instant présent. Pourtant, un choix peut sembler génial maintenant et catastrophique plus tard.\n\nLa méthode 10-10-10 permet de reprendre le contrôle. Avant de réagir ou de céder, demande-toi simplement ce que tu penseras de cette décision dans 10 minutes, dans 10 mois et dans 10 ans.\n\nQuelle est la dernière décision impulsive que tu as regrettée ?",
+        "question": "Quelle est la dernière décision impulsive que tu as regrettée ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau te trompe sur tes décisions de tous les jours.",
+            "ecran": "Ton cerveau *te trompe* chaque jour",
+            "emoji": "🧠",
+            "recherche": "man thinking frustrated phone",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu penses faire le bon choix sur le moment.",
+            "ecran": "Une *erreur* très fréquente",
+            "emoji": "⚠️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour éviter ça, il existe une méthode simple : la règle 10-10-10.",
+            "ecran": "La *règle 10-10-10*",
+            "emoji": "💡",
+            "recherche": "light bulb creative idea",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Imagine, tu hésites à manger ce gros gâteau alors que tu fais attention.",
+            "ecran": "Craquer *maintenant* ?",
+            "emoji": "🥐",
+            "recherche": "eating sweet cake bakery",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ou bien tu veux répondre sous le coup de la colère à un collègue par message.",
+            "ecran": "Ou envoyer *ce message* ?",
+            "emoji": "📱",
+            "recherche": "angry man typing phone",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Une décision paraît totalement différente selon l'horizon de temps où tu la regardes.",
+            "ecran": "La *perspective* change tout",
+            "emoji": "🔎",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Demande-toi ce que tu en penseras dans 10 minutes.",
+            "ecran": "Dans *10 minutes* ?",
+            "emoji": "1️⃣",
+            "recherche": "clock ticking fast",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dans 10 minutes, tu auras du plaisir, ou au contraire un léger regret immédiat.",
+            "ecran": "Le *plaisir* immédiat",
+            "emoji": "🍰",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Demande-toi ce que tu en penseras dans 10 mois.",
+            "ecran": "Dans *10 mois* ?",
+            "emoji": "2️⃣",
+            "recherche": "calendar pages turning",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dans 10 mois, est-ce que cette décision aura gâché ton objectif de santé ou ta carrière ?",
+            "ecran": "L'impact sur *tes objectifs*",
+            "emoji": "💼",
+            "recherche": "office worker stress",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Demande-toi ce qu'il en restera dans 10 ans.",
+            "ecran": "Dans *10 ans* ?",
+            "emoji": "3️⃣",
+            "recherche": "looking at the horizon future",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dans 10 ans, cette dispute ou cette tentation n'aura probablement plus aucune importance.",
+            "ecran": "Est-ce encore *important* ?",
+            "emoji": "🌍",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Devant un choix difficile, analyse les 10 minutes, 10 mois et 10 ans.",
+            "ecran": "Méthode 10-10-10 : 10 minutes | 10 mois | 10 ans",
+            "emoji": "🎯",
+            "recherche": "person writing notebook decision",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Maintenant",
+            "b": "Dans 10 ans",
+            "dit": "Ce qui semble urgent maintenant est souvent ridicule sur le long terme.",
+            "ecran": "Impact de la *décision*",
+            "emoji": "⚖️",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Regarde tes choix sous trois temps différents.",
+            "ecran": "Regarde tes choix sous *trois temps* différents.",
+            "emoji": "✨",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La règle 10-10-10"
+      },
+      "statut": "programme",
+      "sujet": "dix_dix_dix",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-12/20261218-2100.mp4"
+    },
+    {
       "angle": "",
       "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261215-1230.jpg",
       "format": "long",
