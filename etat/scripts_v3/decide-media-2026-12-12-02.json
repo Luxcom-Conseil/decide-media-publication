@@ -1,0 +1,173 @@
+{
+  "accroches": [
+    "30 000 tonnes d'essence Dangote sont arrivées à Limbé.",
+    "Le Cameroun a reçu sa première cargaison de la raffinerie Dangote.",
+    "L'État pourrait économiser 1,4 milliard FCFA sur cette opération."
+  ],
+  "titre": "Dangote : premier navire à Limbé",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Limbé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "30 000 tonnes d'essence arrivées à *Limbé*",
+      "dit": "30 000 tonnes d'essence Dangote sont arrivées à Limbé le 7 décembre 2026 selon EcoMatin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 400 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'État pourrait économiser *1,4 milliard FCFA*",
+      "dit": "L'État pourrait économiser jusqu'à 1,4 milliard FCFA sur cette opération d'après le journal."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un navire affrété par la *Sonara*",
+      "dit": "Ce navire est le premier affrété dans le cadre du contrat entre la Sonara, Dangote et MRS."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "29 octobre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un contrat signé le *29 octobre*",
+      "dit": "Le contrat a été signé le 29 octobre 2026, moins de six semaines avant l'arrivée du navire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Couvrir *50 %* des besoins du Cameroun",
+      "dit": "Il prévoit de couvrir 50 % des besoins du Cameroun en produits pétroliers pendant 30 mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une lettre de crédit de *16,4 milliards*",
+      "dit": "L'opération s'appuie sur une lettre de crédit de 25 millions d'euros, soit 16,4 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "130",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une prime fixée à *130 dollars*",
+      "dit": "L'économie part de la prime fixée en décembre par la Caisse de stabilisation des prix des hydrocarbures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un mécanisme de prix *back-to-back*",
+      "dit": "Le contrat prévoit un mécanisme de prix dit back-to-back pour contrôler les frais de livraison."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "788 400 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une facture de *788,4 milliards*",
+      "dit": "En 2025, le Cameroun a importé 2,02 millions de tonnes de produits pétroliers blancs pour 788,4 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "124 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une enveloppe de *124 milliards*",
+      "dit": "La Sonara a aussi mobilisé une enveloppe de financement de 124 milliards FCFA pour soutenir l'accord."
+    }
+  ]
+}
