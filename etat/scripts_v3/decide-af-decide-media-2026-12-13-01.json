@@ -1,0 +1,133 @@
+{
+  "accroches": [
+    "Au Bénin, Fitch a relevé la note financière du pays de B+ à BB-.",
+    "Au Bénin, le gouvernement vise plus de 7 % de croissance par an jusqu'en 2028.",
+    "Au Bénin, la dette publique atteindra 50 % du PIB à la fin de 2025."
+  ],
+  "titre": "Le Bénin voit sa note financière augmenter",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Au Bénin, Fitch *relève* la note à BB-",
+      "dit": "Au Bénin, Fitch a relevé la note financière du pays de B+ à BB- ce 11 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une note *mesure* la capacité de remboursement",
+      "dit": "Une note mesure la capacité d'un État à rembourser ses dettes sur les marchés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "- 80 pb",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les taux des investisseurs *pourraient* baisser",
+      "dit": "Selon Africtelegraph, ce cran gagné fait baisser de 30 à 80 points de base les taux exigés."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le pays *se* rapprocherait de ses voisins",
+      "dit": "Le Bénin se situe désormais à un seul cran de la Côte d'Ivoire d'après Africtelegraph."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une croissance *supérieure* à 7 % prévue",
+      "dit": "Fitch met en avant une croissance réelle supérieure à 7 % par an jusqu'en 2028."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le déficit *reste* sous le plafond UEMOA",
+      "dit": "Le déficit public passe à 2,5 % du PIB en 2025, sous la barre des 3 % fixée par l'UEMOA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "5,3",
+        "apres": "4,1",
+        "montant": null,
+        "a": "2025",
+        "b": "2027",
+        "texte": "% du PIB",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Le déficit courant *devrait* faiblir",
+      "dit": "Le déficit courant doit passer de 5,3 % du PIB en 2025 à 4,1 % en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Plus d'un milliard *d'euros* émis",
+      "dit": "Selon Africtelegraph, l'encours d'eurobonds du Bénin dépasse aujourd'hui le milliard d'euros."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er semestre 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prochaine évaluation *prévue* début 2027",
+      "dit": "La prochaine analyse de Moody's et S&P aura lieu au premier semestre 2027 selon Africtelegraph."
+    }
+  ]
+}

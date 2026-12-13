@@ -1,0 +1,160 @@
+{
+  "accroches": [
+    "Au Nigeria, les banques ne prêtent que 44 nairas pour 100 déposés.",
+    "Au Nigeria, le ratio prêts sur dépôts est tombé à 44 %.",
+    "Au Nigeria, les banques gardent 66,9 % des dépôts pour l'État."
+  ],
+  "titre": "Nigeria : les banques prêtent peu au privé",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Au Nigeria, les banques *prêtent* peu",
+      "dit": "Au Nigeria, les banques ne prêtent que 44 nairas pour 100 nairas déposés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un ratio à 44 % *historique*",
+      "dit": "Selon le rapport Afrinvest cité ce 12 décembre par BusinessDay, le ratio prêts sur dépôts est à 44 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "13 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un plus bas *depuis* 13 ans",
+      "dit": "Ce niveau est le plus bas enregistré depuis plus de 13 ans."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "66,9 % orientés vers *l'État*",
+      "dit": "Les établissements gardent 66,9 % des dépôts en réserves ou en crédits au gouvernement fédéral."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "44,8 % pour le *privé*",
+      "dit": "Par comparaison, 44,8 % seulement des dépôts vont vers le secteur privé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "7,8",
+        "apres": "20,6",
+        "montant": null,
+        "a": "prêts bruts",
+        "b": "dépôts",
+        "texte": "% de croissance",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Les dépôts *augmentent* vite",
+      "dit": "En 2025, les dépôts ont augmenté de 20,6 % alors que les prêts bruts ont progressé de 7,8 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "14,6",
+        "apres": "11,7",
+        "montant": null,
+        "a": "2024",
+        "b": null,
+        "texte": "% du PIB",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Le crédit au privé *recule*",
+      "dit": "Le crédit au secteur privé a reculé de 4,5 % pour s'établir à 11,7 % du PIB contre 14,6 % en 2024."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 mars 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "33 banques *conformes*",
+      "dit": "De son côté, la recapitalisation s'est terminée le 31 mars 2026 avec 33 banques conformes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La dette publique *intérieure*",
+      "dit": "Selon le rapport, la dette intérieure représente 54,9 % de la dette publique totale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "8,0",
+        "apres": "9,1",
+        "montant": null,
+        "a": "2026",
+        "b": "2027",
+        "texte": "% de croissance",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Croissance des prêts *prévue*",
+      "dit": "Afrinvest prévoit une croissance des prêts de 8,0 % en 2026 et de 9,1 % en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un ratio *autour* de 43,5 %",
+      "dit": "Le ratio prêts sur dépôts devrait rester autour de 43,5 %."
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "accroches": [
+    "En Éthiopie, la dette obligataire est réduite de 73 milliards FCFA.",
+    "L'Éthiopie propose de réduire sa dette obligataire de 12 %.",
+    "L'Éthiopie négocie le remplacement d'un milliard de dollars de dette."
+  ],
+  "titre": "Éthiopie : offre d'échange d'obligations",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Éthiopie : la dette *réduite* de 12 %",
+      "dit": "En Éthiopie, la dette obligataire de un milliard de dollars est réduite de 12 % selon le gouvernement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "606 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un milliard de dollars de *titres*",
+      "dit": "L'ancienne obligation représentait environ 606 milliards FCFA soit un milliard de dollars."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les nouveaux titres valent *533 milliards*",
+      "dit": "L'offre remplace ces titres par 533 milliards FCFA de nouvelles obligations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "6,625",
+        "apres": "6,15",
+        "montant": null,
+        "a": "Avant",
+        "b": "Après",
+        "texte": "% par an",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Un taux d'intérêt *réduit* à 6,15 %",
+      "dit": "Le taux passe de 6,625 % à 6,15 % par an jusqu'au 15 juillet 2029."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un accord fixé à *75 %* des titres",
+      "dit": "L'application des conditions nécessite l'adhésion d'au moins 75 % du principal selon le ministère des Finances."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "45 % des créanciers ont *déjà* accepté",
+      "dit": "Un comité de créanciers détenant 45 % de l'ancienne obligation a validé la proposition."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 182 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "182 milliards FCFA de titres à *rallier*",
+      "dit": "Selon le journal Rio Times, environ 182 milliards FCFA de titres manquent encore à l'accord."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "18 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Règlement prévu le *18 décembre*",
+      "dit": "Le ministère des Finances vise un règlement des titres le 18 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "décembre 2023",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un coupon impayé depuis *décembre 2023*",
+      "dit": "L'Éthiopie est en défaut depuis décembre 2023 après un coupon de 33 millions de dollars impayé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'obligation initiale date de *2014*",
+      "dit": "Selon la source Zawya, cette obligation d'origine avait été émise en 2014 pour une échéance en 2024."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "5,9 milliards de dollars de *réserves*",
+      "dit": "Au 16 octobre 2026, l'agence Fitch mesurait 5,9 milliards de dollars de réserves de change."
+    }
+  ]
+}
