@@ -5631,6 +5631,201 @@
     },
     {
       "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-13/20261219-1230.jpg",
+      "format": "long",
+      "formule": "Contre-pied",
+      "id": "20261219-1230",
+      "legende": "Tu crois être très organisé ? Ton cerveau te ment sur le temps.\n\nOn sous-estime toujours le temps nécessaire pour finir une tâche, même avec de l'expérience. Pour éviter de courir après les deadlines, regarde tes anciennes habitudes et prévois une vraie marge.\n\nCombien de temps de retard prends-tu généralement sur tes prévisions ? ⏳\n\n#productivite #organisation #psychologie #travail #gestiondutemps",
+      "quand": "2026-12-19T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois être très organisé ? Ton cerveau te ment sur le temps."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Retarder tous tes projets va finir par détruire ta crédibilité professionnelle."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit calcul que tu fais chaque matin te fait perdre des heures."
+          }
+        ],
+        "hashtags": [
+          "productivite",
+          "organisation",
+          "psychologie",
+          "travail",
+          "gestiondutemps"
+        ],
+        "legende": "Tu crois être très organisé ? Ton cerveau te ment sur le temps.\n\nOn sous-estime toujours le temps nécessaire pour finir une tâche, même avec de l'expérience. Pour éviter de courir après les deadlines, regarde tes anciennes habitudes et prévois une vraie marge.\n\nCombien de temps de retard prends-tu généralement sur tes prévisions ? ⏳",
+        "question": "Combien de temps de retard prends-tu généralement sur tes prévisions ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu crois être très organisé ? Ton cerveau te ment sur le temps.",
+            "ecran": "Tu *crois* être organisé ?",
+            "emoji": "🧠",
+            "recherche": "man stressed clock",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu recommences chaque semaine pour tes dossiers.",
+            "ecran": "Encore *en retard*",
+            "emoji": "⏱️",
+            "recherche": "late to work",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "On sous-estime toujours le temps nécessaire pour finir une tâche importante au bureau.",
+            "ecran": "Erreur de *planification*",
+            "emoji": "📉",
+            "recherche": "office computer stress",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Même quand tu as déjà pris du retard la semaine dernière sur un projet similaire.",
+            "ecran": "Même *piège* encore",
+            "emoji": "📋",
+            "recherche": "looking at calendar",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ça arrive aussi à la maison quand tu prépares tes cartons pour un déménagement.",
+            "ecran": "Aussi chez *toi*",
+            "emoji": "🏠",
+            "recherche": "packing boxes home",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ou quand tu penses faire tes courses en dix minutes chrono un samedi après-midi.",
+            "ecran": "Pour les *courses*",
+            "emoji": "🛒",
+            "recherche": "supermarket queue",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourquoi ton cerveau fait ça ? Parce qu'il oublie tous les imprévus du quotidien.",
+            "ecran": "Pourquoi ton *cerveau*",
+            "emoji": "🤷‍♂️",
+            "recherche": "thinking hard",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Il oublie les appels urgents, les collègues qui s'arrêtent et les bugs informatiques.",
+            "ecran": "Les *imprévus*",
+            "emoji": "🚦",
+            "recherche": "office interruption",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, il existe une astuce très simple pour corriger ce mauvais réflexe.",
+            "ecran": "La *solution*",
+            "emoji": "💡",
+            "recherche": "light bulb idea",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici comment estimer ton temps correctement dès aujourd'hui pour être enfin large.",
+            "ecran": "Méthode *en deux*",
+            "emoji": "✅",
+            "recherche": "writing notes",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Premièrement, regarde combien de temps ça t'a pris réellement les fois précédentes.",
+            "ecran": "Regarder le *passé*",
+            "emoji": "1️⃣",
+            "recherche": "looking back",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deuxièmement, ajoute systématiquement une marge de sécurité à ton estimation initiale.",
+            "ecran": "Ajouter une *marge*",
+            "emoji": "2️⃣",
+            "recherche": "adding time",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si tu penses mettre une heure, planifie directement une heure et demie sur ton agenda.",
+            "ecran": "Rester *réaliste*",
+            "emoji": "🎯",
+            "recherche": "calendar planning",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour estimer un délai, regarde le passé et ajoute toujours une bonne marge.",
+            "ecran": "Prévoir la *marge*",
+            "emoji": "🔥",
+            "recherche": "confident person",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'erreur de planification"
+      },
+      "statut": "programme",
+      "sujet": "planification",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-13/20261219-1230.mp4"
+    },
+    {
+      "angle": "",
       "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261215-1230.jpg",
       "format": "long",
       "formule": "Défi",
@@ -5823,6 +6018,190 @@
       "sujet": "bible_paul_tentes",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261215-1230.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-13/20261219-2100.jpg",
+      "format": "long",
+      "formule": "Défi",
+      "id": "20261219-2100",
+      "legende": "Personne ne m'a jamais expliqué ça, et ça a sauvé mes projets.\n\nAu bureau, on fonce souvent tête baissée sans voir les risques. Le pré-mortem consiste à imaginer que tout a déjà échoué pour trouver les failles.\n\nAvant de valider une mission, écris que c'est un échec et corrige les points faibles.\n\nQuel est le prochain grand projet que tu vas tester avec cette méthode ?\n\n#psychologie #travail #carrière #productivité #gestiondeprojet",
+      "quand": "2026-12-19T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Défi",
+            "texte": "Personne ne m'a jamais expliqué ça, et ça a sauvé mes projets."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Préparer un projet sans faire ça peut détruire toute ta carrière."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de lancer tes projets tant que tu n'as pas vu ça."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "carrière",
+          "productivité",
+          "gestiondeprojet"
+        ],
+        "legende": "Personne ne m'a jamais expliqué ça, et ça a sauvé mes projets.\n\nAu bureau, on fonce souvent tête baissée sans voir les risques. Le pré-mortem consiste à imaginer que tout a déjà échoué pour trouver les failles.\n\nAvant de valider une mission, écris que c'est un échec et corrige les points faibles.\n\nQuel est le prochain grand projet que tu vas tester avec cette méthode ?",
+        "question": "Quel est le prochain grand projet que tu vas tester avec cette méthode ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Personne ne m'a jamais expliqué ça, et ça a totalement sauvé mes projets au travail.",
+            "ecran": "Personne ne m'a *jamais* expliqué ça !",
+            "emoji": "🔥",
+            "recherche": "man stressed office desk",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu fonces toujours tête baissée sans voir les vrais risques.",
+            "ecran": "Et le pire, c'est la *suite*.",
+            "emoji": "🧠",
+            "recherche": "business meeting failure",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau avec tes collègues, tu penses que tout va bien se passer pour ta nouvelle mission.",
+            "ecran": "Tu *ignores* les pièges au bureau.",
+            "emoji": "💼",
+            "recherche": "office colleagues working",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et six mois plus tard, c'est la catastrophe, le dossier est rejeté par la direction.",
+            "ecran": "Le projet *tombe* à l'eau.",
+            "emoji": "📉",
+            "recherche": "frustrated worker computer",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour éviter cela, tu dois utiliser un outil redoutable qu'on appelle le pré-mortem.",
+            "ecran": "Ça s'appelle le *pré-mortem*.",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le principe est simple, tu imagines que le projet a déjà échoué avant même de commencer.",
+            "ecran": "Imagine que tout a *raté*.",
+            "emoji": "💡",
+            "recherche": "thinking in office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En faisant cela, ton cerveau fait enfin apparaître les risques qu'il refusait de voir.",
+            "ecran": "Cherche *pourquoi* c'est raté.",
+            "emoji": "🔍",
+            "recherche": "looking at documents",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu peux même faire cet exercice avec ton équipe pour avoir tous les avis contraires.",
+            "ecran": "Implique tes *collègues* de travail.",
+            "emoji": "👥",
+            "recherche": "team brainstorming meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici l'astuce en trois étapes très concrètes à appliquer dès aujourd'hui.",
+            "ecran": "Écris ta phrase de *départ*.",
+            "emoji": "📝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un, avant de lancer ton projet, écris sur une feuille que six mois plus tard c'est un échec.",
+            "ecran": "Un. Écris la *phrase* magique.",
+            "emoji": "✍️",
+            "recherche": "writing on notepad",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux, complète la phrase en écrivant pourquoi c'est un échec à cause des détails oubliés.",
+            "ecran": "Deux. Liste les *causes* exactes.",
+            "emoji": "❌",
+            "recherche": "crossing out notes",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois, corrige immédiatement ces points faibles dans ton plan avant de présenter ton dossier.",
+            "ecran": "Trois. Corrige les *points* faibles.",
+            "emoji": "✅",
+            "recherche": "happy business team",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Anticiper l'échec pour de faux, c'est le meilleur moyen de réussir pour de vrai au travail.",
+            "ecran": "Anticiper l'échec *sauve* ton projet.",
+            "emoji": "📌",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le pré-mortem"
+      },
+      "statut": "programme",
+      "sujet": "pre_mortem",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-13/20261219-2100.mp4"
     },
     {
       "angle": "",
