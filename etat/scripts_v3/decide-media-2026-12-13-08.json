@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "L'emprunt de l'État a progressé de 16,4 % en un an au Cameroun.",
+    "Les recettes propres de l'État ont progressé de 2,9 % en un an.",
+    "Les emprunts non décaissés atteignent 4 763,8 milliards FCFA au Cameroun."
+  ],
+  "titre": "Emprunt : +16,4 % en un an",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Emprunt en hausse de *16,4 %*",
+      "dit": "L'emprunt de l'État a progressé de 16,4 % en un an au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Recettes en *hausse* de 2,9 %",
+      "dit": "Les recettes propres de l'État ont progressé de 2,9 % seulement sur la même période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "7 156,08",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Recettes à *7 156,08* milliards",
+      "dit": "Sur l'exercice 2025, les recettes s'élèvent à 7 156,08 milliards de francs CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Taux de réalisation de *93,31 %*",
+      "dit": "Ces chiffres correspondent à un taux de réalisation de 93,31 % par rapport aux prévisions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'emprunt dépasse un *quart*",
+      "dit": "L'emprunt représente ainsi plus d'un quart de ces recettes selon Data Cameroon."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4 763,8",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Emprunts non décaissés de *4 763,8* milliards",
+      "dit": "Des emprunts signés mais non décaissés atteignent 4 763,8 milliards de francs CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Retard des *projets* de développement",
+      "dit": "Cette situation donne un indice sur le retard des projets de développement en cours."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4,48",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Virements non *habilités* de 4,48 milliards",
+      "dit": "La Chambre des comptes relève aussi des virements de crédits de 4,48 milliards de francs CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Échanges du *30 novembre* au 1er décembre",
+      "dit": "Ces informations ont été présentées aux parlementaires du 30 novembre au 1er décembre 2026."
+    }
+  ]
+}

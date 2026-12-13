@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "Globeleq a reçu 28 milliards FCFA de paiements entre janvier et octobre 2026.",
+    "Globeleq a perçu 28 milliards FCFA de paiements sur les dix premiers mois de 2026.",
+    "La Socadel a versé 28 milliards FCFA à Globeleq entre janvier et octobre 2026."
+  ],
+  "titre": "Globeleq : 28 milliards reçus",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Kribi",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "28 milliards *reçus* par Globeleq",
+      "dit": "Globeleq a reçu 28 milliards FCFA de paiements entre janvier et octobre 2026, selon la Socadel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "3 500 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "3,5 *milliards* en fin de période",
+      "dit": "Sur ce total, 3,5 milliards FCFA ont été versés pour les seuls mois de septembre et d'octobre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Centrales de *Kribi* et Dibamba",
+      "dit": "L'entreprise exploite les centrales de Kribi et de Dibamba qui affichent une puissance de 304 mégawatts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "21 octobre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Arrêt des *centrales* le 21 octobre",
+      "dit": "Leurs groupes de production se sont arrêtés le 21 octobre en raison d'impayés du distributeur public."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "11 400 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Exigence de *11,4* milliards FCFA",
+      "dit": "Lors d'une réunion au ministère des Finances le 28 octobre, Globeleq exigeait le règlement de 11,4 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "3 400 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Versement de *3,4* milliards FCFA",
+      "dit": "Le distributeur a ensuite réglé 3,4 milliards FCFA avec une date de valeur fixée au 2 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "10 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Financement *attendu* de l'État",
+      "dit": "Un financement complémentaire de 10 milliards FCFA était attendu de l'État par émission de bons du Trésor."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "146 900 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Créances de *146,9* milliards FCFA",
+      "dit": "Au 31 décembre 2025, les créances globales de Globeleq sur le distributeur atteignaient 146,9 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Hausse de *37,9* pour cent",
+      "dit": "Cet encours avait progressé de 37,9 pour cent en un an, soit une hausse de 40,4 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "total",
+        "apres": "72 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*72* pour cent des créances échues",
+      "dit": "Sur cet encours, 105,8 milliards FCFA, soit 72 pour cent, étaient échus depuis plus de 90 jours."
+    }
+  ]
+}

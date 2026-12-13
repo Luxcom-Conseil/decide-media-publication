@@ -1,0 +1,166 @@
+{
+  "accroches": [
+    "32 entreprises publiques n'ont versé aucun dividende à l'État.",
+    "24 entreprises bénéficiaires n'ont versé aucun dividende à l'État.",
+    "409,6 milliards de bénéfices mais zéro dividende pour l'État."
+  ],
+  "titre": "Zéro dividende pour 32 sociétés",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ministère des Finances Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "32 entreprises n'ont *rien* versé",
+      "dit": "Trente-deux entreprises publiques n'ont versé aucun dividende à l'État entre 2023 et 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Selon le *ministère* des Finances",
+      "dit": "C'est ce qu'affirme le rapport du ministère des Finances annexé au projet de loi de finances 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "24 sociétés ont des *bénéfices*",
+      "dit": "Parmi elles, vingt-quatre sociétés ont pourtant réalisé des bénéfices lors de chacun des trois exercices."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "409 600 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*409,6 milliards* FCFA cumulés",
+      "dit": "Ces trente-deux entreprises cumulent 409,6 milliards FCFA de résultats annuels positifs sur la période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "96 500 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*96,5 milliards* pour la SABC",
+      "dit": "En tête, la SABC affiche 96,5 milliards FCFA de bénéfices, devant la Bicec et ses 58,7 milliards."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Port autonome de Douala",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Camtel et le *port* de Douala",
+      "dit": "De son côté, Camtel cumule 37,7 milliards FCFA et le Port autonome de Douala 30,2 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les recettes chustent de *37,3 %*",
+      "dit": "Les recettes de dividendes encaissées par l'État sont passées de 39 à 24,4 milliards FCFA, soit un recul de 37,3 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Chute de *78 %* pour l'État",
+      "dit": "Pour les entreprises où l'État est minoritaire, les versements ont chuté de 78 %, tombant à 4,1 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*Trois* payeurs en 2025",
+      "dit": "En 2025, seules trois sociétés à participation minoritaire présentent des versements au Trésor public."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pas toujours de la *trésorerie*",
+      "dit": "Le ministère précise qu'un bénéfice comptable ne signifie pas forcément de l'argent disponible en caisse."
+    }
+  ]
+}
