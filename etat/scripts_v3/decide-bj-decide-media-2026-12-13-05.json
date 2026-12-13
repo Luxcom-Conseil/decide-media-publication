@@ -1,0 +1,147 @@
+{
+  "accroches": [
+    "Les agences de voyages risquent 3 millions FCFA d'amende dès janvier au Bénin.",
+    "Les agences de voyages ont jusqu'au 31 décembre pour se mettre en conformité.",
+    "Le ministère du Tourisme lance des contrôles contre les agences sans licence."
+  ],
+  "titre": "Contrôles des agences de voyages",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Les agences risquent *3 millions* FCFA",
+      "dit": "Les agences de voyages risquent 3 millions FCFA d'amende dès janvier au Bénin."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ministère du Tourisme et de la Culture du Bénin",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Fin du délai le *31 décembre*",
+      "dit": "Le ministère du Tourisme et du Commerce extérieur a annoncé la date butoir du 31 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *contrôles* dès le 4 janvier",
+      "dit": "Dès le 4 janvier 2027, des contrôles seront menés sur le terrain et en ligne dans le pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Trois types de *structures* visées",
+      "dit": "La mesure cible trois situations : les agences sans licence, celles expirées, et les anciennes structures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Déposer les dossiers à *Cotonou*",
+      "dit": "Les demandes se déposent à la Direction du développement du tourisme, située au quartier Bar Tito."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une *caution* obligatoire",
+      "dit": "Après validation, le promoteur doit fournir une caution d'un million FCFA à la Caisse des dépôts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des sanctions jusqu'à *3 millions*",
+      "dit": "Les structures non conformes recevront des mises en demeure et s'exposeront à de fortes amendes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le ministère *conseille* la prudence",
+      "dit": "Le ministère invite entreprises et particuliers à vérifier l'agrément avant de réserver un voyage."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Guides de *tourisme* aussi concernés",
+      "dit": "Cette opération se déroule parallèlement à l'obligation d'autorisation pour les guides de tourisme."
+    }
+  ]
+}

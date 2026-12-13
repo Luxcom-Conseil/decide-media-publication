@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "Les administrations béninoises ne peuvent plus redemander un document déjà détenu.",
+    "Le Bénin instaure le principe Dites-le nous une fois pour les usagers.",
+    "Les administrations ont 12 à 36 mois pour appliquer la collecte unique."
+  ],
+  "titre": "Bénin : fin des redondances administratives",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un document *déjà* détenu ne sera plus demandé",
+      "dit": "Les administrations béninoises ne peuvent plus redemander un document déjà détenu par l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un décret adopté le *2 décembre 2026*",
+      "dit": "Le Conseil des ministres du 2 décembre 2026 a adopté le décret qui l'institue selon son compte rendu."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La collecte *unique* des données",
+      "dit": "C'est le principe de la collecte unique et de réutilisation des données surnommé Dites-le nous une fois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Éviter les *lourdeurs* et coûts injustifiés",
+      "dit": "Le gouvernement part d'un constat sur les lourdeurs, les coûts et les délais injustifiés pour les usagers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les administrations et organismes *publics*",
+      "dit": "Le décret s'applique aux administrations publiques et aux organismes privés investis d'une mission publique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une ouverture encadrée vers le *privé*",
+      "dit": "Il ouvre aussi une porte au secteur privé avec des organismes habilités à consulter ces documents."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *consentement* préalable indispensable",
+      "dit": "Ces organismes devront obtenir le consentement préalable, libre, éclairé et exprès de leurs clients."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "12 à 36 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un délai de *12 à 36 mois*",
+      "dit": "Les organismes concernés se conformeront aux règles dans un délai de 12 à 36 mois selon la catégorie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Révision sous *24 mois* maximum",
+      "dit": "Les ministres sectoriels devront réviser les textes et procédures incompatibles dans un délai de 24 mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *date* d'entrée en vigueur",
+      "dit": "Le compte rendu ne donne ni la date d'entrée en vigueur, ni la liste des documents concernés."
+    }
+  ]
+}
