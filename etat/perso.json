@@ -2154,192 +2154,13 @@
       "formule": "Enjeu",
       "id": "20261213-1230",
       "legende": "Travailler plus longtemps va détruire ton efficacité tous les jours.\n\nLe travail prend toujours tout l'espace qu'on lui laisse. Si tu donnes une journée entière à une petite tâche, tu la disperses.\n\nLa solution est de réduire volontairement tes délais pour forcer ton cerveau à se focaliser.\n\nQuel est le domaine où tu perds le plus de temps à cause de ça ?\n\n#productivite #organisation #psychologie #gestiondutemps #efficacite",
+      "media_id": "18001489917049774",
+      "publie_le": "2026-12-13T11:31:53+00:00",
       "quand": "2026-12-13T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Enjeu",
-            "texte": "Travailler plus longtemps va détruire ton efficacité tous les jours."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de traîner sur tes tâches tant que tu n'as pas vu ça."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe avec ton temps te coûte tes soirées."
-          }
-        ],
-        "hashtags": [
-          "productivite",
-          "organisation",
-          "psychologie",
-          "gestiondutemps",
-          "efficacite"
-        ],
-        "legende": "Travailler plus longtemps va détruire ton efficacité tous les jours.\n\nLe travail prend toujours tout l'espace qu'on lui laisse. Si tu donnes une journée entière à une petite tâche, tu la disperses.\n\nLa solution est de réduire volontairement tes délais pour forcer ton cerveau à se focaliser.\n\nQuel est le domaine où tu perds le plus de temps à cause de ça ?",
-        "question": "Quel est le domaine où tu perds le plus de temps à cause de ça ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Travailler plus longtemps va détruire ton efficacité tous les jours.",
-            "ecran": "Travailler plus *détruit* ton efficacité",
-            "emoji": "⏰",
-            "recherche": "man stressed office clock",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu perds ton temps sans même t'en rendre compte au bureau.",
-            "ecran": "Et le pire, c'est la *suite*.",
-            "emoji": "🏃",
-            "recherche": "person working late laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Le travail s'étire pour occuper exactement tout le temps que tu lui donnes.",
-            "ecran": "Le travail *s'étire* toujours",
-            "emoji": "🧠",
-            "recherche": "thinking in office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ça s'appelle la loi de Parkinson, et ton cerveau piège ton organisation ainsi.",
-            "ecran": "Ça s'appelle la loi de *Parkinson*.",
-            "emoji": "📋",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu te dis que tu as une journée entière pour rédiger ce fameux rapport.",
-            "ecran": "Tu as une journée entière pour un *rapport*",
-            "emoji": "💻",
-            "recherche": "typing fast computer",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu prends un café, tu consultes tes messages, et tu repousses sans cesse.",
-            "ecran": "Tu perds ton *temps*",
-            "emoji": "☕",
-            "recherche": "drinking coffee office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et au final, tu termines ta tâche juste à la dernière minute le soir.",
-            "ecran": "Résultat : tu finis *tard*",
-            "emoji": "🌙",
-            "recherche": "night working alone",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "C'est exactement la même chose quand tu dois ranger ton appartement.",
-            "ecran": "Même chose pour le *ménage*",
-            "emoji": "📁",
-            "recherche": "cleaning apartment home",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si tu prévois tout ton samedi, le rangement prendra tout ton samedi.",
-            "ecran": "Tout prend un *temps* fou",
-            "emoji": "⏳",
-            "recherche": "looking at watch",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La solution pour reprendre le contrôle est de changer ton approche.",
-            "ecran": "Voici la *solution* simple",
-            "emoji": "💡",
-            "recherche": "idea light bulb",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Fixe-toi un délai beaucoup plus court et bien plus précis pour chaque tâche.",
-            "ecran": "Réduis tes *délais* maintenant",
-            "emoji": "🎯",
-            "recherche": "target dart success",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si tu te donnes une heure au lieu de quatre, tu restes concentré.",
-            "ecran": "Donne-toi une *heure*",
-            "emoji": "⚡",
-            "recherche": "focused working laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau arrête de tergiverser et va droit à l'essentiel sans stress.",
-            "ecran": "Passe à *l'action*",
-            "emoji": "🚀",
-            "recherche": "running fast outdoors",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Le travail s'étire pour occuper tout le temps qu'on lui donne.",
-            "ecran": "Le travail s'étire selon le *temps* donné.",
-            "emoji": "✅",
-            "recherche": "checkmark success",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La loi de Parkinson"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "parkinson",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dg4xtsJihzo/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-06/20261213-1230.mp4"
     },
     {
@@ -7746,6 +7567,13 @@
       "media_id": "18019213376994462",
       "sujet": "pratfall",
       "url": "https://www.instagram.com/reel/Dg3HWR9AZNU/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-13",
+      "media_id": "18001489917049774",
+      "sujet": "parkinson",
+      "url": "https://www.instagram.com/reel/Dg4xtsJihzo/"
     }
   ]
 }
