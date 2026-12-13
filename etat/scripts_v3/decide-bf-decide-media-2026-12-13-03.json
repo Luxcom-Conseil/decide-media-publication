@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "Le Burkina Faso obtient 84 points sur 100 au classement ODIN.",
+    "Le Burkina Faso est premier en Afrique pour ses données ouvertes.",
+    "Le pays se classe 9e mondial sur 197 pays en open data."
+  ],
+  "titre": "Données ouvertes : 9e mondial",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le Burkina Faso obtient *84 points* sur 100.",
+      "dit": "Le Burkina Faso obtient 84 points sur 100 au classement mondial Open Data Inventory."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Burkina Faso",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Premier en *Afrique* et 9e mondial.",
+      "dit": "Le pays se place premier en Afrique et 9e sur 197 pays dans cette édition 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Actualisation au *9 décembre* 2026.",
+      "dit": "Ces chiffres proviennent d'Open Data Watch, avec une actualisation au 9 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le Maroc et le *Sénégal* suivent.",
+      "dit": "Le Maroc et le Sénégal arrivent de leur côté ex æquo à la deuxième place avec 82 points chacun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Mesurer la *statistique* officielle.",
+      "dit": "L'outil mesure si l'offre de statistiques officielles est complète et conforme aux normes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Couverture et *ouverture* des données.",
+      "dit": "L'évaluation évalue précisément la couverture et l'ouverture de ces données selon les catégories."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un total de *66 indicateurs* évalués.",
+      "dit": "L'examen porte sur 66 indicateurs répartis dans 23 catégories de données différentes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'accès aux *chiffres* publics.",
+      "dit": "Le score juge l'offre et l'accès aux chiffres, mais pas leur contenu ni leur justesse."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Disponibilité sur le site de *l'INSD*.",
+      "dit": "Ces chiffres existent en ligne sur le site de l'Institut national de la statistique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "juin à septembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prix à la *consommation* publiés.",
+      "dit": "L'indice harmonisé des prix à la consommation est ainsi disponible de juin à septembre 2026."
+    }
+  ]
+}

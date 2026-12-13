@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "La Banque de l'Union Burkina Faso a ouvert une agence pour les PME à Bobo-Dioulasso le 4 décembre.",
+    "La Banque de l'Union Burkina Faso compte 27 points de vente dans le pays.",
+    "La nouvelle agence de Bobo-Dioulasso s'adresse aux entreprises de la région du Guiriko."
+  ],
+  "titre": "Une nouvelle agence pour les PME à Bobo",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bobo-Dioulasso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Nouvelle agence pour les *PME* à Bobo",
+      "dit": "La Banque de l'Union Burkina Faso a ouvert une agence dédiée aux petites et moyennes entreprises le 4 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un réseau de *27* points de vente",
+      "dit": "Avec cette nouvelle implantation, la banque compte désormais 27 points de vente dans le pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Bobo-Dioulasso",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Implantée sur l'avenue de *l'AES*",
+      "dit": "L'agence est située avenue de l'AES, entre la place de la Femme et la Maison de la culture."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Destinée à la région du *Guiriko*",
+      "dit": "Elle s'adresse directement aux entreprises de la région du Guiriko selon les informations publiées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Épargne et *financement* au programme",
+      "dit": "Épargne, financement, paiements et services de conseils font partie des prestations annoncées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *quatrième* point de vente local",
+      "dit": "C'est le quatrième point de vente de la banque dans la ville, après plusieurs autres ouvertures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 janvier 2015",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Présente au pays depuis *2015*",
+      "dit": "La Banque de l'Union Burkina Faso est installée dans le pays depuis le 15 janvier 2015."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'accès au *financement* reste un défi",
+      "dit": "L'accès au financement reste l'un des principaux défis pour les petites entreprises locales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *neuf* banques internationales",
+      "dit": "Un représentant a rappelé la présence de plus de neuf banques internationales dans la ville."
+    }
+  ]
+}
