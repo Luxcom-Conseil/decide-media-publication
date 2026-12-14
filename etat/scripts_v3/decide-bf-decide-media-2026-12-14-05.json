@@ -1,0 +1,175 @@
+{
+  "accroches": [
+    "Plus de 50 % des petits ruminants sont vaccinés dans le Kadiogo.",
+    "170 000 petits ruminants sont ciblés par la vaccination dans le Kadiogo.",
+    "Moins de 20 % des bovins sont vaccinés contre la péripneumonie."
+  ],
+  "titre": "Bétail : bilan de vaccination dans le Kadiogo",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Kadiogo",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Plus de *50 %* de vaccinés",
+      "dit": "Plus de 50 % des petits ruminants ont déjà été vaccinés contre la peste dans le Kadiogo."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Kadiogo",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Objectif *170 000* bêtes",
+      "dit": "Pour la campagne 2026-2027, l'objectif global est de vacciner 170 000 moutons et chèvres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Peste des petits *ruminants*",
+      "dit": "Selon la directrice régionale Aïcha Sana, le bilan de mi-campagne dépasse la moitié de la cible."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Rage : plus de *50 %*",
+      "dit": "De son côté, la vaccination contre la rage dépasse aussi 50 % sur 35 000 animaux de compagnie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Bovins : moins de *20 %*",
+      "dit": "En revanche, la couverture contre la péripneumonie contagieuse bovine reste inférieure à 20 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Cible de *75 000* bovins",
+      "dit": "Cette vaccination concerne une cible totale de 75 000 gros ruminants dans la région."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Frein lié aux *récoltes*",
+      "dit": "Selon la direction régionale, le retard vient des récoltes en cours qui rendent l'accès difficile."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Objectifs *maintenus*",
+      "dit": "Les autorités affirment toutefois que les objectifs seront tous atteints d'ici la fin de la campagne."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "10 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Visite le *10 décembre*",
+      "dit": "Ces résultats ont été présentés lors d'une visite de terrain du Dr Hyver Bousini le 10 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Subvention des *produits*",
+      "dit": "Selon Burkina 24, les éleveurs saluent la subvention accordée aux produits vétérinaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Insémination *artificielle*",
+      "dit": "Ils apprécient aussi l'introduction de l'insémination artificielle pour produire plus de lait."
+    }
+  ]
+}

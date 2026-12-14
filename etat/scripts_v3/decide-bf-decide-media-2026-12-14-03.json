@@ -1,0 +1,195 @@
+{
+  "accroches": [
+    "100 000 jeunes doivent être insérés selon l'UEMOA.",
+    "L'UEMOA veut former 100 000 jeunes avec le BIT.",
+    "Une table ronde des bailleurs est prévue en 2027."
+  ],
+  "titre": "100 000 jeunes visés par l'UEMOA",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Dakar",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "100 000 *jeunes* visés par l'UEMOA",
+      "dit": "L'UEMOA veut insérer 100 000 jeunes avec le Bureau international du travail."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "27 nov. 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Demande faite à *Dakar*",
+      "dit": "La demande a été formulée le 27 novembre 2026 à Dakar par la conférence des ministres."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Union économique et monétaire ouest-africaine",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Appel adressé à la *Commission*",
+      "dit": "Selon Burkina 24, les ministres demandent à la Commission de l'UEMOA de lancer vite ce programme."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Moumouni Zoungrana désigné *président*",
+      "dit": "Le ministre burkinabè Moumouni Zoungrana prend la présidence du cadre de concertation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Amidou Bancé *secrétaire* permanent",
+      "dit": "De son côté, Amidou Bancé a été nommé secrétaire permanent de cette structure."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *feuille* de route adoptée",
+      "dit": "Leur équipe doit appliquer la feuille de route pour améliorer les compétences des jeunes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Harmoniser la *formation* régionale",
+      "dit": "Le secrétariat chargé du dossier doit aussi harmoniser les systèmes de formation dans la zone."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *normes* de qualité communes",
+      "dit": "Les ministres ont validé un document fixant des normes de qualité communes pour les cours."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Créer des *centres* d'excellence",
+      "dit": "L'UEMOA est invitée à créer des centres d'excellence régionaux avec les entreprises privées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Développer l'*apprentissage* en entreprise",
+      "dit": "Les États membres sont encouragés à développer l'apprentissage et les formations en alternance."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Table ronde prévue en *2027*",
+      "dit": "Une table ronde des bailleurs de fonds doit être organisée dès 2027 pour financer les projets."
+    }
+  ]
+}
