@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "Le Niger sanctionne trois sociétés chinoises liées à l'oléoduc Niger-Bénin.",
+    "Le Niger réclame le remboursement de dépenses pour l'oléoduc Niger-Bénin.",
+    "Le Niger retire des gisements pétroliers non exploités à ses partenaires chinois."
+  ],
+  "titre": "Pétrole nigérien, le Bénin en transit",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Niger",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le Niger *sanctionne* trois sociétés chinoises",
+      "dit": "Le Niger a annoncé le 28 novembre des sanctions contre trois sociétés chinoises liées à l'oléoduc."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Niger | Bénin",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un oléoduc *reliant* deux pays",
+      "dit": "Ce tuyau de 1 980 kilomètres achemine du brut du champ d'Agadem jusqu'au terminal béninois de Sèmè-Kpodji."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *partenaires* chinois visés",
+      "dit": "Les entreprises visées incluent la filiale pétrolière locale de la CNPC et la société de raffinage de Zinder."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "18 mai 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un protocole non *respecté*",
+      "dit": "Niamey reproche à ces partenaires de ne pas respecter le protocole signé le 18 mai 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "45 jours",
+        "a": null,
+        "b": null,
+        "texte": "délai écoulé",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *pénalités* financières",
+      "dit": "Après un délai de 45 jours accordé en octobre, l'État nigérien applique désormais des pénalités."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Défaut de *rapatriement* des recettes",
+      "dit": "Le gouvernement nigérien sanctionne le défaut de rapatriement des recettes d'exportation vers le pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le Niger *se désengage* des coûts",
+      "dit": "Niamey refuse désormais de prendre en charge les frais d'entretien et les charges financières de l'ouvrage."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le Bénin *n'est pas visé*",
+      "dit": "Selon le journal La Nation, ces mesures ne visent pas le Bénin qui perçoit toujours des droits de transit."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *suspension* des exportations",
+      "dit": "À ce stade, aucune suspension des exportations n'est prévue et le dialogue reste ouvert avec Pékin."
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "accroches": [
+    "Le programme Gbessoké est entièrement gratuit pour tous les bénéficiaires au Bénin.",
+    "Le coût d'inscription au programme Gbessoké au Bénin est de 0 FCFA.",
+    "Des individus réclament de l'argent pour accélérer les inscriptions au programme Gbessoké."
+  ],
+  "titre": "Bénin : gratuité totale du programme Gbessoké",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Le programme Gbessoké coûte *0 FCFA*",
+      "dit": "Le programme Gbessoké est entièrement gratuit pour tous ses bénéficiaires au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Aucun *frais* d'inscription exigé",
+      "dit": "Aucun frais de dossier, aucune commission ni contribution ne peut être exigé pour s'inscrire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "12 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Rappel du *12 décembre 2026*",
+      "dit": "Cette mise au point provient d'un communiqué officiel daté du 12 décembre 2026."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Alerte du *ministère* de la Famille",
+      "dit": "Selon 24 Heures au Bénin, le ministère de la Famille alerte contre des tentatives d'escroquerie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Faux agents et *faux représentants*",
+      "dit": "Des personnes se présentent comme des agents pour proposer de faciliter l'accès au programme."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Promesses d'augmenter les *transferts*",
+      "dit": "Ces individus demandent de l'argent en échange d'une promesse d'augmenter le montant des transferts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Signaux d'alerte selon *La Nation*",
+      "dit": "Le journal La Nation classe le traitement accéléré contre rémunération parmi les fraudes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ne verser *aucune somme*",
+      "dit": "Le ministère recommande de ne payer personne prétendant accélérer le traitement d'un dossier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Protéger les *codes secrets*",
+      "dit": "Il demande aussi de ne jamais communiquer de code secret ou de mot de passe à des tiers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Risque d'usage *frauduleux*",
+      "dit": "Un autre risque souligné concerne l'utilisation frauduleuse des données personnelles des citoyens."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Contacter le *GUPS local*",
+      "dit": "Toute information doit être vérifiée directement auprès du Guichet unique de protection sociale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Signaler les *demandes d'argent*",
+      "dit": "Ce guichet permet d'obtenir un renseignement fiable et de signaler les tentatives de fraude."
+    }
+  ]
+}
