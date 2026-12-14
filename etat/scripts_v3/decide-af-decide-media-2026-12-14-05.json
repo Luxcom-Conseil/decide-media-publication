@@ -1,0 +1,180 @@
+{
+  "accroches": [
+    "Au Maroc, le pouvoir d'achat a progressé de 3,5 % en 2025.",
+    "Au Maroc, le produit intérieur brut a progressé de 6,5 % en 2025.",
+    "Les sociétés génèrent 44,7 % de la richesse créée au Maroc."
+  ],
+  "titre": "Le pouvoir d'achat ralentit au Maroc",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Pouvoir d'achat *3,5 %* en 2025",
+      "dit": "Au Maroc, la hausse du pouvoir d'achat a ralenti à 3,5 % en 2025, contre 6 % en 2024."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un *ralentissement* confirmé en 2025",
+      "dit": "Selon le Haut-Commissariat au Plan, la progression des revenus des ménages a ainsi faibli."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Haut Commissariat au Plan",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Chiffres officiels du *HCP*",
+      "dit": "Le HCP l'indique dans ses comptes nationaux publiés ce 7 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "PIB à *1 720,2 milliards* de dirhams",
+      "dit": "En parallèle, le produit intérieur brut a atteint 1 720,2 milliards de dirhams."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Progression du PIB de *6,5 %*",
+      "dit": "Ce PIB enregistre une hausse globale de 6,5 % aux prix courants."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ménages : *62,5 %* du revenu national",
+      "dit": "Les ménages ont capté 62,5 % du revenu national brut disponible."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Entreprises : *15,7 %* du revenu",
+      "dit": "De leur côté, les sociétés financières et non financières en ont reçu 15,7 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sociétés : *52,5 %* de l'épargne",
+      "dit": "Concernant l'épargne nationale, les sociétés regroupent à elles seules 52,5 % du total."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Richesse : *44,7 %* par les sociétés",
+      "dit": "Dans la création de richesse, ces entreprises publiques et privées pèsent pour 44,7 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Investissements : *57,2 %* par le privé",
+      "dit": "Côté investissements, la formation brute de capital fixe vient à 57,2 % des sociétés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Données *non publiées* par le HCP",
+      "dit": "Le HCP n'a pas précisé le montant exact du revenu des ménages en dirhams."
+    }
+  ]
+}

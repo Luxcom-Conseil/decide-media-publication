@@ -1,0 +1,161 @@
+{
+  "accroches": [
+    "Au Cameroun, 13 entreprises publiques demandent 204,9 milliards de FCFA.",
+    "Au Cameroun, 4 entreprises concentrent 89 % des besoins de recapitalisation.",
+    "Au Cameroun, la Campost cumule 66,4 milliards de FCFA de besoin."
+  ],
+  "titre": "Entreprises publiques : 204,9 milliards de FCFA",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Au Cameroun, *204,9 milliards* demandés",
+      "dit": "Au Cameroun, treize entreprises publiques ont besoin de 204,9 milliards de FCFA pour leurs fonds propres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Fin 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un bilan arrêté à *fin 2025*",
+      "dit": "Ce montant ressort des données du ministère des Finances pour le projet de loi de finances 2027."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Campost",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Campost en *tête* du besoin",
+      "dit": "La Campost arrive en tête des urgences avec un besoin évalué à 66,4 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "62 500 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Alucam cherche *62,5 milliards*",
+      "dit": "De son côté, l'entreprise Alucam affiche un besoin de reconstitution de 62,5 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "30 600 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La CDC demande *30,6 milliards*",
+      "dit": "La CDC requiert 30,6 milliards de FCFA et la CNIC enregistre un besoin de 22,9 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*89 %* des besoins concentrés",
+      "dit": "Selon Cameroun24, ces quatre structures concentrent à elles seules 89 % de l'enveloppe totale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Conversion de *créances* en capital",
+      "dit": "Ces chiffres ne se traduiront pas forcément par des sorties de cash immédiates du Trésor public."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Année 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'exemple *Alucam* en 2026",
+      "dit": "En 2026, l'État a déjà converti 92,5 milliards de FCFA de créances en capital pour Alucam."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*6 sociétés* dans le rouge",
+      "dit": "Au total, six entreprises publiques affichent des capitaux propres négatifs à la fin 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "- 122 900 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Bilan cumulé : *-122,9 milliards*",
+      "dit": "Pour les treize entités, les capitaux propres cumulés atteignent moins 122,9 milliards de FCFA."
+    }
+  ]
+}

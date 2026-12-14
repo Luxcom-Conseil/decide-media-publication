@@ -1,0 +1,167 @@
+{
+  "accroches": [
+    "L'Afrique du Sud est exclue du sommet du G20 aux États-Unis.",
+    "L'Afrique du Sud dénonce son absence au sommet américain du G20.",
+    "Au sommet du G20 le seul pays africain membre est absent."
+  ],
+  "titre": "L'Afrique du Sud exclue du G20",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "L'Afrique du Sud *exclue* du G20",
+      "dit": "L'Afrique du Sud est exclue du sommet du G20 organisé aux États-Unis."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "14 au 15 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sommet en *Floride* ce 14 décembre",
+      "dit": "Ce sommet de deux jours se tient en Floride du 14 au 15 décembre."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Miami",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Pas d'invitation pour *Pretoria*",
+      "dit": "Selon le média EWN, le gouvernement de Pretoria n'a pas été invité à Miami."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *relations* tendues avec Washington",
+      "dit": "Selon Africanews, cette mesure s'explique par les tensions avec Washington."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pretoria appelle à *contester* l'exclusion",
+      "dit": "Ce vendredi 11 décembre, Pretoria a demandé aux membres du G20 de contester la mesure."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *légitimité* de la réunion contestée",
+      "dit": "Le ministre Ronald Lamola rappelle que l'Afrique du Sud a fondé cette organisation."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Johannesburg",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un *passé* récent déjà sous tension",
+      "dit": "L'an dernier à Johannesburg, Donald Trump avait boudé la présidence sud-africaine."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Kenya | Nigeria",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *Kenya* et le *Nigeria* présents",
+      "dit": "Selon Financial Afrik, le Kenya et le Nigeria participent pourtant aux débats."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *dossiers* économiques clés abordés",
+      "dit": "Le sommet traite du projet Vault sur les minerais et des règles de l'AGOA."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "London",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Prochaine *étape* prévue à Londres",
+      "dit": "De son côté, Ronald Lamola affirme que le pays sera présent aux réunions du G20 à Londres."
+    }
+  ]
+}
