@@ -2234,181 +2234,13 @@
       "formule": "Révélation",
       "id": "20261214-2100",
       "legende": "Ce petit réflexe au travail change toute ta vie professionnelle.\n\nLa Bible nous invite à observer la fourmi qui travaille sans chef ni inspecteur et prépare son avenir avec constance.\n\nApplique cette sagesse au quotidien dans ton bureau ou sur ton chantier.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #sagesse #productivite #entrepreneur",
+      "media_id": "18163486855446586",
+      "publie_le": "2026-12-14T20:02:38+00:00",
       "quand": "2026-12-14T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe au travail change toute ta vie pro."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Attendre d'être surveillé pour bien travailler détruit ta valeur."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de travailler au ralenti quand le patron n'est pas là."
-          }
-        ],
-        "hashtags": [
-          "travail",
-          "foi",
-          "sagesse",
-          "productivite",
-          "entrepreneur"
-        ],
-        "legende": "Ce petit réflexe au travail change toute ta vie professionnelle.\n\nLa Bible nous invite à observer la fourmi qui travaille sans chef ni inspecteur et prépare son avenir avec constance.\n\nApplique cette sagesse au quotidien dans ton bureau ou sur ton chantier.\n\nEt toi, comment vis-tu ta foi au travail ?",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce petit réflexe au travail change toute ta vie professionnelle.",
-            "ecran": "Ce *petit* réflexe change tout",
-            "emoji": "🐜",
-            "recherche": "man working office serious",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est la suite parce que tu perds ton temps chaque jour.",
-            "ecran": "Et le pire, c'est la *suite*.",
-            "emoji": "👀",
-            "recherche": "person looking at watch",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Regarde ce qui se passe quand tu es seul à ton bureau ou sur le chantier.",
-            "ecran": "Au *bureau* chaque jour",
-            "emoji": "💼",
-            "recherche": "office worker computer",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu sors ton téléphone dès que le chef a le dos tourné pour souffler un peu.",
-            "ecran": "Le piège du *téléphone*",
-            "emoji": "📱",
-            "recherche": "person using smartphone work",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu attends qu'on te surveille pour donner le meilleur de toi-même au travail.",
-            "ecran": "Le temps *perdu*",
-            "emoji": "⏳",
-            "recherche": "clock ticking time",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La Bible nous donne une sagesse incroyable sur ce sujet précis.",
-            "ecran": "Le principe *biblique*",
-            "emoji": "💡",
-            "recherche": "open book pages",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Va vers la fourmi, paresseux; Considère ses voies, et deviens sage.",
-            "ecran": "Proverbes 6 : 6-8",
-            "emoji": "📖",
-            "recherche": "bible reading calm",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Elle n'a ni chef, ni inspecteur, ni maître pour lui dire quoi faire.",
-            "ecran": "Sans *inspecteur*",
-            "emoji": "🌿",
-            "recherche": "ant macro grass",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Elle prépare en été sa nourriture et amasse pendant la moisson de quoi manger.",
-            "ecran": "Préparer *l'été*",
-            "emoji": "☀️",
-            "recherche": "summer harvest field",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici comment appliquer cela concrètement dans ton travail dès aujourd'hui.",
-            "ecran": "Agis sans *attendre*",
-            "emoji": "✅",
-            "recherche": "businessman smiling success",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Première étape, travaille sans attendre qu'on vienne te surveiller pour avancer.",
-            "ecran": "Travaille sans *surveillance*",
-            "emoji": "🛠️",
-            "recherche": "worker focused tools",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxième étape, mets de côté pendant les bonnes périodes pour affronter les mois difficiles.",
-            "ecran": "Mets de *côté*",
-            "emoji": "💰",
-            "recherche": "saving money jar",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Travaille sans attendre qu'on te surveille et prépare l'avenir avec sagesse.",
-            "ecran": "La sagesse de la *fourmi*",
-            "emoji": "🎯",
-            "recherche": "professional target success",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La leçon de la fourmi"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "bible_fourmi",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dg8Q56QiI0q/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-06/20261212-1830.mp4"
     },
     {
@@ -7287,6 +7119,13 @@
       "media_id": "18031373066930408",
       "sujet": "malediction",
       "url": "https://www.instagram.com/reel/Dg7_vyHhcv7/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-14",
+      "media_id": "18163486855446586",
+      "sujet": "bible_fourmi",
+      "url": "https://www.instagram.com/reel/Dg8Q56QiI0q/"
     }
   ]
 }
