@@ -2218,180 +2218,13 @@
       "formule": "Contre-pied",
       "id": "20261214-1830",
       "legende": "Tu crois bien expliquer ? Ton cerveau te piège complètement.\n\nQuand tu maîtrises un sujet, ton cerveau oublie ce que ça fait de ne pas savoir. Résultat : tu utilises des mots trop compliqués et tu perds ton interlocuteur.\n\nPour éviter ça, fais toujours relire tes messages importants par quelqu'un qui ne connaît pas ton domaine. S'il ne comprend pas, retravaille ton texte.\n\nAs-tu déjà eu du mal à te faire comprendre au travail ?\n\n#psychologie #communication #travail #developpementpersonnel",
+      "media_id": "18031373066930408",
+      "publie_le": "2026-12-14T17:32:21+00:00",
       "quand": "2026-12-14T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois bien expliquer ? Ton cerveau te piégé complètement."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Savoir trop de choses peut gâcher tous tes projets."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe dans tes messages te coûte tes clients."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "communication",
-          "travail",
-          "developpementpersonnel"
-        ],
-        "legende": "Tu crois bien expliquer ? Ton cerveau te piège complètement.\n\nQuand tu maîtrises un sujet, ton cerveau oublie ce que ça fait de ne pas savoir. Résultat : tu utilises des mots trop compliqués et tu perds ton interlocuteur.\n\nPour éviter ça, fais toujours relire tes messages importants par quelqu'un qui ne connaît pas ton domaine. S'il ne comprend pas, retravaille ton texte.\n\nAs-tu déjà eu du mal à te faire comprendre au travail ?",
-        "question": "As-tu déjà eu du mal à te faire comprendre au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu crois bien expliquer ? Ton cerveau te piège complètement. Et c'est un vrai problème.",
-            "ecran": "Tu crois *bien* expliquer ?",
-            "emoji": "😱",
-            "recherche": "confused person laptop",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Regarde bien cette vidéo, le dernier exemple va te surprendre.",
-            "ecran": "Attends la *suite*",
-            "emoji": "⏳",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ça porte sur un principe simple : la malédiction du savoir. Un vrai piège.",
-            "ecran": "La *malédiction* du savoir",
-            "emoji": "🧠",
-            "recherche": "brain mental idea",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand tu sais quelque chose, ton cerveau efface le souvenir de ton ignorance.",
-            "ecran": "Quand tu *sais*",
-            "emoji": "💼",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Du coup, tu n'arrives plus du tout à imaginer ce que c'est de débuter.",
-            "ecran": "Impossible de *comprendre*",
-            "emoji": "📱",
-            "recherche": "person frustrated phone",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au bureau, tu emploies du jargon. Tes collègues hoche la tête sans rien capter.",
-            "ecran": "Au *bureau*",
-            "emoji": "🏢",
-            "recherche": "office meeting explaining",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu envoies un message clair pour toi, mais la personne en face est perdue.",
-            "ecran": "Un *message* flou",
-            "emoji": "🛒",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "C'est pour ça que les plus grands experts font souvent de très mauvais profs.",
-            "ecran": "Les *experts* bloquent",
-            "emoji": "🔥",
-            "recherche": "teacher blackboard frustrated",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si l'autre ne comprend pas, le problème ne vient presque jamais de lui.",
-            "ecran": "Ce n'est *pas* eux",
-            "emoji": "❌",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Heureusement, il existe une méthode très simple pour corriger ce tir.",
-            "ecran": "Le *réflexe* à avoir",
-            "emoji": "💡",
-            "recherche": "light bulb idea",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Fais relire ton texte par un novice. Deux. S'il bloque, simplifie.",
-            "ecran": "Astuce : Fais relire | Écoute le retour | Simplifie tout",
-            "emoji": "✅",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand on te parle chinois, demande poliment une explication avec des mots simples.",
-            "ecran": "Se *protéger*",
-            "emoji": "🎯",
-            "recherche": "two people talking coffee",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si ton interlocuteur ne comprend pas, c'est ton explication qui manque de clarté.",
-            "ecran": "Si ton interlocuteur ne comprend pas, c'est ton explication qui manque de clarté.",
-            "emoji": "📌",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La malédiction du savoir"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "malediction",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dg7_vyHhcv7/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-1830.mp4"
     },
     {
@@ -7447,6 +7280,13 @@
       "media_id": "18157401220531790",
       "sujet": "survivant",
       "url": "https://www.instagram.com/reel/Dg7WiYypJvR/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-14",
+      "media_id": "18031373066930408",
+      "sujet": "malediction",
+      "url": "https://www.instagram.com/reel/Dg7_vyHhcv7/"
     }
   ]
 }
