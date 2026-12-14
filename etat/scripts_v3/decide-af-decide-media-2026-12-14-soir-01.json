@@ -1,0 +1,195 @@
+{
+  "accroches": [
+    "La carte d'identité CEDEAO suffit pour voyager dès 2027.",
+    "La carte biométrique CEDEAO remplace le passeport en 2027.",
+    "La CEDEAO valide la carte biométrique aux frontières pour 2027."
+  ],
+  "titre": "Voyager sans passeport dans la CEDEAO",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abuja",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Voyager dans la CEDEAO *sans passeport*",
+      "dit": "La carte d'identité biométrique de la CEDEAO permettra de passer les frontières dès le premier janvier 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Reconnue à toutes les *frontières*",
+      "dit": "Dès cette date, elle sera reconnue aux frontières aériennes, terrestres et maritimes selon RFI."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Abuja",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Décision prise à *Abuja*",
+      "dit": "Les chefs d'État de la région l'ont annoncé ce dimanche 13 décembre à Abuja au Nigeria."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Freetown",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un principe validé à *Freetown*",
+      "dit": "Ce choix découle de la Déclaration de Freetown signée par les responsables de l'immigration en novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "10 ans de retard",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une carte conçue en *2014*",
+      "dit": "Adoptée en 2014, cette carte nommée ENBIC accuse un retard de déploiement de plus de dix ans."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Valable pour chaque *carte officielle*",
+      "dit": "Selon Koaci, la mesure s'applique à toute carte valide émise par un pays membre de la communauté."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Aucun frais *supplémentaire*",
+      "dit": "Le défi majeur reste le passage aux postes-frontières sans paiement de frais arbitraires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Invalide hors de l'*espace CEDEAO*",
+      "dit": "Selon Benin Web TV, cette carte ne remplace pas le passeport pour voyager hors de la région."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Mi-2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une brigade *antiterroriste*",
+      "dit": "Le sommet de la CEDEAO a aussi annoncé la création d'une brigade antiterroriste d'ici mi-2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027-2030",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le lancement de l'*eco* prévu",
+      "dit": "Les dirigeants ont validé la feuille de route pour lancer la monnaie unique eco entre 2027 et 2030."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 juin 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Négociations avec l'*AES*",
+      "dit": "La mission du négociateur avec l'AES est prolongée jusqu'au 30 juin 2027 d'après Madar."
+    }
+  ]
+}
