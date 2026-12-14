@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "Une plateforme dématérialisée suivra les factures de l'État béninois dès janvier 2027.",
+    "Le Bénin automatise le suivi des paiements des entreprises dès janvier 2027.",
+    "Le rendement du maïs vise huit tonnes par hectare au Bénin."
+  ],
+  "titre": "Paiements de l'État : suivi en ligne",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Assemblée nationale (Bénin)",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Plateforme en ligne dès *janvier 2027*",
+      "dit": "Une plateforme dématérialisée suivra les factures de l'État béninois dès janvier 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Romuald Wadagni à *l'Assemblée*",
+      "dit": "Ce lundi 14 décembre, le président Romuald Wadagni l'a annoncé devant l'Assemblée nationale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un outil *totalement automatisé*",
+      "dit": "Selon Le Matinal, cet outil totalement automatisé sera mis en place au début de l'année 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Suivre l'avancement des *factures*",
+      "dit": "Les entreprises prestataires pourront consulter sur internet les étapes du traitement de leurs dossiers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des difficultés pour les *PME*",
+      "dit": "Cette mesure répond aux difficultés rencontrées par plusieurs petites et moyennes entreprises béninoises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les ministres appelés au *suivi*",
+      "dit": "De son côté, le gouvernement a invité les ministres à suivre personnellement l'évolution des paiements."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Accès et gestion encore *inconnus*",
+      "dit": "Le gestionnaire de la plateforme et ses modalités d'accès ne sont pas encore précisés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*2 000* producteurs de maïs",
+      "dit": "Par ailleurs, l'État expérimente un projet agricole sur le maïs avec 2 000 producteurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Viser *8 tonnes* par hectare",
+      "dit": "Ce programme vise à faire passer les rendements agricoles de 1,5 à 8 tonnes par hectare."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*6 lycées* scientifiques en chantier",
+      "dit": "Enfin, six lycées scientifiques sont actuellement en cours de construction dans le pays."
+    }
+  ]
+}
