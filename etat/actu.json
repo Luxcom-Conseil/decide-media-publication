@@ -129,7 +129,15 @@
   "https://www.20minutes.fr/economie/4269166-20261210-carrefour-va-afficher-score-yuka-tous-produits-ligne?at_medium=display&at_campaign=149",
   "https://www.bfmtv.com/economie/8-000-renault-clio-un-a320-mais-pas-kylian-mbappe-ce-que-pourra-acheter-le-vainqueur-du-jackpot-euro-millions-de-157-millions-d-euros_AV-202612120172.html",
   "https://www.franceinfo.fr/societe/justice/sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis-et-une-ineligibilite-d-un-an-sans-execution-immediate_8325807.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D",
-  "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-fonciere-qui-va-payer-davantage_8326650.html#xtor=RSS-3-%5Beconomie%5D"
+  "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-fonciere-qui-va-payer-davantage_8326650.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/faites-vous-partie-des-2-3-millions-de-foyers-qui-toucheront-la-prime-de-noel-a-partir-de-mardi_8324871.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/immobilier/reforme-du-logement/les-reformes-du-dpe-auront-permis-de-faire-sortir-1-15-million-de-logements-de-la-categorie-passoires-thermiques-d-ici-2027_8326707.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.bfmtv.com/economie/international/quasiment-tous-les-droits-de-douane-sont-reduits-ou-supprimes-le-canada-et-l-inde-scellent-leur-reconciliation-avec-un-accord-de-libre-echange_AD-202612130270.html",
+  "https://www.bfmtv.com/economie/patrimoine/retraite-combien-vous-manquera-t-il-vraiment-chaque-mois_AB-202612130019.html",
+  "https://www.franceinfo.fr/elections/salaires-avantages-les-fonctionnaires-au-c-ur-de-la-campagne-presidentielle_8328075.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/l-etat-va-accorder-un-pret-de-quatre-millions-d-euros-a-l-entreprise-duralex_8327625.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-du-travail-et-de-la-sante-touche-par-une-cyberattaque-pas-de-vol-de-donnees-recense-a-ce-stade_8325921.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
+  "https://www.bfmtv.com/economie/emploi/video-marche-du-travail-un-acces-au-premier-emploi-toujours-difficile-pour-les-jeunes-diplomes_VN-202612130076.html"
  ],
  "journal": [
   {
@@ -1041,6 +1049,62 @@
    "code": "2a",
    "nom": "actu-2026-12-13-7-2a",
    "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-fonciere-qui-va-payer-davantage_8326650.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-14",
+   "creneau": 0,
+   "code": "1a",
+   "nom": "actu-2026-12-14-0-1a",
+   "url": "https://www.franceinfo.fr/economie/faites-vous-partie-des-2-3-millions-de-foyers-qui-toucheront-la-prime-de-noel-a-partir-de-mardi_8324871.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-14",
+   "creneau": 1,
+   "code": "1b",
+   "nom": "actu-2026-12-14-1-1b",
+   "url": "https://www.franceinfo.fr/economie/immobilier/reforme-du-logement/les-reformes-du-dpe-auront-permis-de-faire-sortir-1-15-million-de-logements-de-la-categorie-passoires-thermiques-d-ici-2027_8326707.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-14",
+   "creneau": 2,
+   "code": "5b",
+   "nom": "actu-2026-12-14-2-5b",
+   "url": "https://www.bfmtv.com/economie/international/quasiment-tous-les-droits-de-douane-sont-reduits-ou-supprimes-le-canada-et-l-inde-scellent-leur-reconciliation-avec-un-accord-de-libre-echange_AD-202612130270.html"
+  },
+  {
+   "jour": "2026-12-14",
+   "creneau": 3,
+   "code": "6a",
+   "nom": "actu-2026-12-14-3-6a",
+   "url": "https://www.bfmtv.com/economie/patrimoine/retraite-combien-vous-manquera-t-il-vraiment-chaque-mois_AB-202612130019.html"
+  },
+  {
+   "jour": "2026-12-14",
+   "creneau": 4,
+   "code": "2c",
+   "nom": "actu-2026-12-14-4-2c",
+   "url": "https://www.franceinfo.fr/elections/salaires-avantages-les-fonctionnaires-au-c-ur-de-la-campagne-presidentielle_8328075.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-14",
+   "creneau": 5,
+   "code": "3b",
+   "nom": "actu-2026-12-14-5-3b",
+   "url": "https://www.franceinfo.fr/economie/l-etat-va-accorder-un-pret-de-quatre-millions-d-euros-a-l-entreprise-duralex_8327625.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-14",
+   "creneau": 6,
+   "code": "4a",
+   "nom": "actu-2026-12-14-6-4a",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-du-travail-et-de-la-sante-touche-par-une-cyberattaque-pas-de-vol-de-donnees-recense-a-ce-stade_8325921.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D"
+  },
+  {
+   "jour": "2026-12-14",
+   "creneau": 7,
+   "code": "2b",
+   "nom": "actu-2026-12-14-7-2b",
+   "url": "https://www.bfmtv.com/economie/emploi/video-marche-du-travail-un-acces-au-premier-emploi-toujours-difficile-pour-les-jeunes-diplomes_VN-202612130076.html"
   }
  ],
  "programmes": [
@@ -2123,6 +2187,27 @@
    "reseau": "youtube",
    "youtube": "qKTKuvQIxfw",
    "heure": "2026-12-13T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-14",
+   "nom": "actu-2026-12-14-1-1b",
+   "reseau": "youtube",
+   "youtube": "t1BLvjaG4BE",
+   "heure": "2026-12-14T11:14:00+01:00"
+  },
+  {
+   "jour": "2026-12-14",
+   "nom": "actu-2026-12-14-4-2c",
+   "reseau": "youtube",
+   "youtube": "t_q6mUK_0Lo",
+   "heure": "2026-12-14T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-14",
+   "nom": "actu-2026-12-14-6-4a",
+   "reseau": "youtube",
+   "youtube": "t0_K6i76BfE",
+   "heure": "2026-12-14T19:30:00+01:00"
   }
  ]
 }
