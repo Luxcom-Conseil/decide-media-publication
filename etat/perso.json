@@ -5656,6 +5656,417 @@
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-13/20261219-2100.mp4"
     },
     {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-14/20261220-1230.jpg",
+      "format": "long",
+      "formule": "Enjeu",
+      "id": "20261220-1230",
+      "legende": "Être trop optimiste au bureau peut détruire ta carrière. Au travail, notre cerveau nous pousse à croire que les pannes, les retards ou les erreurs n'arrivent qu'aux collègues.\n\nPour éviter les mauvaises surprises, conserve ton énergie positive mais prépare toujours une marge de sécurité pour tes projets prioritaires.\n\nAs-tu déjà sous-estimé le temps d'un projet au travail ?\n\n#psychologie #travail #productivite #entrepreneuriat #carriere",
+      "quand": "2026-12-20T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Enjeu",
+            "texte": "Être trop optimiste au bureau peut détruire ta carrière."
+          },
+          {
+            "formule": "Démasquer",
+            "texte": "Ton cerveau te ment sur tes chances de réussir ce projet."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de lancer des projets sans lire ceci."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "productivite",
+          "entrepreneuriat",
+          "carriere"
+        ],
+        "legende": "Être trop optimiste au bureau peut détruire ta carrière. Au travail, notre cerveau nous pousse à croire que les pannes, les retards ou les erreurs n'arrivent qu'aux collègues.\n\nPour éviter les mauvaises surprises, conserve ton énergie positive mais prépare toujours une marge de sécurité pour tes projets prioritaires.\n\nAs-tu déjà sous-estimé le temps d'un projet au travail ?",
+        "question": "As-tu déjà sous-estimé le temps d'un projet au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Être trop optimiste au bureau peut détruire ta carrière.",
+            "ecran": "Être trop *optimiste* peut détruire ta carrière.",
+            "emoji": "😱",
+            "recherche": "stressed man office computer",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est qu'on tombe tous dans ce piège sans le savoir.",
+            "ecran": "Le *pire* arrive souvent.",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ça s'appelle le biais d'optimisme. C'est un réflexe naturel de ton cerveau.",
+            "ecran": "Le *biais* d'optimisme",
+            "emoji": "🧠",
+            "recherche": "brain mental illustration",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au travail, tu penses souvent que les échecs et les retards n'arrivent qu'aux autres.",
+            "ecran": "Les *autres* échouent",
+            "emoji": "💼",
+            "recherche": "business team meeting office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses finir ce dossier en deux heures, mais les imprévus s'accumulent vite.",
+            "ecran": "Projet rendu en *retard*",
+            "emoji": "⏳",
+            "recherche": "late worker clock office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu acceptes des délais irréalistes parce que tu te crois à l'abri des soucis.",
+            "ecran": "Objectifs *trop* ambitieux",
+            "emoji": "📊",
+            "recherche": "stressed employee laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu te dis que la boîte va bien, donc tu oublies de te protéger.",
+            "ecran": "Pas de *sécurité*",
+            "emoji": "❌",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Risque réel",
+            "b": "Risque perçu",
+            "dit": "Ton cerveau sous-estime le danger et surestime tes chances de succès direct.",
+            "ecran": "Risque perçu vs *réel*",
+            "emoji": "📉",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau fait ça pour te préserver du stress, mais ça devient risqué.",
+            "ecran": "Le *cerveau* te piège",
+            "emoji": "🛑",
+            "recherche": "thinking person worker",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, tu peux garder ton enthousiasme tout en te protégeant.",
+            "ecran": "La *solution* simple",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici trois étapes simples pour anticiper les vrais risques professionnels.",
+            "ecran": "Action : Anticiper | Plan B | Protéger",
+            "emoji": "🎯",
+            "recherche": "planning strategy whiteboard",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Liste tout ce qui peut déraper sur ton projet important.",
+            "ecran": "Un : *Lister* les risques",
+            "emoji": "1️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Prépare un plan de secours clair pour l'argent, la santé et le travail.",
+            "ecran": "Deux : Prévoir le *plan B*",
+            "emoji": "2️⃣",
+            "recherche": "man writing checklist notebook",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Ajoute toujours une marge de temps pour chaque tâche importante.",
+            "ecran": "Trois : Doubler les *délais*",
+            "emoji": "3️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Garde ton optimisme, mais prévois un plan B pour les risques importants.",
+            "ecran": "Garde l'esprit *positif*, prévois le *pire*.",
+            "emoji": "📌",
+            "recherche": "confident businessman smiling",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le biais d'optimisme au travail"
+      },
+      "statut": "programme",
+      "sujet": "optimisme",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-14/20261220-1230.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-14/20261220-1830.jpg",
+      "format": "long",
+      "formule": "Liste",
+      "id": "20261220-1830",
+      "legende": "3 erreurs quotidiennes qui font tromper ton cerveau sans que tu le saches.\n\nCe n'est pas parce que deux événements se produisent en même temps que l'un est la cause de l'autre. Notre cerveau adore créer des liens logiques là où il n'y a parfois qu'une simple coïncidence ou un facteur extérieur.\n\nPour éviter de prendre des décisions basées sur une fausse logique, prends l'habitude de chercher une troisième explication possible avant de tirer une conclusion.\n\nAs-tu déjà fait une fausse déduction en pensant que deux faits étaient liés ?\n\n#psychologie #biaiscognitif #pensermieux #decisions",
+      "quand": "2026-12-20T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Liste",
+            "texte": "3 erreurs quotidiennes qui font tromper ton cerveau sans que tu le saches."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que ces deux événements sont liés ? C'est l'inverse."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce faux lien logique te fait prendre de très mauvaises décisions."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "biaiscognitif",
+          "pensermieux",
+          "decisions"
+        ],
+        "legende": "3 erreurs quotidiennes qui font tromper ton cerveau sans que tu le saches.\n\nCe n'est pas parce que deux événements se produisent en même temps que l'un est la cause de l'autre. Notre cerveau adore créer des liens logiques là où il n'y a parfois qu'une simple coïncidence ou un facteur extérieur.\n\nPour éviter de prendre des décisions basées sur une fausse logique, prends l'habitude de chercher une troisième explication possible avant de tirer une conclusion.\n\nAs-tu déjà fait une fausse déduction en pensant que deux faits étaient liés ?",
+        "question": "As-tu déjà fait une fausse déduction en pensant que deux faits étaient liés ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "3 erreurs quotidiennes qui font tromper ton cerveau sans que tu le saches.",
+            "ecran": "3 *erreurs* de ton cerveau",
+            "emoji": "🧠",
+            "recherche": "man confused looking phone",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et la troisième erreur est la plus piégeuse au travail.",
+            "ecran": "Et la *troisième* est pire",
+            "emoji": "⚠️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce piège s'appelle confondre corrélation et causalité.",
+            "ecran": "*Corrélation* n'est pas cause",
+            "emoji": "🔍",
+            "recherche": "magnifying glass text",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En été, les ventes de glaces explosent et les noyades augmentent aussi.",
+            "ecran": "Soleil et *noyades*",
+            "emoji": "☀️",
+            "recherche": "sunny beach crowd",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Est-ce que manger une glace provoque la noyade ? Évidemment que non.",
+            "ecran": "La glace *tue* ?",
+            "emoji": "🍦",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est la chaleur qui explique les deux en même temps.",
+            "ecran": "Le facteur *caché*",
+            "emoji": "🌡️",
+            "recherche": "thermometer heat wave",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu dors mal après avoir regardé ton téléphone en retard le soir.",
+            "ecran": "Téléphone et *sommeil*",
+            "emoji": "📱",
+            "recherche": "person phone bed dark",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Est-ce l'écran ou le stress de la journée qui t'empêche de dormir ?",
+            "ecran": "L'écran ou le *stress* ?",
+            "emoji": "🤯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, ton nouveau projet cartonne juste après une hausse des prix.",
+            "ecran": "Nouveau projet et *succès*",
+            "emoji": "💼",
+            "recherche": "office colleagues celebrating",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses que l'idée était bonne alors que le marché a simplement grandi.",
+            "ecran": "L'illusion du *résultat*",
+            "emoji": "📈",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau adore créer des histoires simples entre deux événements.",
+            "ecran": "Le cerveau va *vite*",
+            "emoji": "⚡",
+            "recherche": "brain animation fast",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour éviter ce piège, applique ces deux étapes très simples.",
+            "ecran": "Astuce : Stopper | Chercher le 3e | Tester",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Quand deux événements arrivent ensemble, ne conclus pas trop vite.",
+            "ecran": "Un. *Stopper* le réflexe",
+            "emoji": "1️⃣",
+            "recherche": "hand stop sign",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Demande-toi toujours quelle troisième raison cachée peut tout expliquer.",
+            "ecran": "Deux. La *troisième* cause",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux choses qui arrivent ensemble ne sont pas forcément liées par une cause.",
+            "ecran": "Ensemble ne veut pas dire *à cause*",
+            "emoji": "🎯",
+            "recherche": "man thinking portrait",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Corrélation n'est pas cause"
+      },
+      "statut": "programme",
+      "sujet": "correlation",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-14/20261220-1830.mp4"
+    },
+    {
       "angle": "",
       "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261215-1830.jpg",
       "format": "long",
