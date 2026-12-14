@@ -1,0 +1,221 @@
+{
+  "accroches": [
+    "Entre 5 000 et 15 000 emplois potentiels sont attendus dans l'agro-transformation.",
+    "Les coupures d'électricité bloquent la production des entreprises agro-alimentaires.",
+    "Les clients attendent des biscuits locaux vendus entre 100 et 200 FCFA."
+  ],
+  "titre": "Agro-transformation freinée",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Douala",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Entre *5 000* et *15 000* emplois potentiels",
+      "dit": "Entre 5 000 et 15 000 emplois potentiels sont attendus dans l'agro-transformation selon le ministère."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les *coupures* d'électricité bloquent la production",
+      "dit": "Au Cameroun, les coupures d'électricité reviennent dans les témoignages des entrepreneurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "depuis deux semaines",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Arrêt de production depuis *deux semaines*",
+      "dit": "L'entreprise Agro-révolution n'a pas produit depuis deux semaines à cause d'une énergie instable."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "À *Bonamoussadi*, SEM production fabrique de l'huile",
+      "dit": "À Bonamoussadi, à Douala, SEM production fabrique depuis 2019 de l'huile et des biscuits."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Produits *indisponibles* à cause des délestages",
+      "dit": "Le responsable logistique Stéphane Mbangue Lobe signale des produits indisponibles."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le coût du *transport* et des emballages",
+      "dit": "S'ajoutent le coût du transport, celui de la communication et des pénuries d'emballages."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "200",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Biscuits vendus à *100* ou *200* FCFA",
+      "dit": "Pour Seun Bakery à Douala, les clients attendent un biscuit à 100 ou 200 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Intrants locaux non *subventionnés* pour la boulangerie",
+      "dit": "Blanche Ongmessom explique que les intrants locaux ne sont pas subventionnés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'état des *routes* parmi les obstacles",
+      "dit": "L'économiste Patrick Dengue cite aussi l'état des routes et la variation des prix."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Il recommande de réhabiliter les *infrastructures*",
+      "dit": "Il recommande de réhabiliter les infrastructures et de subventionner les machines."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *financements* existent selon le ministère",
+      "dit": "Aïssatou Saïdou du Minefop affirme que des financements existent pour ces projets."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "depuis 2019",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Absence de *compte-rendu* après l'argent reçu",
+      "dit": "Certains bénéficiaires ne rendent pas compte de l'avancement depuis 2019."
+    }
+  ]
+}

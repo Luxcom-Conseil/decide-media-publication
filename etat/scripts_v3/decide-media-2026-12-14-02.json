@@ -1,0 +1,182 @@
+{
+  "accroches": [
+    "Treize entreprises publiques affichaient 204,9 milliards de FCFA de besoins.",
+    "Treize entreprises publiques ont besoin de 204,9 milliards de FCFA.",
+    "La recapitalisation de treize entreprises publiques atteint 204,9 milliards de FCFA."
+  ],
+  "titre": "Entreprises publiques : 204,9 milliards",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "204,9 milliards de *besoins*",
+      "dit": "Treize entreprises publiques affichaient 204,9 milliards de FCFA de besoins à fin 2025 selon le ministère."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Quatre entreprises *pèsent* 89%",
+      "dit": "Quatre structures pèsent 89 pour cent de cette somme selon le projet de loi de finances 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Campost en *tête*",
+      "dit": "La Cameroon Postal Services arrive en tête avec 66,4 milliards de besoins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "62 500 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Alucam à *62,5 milliards*",
+      "dit": "Vient ensuite la Compagnie camerounaise de l'aluminium à 62,5 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "30 600 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La CDC à *30,6 milliards*",
+      "dit": "La Cameroon Development Corporation demande 30,6 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "22 900 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le CNIC à *22,9 milliards*",
+      "dit": "Le Chantier naval et industriel du Cameroun affiche de son côté 22,9 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Capitaux propres *négatifs*",
+      "dit": "Les capitaux propres représentent ce qui reste quand on retire les dettes de ce qu'on possède."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "122 900 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un total *négatif*",
+      "dit": "Pour l'ensemble des treize, les capitaux propres cumulés sont négatifs de 122,9 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "6 900 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des besoins plus *faibles*",
+      "dit": "La Banque cameronnnaise des PME a besoin de 6,9 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Convertir des *créances*",
+      "dit": "L'État peut reconstituer les capitaux en convertissant ses créances comme en 2026 pour Alucam."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Pas de calendrier",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun *calendrier* communiqué",
+      "dit": "Investir au Cameroun ne cite aucun calendrier précis pour cette recapitalisation."
+    }
+  ]
+}
