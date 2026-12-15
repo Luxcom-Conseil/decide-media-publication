@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "Le timbre fiscal reste fixé à 1 500 FCFA en 2027.",
+    "La Direction générale des impôts dément une hausse du timbre.",
+    "Le timbre fiscal ne passe pas à 2 000 FCFA."
+  ],
+  "titre": "Timbre fiscal au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le timbre reste à *1 500 FCFA*",
+      "dit": "Le timbre fiscal reste à 1 500 FCFA en 2027, selon la Direction générale des impôts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un démenti de la *DGI*",
+      "dit": "L'administration fiscale a publié un démenti officiel concernant une prétendue augmentation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Hausse infondée sur les *réseaux*",
+      "dit": "Une rumeur annonçait une hausse de 500 FCFA au premier janvier sur les réseaux sociaux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une procédure à *7 500 FCFA*",
+      "dit": "Le calcul relayé par certains médias tombe donc à l'eau, une procédure à cinq timbres coûtant toujours 7 500 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Loi adoptée par les *députés*",
+      "dit": "D'autres prélèvements figurent dans le projet de loi de finances 2027, adopté par les députés dans la nuit du 6 au 7 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Droit de *1 %* en espèces",
+      "dit": "L'article 470 ter prévoit un droit de timbre de 1 % sur les paiements en espèces d'au moins 100 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les paiements électroniques *exemptés*",
+      "dit": "Les règlements par chèque, virement, carte bancaire ou monnaie électronique en sont totalement exemptés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Nouveau prélèvement sur les *boissons*",
+      "dit": "Le texte prévoit aussi cinq francs par unité sur les bières, boissons gazeuses, eaux minérales et cigarettes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un surcoût sur les * casiers*",
+      "dit": "Cela représente par exemple 120 FCFA de plus pour un casier de 24 bouteilles de bière."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des recettes *supplémentaires*",
+      "dit": "DataCameroon évoque 200,6 milliards de FCFA de recettes visées sur les télécoms, les boissons et les banques."
+    }
+  ]
+}

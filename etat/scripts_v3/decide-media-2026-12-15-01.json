@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "360,8 milliards de FCFA de prêt sont signés par le Cameroun.",
+    "Un prêt de 360,8 milliards de FCFA est conclu par Yaoundé.",
+    "Le Cameroun emprunte 360,8 milliards de FCFA auprès de banques."
+  ],
+  "titre": "Prêt BAD : 360,8 milliards de FCFA",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un prêt de *360,8 milliards* de FCFA",
+      "dit": "Le ministère des Finances a annoncé le 14 décembre 2026 un prêt de 360,8 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un taux d'intérêt de *5,61 %*",
+      "dit": "Ce financement est consenti au taux de 5,61 % sur une période de 15 ans selon Business in Cameroon."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "305,7 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une garantie de la *BAD*",
+      "dit": "Une garantie partielle de la Banque africaine de développement couvre jusqu'à 305,7 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 novembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'argent finance les *dépenses*",
+      "dit": "Le 24 novembre, le ministère avait indiqué que l'argent financerait des dépenses de développement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les projets restent *inconnus*",
+      "dit": "L'annonce du 14 décembre ne nomme pas les projets financés et ne dit pas si l'argent est versé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Yaoundé",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un cadre de *financement* durable",
+      "dit": "Selon Africtelegraph, ce prêt s'inscrit dans le cadre de financement durable adopté à Yaoundé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "131,2 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un prêt relais de *131,2 milliards*",
+      "dit": "En juin 2026, un prêt relais de 131,2 milliards de FCFA avait aussi été annoncé auprès d'une banque."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "833,9 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un service de la *dette* lourd",
+      "dit": "Le poids de la dette atteint 833,9 milliards de FCFA au premier trimestre 2026 selon le ministère."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1 an",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un rapport annuel *attendu*",
+      "dit": "Yaoundé s'est engagé à publier un rapport annuel sur l'emploi des fonds un an après le décaissement."
+    }
+  ]
+}

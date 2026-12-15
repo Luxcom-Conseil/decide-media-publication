@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "La dette publique du Cameroun a augmenté de 191 milliards de francs cfa en trois mois.",
+    "La dette publique du Cameroun atteint 15 607 milliards de francs cfa à fin juin 2026.",
+    "La dette publique du Cameroun pèse 44,2 % du produit intérieur brut à fin juin 2026."
+  ],
+  "titre": "Dette du Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La dette publique *augmente* de 191 milliards",
+      "dit": "La dette publique du Cameroun a augmenté de 191 milliards de francs cfa en trois mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "15 416",
+        "apres": "15 607",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'encours passe à *15 607* milliards",
+      "dit": "L'encours global est ainsi passé de 15 416 milliards à fin mars 2026 à 15 607 milliards à fin juin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le poids dans le *PIB* reste stable",
+      "dit": "Selon les notes de la Caisse autonome d'amortissement, le poids de cette dette dans le produit intérieur brut bouge à peine."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "44,3",
+        "apres": "44,2",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Il passe de *44,3* à 44,2 pourcent",
+      "dit": "Il passe exactement de 44,3 % à 44,2 % du produit intérieur brut entre mars et juin 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "28 juillet 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un chiffre rapporté le *28 juillet*",
+      "dit": "Ce chiffre a été rapporté par EcoMatin et par Sika Finance dans une publication du 28 juillet 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "50",
+        "apres": "70",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sous les *plafonds* fixés",
+      "dit": "Ce niveau reste sous le plafond de 50 % fixé par la stratégie nationale et sous le critère de 70 % de la Cemac."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "14 659",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'administration centrale doit *14 659* milliards",
+      "dit": "Dans le détail à fin juin, l'administration centrale doit 14 659 milliards de francs cfa, soit 41,5 % du produit intérieur brut."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "923",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les entreprises publiques doivent *923* milliards",
+      "dit": "De leur côté, les entreprises et les établissements publics doivent 923 milliards de francs cfa."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "25",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les collectivités locales comptent *25* milliards",
+      "dit": "Les collectivités locales comptent quant à elles pour 25 milliards de francs cfa dans ce total."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "800",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une dette de la *Socadel* en évaluation",
+      "dit": "Ce total ne comprend pas encore la dette de la Société camerousaise d'électricité, estimée à environ 800 milliards."
+    }
+  ]
+}
