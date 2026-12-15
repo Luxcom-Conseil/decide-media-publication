@@ -1,0 +1,167 @@
+{
+  "accroches": [
+    "Les PME béninoises suivront leurs factures d'État en ligne en 2027.",
+    "Le Bénin automatise le paiement des factures dues aux entreprises.",
+    "Le traitement des factures publiques sera dématérialisé au Bénin en 2027."
+  ],
+  "titre": "Factures de l'État : suivi en ligne",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Assemblée nationale du Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Suivi des *factures* en ligne",
+      "dit": "Dès janvier 2027, les entreprises qui travaillent pour l'État béninois pourront suivre leurs factures en ligne."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Porto-Novo",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Annonce à *Porto-Novo*",
+      "dit": "Le président Romuald Wadagni l'a annoncé ce lundi 14 décembre 2026 devant l'Assemblée nationale à Porto-Novo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Retards pour les *PME*",
+      "dit": "Selon La Nouvelle Tribune, le président a reconnu que les petites et moyennes entreprises peinent à se faire payer."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Procédures *lentes*",
+      "dit": "D'après la même source, le chef de l'État affirme que l'argent existe mais que l'administration ralentit tout."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plateforme *automatisée*",
+      "dit": "L'Agence de presse africaine précise que la nouvelle plateforme en ligne sera entièrement dématérialisée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Moins de *démarches*",
+      "dit": "Les entreprises verront chaque étape du traitement sans devoir se déplacer dans les services publics."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ministres *mobilisés*",
+      "dit": "Romuald Wadagni a demandé à ses ministres de suivre personnellement l'avancement des paiements des PME."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er novembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Casier judiciaire *simplifié*",
+      "dit": "Selon Bénin Web TV, le casier judiciaire s'obtient déjà en ligne sans pièces justificatives depuis le 1er novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Délais non *précisés*",
+      "dit": "Les comptes rendus officiels n'indiquent pas encore quels délais maximaux de paiement seront appliqués."
+    }
+  ]
+}

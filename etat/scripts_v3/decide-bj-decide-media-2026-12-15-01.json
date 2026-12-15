@@ -1,0 +1,166 @@
+{
+  "accroches": [
+    "Le Bénin produit 40 % de ses besoins en électricité.",
+    "Le Bénin dépend encore à 60 % des importations d'électricité.",
+    "L'intelligence artificielle aggrave les coupures d'électricité au Bénin."
+  ],
+  "titre": "Électricité : le Bénin produit 40 % du courant",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Porto-Novo",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le Bénin *produit* 40 % du courant",
+      "dit": "Le Bénin produit lui-même 40 % de ses besoins en électricité."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Porto-Novo",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un chiffre *annoncé* à Porto-Novo",
+      "dit": "Le président Romuald Wadagni a donné ce chiffre ce lundi 14 décembre devant les députés à Porto-Novo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le reste *dépend* des importations",
+      "dit": "Le reste du courant dépend des importations, fortement perturbées ces dernières semaines."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Retard",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le programme *accuse* un retard",
+      "dit": "Selon le président, le programme pour renforcer la production nationale a pris du retard."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pénurie d'*équipements* dans le monde",
+      "dit": "Les financements étaient prêts, mais les équipements n'étaient pas disponibles au niveau international."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'*intelligence artificielle* demande de l'énergie",
+      "dit": "La forte demande mondiale des centres de données pour l'intelligence artificielle explique cette rareté."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les besoins *augmentent* au Bénin",
+      "dit": "De son côté, la demande béninoise a augmenté avec le développement de la zone industrielle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le chef de l'État *écarte* deux raisons",
+      "dit": "Le chef de l'État affirme que ces difficultés ne viennent ni d'un manque de prévisions ni de moyens."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2033",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Fin des *coupures* annoncée en 2033",
+      "dit": "Il promet qu'au terme de son mandat en 2033, le Bénin ne connaîtra plus de coupures d'électricité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Bénin | Ghana",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Baisse des *livraisons* du Ghana",
+      "dit": "Selon Bénin Web TV, les approvisionnements restent très sensibles à la baisse des livraisons ghanéennes."
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "accroches": [
+    "Les listes des étudiants boursiers béninois sont en ligne.",
+    "La liste des boursiers de 2026 est disponible en ligne.",
+    "Bénin : les listes des boursiers sont enfin publiées."
+  ],
+  "titre": "Bourses : les listes sont en ligne",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Les bourses *en ligne*",
+      "dit": "Les listes des étudiants boursiers pour l'année 2026-2027 sont en ligne depuis le 13 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "13 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Publication après les *recours*",
+      "dit": "Le ministère de l'Enseignement supérieur les a publiées après le travail de la commission chargée des contentieux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sept *documents* disponibles",
+      "dit": "Le communiqué officiel donne accès à sept documents, répartis par université, par école et par filière."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Parakou | Abomey-Calavi",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pour les *nouveaux* bacheliers",
+      "dit": "Il y a des fichiers pour les nouveaux bacheliers de l'Université de Parakou et de l'Université d'Abomey-Calavi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Consulter le site du *ministère*",
+      "dit": "Les étudiants les trouvent sur le site du ministère de l'Enseignement supérieur dans les actualités."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Hausse de la *bourse*",
+      "dit": "En Conseil des ministres le 2 septembre 2026, le gouvernement a annoncé une hausse de la bourse."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Jusqu'à 49 % de *hausse*",
+      "dit": "Cette augmentation peut atteindre quarante-neuf pour cent selon les filières à partir de la rentrée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "29 septembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un arrêté du 29 *septembre*",
+      "dit": "Les montants exacts sont fixés par un arrêté interministériel signé le 29 septembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Signé par trois *ministres*",
+      "dit": "Le texte porte la signature du ministre de l'Enseignement supérieur et du ministre de l'Économie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pour les étudiants à *l'étranger*",
+      "dit": "L'arrêté couvre aussi les étudiants béninois qui reçoivent une allocation pour étudier à l'étranger."
+    }
+  ]
+}

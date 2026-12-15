@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "50 000 FCFA par hectare ont été versés aux producteurs.",
+    "Le gouvernement vise huit tonnes de maïs à l'hectare.",
+    "Une aide agricole cible 2 000 producteurs de maïs."
+  ],
+  "titre": "Maïs au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "50 000 FCFA par *hectare*",
+      "dit": "50 000 FCFA par hectare ont été versés sur les comptes des producteurs de maïs au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "6 octobre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *bilan* publié le 6 octobre",
+      "dit": "C'est ce que révèle un bilan publié le 6 octobre 2026 par le gouvernement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Bénin",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une tournée dans dix *communes*",
+      "dit": "Ce bilan fait suite à une tournée menée dans dix communes du Sud du 29 septembre au 3 octobre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un programme de *productivité*",
+      "dit": "Cette aide s'inscrit dans le Programme de productivité agricole et de protection sociale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 septembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Autorisé le 2 *septembre*",
+      "dit": "Ce projet a été autorisé par le Conseil des ministres du 2 septembre dernier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un objectif de huit *tonnes*",
+      "dit": "L'objectif affiché est d'atteindre huit tonnes à l'hectare contre 1,5 tonne actuellement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une assurance *maladie*",
+      "dit": "Le programme prévoit aussi une assurance maladie pour jusqu'à six personnes par ménage."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La cotisation annuelle est *avancée*",
+      "dit": "La cotisation annuelle est avancée par le programme avant d'être remboursée par la production."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un état des cultures *satisfaisant*",
+      "dit": "Le ministère juge satisfaisant l'état des cultures visitées en octobre selon ses derniers rapports."
+    }
+  ]
+}
