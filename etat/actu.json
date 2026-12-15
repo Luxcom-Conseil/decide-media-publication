@@ -137,7 +137,15 @@
   "https://www.franceinfo.fr/elections/salaires-avantages-les-fonctionnaires-au-c-ur-de-la-campagne-presidentielle_8328075.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.franceinfo.fr/economie/l-etat-va-accorder-un-pret-de-quatre-millions-d-euros-a-l-entreprise-duralex_8327625.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-du-travail-et-de-la-sante-touche-par-une-cyberattaque-pas-de-vol-de-donnees-recense-a-ce-stade_8325921.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
-  "https://www.bfmtv.com/economie/emploi/video-marche-du-travail-un-acces-au-premier-emploi-toujours-difficile-pour-les-jeunes-diplomes_VN-202612130076.html"
+  "https://www.bfmtv.com/economie/emploi/video-marche-du-travail-un-acces-au-premier-emploi-toujours-difficile-pour-les-jeunes-diplomes_VN-202612130076.html",
+  "https://www.franceinfo.fr/economie/pouvoir-achat/c-est-notre-prime-de-survie-la-prime-de-noel-versee-a-2-3-millions-de-beneficiaires-des-ce-mardi_8330013.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-le-code-du-travail-francais-est-il-trop-long-par-rapport-au-suisse-comme-l-affirme-david-lisnard_8307717.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.bfmtv.com/economie/international/a-peine-0-013-de-sa-fortune-pour-ses-enfants-100-000-dollars-pour-son-restaurant-prefere-ou-pour-des-journalistes-comment-warren-buffett-a-decide-de-transmettre-ses-160-milliards-de-dollars_AN-202612150427.html",
+  "https://www.franceinfo.fr/replay-magazine/france-2/cash-investigation/cash-investigation-repreneurs-d-entreprises-un-business-qui-ne-connait-pas-la-crise_8302290.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/immobilier/les-ventes-immobilieres-freinees-par-la-hausse-des-taux-d-interet-en-2026-selon-les-notaires-de-france_8329926.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/societe/justice/la-federation-francaise-du-pret-a-porter-feminin-et-29-marques-portent-plainte-pour-abus-de-confiance-contre-l-ancien-proprietaire-du-bhv_8330121.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-reseau-de-laboratoirescerballiance-indique-avoir-ete-victime-d-une-fuite-de-donnees-a-cause-d-une-faille-de-securite_8328807.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
+  "https://www.franceinfo.fr/politique/comite-de-suivi-des-salaires-139-branches-sont-desormais-concernees-et-80-ouvrent-des-negociations-annonce-le-ministre-du-travail_8329869.html#xtor=RSS-3-%5Beconomie%5D"
  ],
  "journal": [
   {
@@ -1105,6 +1113,62 @@
    "code": "2b",
    "nom": "actu-2026-12-14-7-2b",
    "url": "https://www.bfmtv.com/economie/emploi/video-marche-du-travail-un-acces-au-premier-emploi-toujours-difficile-pour-les-jeunes-diplomes_VN-202612130076.html"
+  },
+  {
+   "jour": "2026-12-16",
+   "creneau": 0,
+   "code": "1b",
+   "nom": "actu-2026-12-16-0-1b",
+   "url": "https://www.franceinfo.fr/economie/pouvoir-achat/c-est-notre-prime-de-survie-la-prime-de-noel-versee-a-2-3-millions-de-beneficiaires-des-ce-mardi_8330013.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-16",
+   "creneau": 1,
+   "code": "1c",
+   "nom": "actu-2026-12-16-1-1c",
+   "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-le-code-du-travail-francais-est-il-trop-long-par-rapport-au-suisse-comme-l-affirme-david-lisnard_8307717.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-16",
+   "creneau": 2,
+   "code": "6c",
+   "nom": "actu-2026-12-16-2-6c",
+   "url": "https://www.bfmtv.com/economie/international/a-peine-0-013-de-sa-fortune-pour-ses-enfants-100-000-dollars-pour-son-restaurant-prefere-ou-pour-des-journalistes-comment-warren-buffett-a-decide-de-transmettre-ses-160-milliards-de-dollars_AN-202612150427.html"
+  },
+  {
+   "jour": "2026-12-16",
+   "creneau": 3,
+   "code": "5a",
+   "nom": "actu-2026-12-16-3-5a",
+   "url": "https://www.franceinfo.fr/replay-magazine/france-2/cash-investigation/cash-investigation-repreneurs-d-entreprises-un-business-qui-ne-connait-pas-la-crise_8302290.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-16",
+   "creneau": 4,
+   "code": "2b",
+   "nom": "actu-2026-12-16-4-2b",
+   "url": "https://www.franceinfo.fr/economie/immobilier/les-ventes-immobilieres-freinees-par-la-hausse-des-taux-d-interet-en-2026-selon-les-notaires-de-france_8329926.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-16",
+   "creneau": 5,
+   "code": "3b",
+   "nom": "actu-2026-12-16-5-3b",
+   "url": "https://www.franceinfo.fr/societe/justice/la-federation-francaise-du-pret-a-porter-feminin-et-29-marques-portent-plainte-pour-abus-de-confiance-contre-l-ancien-proprietaire-du-bhv_8330121.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-16",
+   "creneau": 6,
+   "code": "4c",
+   "nom": "actu-2026-12-16-6-4c",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-reseau-de-laboratoirescerballiance-indique-avoir-ete-victime-d-une-fuite-de-donnees-a-cause-d-une-faille-de-securite_8328807.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D"
+  },
+  {
+   "jour": "2026-12-16",
+   "creneau": 7,
+   "code": "2a",
+   "nom": "actu-2026-12-16-7-2a",
+   "url": "https://www.franceinfo.fr/politique/comite-de-suivi-des-salaires-139-branches-sont-desormais-concernees-et-80-ouvrent-des-negociations-annonce-le-ministre-du-travail_8329869.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ],
  "programmes": [
@@ -2208,6 +2272,27 @@
    "reseau": "youtube",
    "youtube": "t0_K6i76BfE",
    "heure": "2026-12-14T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-16",
+   "nom": "actu-2026-12-16-1-1c",
+   "reseau": "youtube",
+   "youtube": "KZ5J0dhy3Vo",
+   "heure": "2026-12-16T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-16",
+   "nom": "actu-2026-12-16-4-2b",
+   "reseau": "youtube",
+   "youtube": "FxqUQjitt7E",
+   "heure": "2026-12-16T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-16",
+   "nom": "actu-2026-12-16-6-4c",
+   "reseau": "youtube",
+   "youtube": "jqDNH7RSAFg",
+   "heure": "2026-12-16T19:30:00+01:00"
   }
  ]
 }
