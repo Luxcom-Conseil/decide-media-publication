@@ -2250,170 +2250,13 @@
       "formule": "Liste",
       "id": "20261215-1230",
       "legende": "3 choses que tu fais sans t'en rendre compte quand tu caches tes talents au travail.\n\nDieu nous donne des capacités uniques pour accomplir notre mission, pas pour les laisser de côté par peur du regard des autres.\n\nPrends un moment pour identifier un don que tu n'exploites pas encore dans ton milieu professionnel et cherche une façon simple de l'utiliser.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏✨\n\n#foi #travail #talent #developpementpersonnel #chretiens",
+      "media_id": "17959923258324691",
+      "publie_le": "2026-12-15T11:32:32+00:00",
       "quand": "2026-12-15T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Liste",
-            "texte": "3 choses que tu fais sans t'en rendre compte quand tu caches tes talents au travail."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Enterrer tes compétences au travail peut bloquer toute ta progression professionnelle."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que ta foi doit rester à la maison ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "foi",
-          "travail",
-          "talent",
-          "developpementpersonnel",
-          "chretiens"
-        ],
-        "legende": "3 choses que tu fais sans t'en rendre compte quand tu caches tes talents au travail.\n\nDieu nous donne des capacités uniques pour accomplir notre mission, pas pour les laisser de côté par peur du regard des autres.\n\nPrends un moment pour identifier un don que tu n'exploites pas encore dans ton milieu professionnel et cherche une façon simple de l'utiliser.\n\nEt toi, comment vis-tu ta foi au travail ? 🙏✨",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "3 choses que tu fais sans t'en rendre compte quand tu caches tes talents au travail.",
-            "ecran": "3 *choses* que tu fais sans t'en rendre compte",
-            "emoji": "3",
-            "recherche": "man stressed office",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est la troisième erreur que font beaucoup de salariés chrétiens.",
-            "ecran": "Et le pire, *c'est* la troisième.",
-            "emoji": "📈",
-            "recherche": "person working desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Premièrement, tu gardes tes capacités pour toi seul, par peur de te mettre en avant.",
-            "ecran": "Tu *gardes* tout pour toi.",
-            "emoji": "💼",
-            "recherche": "business meeting room",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxièmement, tu n'oses pas proposer de nouvelles idées en réunion par timidité.",
-            "ecran": "Tu *oses* pas proposer.",
-            "emoji": "🤫",
-            "recherche": "serious meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Troisièmement, tu fuis les nouvelles responsabilités en pensant que tu n'es pas capable.",
-            "ecran": "Tu *fuis* les responsabilités.",
-            "emoji": "😨",
-            "recherche": "worried worker",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Dieu confie des capacités pour qu'on les fasse fructifier, pas pour les enterrer par peur.",
-            "ecran": "Dieu *confie* des capacités.",
-            "emoji": "💡",
-            "recherche": "light bulb office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Matthieu 25.21 : Son maître lui dit: C'est bien, bon et fidèle serviteur.",
-            "ecran": "Matthieu *25.21* : Son maître lui dit...",
-            "emoji": "📖",
-            "recherche": "reading bible",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu as été fidèle en peu de chose, je te confierai beaucoup, entre dans la joie de ton maître.",
-            "ecran": "Tu as été *fidèle* en peu.",
-            "emoji": "🤝",
-            "recherche": "handshake office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici l'astuce pour changer cela dès aujourd'hui dans ton travail au quotidien.",
-            "ecran": "Note un *don* caché.",
-            "emoji": "✍️",
-            "recherche": "writing notebook",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Note un don que tu n'utilises pas au travail et trouve une occasion concrète.",
-            "ecran": "Trouve une *occasion*.",
-            "emoji": "🔍",
-            "recherche": "searching files",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trouve une occasion concrète de t'en servir dès ce mois-ci avec tes collègues.",
-            "ecran": "Sers-t'en *ce* mois-ci.",
-            "emoji": "🚀",
-            "recherche": "team success",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Dieu confie des capacités pour qu'on les fasse fructifier, pas pour les enterrer par peur.",
-            "ecran": "Fais *fructifier* tes talents.",
-            "emoji": "✅",
-            "recherche": "confident worker",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La parabole des talents"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "bible_talents",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dg97V-QTJsz/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-06/20261213-1830.mp4"
     },
     {
@@ -7527,6 +7370,13 @@
       "media_id": "18163486855446586",
       "sujet": "bible_fourmi",
       "url": "https://www.instagram.com/reel/Dg8Q56QiI0q/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-15",
+      "media_id": "17959923258324691",
+      "sujet": "bible_talents",
+      "url": "https://www.instagram.com/reel/Dg97V-QTJsz/"
     }
   ]
 }
