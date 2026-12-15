@@ -5921,6 +5921,407 @@
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261221-1230-r.mp4"
     },
     {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-15/20261221-1830.jpg",
+      "format": "long",
+      "formule": "Contre-pied",
+      "id": "20261221-1830",
+      "legende": "Tu crois que tu avais tout prédit ? C'est l'inverse.\n\nAprès un échec au travail, on a tous déjà dit ou entendu « je le savais ». C'est le biais rétrospectif : une fois le résultat connu, notre cerveau modifie nos souvenirs pour nous faire croire qu'on avait tout deviné dès le départ.\n\nLe problème ? Cela nous empêche d'apprendre de nos erreurs et d'évaluer correctement nos choix passés.\n\nLa solution est simple : avant de lancer un projet, note tes prédictions sur un carnet. Une fois terminé, relis ce que tu avais écrit pour mesurer objectivement ton jugement.\n\nÇa t'arrive souvent d'entendre « je le savais » au bureau ?\n\n#psychologie #travail #entreprise #productivite #cerveau",
+      "quand": "2026-12-21T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que tu avais tout prédit ? C'est l'inverse."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce réflexe après chaque réunion te fait passer pour un faux."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de dire « je le savais » au travail tant que tu n'as pas vu ça."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "entreprise",
+          "productivite",
+          "cerveau"
+        ],
+        "legende": "Tu crois que tu avais tout prédit ? C'est l'inverse.\n\nAprès un échec au travail, on a tous déjà dit ou entendu « je le savais ». C'est le biais rétrospectif : une fois le résultat connu, notre cerveau modifie nos souvenirs pour nous faire croire qu'on avait tout deviné dès le départ.\n\nLe problème ? Cela nous empêche d'apprendre de nos erreurs et d'évaluer correctement nos choix passés.\n\nLa solution est simple : avant de lancer un projet, note tes prédictions sur un carnet. Une fois terminé, relis ce que tu avais écrit pour mesurer objectivement ton jugement.\n\nÇa t'arrive souvent d'entendre « je le savais » au bureau ?",
+        "question": "Ça t'arrive souvent d'entendre « je le savais » au bureau ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu crois vraiment que tu avais tout prédit au bureau ? C'est l'inverse.",
+            "ecran": "Tu *crois* avoir tout prédit ?",
+            "emoji": "🤯",
+            "recherche": "office worker confused face",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce que tu dis à tes collègues juste après l'échec d'un projet.",
+            "ecran": "Le pire *arrive* juste après...",
+            "emoji": "😏",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau te piège avec ce qu'on appelle le biais rétrospectif.",
+            "ecran": "Le *biais* rétrospectif",
+            "emoji": "🧠",
+            "recherche": "human brain glowing animation",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Une fois le résultat connu, tu es persuadé que tu l'avais vu venir depuis le début.",
+            "ecran": "« Je le *savais* déjà ! »",
+            "emoji": "💬",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un projet plante ? Tu lances direct au café : « Je le savais, c'était sûr ! »",
+            "ecran": "Le dossier *raté*",
+            "emoji": "📁",
+            "recherche": "people chatting office coffee",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourtant, pendant la réunion de lancement, tu n'as absolument rien dit du tout.",
+            "ecran": "Tes *collègues* s'énervent",
+            "emoji": "👥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un client annule son contrat et tu te dis immédiatement que c'était évidents.",
+            "ecran": "Le client *annule*",
+            "emoji": "📧",
+            "recherche": "upset worker looking computer screen",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En réalité, ton cerveau réécrit tes souvenirs pour te donner l'impression d'être devin.",
+            "ecran": "Réécriture *du* passé",
+            "emoji": "🔮",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce réflexe t'empêche d'analyser tes vraies erreurs et d'apprendre pour la suite.",
+            "ecran": "Bloque *tes* progrès",
+            "emoji": "🚫",
+            "recherche": "frustrated worker typing keyboard",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, il existe une astuce toute simple en trois étapes pour corriger ça.",
+            "ecran": "Parade : 1. Note tout | 2. Relis après | 3. Analyse",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Avant chaque décision importante, écris noir sur blanc ce que tu prévois.",
+            "ecran": "Un. *Note* tes prédictions",
+            "emoji": "1️⃣",
+            "recherche": "hand writing notebook office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Une fois le projet fini, reprends ton papier pour comparer avec la réalité.",
+            "ecran": "Deux. *Vérifie* plus tard",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Regarde avec honnêteté si tu avais vraiment raison ou si tu te trompais.",
+            "ecran": "Trois. *Sois* honnête",
+            "emoji": "3️⃣",
+            "recherche": "thinking business person",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et quand un collègue te dit « je le savais », demande-lui ce qu'il avait proposé.",
+            "ecran": "Face aux *collègues*",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Écris tes prédictions avant d'agir pour mesurer la vérité.",
+            "ecran": "Écris tes prédictions *avant* d'agir pour mesurer la vérité.",
+            "emoji": "🎯",
+            "recherche": "confident professional smiling desk",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le biais rétrospectif au travail"
+      },
+      "statut": "programme",
+      "sujet": "recul_retrospectif",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-15/20261221-1830.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-15/20261221-2100.jpg",
+      "format": "long",
+      "formule": "Révélation",
+      "id": "20261221-2100",
+      "legende": "Ce petit réflexe de pensée te coûte plus d'amis que tu ne le crois.\n\nNous avons tous tendance à croire que nos goûts, nos choix et nos opinions sont partagés par la majorité. C'est ce qu'on appelle l'effet de faux consensus. Ton cerveau prend tes proches comme référence et en fait une généralité.\n\nPour éviter de créer des tensions inutiles au travail ou à la maison, prends l'habitude de tester tes certitudes. Avant d'affirmer une idée, demande l'avis de personnes qui ont des parcours complètement différents du tien.\n\nT'est-il déjà arrivé d'être convaincu que tout le monde était d'accord avec toi ?\n\n#psychologie #biaiscognitif #communication #développementpersonnel #relations",
+      "quand": "2026-12-21T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe de pensée te coûte plus d'amis que tu ne crois."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Imposer tes idées au travail peut détruire ta carrière sans que tu le saches."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête d'affirmer que tout le monde est d'accord tant que tu n'as pas vu ça."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "biaiscognitif",
+          "communication",
+          "développementpersonnel",
+          "relations"
+        ],
+        "legende": "Ce petit réflexe de pensée te coûte plus d'amis que tu ne le crois.\n\nNous avons tous tendance à croire que nos goûts, nos choix et nos opinions sont partagés par la majorité. C'est ce qu'on appelle l'effet de faux consensus. Ton cerveau prend tes proches comme référence et en fait une généralité.\n\nPour éviter de créer des tensions inutiles au travail ou à la maison, prends l'habitude de tester tes certitudes. Avant d'affirmer une idée, demande l'avis de personnes qui ont des parcours complètement différents du tien.\n\nT'est-il déjà arrivé d'être convaincu que tout le monde était d'accord avec toi ?",
+        "question": "T'est-il déjà arrivé d'être convaincu que tout le monde était d'accord avec toi ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce petit réflexe de pensée te coûte plus d'amis que tu ne le crois.",
+            "ecran": "Ce *réflexe* te coûte tes amis",
+            "emoji": "😱",
+            "recherche": "stressed person looking at phone",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est qu'on le fait tous au bureau comme en famille.",
+            "ecran": "Le pire piège *social*",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce piège psychologique s'appelle l'effet de faux consensus.",
+            "ecran": "L'effet de *faux consensus*",
+            "emoji": "🧠",
+            "recherche": "brain animation thinking",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est quand tu es persuadé que la majorité des gens partage tes opinions.",
+            "ecran": "Tout le monde *pense* comme toi ?",
+            "emoji": "🗣️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses que tout le monde trouve ce trajet en métro insupportable.",
+            "ecran": "Dans les *transports*",
+            "emoji": "🚗",
+            "recherche": "person subway commuters",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu commandes pour le groupe en disant que tout le monde adore ça.",
+            "ecran": "Au *restaurant*",
+            "emoji": "🍕",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu affirmes que c'est évidents que l'équipe préfère telle option.",
+            "ecran": "En réunion de *travail*",
+            "emoji": "💼",
+            "recherche": "office meeting debate",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Ton avis",
+            "b": "Autre avis",
+            "dit": "Ton cerveau surestime toujours le nombre de personnes d'accord avec toi.",
+            "ecran": "Ce que tu *crois* vs la *réalité*",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourquoi ? Parce qu'on fréquente surtout des gens qui nous ressemblent.",
+            "ecran": "Pourquoi ton *cerveau* fait ça ?",
+            "emoji": "🔍",
+            "recherche": "friends talking coffee shop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Résultat, tu prends ton entourage restreint pour la norme générale.",
+            "ecran": "Une fausse *réalité*",
+            "emoji": "❌",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour éviter de froisser ton entourage ou tes collègues, applique ceci.",
+            "ecran": "Comment sortir du *piège* ?",
+            "emoji": "🎯",
+            "recherche": "man thinking thoughtful",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un, arrête de dire tout le monde pense que. Deux, pose des questions ouvertes.",
+            "ecran": "Méthode : 1. Stopper | 2. Questionner | 3. Écouter",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois, va demander l'avis à des personnes très différentes de toi.",
+            "ecran": "Demande aux *autres*",
+            "emoji": "🌍",
+            "recherche": "diverse group discussion",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton avis est une perspective, pas une vérité absolue.",
+            "ecran": "Ton avis n'est pas la *norme*",
+            "emoji": "📌",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'effet de faux consensus"
+      },
+      "statut": "programme",
+      "sujet": "faux_consensus",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-15/20261221-2100.mp4"
+    },
+    {
       "angle": "",
       "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-10/20261216-2100.jpg",
       "format": "long",
