@@ -1,0 +1,171 @@
+{
+  "accroches": [
+    "Les transactions jusqu'à 8 000 FCFA sont gratuites sur PI-SPI.",
+    "La plateforme PI-SPI enregistre 250 000 opérations par jour.",
+    "Le réseau PI-SPI a cumulé 13 milliards FCFA en un mois."
+  ],
+  "titre": "Paiements PI-SPI : gratuité sous 8 000 FCFA",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Les transactions de *8 000 FCFA* sont gratuites",
+      "dit": "Les transactions d'un montant inférieur ou égal à 8 000 FCFA sont gratuites sur PI-SPI."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Ces transferts font *60 %* des opérations",
+      "dit": "Ces opérations de moins de 8 000 FCFA représentent 60 % du total enregistré selon Burkina24."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Un avis entré en *vigueur* le 2 novembre",
+      "dit": "Ce bilan intervient un mois après l'entrée en vigueur d'un avis de la BCEAO sur la monnaie électronique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "250 000 par jour",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Environ *250 000* opérations chaque jour",
+      "dit": "La plateforme enregistre en moyenne environ 250 000 opérations par jour selon la Banque centrale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "13 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *13 milliards* FCFA cumulés",
+      "dit": "Le montant cumulé dépasse 13 milliards FCFA au 2 décembre 2026 d'après le communiqué officiel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Burkina Faso",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le réseau compte *175* participants",
+      "dit": "Le réseau PI-SPI compte désormais 175 participants entre banques et institutions de microfinance."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les services touchent *8 pays* de l'UEMOA",
+      "dit": "De son côté, ce service s'adresse aux populations des huit pays membres de l'UEMOA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *65 millions* de citoyens visés",
+      "dit": "Selon la Banque centrale, cet espace rassemble plus de 65 millions de citoyens au total."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une opération pour *260 personnes*",
+      "dit": "Cela fait environ une opération quotidienne pour 260 personnes dans la zone concernée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "8 000 FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le barème *au-delà* n'est pas précisé",
+      "dit": "Le communiqué de la Banque centrale publié le 4 décembre 2026 ne donne pas le barème au-delà de 8 000 FCFA."
+    }
+  ]
+}

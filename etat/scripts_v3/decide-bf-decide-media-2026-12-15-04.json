@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "3 points de vente fermés au Burkina Faso en décembre 2026.",
+    "Trois points de vente ont fermé après un contrôle récent.",
+    "La direction régionale a fermé trois points de vente."
+  ],
+  "titre": "Koulsé : 3 points de vente fermés",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Burkina Faso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "3 points de *vente* fermés",
+      "dit": "Trois points de vente ont été fermés immédiatement après une opération de contrôle au Burkina Faso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "6 au 12 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Contrôle du *6 au 12* décembre",
+      "dit": "Cette mission a été menée du 6 au 12 décembre 2026 par la direction régionale de l'industrie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de cent *points* contrôlés",
+      "dit": "Plus d'une centaine de points de vente de produits de grande consommation ont été inspectés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Intervention dans *plusieurs* communes",
+      "dit": "L'opération s'est déroulée dans plusieurs communes de la région, notamment à Yilou et Guibaré."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Contrôles à *Tikaré* et Malou",
+      "dit": "Les équipes sont également intervenues dans les communes de Tikaré et de Malou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Appui de la *police*",
+      "dit": "Cette descente sur le terrain a bénéficié de l'appui de la Compagnie républicaine de sécurité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Défaut d'*affichage* des prix",
+      "dit": "Parmi les manquements relevés figurent le défaut d'affichage des prix des articles."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Produits *impropres* à la vente",
+      "dit": "Les agents ont aussi constaté la vente de produits impropres à la consommation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Contrevenants *interpellés* et sanctionnés",
+      "dit": "Des quantités importantes de marchandises ont été retirées et les contrevenants interpellés."
+    }
+  ]
+}

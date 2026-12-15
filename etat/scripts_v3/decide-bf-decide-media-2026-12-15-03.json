@@ -1,0 +1,156 @@
+{
+  "accroches": [
+    "Le Ghana a coupé 150 MW d'électricité vers le Burkina.",
+    "Les exportations d'électricité du Ghana ont chuté de 89 %.",
+    "Le Ghana a réduit à zéro ses ventes d'électricité au Togo."
+  ],
+  "titre": "Le Ghana coupe son électricité aux voisins",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Le Ghana *coupe* 150 MW au Burkina",
+      "dit": "Le Ghana a ramené de 150 MW à zéro ses exportations d'électricité vers la SONABEL au Burkina."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "8 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une décision *rendue* publique en décembre",
+      "dit": "Cette décision a été rendue publique le 8 décembre 2026 par le ministère ghanéen de l'Énergie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le Ghana *manque* d'électricité",
+      "dit": "Selon la même source, le pays prévoyait un déficit de 331 MW aux heures de pointe dès le 2 décembre."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Togo",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le Bénin et Togo *touchés*",
+      "dit": "Le Burkina n'est pas le seul pays concerné par cette interruption d'approvisionnement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Livraisons à *zéro* pour la CEB",
+      "dit": "Les livraisons à la Communauté électrique du Bénin, pour le Bénin et le Togo, sont aussi passées à zéro."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Compagnie ivoirienne d'électricité",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "La Côte d'Ivoire *impactée*",
+      "dit": "De leur côté, les livraisons à la Compagnie ivoirienne d'électricité sont passées de 90 MW à 40 MW."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "370 MW",
+        "apres": "40 MW",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *chute* globale de 89 %",
+      "dit": "Au total, les exportations prévues vers la région ont chuté de 370 MW à 40 MW, soit 89 % de baisse."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1 à 2 semaines",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *travaux* de maintenance en cours",
+      "dit": "Le ministère ghanéen indique que des travaux sur plusieurs centrales doivent durer une à deux semaines."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Jusqu'à 600 MW *espérés*",
+      "dit": "La fin du chantier permettrait d'ajouter entre 500 MW et 600 MW de capacité à la production."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Reprise *progressive* annoncée par le média",
+      "dit": "Selon le média Wakat Séra, les exportations d'électricité du Ghana devraient reprendre de manière progressive."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "SONABEL",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Aucun *détail* sur la SONABEL",
+      "dit": "Aucune source ne précise pour l'instant comment la SONABEL compense cette perte d'énergie au Burkina."
+    }
+  ]
+}

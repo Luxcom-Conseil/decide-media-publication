@@ -1,0 +1,178 @@
+{
+  "accroches": [
+    "Les dépenses d'énergie de l'État burkinabè ont atteint 22,78 milliards FCFA.",
+    "La santé concentre 26 % des dépenses d'énergie de l'État burkinabè.",
+    "Le coût des combustibles consommés en 2025 s'élève à 64 milliards FCFA."
+  ],
+  "titre": "Facture d'électricité de l'État au Burkina",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "L'énergie de l'État *coûte* 22,78 milliards",
+      "dit": "Les dépenses énergétiques de l'État burkinabè ont atteint 22,78 milliards de FCFA au cours de l'année 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "En 2020 la facture *était* 19 milliards",
+      "dit": "En 2020, ces mêmes factures d'électricité s'élevaient à 19 milliards de FCFA selon le ministère de l'Énergie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "14 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le ministère *réunit* son conseil d'administration",
+      "dit": "Ce chiffre a été rappelé le lundi 14 décembre 2026 lors du conseil d'administration du secteur ministériel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La santé *représente* 26 % du total",
+      "dit": "Selon le journal Sidwaya, quatre secteurs concentrent près de 54 % de la consommation d'énergie de l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le secteur *santé* arrive en tête",
+      "dit": "Le secteur de la santé arrive en première position des dépenses publiques avec 26 % du total consommé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Burkina Faso",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'État *importe* 48 % de son énergie",
+      "dit": "Dans le même temps, le Burkina Faso importe 48 % de l'énergie consommée sur l'ensemble du territoire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "64 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Combustibles *64 milliards* FCFA en 2025",
+      "dit": "Le coût des combustibles consommés en 2025 pour la production thermique est estimé à 64 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 96,16 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Subvention *SONABEL* de 96,16 milliards",
+      "dit": "De son côté, la subvention globale accordée par l'État à la SONABEL dépasse 96,16 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "- 4,66 millions",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Économie *4,66 millions* à l'école",
+      "dit": "Changer 140 climatiseurs à l'École de santé publique a réduit la facture de 4,66 millions FCFA en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "D'ici 2028",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Auditer *tous* les bâtiments publics",
+      "dit": "La direction générale de l'Énergie préconise l'audit de tous les bâtiments administratifs d'ici 2028."
+    }
+  ]
+}
