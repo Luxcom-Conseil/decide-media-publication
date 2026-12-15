@@ -1,0 +1,170 @@
+{
+  "accroches": [
+    "Au Kenya l'inflation est montée à 7,6 % en novembre 2026.",
+    "Au Kenya le taux directeur est maintenu à 8,75 % malgré l'inflation.",
+    "Au Kenya la hausse des prix dépasse la cible de 7,5 %."
+  ],
+  "titre": "Kenya : taux directeur figé et hausse des prix",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Au Kenya, l'inflation monte à 7,6 %",
+      "dit": "Au Kenya, l'inflation est montée à 7,6 % en novembre 2026."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Central Bank of Kenya",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Taux *maintenu* à 8,75 %",
+      "dit": "Le 9 décembre, la Banque centrale du Kenya a pourtant maintenu son taux directeur à 8,75 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'inflation *augmente* en novembre",
+      "dit": "Selon Kenyans.co.ke, l'inflation est passée de 7,3 % en octobre à 7,6 % en novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *cible* de 7,5 % dépassée",
+      "dit": "Ce niveau dépasse la limite haute fixée par la banque centrale, qui était de 7,5 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Cherté du *lait* et du maïs",
+      "dit": "Le comité explique cette hausse par le coût du lait, du maïs et des vols internationaux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Retour sous *contrôle* espéré",
+      "dit": "La banque s'attend à un retour rapide dans la cible, sans préciser de date exacte."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le *crédit* privé progresse",
+      "dit": "Le crédit au secteur privé s'est accéléré, passant de 9,5 % en octobre à 10,6 % en novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*Croissance* de 5,0 % en 2026",
+      "dit": "L'économie a progressé de 5,1 % au premier semestre 2026, avec une prévision de 5,0 % sur l'année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Prévision de *5,3 %* pour 2027",
+      "dit": "Pour 2027, la banque centrale mise sur une accélération de la croissance à 5,3 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "8 300 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "8 300 milliards FCFA de *réserves*",
+      "dit": "Les réserves de change atteignent 13,6 milliards de dollars, soit 8 300 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "février 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prochaine *réunion* en février 2027",
+      "dit": "Elles permettent au pays de couvrir 5,34 mois d'importations avant la réunion de février 2027."
+    }
+  ]
+}

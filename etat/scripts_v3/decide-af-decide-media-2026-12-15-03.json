@@ -1,0 +1,184 @@
+{
+  "accroches": [
+    "Le Cameroun a emprunté 360,8 milliards FCFA sur 15 ans.",
+    "Le Cameroun lève 550 millions d'euros sur les marchés.",
+    "Le Cameroun boucle un emprunt de 360,8 milliards FCFA."
+  ],
+  "titre": "Cameroun : emprunt de 360,8 milliards",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Le Cameroun *emprunte* 360,8 milliards FCFA",
+      "dit": "Le Cameroun a emprunté 360,8 milliards FCFA sur 15 ans."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un emprunt de *550 millions* d'euros",
+      "dit": "Selon Sika Finance, ce montant correspond à une levée de 550 millions d'euros."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "8,875",
+        "apres": "5,61",
+        "montant": null,
+        "a": "Janvier",
+        "b": "Dernier",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Un taux d'intérêt fixé à *5,61 %*",
+      "dit": "Le taux d'intérêt est de 5,61 %, contre 8,875 % lors de la levée de janvier."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Banque africaine de développement",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Garantie par la *BAD*",
+      "dit": "La Banque africaine de développement apporte une garantie partielle sur cette opération."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une couverture de *85 %*",
+      "dit": "Cette couverture atteint 466 millions d'euros, soit près de 85 % de la somme."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ministère des Finances du Cameroun",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Objectif : *allonger* la dette",
+      "dit": "Selon le ministère des Finances, le but est d'optimiser le coût et la durée de la dette."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 janvier 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Déjà *415 milliards* en janvier",
+      "dit": "Le 30 janvier 2026, le pays avait déjà emprunté 750 millions de dollars à Londres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "170 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un placement de *170 milliards* FCFA",
+      "dit": "En octobre, un placement complémentaire avait apporté environ 170 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "998 800 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Total de *998,8 milliards* mobilisés",
+      "dit": "Au total, les ressources extérieures levées cette année atteignent 998,8 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "21 janvier 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un plafond de *1 000 milliards*",
+      "dit": "Ce programme de financement extérieur avait été autorisé par décret le 21 janvier 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 650 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Emprunts prévus : *1 650 milliards*",
+      "dit": "L'ensemble des emprunts prévus par l'État cette année s'élève à 1 650 milliards FCFA."
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "accroches": [
+    "En RD Congo, 4 178 ménages sont déjà raccordés à l'électricité.",
+    "En RD Congo, 23 ouvrages électriques sont achevés en zone rurale.",
+    "En RD Congo, 21,5 milliards FCFA sont prévus pour l'électricité rurale."
+  ],
+  "titre": "Électricité rurale en RD Congo",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Kinshasa",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "En RDC, 4 178 *ménages* raccordés",
+      "dit": "En RD Congo, 4 178 ménages sont déjà raccordés à l'électricité grâce aux 23 ouvrages achevés par l'ANSER."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Kinshasa",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Bilan *présenté* le 11 décembre 2026",
+      "dit": "Le bilan de cette agence pour l'énergie rurale a été présenté le 11 décembre 2026 à Kinshasa."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "75 ouvrages",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "75 *ouvrages* lancés en RDC",
+      "dit": "Au total, l'agence a lancé 75 ouvrages pour une capacité de 43,35 mégawatts dans le pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "21,5 milliards FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "21,5 *milliards* FCFA prévus",
+      "dit": "Pour 2027, l'ANSER prévoit de mobiliser environ 21,5 milliards FCFA de subventions via le Fonds Mwinda."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "8,66 *milliards* FCFA détaillés",
+      "dit": "Selon Financial Afrik, les montants détaillés ne totalisent toutefois qu'environ 8,66 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1,65 milliard FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "1,65 *milliard* FCFA financé",
+      "dit": "Un partenariat avec le GEAPP finance dix entreprises à hauteur de 1,65 milliard FCFA environ."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "291 016 ménages",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "291 016 *ménages* visés",
+      "dit": "Ce projet spécifique vise à raccorder un total de 291 016 ménages dans plusieurs régions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Projets à *Dilolo* et Nioki",
+      "dit": "À Dilolo, quatre mini-réseaux solaires ciblent 10 519 ménages, et celui de Nioki prévoit 10 000 foyers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Lubilanji I et *Mbankana 1*",
+      "dit": "À Mbuji-Mayi, la centrale de Lubilanji I vise 70 000 ménages, et Mbankana 1 à Kinshasa 30 000 foyers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Statut des *projets* non précisé",
+      "dit": "Le journal Financial Afrik précise qu'on ne sait pas si ces projets sont en service ou prévus."
+    }
+  ]
+}
