@@ -2266,203 +2266,13 @@
       "formule": "Enjeu",
       "id": "20261215-1830",
       "legende": "Être trop sûr de toi au travail peut détruire ta carrière.\n\nQuand on débute sur un sujet ou dans un nouveau poste, notre cerveau nous fait croire qu'on maîtrise tout. C'est l'effet Dunning-Kruger. En réalité, plus on apprend, plus on réalise l'immensité de ce qu'on ignore.\n\nPour éviter cette erreur au bureau, garde cette règle simple : plus tu te sens certain d'avoir raison sur un sujet nouveau, plus tu dois consulter un collègue expérimenté.\n\nAs-tu déjà remarqué cette fausse confiance chez toi ou chez un collègue ?\n\n#psychologie #travail #entreprise #carrieres #developpementpersonnel",
+      "media_id": "18363116893217678",
+      "publie_le": "2026-12-15T17:32:57+00:00",
       "quand": "2026-12-15T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Enjeu",
-            "texte": "Être trop sûr de toi au travail peut détruire ta carrière."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit manque d'humilité au bureau te coûte ton avenir."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois tout maîtriser au travail ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "entreprise",
-          "carrieres",
-          "developpementpersonnel"
-        ],
-        "legende": "Être trop sûr de toi au travail peut détruire ta carrière.\n\nQuand on débute sur un sujet ou dans un nouveau poste, notre cerveau nous fait croire qu'on maîtrise tout. C'est l'effet Dunning-Kruger. En réalité, plus on apprend, plus on réalise l'immensité de ce qu'on ignore.\n\nPour éviter cette erreur au bureau, garde cette règle simple : plus tu te sens certain d'avoir raison sur un sujet nouveau, plus tu dois consulter un collègue expérimenté.\n\nAs-tu déjà remarqué cette fausse confiance chez toi ou chez un collègue ?",
-        "question": "As-tu déjà remarqué cette fausse confiance chez toi ou chez un collègue ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Être trop sûr de toi au travail peut détruire ta carrière.",
-            "ecran": "Trop *sûr* de toi ?",
-            "emoji": "🚨",
-            "recherche": "stressed businessman office",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est qu'on tombe tous dans ce piège sans le savoir.",
-            "ecran": "Le *danger* caché",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce mécanisme psychologique s'appelle l'effet Dunning-Kruger.",
-            "ecran": "L'effet *Dunning-Kruger*",
-            "emoji": "🧠",
-            "recherche": "brain animation concept",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand tu débutes sur un sujet, ta confiance grimpe très vite en flèche.",
-            "ecran": "Confiance vs *Compétence*",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu lances un projet au bureau après deux jours de recherche.",
-            "ecran": "Un nouveau *projet*",
-            "emoji": "💻",
-            "recherche": "man working laptop office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu donnes ton avis avec assurance en réunion devant ton équipe.",
-            "ecran": "Tu penses tout *savoir*",
-            "emoji": "🗣️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau te piège car tu n'as pas conscience de ce que tu ignores.",
-            "ecran": "Ce qu'on ne *voit* pas",
-            "emoji": "🙈",
-            "recherche": "confused employee meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Débutant",
-            "b": "Expert",
-            "dit": "À l'inverse, un collègue expérimenté doute souvent beaucoup plus.",
-            "ecran": "Débutant vs *Expert*",
-            "emoji": "⚖️",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 3,
-            "valeur_b": 1
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Plus on en sait, plus on voit toute la complexité des choses.",
-            "ecran": "Les experts *doutent*",
-            "emoji": "🤐",
-            "recherche": "thinking professional portrait",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Heureusement, il existe une méthode simple pour ne plus te faire piéger.",
-            "ecran": "Comment *l'éviter* ?",
-            "emoji": "🛑",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici les trois étapes pour protéger ta carrière au quotidien.",
-            "ecran": "L'astuce : Douter | Demander l'avis | Valider",
-            "emoji": "💡",
-            "recherche": "checklist notebook work",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Quand tu te sens ultra confiant, prends du recul immédiatement.",
-            "ecran": "Étape *Un*",
-            "emoji": "1️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Va poser des questions à un collègue senior sur le sujet.",
-            "ecran": "Étape *Deux*",
-            "emoji": "2️⃣",
-            "recherche": "two colleagues talking corporate",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Écoute ses retours sans chercher à te justifier tout de suite.",
-            "ecran": "Étape *Trois*",
-            "emoji": "3️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Moins tu en sais, plus tu es sûr de toi.",
-            "ecran": "Moins tu en sais, plus tu es sûr de toi.",
-            "emoji": "🎯",
-            "recherche": "wise businessman wisdom",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'effet Dunning-Kruger"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "dunning_kruger",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dg-kll9h2tH/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261215-1830.mp4"
     },
     {
@@ -7377,6 +7187,13 @@
       "media_id": "17959923258324691",
       "sujet": "bible_talents",
       "url": "https://www.instagram.com/reel/Dg97V-QTJsz/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-15",
+      "media_id": "18363116893217678",
+      "sujet": "dunning_kruger",
+      "url": "https://www.instagram.com/reel/Dg-kll9h2tH/"
     }
   ]
 }
