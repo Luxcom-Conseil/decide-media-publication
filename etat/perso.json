@@ -5832,6 +5832,395 @@
       "sujet": "dissonance",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-16/20261222-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-16/20261223-1230.jpg",
+      "format": "long",
+      "formule": "Ordre",
+      "id": "20261223-1230",
+      "legende": "Arrête de donner des ordres directs à tes collègues au travail.\n\nQuand on essaie d'imposer une idée ou une tâche au bureau, le cerveau de notre interlocuteur perçoit une menace pour sa liberté. C'est ce qu'on appelle la réactance : un réflexe inconscient qui pousse à résister ou à faire l'inverse.\n\nPour obtenir l'accord de tes collaborateurs, ne leur force pas la main. Propose tes idées sous forme d'options et laisse-leur toujours un choix réel.\n\nAs-tu déjà remarqué cette réaction chez tes collègues ?\n\n#psychologie #travail #management #communication #entreprise",
+      "quand": "2026-12-23T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de donner des ordres directs à tes collègues au travail."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Cette habitude au bureau peut détruire l'esprit de ton équipe."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois qu'imposer tes idées te fait respecter au bureau ?"
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "management",
+          "communication",
+          "entreprise"
+        ],
+        "legende": "Arrête de donner des ordres directs à tes collègues au travail.\n\nQuand on essaie d'imposer une idée ou une tâche au bureau, le cerveau de notre interlocuteur perçoit une menace pour sa liberté. C'est ce qu'on appelle la réactance : un réflexe inconscient qui pousse à résister ou à faire l'inverse.\n\nPour obtenir l'accord de tes collaborateurs, ne leur force pas la main. Propose tes idées sous forme d'options et laisse-leur toujours un choix réel.\n\nAs-tu déjà remarqué cette réaction chez tes collègues ?",
+        "question": "As-tu déjà remarqué cette réaction chez tes collègues ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Arrête de donner des ordres directs à tes collègues au travail.",
+            "ecran": "*Arrête* de donner des ordres",
+            "emoji": "🛑",
+            "recherche": "angry boss office",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses gagner du temps, mais tu obtiens exactement le résultat inverse.",
+            "ecran": "Tu *bloques* ton équipe",
+            "emoji": "⚠️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En psychologie, ce blocage automatique s'appelle la réactance.",
+            "ecran": "La *réactance* psychologique",
+            "emoji": "🧠",
+            "recherche": "man thinking desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand une personne sent qu'on lui retire sa liberté d'action...",
+            "ecran": "Liberté *menacée*",
+            "emoji": "🔒",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Son cerveau se met en alerte et veut faire exactement l'inverse.",
+            "ecran": "Envie de *résister*",
+            "emoji": "🔥",
+            "recherche": "frustrated worker laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu dis à un collègue : Envoie-moi ce dossier avant midi.",
+            "ecran": "Fais ce *dossier* !",
+            "emoji": "💼",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Même s'il est d'accord, il va traîner les pieds sans savoir pourquoi.",
+            "ecran": "Réaction *inconsciente*",
+            "emoji": "⌛",
+            "recherche": "stressed employee clock",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu imposes une nouvelle méthode en réunion sans consulter l'équipe.",
+            "ecran": "Il faut *changer* !",
+            "emoji": "🗣️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Résultat : tout le monde critique le projet avant même d'essayer.",
+            "ecran": "Rejet *immédiat*",
+            "emoji": "❌",
+            "recherche": "people arguing meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, il existe une astuce très simple pour éviter ce piège.",
+            "ecran": "La *solution* simple",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour convaincre au lieu de forcer, applique ces deux étapes concrètes.",
+            "ecran": "Convaincre sans imposer : 1. Propose | 2. Laisse le choix",
+            "emoji": "📋",
+            "recherche": "colleagues talking happy",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Propose au lieu d'imposer. Présente ton idée comme une option.",
+            "ecran": "Étape 1 : *Proposer*",
+            "emoji": "1️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Laisse toujours une marge de manœuvre à ton interlocuteur.",
+            "ecran": "Étape 2 : *Le choix*",
+            "emoji": "2️⃣",
+            "recherche": "two business options",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dis plutôt : On a deux options pour ce projet, tu préfères laquelle ?",
+            "ecran": "Exemple *gagnant*",
+            "emoji": "💬",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Offre du choix pour obtenir l'adhésion.",
+            "ecran": "Offre du *choix* pour obtenir l'adhésion.",
+            "emoji": "🎯",
+            "recherche": "confident businessman smile",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La réactance au travail"
+      },
+      "statut": "programme",
+      "sujet": "reactance",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-16/20261223-1230.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-16/20261223-1830.jpg",
+      "format": "long",
+      "formule": "Démasquer",
+      "id": "20261223-1830",
+      "legende": "Les jeux de hasard utilisent cette faille pour vider ton compte.\n\nOn pense souvent qu'en agissant d'une certaine manière, on va influencer le destin. C'est le piège classique de notre cerveau qui déteste ne pas savoir.\n\nLa solution est de faire le tri dans tes priorités pour ne plus t'épuiser pour rien.\n\nDans quelle situation du quotidien as-tu l'impression de tout contrôler alors que non ?\n\n#psychologie #developpementpersonnel #biaiscognitif #productivite",
+      "quand": "2026-12-23T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Démasquer",
+            "texte": "Les jeux de hasard utilisent cette faille pour vider ton compte."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Croire que tu contrôles tout dans ta vie va te ruiner."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu penses influencer ta chance alors que tu subis le hasard."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "developpementpersonnel",
+          "biaiscognitif",
+          "productivite"
+        ],
+        "legende": "Les jeux de hasard utilisent cette faille pour vider ton compte.\n\nOn pense souvent qu'en agissant d'une certaine manière, on va influencer le destin. C'est le piège classique de notre cerveau qui déteste ne pas savoir.\n\nLa solution est de faire le tri dans tes priorités pour ne plus t'épuiser pour rien.\n\nDans quelle situation du quotidien as-tu l'impression de tout contrôler alors que non ?",
+        "question": "Dans quelle situation du quotidien as-tu l'impression de tout contrôler alors que non ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Les jeux de hasard utilisent cette faille pour vider ton compte.",
+            "ecran": "Les jeux *piègent* ton cerveau !",
+            "emoji": "🎰",
+            "recherche": "person playing slot machine",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu fais exactement la même chose au bureau.",
+            "ecran": "Et le pire, c'est la suite.",
+            "emoji": "🔥",
+            "recherche": "stressed office worker",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ça s'appelle l'illusion de contrôle. Ton cerveau veut absolument tout maîtriser.",
+            "ecran": "Tu *crois* tout contrôler.",
+            "emoji": "🧠",
+            "recherche": "human brain glowing",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "On croit avoir de l'influence sur des événements qui dépendent en réalité du pur hasard.",
+            "ecran": "Le hasard *existe* vraiment.",
+            "emoji": "🎲",
+            "recherche": "rolling dice close up",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Regarde au supermarché quand tu choisis ta caisse en pensant qu'elle ira plus vite.",
+            "ecran": "Au supermarché aussi.",
+            "emoji": "🛒",
+            "recherche": "person shopping supermarket",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses que ton choix compte alors que la file d'à côté avance exactement pareil.",
+            "ecran": "C'est une *illusion* totale.",
+            "emoji": "⏳",
+            "recherche": "waiting in queue",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au travail, tu t'inquiètes pour des projets qui ne dépendent que de tes collègues.",
+            "ecran": "Au *travail* c'est pareil.",
+            "emoji": "💼",
+            "recherche": "office meeting tension",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu dépenses une quantité folle d'énergie pour essayer de changer l'inchangeable.",
+            "ecran": "Tu perds ton *énergie*.",
+            "emoji": "💨",
+            "recherche": "tired businessman",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, il existe une méthode simple pour arrêter de gaspiller ton temps.",
+            "ecran": "Il faut *stopper* ça.",
+            "emoji": "🛑",
+            "recherche": "stop sign hand",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Première étape, sépare ce qui dépend vraiment de toi de ce qui n'en dépend pas.",
+            "ecran": "*Trier* tes projets.",
+            "emoji": "📝",
+            "recherche": "writing notes paper",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mets toute ton énergie dans ce premier groupe, là où tu as un vrai pouvoir d'action.",
+            "ecran": "Concentre-toi sur *toi*.",
+            "emoji": "🎯",
+            "recherche": "dart board hitting target",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et pour le reste, accepte simplement que tu ne peux rien y faire. C'est libérateur.",
+            "ecran": "Lâche *prise* enfin.",
+            "emoji": "🧘",
+            "recherche": "relaxed person breathing",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mets ton énergie là où tu agis.",
+            "ecran": "Mets ton énergie là où tu agis.",
+            "emoji": "💡",
+            "recherche": "light bulb glowing",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'illusion de contrôle"
+      },
+      "statut": "programme",
+      "sujet": "illusion_controle",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-16/20261223-1830.mp4"
     }
   ],
   "publications": [
