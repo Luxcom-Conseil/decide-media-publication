@@ -2314,203 +2314,13 @@
       "formule": "Ordre",
       "id": "20261216-1830",
       "legende": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça.\n\nLa négligence au quotidien peut peser lourd dans nos projets. La Bible nous rappelle l'importance de la régularité et du travail bien fait.\n\nPrends le temps de choisir une tâche que tu as tendance à expédier et réalise-la aujourd'hui avec un soin particulier, du début à la fin.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #diligence #organisation #travailbienfait #motivationchrétienne",
+      "media_id": "18140625481730892",
+      "publie_le": "2026-12-16T17:32:04+00:00",
       "quand": "2026-12-16T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe au travail te coûte plus cher que tu ne crois."
-          },
-          {
-            "formule": "Démasquer",
-            "texte": "La négligence au quotidien détruit silencieusement tes projets professionnels."
-          }
-        ],
-        "hashtags": [
-          "foiettravail",
-          "diligence",
-          "organisation",
-          "travailbienfait",
-          "motivationchrétienne"
-        ],
-        "legende": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça.\n\nLa négligence au quotidien peut peser lourd dans nos projets. La Bible nous rappelle l'importance de la régularité et du travail bien fait.\n\nPrends le temps de choisir une tâche que tu as tendance à expédier et réalise-la aujourd'hui avec un soin particulier, du début à la fin.\n\nEt toi, comment vis-tu ta foi au travail ?",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Arrête de bâcler tes tâches tant que tu n'as pas vu ça.",
-            "ecran": "Arrête de *bâcler* tes tâches",
-            "emoji": "🛑",
-            "recherche": "man working frustrated laptop",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est ce qui arrive quand tu négliges les détails.",
-            "ecran": "La *suite* va te surprendre",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La Bible nous parle d'un principe puissant : la main diligente.",
-            "ecran": "Le principe de la *diligence*",
-            "emoji": "📖",
-            "recherche": "opening old book page",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Celui qui agit d'une main lâche s'appauvrit, Mais la main des diligents enrichit.",
-            "ecran": "Proverbes 10.4",
-            "emoji": "📜",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu envoies un e-mail à la va-vite sans relire, ou tu laisses trainer un dossier.",
-            "ecran": "Au *bureau* tous les jours",
-            "emoji": "🏢",
-            "recherche": "office worker typing keyboard",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu réponds à un client sans faire attention, en pensant que ce n'est pas grave.",
-            "ecran": "Dans ton *commerce*",
-            "emoji": "🛍️",
-            "recherche": "person working retail store",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu finis un travail à moitié pour partir plus vite chez toi le soir.",
-            "ecran": "Sur le *chantier*",
-            "emoji": "🛠️",
-            "recherche": "construction worker site",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Chaque petite négligence finit par détruire la confiance qu'on te porte.",
-            "ecran": "L'impact de la *lâcheté*",
-            "emoji": "⚠️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Le travail fait avec soin et constance est honoré et porte du fruit.",
-            "ecran": "La valeur du *soin*",
-            "emoji": "✨",
-            "recherche": "hand craftsman detailed work",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici l'astuce concrète à appliquer dès aujourd'hui dans ton travail.",
-            "ecran": "Méthode : Repérer | Exécuter | Finaliser",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Repère une tâche précise que tu as l'habitude de bâcler au quotidien.",
-            "ecran": "Un. *Choisis* une tâche",
-            "emoji": "1️⃣",
-            "recherche": "person writing notebook checklist",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Mets-toi au travail et traite cette tâche jusqu'au bout, avec rigueur.",
-            "ecran": "Deux. Fais-la *en entier*",
-            "emoji": "2️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Fais-la avec le plus grand soin, sans la remettre à plus tard.",
-            "ecran": "Trois. Sans *reporter*",
-            "emoji": "3️⃣",
-            "recherche": "focused man working laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Transforme chaque petit effort en habitude durable dans ta journée.",
-            "ecran": "Garde la *constance*",
-            "emoji": "🛡️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La main des diligents enrichit.",
-            "ecran": "La main des *diligents* enrichit",
-            "emoji": "🎯",
-            "recherche": "success peaceful worker office",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La main diligente"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "bible_diligence",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhBJRVGhILF/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261213-2100.mp4"
     },
     {
@@ -7251,6 +7061,13 @@
       "media_id": "18083627300753656",
       "sujet": "probabilites",
       "url": "https://www.instagram.com/reel/DhAgGSpJA1G/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-16",
+      "media_id": "18140625481730892",
+      "sujet": "bible_diligence",
+      "url": "https://www.instagram.com/reel/DhBJRVGhILF/"
     }
   ]
 }
