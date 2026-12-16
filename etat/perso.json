@@ -2298,192 +2298,13 @@
       "formule": "Ordre",
       "id": "20261216-1230",
       "legende": "Arrête de tout miser sur un seul plan tant que tu n'as pas vu ça.\n\nNotre cerveau préfère croire que tout va se passer comme prévu. Mais s'appuyer sur une seule certitude, c'est prendre un risque énorme au travail comme dans la vie quotidienne.\n\nPour éviter les mauvaises surprises, apprends à raisonner en probabilités. Évalue tes chances réelles, prépare plusieurs scénarios et garde toujours une alternative sous la main.\n\nQuelle est la dernière fois qu'un manque de plan B t'a coûté cher ?\n\n#psychologie #conseils #prisededecision #productivite #organisation",
+      "media_id": "18083627300753656",
+      "publie_le": "2026-12-16T11:32:16+00:00",
       "quand": "2026-12-16T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de tout miser sur un seul plan tant que tu n'as pas vu ça."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Chercher la certitude absolue peut ruiner tes plus beaux projets."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu penses qu'avoir un plan parfait suffit ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "conseils",
-          "prise de decision",
-          "productivite",
-          "organisation"
-        ],
-        "legende": "Arrête de tout miser sur un seul plan tant que tu n'as pas vu ça.\n\nNotre cerveau préfère croire que tout va se passer comme prévu. Mais s'appuyer sur une seule certitude, c'est prendre un risque énorme au travail comme dans la vie quotidienne.\n\nPour éviter les mauvaises surprises, apprends à raisonner en probabilités. Évalue tes chances réelles, prépare plusieurs scénarios et garde toujours une alternative sous la main.\n\nQuelle est la dernière fois qu'un manque de plan B t'a coûté cher ?",
-        "question": "Quelle est la dernière fois qu'un manque de plan B t'a coûté cher ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Arrête de tout miser sur un seul plan tant que tu n'as pas vu cette vidéo.",
-            "ecran": "Arrête de tout *miser* sur un seul plan !",
-            "emoji": "⚠️",
-            "recherche": "man stressed office computer",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est qu'on fait tous cette erreur sans s'en rendre compte au quotidien.",
-            "ecran": "Le piège de la *certitude*",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce réflexe mental pour éviter les mauvaises surprises, c'est penser en probabilités.",
-            "ecran": "Penser en *probabilités*",
-            "emoji": "🧠",
-            "recherche": "thinking man brain idea",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu penses décrocher ce poste ou ce contrat, alors tu arrêtes de chercher ailleurs.",
-            "ecran": "Au *bureau*",
-            "emoji": "💼",
-            "recherche": "job interview business office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu prévois d'arriver juste à l'heure au train sans imaginer un seul retard.",
-            "ecran": "Dans les *transports*",
-            "emoji": "🚆",
-            "recherche": "person running train station",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu attends un appel décisif en bloquant toute ta journée sans rien prévoir d'autre.",
-            "ecran": "Sur ton *téléphone*",
-            "emoji": "📱",
-            "recherche": "waiting phone looking screen",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Le cerveau adore ce qui est sûr et déteste gérer l'incertitude.",
-            "ecran": "Chercher des *certitudes*",
-            "emoji": "🔍",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Certitude",
-            "b": "Chances",
-            "dit": "Chercher la certitude absolue te fragilise. Raisonner en chances te protège.",
-            "ecran": "Certitude absolue vs Plusieurs scénarios",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour éviter de tout perdre au moindre imprévu, voici l'astuce en trois étapes simples.",
-            "ecran": "Changer de *méthode*",
-            "emoji": "🚀",
-            "recherche": "man writing notebook strategy",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Évalue les chances de réussite de ton plan initial de façon très réaliste.",
-            "ecran": "La méthode : 1. Évalue tes chances | 2. Prépare 3 scénarios | 3. Garde une option B",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Prépare toujours trois scénarios : le cas idéal, le moyen et le pire.",
-            "ecran": "Deux. Plusieurs *scénarios*",
-            "emoji": "📝",
-            "recherche": "planning flowchart whiteboard",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Garde toujours une option B prête à démarrer si le plan principal échoue.",
-            "ecran": "Trois. Une *option B*",
-            "emoji": "🛡️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu ne stresses plus quand la situation change car tu avais déjà anticipé la suite.",
-            "ecran": "Sois *prêt* à tout",
-            "emoji": "🎯",
-            "recherche": "relaxed confident businessman",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ne vise pas la certitude, prépare tes scénarios.",
-            "ecran": "Ne vise pas la certitude, prépare tes scénarios.",
-            "emoji": "💬",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Penser en probabilités"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "probabilites",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhAgGSpJA1G/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-10/20261216-1230.mp4"
     },
     {
@@ -7423,6 +7244,13 @@
       "media_id": "18161396848455075",
       "sujet": "regret",
       "url": "https://www.instagram.com/reel/Dg-1rpItdzE/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-16",
+      "media_id": "18083627300753656",
+      "sujet": "probabilites",
+      "url": "https://www.instagram.com/reel/DhAgGSpJA1G/"
     }
   ]
 }
