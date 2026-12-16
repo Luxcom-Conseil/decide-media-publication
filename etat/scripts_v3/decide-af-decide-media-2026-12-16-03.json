@@ -1,0 +1,205 @@
+{
+  "accroches": [
+    "Au Sénégal, le budget 2027 est entré en vigueur par décret.",
+    "Au Sénégal, l'Assemblée a rejeté la première partie du budget 2027.",
+    "Le budget 2027 du Sénégal entre en vigueur par décret d'urgence."
+  ],
+  "titre": "Sénégal : le budget 2027 promulgué par décret",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Assemblée nationale du Sénégal",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Sénégal : le budget 2027 *décrété*",
+      "dit": "Au Sénégal, le budget 2027 est entré en vigueur par décret."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "14 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Promulgation le *14 décembre*",
+      "dit": "Le président Diomaye Faye a signé ce décret le 14 décembre 2026 selon le quotidien Le Soleil."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Assemblée nationale du Sénégal",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Rejet par les *députés*",
+      "dit": "Cette décision survient après le rejet de la première partie du texte par l'Assemblée nationale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vote négatif le *18 novembre*",
+      "dit": "Les députés avaient rejeté cette première partie le 18 novembre dernier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les recettes et *emprunts* visés",
+      "dit": "Cette partie concerne les recettes de l'État, les autorisations de dépenses et les emprunts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "19 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un second *décret* récent",
+      "dit": "La loi de finances rectificative 2026 avait déjà été appliquée par décret le 19 novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Recours à l'*article 68*",
+      "dit": "Pour la loi rectificative, les autorités avaient invoqué l'article 68 de la Constitution."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Résolution contre le *décret*",
+      "dit": "De leur côté, les députés ont voté une résolution à l'unanimité pour contester ce précédent décret."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 340 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Enjeu : *1 340 milliards FCFA*",
+      "dit": "Derrière cette décision se trouve un programme du FMI d'environ 1 340 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Examen lié au *budget*",
+      "dit": "Le FMI exige en effet la mise en vigueur du budget 2027 avant d'examiner ce dossier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Décret numéro *2026-2809*",
+      "dit": "Selon le communiqué officiel de la Présidence, ce nouveau décret porte le numéro 2026-2809."
+    }
+  ]
+}

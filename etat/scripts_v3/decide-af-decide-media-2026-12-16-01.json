@@ -1,0 +1,129 @@
+{
+  "accroches": [
+    "En Afrique du Sud l'inflation atteint 5,4 % en novembre 2026.",
+    "L'Afrique du Sud sort de la zone cible de sa banque centrale.",
+    "Le carburant bondit de 45,3 % en un an en Afrique du Sud."
+  ],
+  "titre": "Inflation en Afrique du Sud",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "L'inflation atteint *5,4 %*",
+      "dit": "En Afrique du Sud l'inflation atteint 5,4 % en novembre 2026 sur un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Sortie de la *cible* officielle",
+      "dit": "Selon BusinessDay, le pays sort de la cible de la Banque centrale fixée entre 2 et 4 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*Quatrième* mois de hausse",
+      "dit": "C'est le quatrième mois de hausse consécutif et le niveau le plus haut depuis février 2024."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le transport grimpe à *15,6 %*",
+      "dit": "Le secteur des transports enregistre la plus forte pression avec une hausse de 15,6 % sur un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le carburant bondit de *45,3 %*",
+      "dit": "Dans le détail, les prix du carburant grimpent de 45,3 % sur un an malgré une baisse mensuelle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Logement en hausse de *5,4 %*",
+      "dit": "De leur côté, les coûts liés au logement et aux services publics augmentent de 5,4 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Restaurants à *6,1 %*",
+      "dit": "Les tarifs des restaurants et de l'hébergement progressent quant à eux de 6,1 % sur un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La santé monte à *4,1 %*",
+      "dit": "De même, le secteur de la santé enregistre une progression de 4,1 % en novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Alimentation en baisse à *1,3 %*",
+      "dit": "Seul le secteur de l'alimentation ralentit et passe de 1,4 % en octobre à 1,3 % en novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Inflation sous-jacente à *4,3 %*",
+      "dit": "L'inflation sous-jacente qui exclut l'énergie et le carburant monte à 4,3 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Hausse mensuelle de *0,1 %*",
+      "dit": "Sur le seul mois de novembre, la hausse des prix freine à 0,1 % contre 0,7 % le mois précédent."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "South African Reserve Bank",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Doutes sur les *taux*",
+      "dit": "Les économistes restent partagés sur l'évolution des taux d'intérêt de la Banque centrale l'an prochain."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "accroches": [
+    "Au Nigeria, le naira a gagné 3,4 % face au dollar en 2026.",
+    "Seules deux monnaies africaines se sont appréciées face au dollar en 2026.",
+    "La livre égyptienne a perdu 12,2 % face au dollar en 2026."
+  ],
+  "titre": "Deux monnaies africaines montent en 2026",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Le naira *gagne* 3,4 % en 2026",
+      "dit": "Au Nigeria, le naira a gagné 3,4 % face au dollar entre janvier et décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le kwacha zambien *progresse* aussi",
+      "dit": "Selon BusinessDay, le kwacha zambien a aussi progressé de 1,9 % sur la même période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Nigeria | Zambie",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Seules *deux* monnaies en hausse",
+      "dit": "Ce sont les deux seules monnaies en hausse sur quinze devises africaines comparées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le rand *recule* de 6,1 %",
+      "dit": "Toutes les autres devises analysées ont perdu de la valeur face à la monnaie américaine."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La livre égyptienne *chute*",
+      "dit": "Le dirham marocain cède 10,9 % et la livre égyptienne recule de 12,2 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Baisse au *Ghana* et en Ouganda",
+      "dit": "Le cédi ghanéen perd 12,6 % et le shilling ougandais enregistre une baisse de 12,7 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le naira à *1 397,0* le 15 décembre",
+      "dit": "Au 15 décembre, il fallait 1 397,0 nairas pour un dollar contre 1 445,1 en janvier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un ordre *inversé* en décembre",
+      "dit": "En novembre, le classement Mansa Markets plaçait le kwacha devant le naira."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Central Bank of Nigeria",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Neuf jours de *dépréciation*",
+      "dit": "De son côté, la Banque centrale du Nigeria note neuf jours de baisse consécutifs en décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Écart avec le marché *parallèle*",
+      "dit": "Sur le marché parallèle, SAMTL Research relève un cours de 1 495 nairas le 9 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Élection 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Craintes avant *l'élection* de 2027",
+      "dit": "BusinessDay explique cette baisse récente par des craintes avant l'élection générale de 2027."
+    }
+  ]
+}
