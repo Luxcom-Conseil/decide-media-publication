@@ -1,0 +1,221 @@
+{
+  "accroches": [
+    "Près de 6 paiements sur 10 par PI-SPI tiennent sous le seuil de 8 000 FCFA.",
+    "250 000 transactions passent chaque jour par PI-SPI selon un communiqué.",
+    "La plateforme PI-SPI compte 175 participants un mois après son entrée en vigueur."
+  ],
+  "titre": "PI-SPI : 6 paiements sur 10 sous 8 000 FCFA",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Près de 6 paiements sur 10 *sous* 8 000 FCFA",
+      "dit": "Près de 6 paiements sur 10 par PI-SPI tiennent sous le seuil de 8 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Entrée en vigueur le *2 novembre* 2026",
+      "dit": "Cette règle a débuté le 2 novembre 2026 avec l'Avis numéro 19 de la BCEAO."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La plateforme PI-SPI compte *175* participants",
+      "dit": "La plateforme de paiement PI-SPI compte 175 participants selon un communiqué de la banque centrale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Communiqué de la *banque* daté du 4 décembre",
+      "dit": "Ce communiqué de la banque centrale est daté du 4 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *65 millions* de citoyens concernés",
+      "dit": "Les structures y proposent des paiements interopérables à plus de 65 millions de citoyens de l'UEMOA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'argent passe d'un *service* à un autre",
+      "dit": "L'interopérabilité permet à l'argent de passer d'un service de paiement à un autre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "13000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *13 milliards* FCFA par jour",
+      "dit": "Environ 250 000 transactions passent chaque jour pour une valeur de plus de 13 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "52000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Environ *52 000 FCFA* par opération en moyenne",
+      "dit": "En divisant les chiffres du 2 décembre, cela fait environ 52 000 FCFA par opération en moyenne."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les petits montants *pèsent* dans le volume",
+      "dit": "Les transactions d'un montant inférieur ou égal à 8 000 FCFA représentent près de 60 % du volume."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un appui à *l'inclusion* financière",
+      "dit": "La BCEAO y voit un appui à l'inclusion financière pour faciliter les paiements de faibles montants."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les *administrations* s'y mettent aussi",
+      "dit": "Le Trésor public du Burkina remplit désormais les exigences techniques comme la Côte d'Ivoire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un dispositif de *veille* pour les plaintes",
+      "dit": "Un dispositif de veille aide les acteurs à traiter les plaintes et garder les services disponibles."
+    }
+  ]
+}

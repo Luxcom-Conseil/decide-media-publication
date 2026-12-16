@@ -1,0 +1,188 @@
+{
+  "accroches": [
+    "Le Bénin généralise la lettre de voiture électronique.",
+    "100 000 lettres de voiture électroniques ont été délivrées au Bénin.",
+    "Les autorisations de transport béninoises s'obtiennent en moins de 24 heures."
+  ],
+  "titre": "Transports : la lettre de voiture numérique",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le Bénin *généralise* le transport numérique",
+      "dit": "Le Bénin a généralisé la lettre de voiture électronique pour le transport routier de marchandises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "14 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *mesure* active depuis le 14 décembre",
+      "dit": "Cette mesure concerne les opérations nationales et internationales depuis le 14 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *contrat* entre trois acteurs",
+      "dit": "Ce document matérialise le contrat entre le chargeur, le transporteur et le destinataire de la cargaison."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "ANaTT",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Une *plateforme* gérée par l'ANaTT",
+      "dit": "Selon La Nation, le titre passe désormais par une plateforme en ligne gérée par l'ANaTT."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *traçabilité* des marchandises",
+      "dit": "Le gouvernement affirme que l'outil améliore la traçabilité et réduit le papier dans les démarches."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*1750* transporteurs enregistrés sur l'outil",
+      "dit": "Pendant l'essai de 2023 à 2026, plus de 100 000 lettres électroniques ont été délivrées selon l'ANaTT."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 heures",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Délivrance en moins de *24h*",
+      "dit": "Le directeur de l'agence indique que les autorisations peuvent s'obtenir en moins de 24 heures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *obligation* fixée dès 1979",
+      "dit": "De son côté, le ministère rappelle que l'obligation de la lettre existe déjà depuis un décret de 1979."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Des *délégations* réunies à Cotonou",
+      "dit": "Des représentants du Sénégal, du Mali, du Nigéria, du Togo et du Burkina Faso ont assisté au lancement à Cotonou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Cameroun|Sénégal|Mali|Togo",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Connecter les *systèmes* des voisins",
+      "dit": "L'enjeu rapporté par le journal est d'interconnecter ce système avec ceux des pays voisins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *date* limite fixée",
+      "dit": "Les comptes rendus ne mentionnent aucune date limite ni sanction pour les transporteurs non inscrits."
+    }
+  ]
+}

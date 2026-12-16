@@ -1,0 +1,188 @@
+{
+  "accroches": [
+    "Voyager sans passeport dans la CEDEAO sera possible dès 2027.",
+    "La carte d'identité biométrique servira de titre de voyage.",
+    "Les chefs d'État ont validé la mesure le 13 décembre à Abuja."
+  ],
+  "titre": "Voyager dans la CEDEAO avec sa carte",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abuja",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Voyager sans *passeport* dans la CEDEAO",
+      "dit": "Voyager sans passeport dans la CEDEAO sera possible dès le 1er janvier 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La carte d'identité *remplacera* le passeport",
+      "dit": "La carte nationale d'identité biométrique de l'organisation se substituera au passeport."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une décision prise à *Abuja*",
+      "dit": "Cette mesure a été décidée par les chefs d'État réunis à Abuja le 13 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Valable sur *toutes* les frontières",
+      "dit": "Elle sera valable aux frontières terrestres, aériennes et maritimes de l'espace communautaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les compagnies aériennes *appelées* à agir",
+      "dit": "Les services d'immigration et les compagnies aériennes doivent prendre les dispositions nécessaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Issu de la déclaration de *Freetown*",
+      "dit": "Le texte découle de la Déclaration de Freetown adoptée en novembre par les responsables."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Baisser les *taxes* du transport aérien",
+      "dit": "Le sommet a aussi demandé d'accélérer la baisse des taxes et des redevances aériennes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le vaccin contre la *fièvre* jaune",
+      "dit": "Le carnet de vaccination contre la fièvre jaune reste pour l'instant à l'étude."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune suppression *immédiate* décidée",
+      "dit": "Aucune suppression immédiate n'a été validée lors de cette réunion selon la presse."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": {
+        "source": "commons",
+        "recherche": "Benin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Des points *précisés* pour le Bénin",
+      "dit": "Les comptes rendus ne précisent pas si la carte actuelle du Bénin répond au format."
+    }
+  ]
+}

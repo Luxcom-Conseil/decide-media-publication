@@ -1,0 +1,153 @@
+{
+  "accroches": [
+    "Fitch relève la note du Bénin de B+ à BB-.",
+    "Le Bénin vise plus de 7 % de croissance annuelle jusqu'en 2028.",
+    "La dette du Bénin atteint 50 % du PIB à fin 2025."
+  ],
+  "titre": "Fitch relève la note du Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Fitch relève la *note* du Bénin",
+      "dit": "Le 11 décembre 2026, l'agence Fitch Ratings a relevé la note du Bénin de B+ à BB-."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un accès *facilité* aux financements",
+      "dit": "Selon La Nation, cette décision pourrait faciliter l'accès du pays aux financements internationaux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le Bénin parmi *trois* pays classés",
+      "dit": "Le gouvernement souligne que le pays figure parmi les trois seuls d'Afrique subsaharienne ainsi notés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Croissance de *7 %* par an",
+      "dit": "L'agence Fitch prévoit une croissance économique supérieure à 7 % par an jusqu'en 2028."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un déficit sous les *3 %*",
+      "dit": "Le déficit public est mesuré à 2,3 % du PIB en 2024 et 2,5 % en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une dette à *50 %* du PIB",
+      "dit": "La dette publique représente 50 % du PIB à la fin de l'année 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "9 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des emprunts sur *9 ans*",
+      "dit": "Selon Bénin Web TV, la durée moyenne de remboursement de cette dette dépasse neuf ans."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un taux moyen de *3,4 %*",
+      "dit": "De plus, 99 % des emprunts sont souscrits à taux fixe, avec un taux moyen de 3,4 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une note toujours *spéculative*",
+      "dit": "La note BB- reste toutefois classée dans la catégorie dite spéculative par les marchés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Déficit externe à *4,1 %*",
+      "dit": "Le déficit extérieur doit passer de 5,3 % du PIB en 2025 à 4,1 % d'ici 2028."
+    }
+  ]
+}

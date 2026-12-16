@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "Le calendrier de la monnaie Eco repousse les billets à 2030.",
+    "La monnaie Eco sera lancée en 2027 mais sans aucun billet.",
+    "Il faudra attendre 2030 pour voir circuler les billets de l'Eco."
+  ],
+  "titre": "Eco : le calendrier des billets",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Le calendrier de l'Eco repousse les *billets* à 2030.",
+      "dit": "Le calendrier de la monnaie Eco repousse les billets physiques à 2030."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un projet monétaire en *évolution*.",
+      "dit": "Annoncé pour 2027 par la CEDEAO, le lancement de cette monnaie unique ne signifie pas de cash en poche."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "CEDEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Le plan dévoilé par le *gouvernement*.",
+      "dit": "Le 8 décembre dernier, le ministre ivoirien Adama Coulibaly a dévoilé le nouveau calendrier prévisionnel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "2027, une simple unité de *compte*.",
+      "dit": "Selon La Nation, en 2027, l'Eco sera d'abord utilisé comme une simple unité de compte de référence."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2028",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "2028, début des premiers *règlements*.",
+      "dit": "Son usage doit ensuite s'étendre aux paiements et aux différents règlements régionaux en 2028."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2029",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "2029, une phase d'*évaluation* prévue.",
+      "dit": "Une phase d'évaluation technique du système est officiellement prévue par les autorités pour 2029."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2030",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "2030, arrivée des *pièces* et billets.",
+      "dit": "La mise en circulation des pièces et des billets est envisagée pour 2030, sans échéance définitive."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abuja",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Les chefs d'État *valident* l'agenda.",
+      "dit": "Les chefs d'État de la CEDEAO, réunis à Abuja le 13 décembre, ont réaffirmé leur engagement pour l'Eco."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des conditions encore en *suspens*.",
+      "dit": "Ils ont validé cet agenda 2027-2030 sous réserve de conditions préalables et de questions en suspens."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La gouvernance reste à *trancher*.",
+      "dit": "Des points restent en effet à trancher sur l'organisation et la gouvernance des futures institutions."
+    }
+  ]
+}
