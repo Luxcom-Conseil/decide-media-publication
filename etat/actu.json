@@ -145,7 +145,15 @@
   "https://www.franceinfo.fr/economie/immobilier/les-ventes-immobilieres-freinees-par-la-hausse-des-taux-d-interet-en-2026-selon-les-notaires-de-france_8329926.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.franceinfo.fr/societe/justice/la-federation-francaise-du-pret-a-porter-feminin-et-29-marques-portent-plainte-pour-abus-de-confiance-contre-l-ancien-proprietaire-du-bhv_8330121.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-reseau-de-laboratoirescerballiance-indique-avoir-ete-victime-d-une-fuite-de-donnees-a-cause-d-une-faille-de-securite_8328807.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
-  "https://www.franceinfo.fr/politique/comite-de-suivi-des-salaires-139-branches-sont-desormais-concernees-et-80-ouvrent-des-negociations-annonce-le-ministre-du-travail_8329869.html#xtor=RSS-3-%5Beconomie%5D"
+  "https://www.franceinfo.fr/politique/comite-de-suivi-des-salaires-139-branches-sont-desormais-concernees-et-80-ouvrent-des-negociations-annonce-le-ministre-du-travail_8329869.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.20minutes.fr/economie/4270475-20261216-epargne-salariale-grace-projet-loi-vote-assemblee-nationale-pourrait-debloquer-jusqu-7-500-euros?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-production-agricole-a-chute-de-pres-de-6-en-2026-a-cause-de-la-secheresse-les-prix-en-nette-hausse-selon-une-estimation-de-l-insee_8331831.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/monde/chine/en-chine-les-marques-de-luxe-francaises-en-perte-de-vitesse_8332599.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaque-massive-chez-cdiscount-les-donnees-etaient-probablement-deja-dans-la-nature-indique-un-chercheur-en-cybersecurite_8331900.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
+  "https://www.franceinfo.fr/societe/justice/proces-de-vincent-bollore-pour-corruption-quatre-ans-de-prison-avec-sursis-et-cinq-ans-d-interdiction-de-gerer-des-societes-avec-execution-provisoire-requis-contre-le-milliardaire_8332368.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.lefigaro.fr/conso/on-prend-des-paris-comment-les-magasins-de-jouets-tentent-de-denicher-les-futurs-best-sellers-de-noel-20261215",
+  "https://www.franceinfo.fr/faits-divers/justice-proces/chantage-a-la-sextape-a-saint-etienne-la-demande-de-remise-en-liberte-de-gael-perdriau-mise-en-delibere-au-30-decembre_8328891.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D",
+  "https://www.franceinfo.fr/economie/immobilier/immobilier-les-logements-neufs-trouvent-de-moins-en-moins-d-acheteurs_8332044.html#xtor=RSS-3-%5Beconomie%5D"
  ],
  "journal": [
   {
@@ -1169,6 +1177,62 @@
    "code": "2a",
    "nom": "actu-2026-12-16-7-2a",
    "url": "https://www.franceinfo.fr/politique/comite-de-suivi-des-salaires-139-branches-sont-desormais-concernees-et-80-ouvrent-des-negociations-annonce-le-ministre-du-travail_8329869.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-17",
+   "creneau": 0,
+   "code": "1a",
+   "nom": "actu-2026-12-17-0-1a",
+   "url": "https://www.20minutes.fr/economie/4270475-20261216-epargne-salariale-grace-projet-loi-vote-assemblee-nationale-pourrait-debloquer-jusqu-7-500-euros?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-17",
+   "creneau": 1,
+   "code": "1b",
+   "nom": "actu-2026-12-17-1-1b",
+   "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-production-agricole-a-chute-de-pres-de-6-en-2026-a-cause-de-la-secheresse-les-prix-en-nette-hausse-selon-une-estimation-de-l-insee_8331831.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-17",
+   "creneau": 2,
+   "code": "2c",
+   "nom": "actu-2026-12-17-2-2c",
+   "url": "https://www.franceinfo.fr/monde/chine/en-chine-les-marques-de-luxe-francaises-en-perte-de-vitesse_8332599.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-17",
+   "creneau": 3,
+   "code": "4a",
+   "nom": "actu-2026-12-17-3-4a",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaque-massive-chez-cdiscount-les-donnees-etaient-probablement-deja-dans-la-nature-indique-un-chercheur-en-cybersecurite_8331900.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D"
+  },
+  {
+   "jour": "2026-12-17",
+   "creneau": 4,
+   "code": "6a",
+   "nom": "actu-2026-12-17-4-6a",
+   "url": "https://www.franceinfo.fr/societe/justice/proces-de-vincent-bollore-pour-corruption-quatre-ans-de-prison-avec-sursis-et-cinq-ans-d-interdiction-de-gerer-des-societes-avec-execution-provisoire-requis-contre-le-milliardaire_8332368.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-17",
+   "creneau": 5,
+   "code": "5c",
+   "nom": "actu-2026-12-17-5-5c",
+   "url": "https://www.lefigaro.fr/conso/on-prend-des-paris-comment-les-magasins-de-jouets-tentent-de-denicher-les-futurs-best-sellers-de-noel-20261215"
+  },
+  {
+   "jour": "2026-12-17",
+   "creneau": 6,
+   "code": "7b",
+   "nom": "actu-2026-12-17-6-7b",
+   "url": "https://www.franceinfo.fr/faits-divers/justice-proces/chantage-a-la-sextape-a-saint-etienne-la-demande-de-remise-en-liberte-de-gael-perdriau-mise-en-delibere-au-30-decembre_8328891.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D"
+  },
+  {
+   "jour": "2026-12-17",
+   "creneau": 7,
+   "code": "2b",
+   "nom": "actu-2026-12-17-7-2b",
+   "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-les-logements-neufs-trouvent-de-moins-en-moins-d-acheteurs_8332044.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ],
  "programmes": [
@@ -2293,6 +2357,27 @@
    "reseau": "youtube",
    "youtube": "jqDNH7RSAFg",
    "heure": "2026-12-16T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-17",
+   "nom": "actu-2026-12-17-1-1b",
+   "reseau": "youtube",
+   "youtube": "t7VeXyDIzKU",
+   "heure": "2026-12-17T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-17",
+   "nom": "actu-2026-12-17-4-6a",
+   "reseau": "youtube",
+   "youtube": "KGgMbsMQ7SA",
+   "heure": "2026-12-17T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-17",
+   "nom": "actu-2026-12-17-6-7b",
+   "reseau": "youtube",
+   "youtube": "FpzIb4UC_yM",
+   "heure": "2026-12-17T19:30:00+01:00"
   }
  ]
 }
