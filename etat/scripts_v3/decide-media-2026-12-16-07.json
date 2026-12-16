@@ -1,0 +1,176 @@
+{
+  "accroches": [
+    "Les impôts doivent collecter 3 600 milliards de FCFA au Cameroun.",
+    "Le fisc camerounais prévoit 431,4 milliards de recettes supplémentaires en 2027.",
+    "Les nouvelles mesures fiscales couvrent moins de 5 % des recettes prévues."
+  ],
+  "titre": "Impôts : 3 600 milliards à collecter",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Objectif *3 600 milliards* de FCFA",
+      "dit": "La Direction générale des impôts doit collecter 3 600 milliards de FCFA au Cameroun en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "431 400 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*+ 431,4 milliards* en 2027",
+      "dit": "Cela représente 431,4 milliards de FCFA de plus par rapport à la projection du ministère des Finances pour 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "3 446,2 milliards",
+        "apres": "3 168,5 milliards",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Recettes *inférieures* aux prévisions",
+      "dit": "Pour 2026, la loi de finances fixait 3 446,2 milliards, mais le ministère n'en attend plus que 3 168,5 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Juin 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*1 489 milliards* récoltés en juin",
+      "dit": "À la fin juin 2026, les recettes fiscales du Cameroun atteignaient 1 489 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un *manque* de 276,4 milliards",
+      "dit": "En 2025, le fisc avait encaissé 2 929,2 milliards FCFA, laissant un manque de 276,4 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "Projection 2026",
+        "apres": "Objectif 2027",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une hausse de *13,6 %*",
+      "dit": "L'objectif fixé pour 2027 demande 13,6 % de plus que la projection de recettes faites pour 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 20,3 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Gain net de *20,3 milliards*",
+      "dit": "Les mesures chiffrées apportent 24,3 milliards, moins 4 milliards d'allègements, soit 20,3 milliards de gain net."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Moins de *5 %* de la hausse",
+      "dit": "Selon Business in Cameroon, ces nouvelles mesures couvrent moins de 5 % de la hausse demandée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "62 mesures",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*108 articles* du code modifiés",
+      "dit": "La DGI liste 62 mesures qui introduisent, modifient ou abrogent 108 articles du code général des impôts."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Direction générale des impôts",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Taux principaux *inchangés*",
+      "dit": "Les taux normaux de l'impôt sur les sociétés, de l'impôt sur le revenu et de la TVA restent inchangés."
+    }
+  ]
+}

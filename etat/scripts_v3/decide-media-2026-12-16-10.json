@@ -1,0 +1,144 @@
+{
+  "accroches": [
+    "La BEAC a maintenu son principal taux directeur à 4,50 %.",
+    "La BEAC maintient son taux directeur à 4,50 % le 14 décembre.",
+    "Le taux directeur de la BEAC reste stable à 4,50 %."
+  ],
+  "titre": "BEAC : taux maintenu à 4,5 %",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "N'Djamena",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La BEAC maintient son *taux* à 4,50 %",
+      "dit": "La Banque des États de l'Afrique centrale a maintenu son principal taux directeur à 4,50 % le 14 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "C'est la deuxième fois de *suite*",
+      "dit": "Cette décision a été prise lors de la dernière session de l'année du Comité de politique monétaire à N'Djamena."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le TIAO sert à *refinancer* les banques",
+      "dit": "Ce taux est celui auquel la banque centrale refinance les banques commerciales lors des opérations de liquidité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La *croissance* est estimée à 3,2 %",
+      "dit": "De son côté, la prévision de croissance de la zone Cemac pour l'année est relevée à 3,2 % selon l'institution."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'inflation s'établit à *2,1* %",
+      "dit": "L'inflation devrait quant à elle s'établir à 2,1 %, restant ainsi sous le seuil communautaire fixé à 3 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "4,5",
+        "apres": "2,8",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *déficit* budgétaire se réduit",
+      "dit": "Le déficit budgétaire hors dons de la zone devrait se réduire à 2,8 % du PIB contre 4,5 % en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4,81 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les réserves couvrent 4,81 *mois*",
+      "dit": "Les réserves de change permettent de couvrir 4,81 mois d'importations de biens et de services."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 avril",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le guichet spécial est *suspendu*",
+      "dit": "Le guichet spécial de refinancement des crédits à moyen terme au secteur productif reste suspendu depuis avril."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "10641",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les financements atteignent 10 641 *milliards*",
+      "dit": "Les financements bancaires aux États et aux entreprises publiques atteignaient 10 641 milliards de francs CFA fin 2025."
+    }
+  ]
+}

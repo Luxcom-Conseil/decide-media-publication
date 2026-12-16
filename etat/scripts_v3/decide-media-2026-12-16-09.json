@@ -1,0 +1,202 @@
+{
+  "accroches": [
+    "162,3 milliards FCFA collectés par la CDEC au Cameroun.",
+    "La loi de finances 2027 crée un conflit sur les comptes dormants.",
+    "Un décalage de 76 jours entre la loi et la Cemac."
+  ],
+  "titre": "Comptes dormants : deux délais, un conflit",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "162,3 milliards *FCFA* collectés par la CDEC",
+      "dit": "162,3 milliards FCFA ont été collectés par la CDEC au Cameroun à fin septembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er septembre 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le règlement *Cemac* fixe dix ans",
+      "dit": "Le règlement de la Cemac applicable depuis le 1er septembre 2025 fixe un délai de dix ans."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Transfert en un *mois* selon la Cemac",
+      "dit": "Ce texte oblige les banques à transférer les fonds un mois après ce délai sans activité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un autre *calendrier* dans le projet",
+      "dit": "De son côté, le projet de loi de finances 2027 prévoit un calendrier de transfert différent."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 janvier",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une déclaration par *trimestre* est prévue",
+      "dit": "L'article 33 impose une déclaration par trimestre dans les quinze premiers jours de janvier, avril, juillet et octobre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "7 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Transfert sous *sept* jours après déclaration",
+      "dit": "Le transfert à la Caisse des dépôts et consignations doit ensuite intervenir dans les sept jours."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des intérêts de *retard* pour la banque",
+      "dit": "En cas de retard, la banque doit payer des intérêts calculés au taux de la BEAC majoré de deux points."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un décalage de *76* jours constaté",
+      "dit": "Un exemple théorique montre un décalage de soixante-seize jours entre les deux textes pour un même compte."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er décembre 2023",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le décret de *2023* fixe d'autres durées",
+      "dit": "Le décret camerounais du 1er décembre 2023 fixait déjà des durées différentes selon le type de compte."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La primauté du droit *régional*",
+      "dit": "Le traité révisé de la Cemac donne aux règlements régionaux la primauté et un effet direct."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "30 500 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "30,5 milliards *restitués* aux bénéficiaires",
+      "dit": "La CDEC a restitué 30,5 milliards aux bénéficiaires et détenait 131,8 milliards nets au 30 septembre 2026."
+    }
+  ]
+}

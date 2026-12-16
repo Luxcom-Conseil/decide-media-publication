@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "186,97 millions de francs CFA pour auditer la centrale de Nachtigal.",
+    "L'Arsel lance un audit des modèles financiers de Nachtigal.",
+    "Un marché de 186,97 millions de francs CFA attribué à un groupement."
+  ],
+  "titre": "Audit du prix du courant à Nachtigal",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Nachtigal Hydro Power Company",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un audit à *186,97 millions* de francs CFA",
+      "dit": "Un marché de 186,97 millions de francs CFA a été attribué pour auditer la centrale de Nachtigal."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "3 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Décision signée le *3 décembre 2026*",
+      "dit": "Le 3 décembre 2026, l'agence de régulation du secteur de l'électricité a confié cette mission à un groupement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Financé sur le *budget 2026*",
+      "dit": "Selon Investir au Cameroun, la mission est financée sur le budget 2026 de l'agence de régulation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une puissance de *420 mégawatts*",
+      "dit": "Cette centrale hydroélectrique possède une puissance de quatre cent vingt mégawatts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le capital détenu par *EDF*",
+      "dit": "Le capital de la société exploitante est notamment détenu par EDF et l'État camerounais."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Recalculer les *modèles financiers*",
+      "dit": "Le groupement doit recalculer de façon indépendante les principales composantes des modèles financiers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 mois et demi",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un délai de *deux mois et demi*",
+      "dit": "Les prestataires disposent de deux mois et demi à compter de la notification de l'ordre de service."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "70 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Près de *70 milliards* impayés",
+      "dit": "En février 2026, les factures de la société restées impayées étaient estimées à près de soixante-dix milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "196 160 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une facture de *196,16 milliards*",
+      "dit": "Pour l'année 2027, la facture prévisionnelle devrait atteindre 196,16 milliards de francs CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le mécanisme *take or pay*",
+      "dit": "Dans ce type de mécanisme, l'acheteur paie l'électricité réservée même s'il ne la consomme pas."
+    }
+  ]
+}

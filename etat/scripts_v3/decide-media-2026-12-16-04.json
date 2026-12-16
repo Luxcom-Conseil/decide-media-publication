@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "Spiro assemble désormais 50 motos électriques par jour à Douala.",
+    "L'usine de Spiro à Douala a coûté 468 millions FCFA.",
+    "Plus de 1 800 motos électriques ont été produites au Cameroun."
+  ],
+  "titre": "Spiro assemble 50 motos par jour",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Douala",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Spiro assemble *50* motos par jour",
+      "dit": "Spiro assemble désormais 50 motos électriques par jour dans sa première usine au Cameroun, à Douala."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Douala",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'usine se trouve à *Ndogsimbi*",
+      "dit": "Cette usine de 2 300 mètres carrés se trouve dans le quartier Ndogsimbi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "468 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un investissement de *468* millions FCFA",
+      "dit": "Elle représente un investissement de 800 000 dollars, soit 468 millions FCFA, et fonctionne depuis juin 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Emploi de *50* jeunes diplômés",
+      "dit": "Elle emploie environ 50 jeunes diplômés camerounais et compte en recruter une vingtaine d'autres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "fin 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Recrutement prévu d'ici la *fin 2026*",
+      "dit": "Ce nouveau recrutement est prévu d'ici la fin de 2026, d'après l'entreprise."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *1 800* motos produites",
+      "dit": "Spiro affirme avoir produit plus de 1 800 motos électriques depuis l'ouverture de l'usine."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *1 600* en circulation",
+      "dit": "Business in Cameroon rapporte que plus de 1 600 sont déjà en circulation, avec un début à Douala."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *25* stations d'échange",
+      "dit": "Ces motos roulent avec des batteries échangeables grâce à plus de 25 stations d'échange à Douala."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2028",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Couverture nationale d'ici *2028*",
+      "dit": "L'entreprise vise une couverture de tout le pays d'ici 2028."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vente de *1 000* exemplaires",
+      "dit": "Elle a signé avec le distributeur Motozone un accord de vente de 1 000 exemplaires."
+    }
+  ]
+}

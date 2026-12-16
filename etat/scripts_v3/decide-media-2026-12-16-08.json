@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "213 localités du Nord et de l'Adamaoua visées par l'électrification rurale.",
+    "43,79 milliards FCFA estimés pour les cinq marchés de travaux de l'électrification.",
+    "70 000 branchements prévus dans le cadre du programme d'électrification rurale."
+  ],
+  "titre": "Électrification dans le Nord",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "213 *localités* du Nord et de l'Adamaoua",
+      "dit": "213 localités du Nord et de l'Adamaoua sont visées par une nouvelle phase du programme d'électrification."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "43 790 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "43,79 milliards *FCFA* pour les marchés",
+      "dit": "Les cinq marchés de travaux sont estimés à 43,79 milliards FCFA selon Datacameroon."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "second semestre 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Travaux attendus au *second* semestre 2027",
+      "dit": "Ces travaux sont attendus au second semestre 2027, pour une durée de 18 à 24 mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "28 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prêt de la *Banque* européenne d'investissement",
+      "dit": "Le financement vient d'un prêt de 43 millions d'euros de la Banque européenne d'investissement, soit plus de 28 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "10 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Subvention *européenne* de 15,6 millions",
+      "dit": "S'ajoute une subvention européenne de 15,6 millions d'euros, soit plus de 10 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 juin 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Clôture de la *première* phase en juin",
+      "dit": "À la clôture de la première phase, le 30 juin 2026, seules 174 localités étaient desservies sur 280 prévues."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "13 738",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "13 738 nouveaux *clients* raccordés",
+      "dit": "Dans le Nord, l'Extrême-Nord et l'Adamaoua, 13 738 nouveaux clients ont été raccordés en 2025 selon l'Arsel et la Socadel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "20 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Perturbations du *réseau* en novembre",
+      "dit": "Le 20 novembre 2026, la Socadel a reconnu des perturbations dans le réseau interconnecté Sud."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "74",
+        "apres": "68",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réservoirs à *68* pour cent",
+      "dit": "Datacameroon cite un remplissage des réservoirs de 68 %, contre 74 % en 2025, et une demande en hausse d'environ 7 %."
+    }
+  ]
+}

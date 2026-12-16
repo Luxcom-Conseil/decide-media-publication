@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "Les surfaces de cultures vivrières dans le Nord sont passées à 614 162 hectares en 2025.",
+    "La région du Nord a perdu 437 265 hectares de cultures vivrières en six ans.",
+    "Près de 54 % des terres arables de la région du Nord sont fortement dégradés."
+  ],
+  "titre": "Champs du Nord : baisse des cultures",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Nord Region, Cameroon",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Les surfaces *agricoles* du Nord *baissent*",
+      "dit": "Les surfaces de cultures vivrières dans le Nord sont passées à 614 162 hectares en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une baisse *de* 41,6 % *en* six ans",
+      "dit": "Elles étaient de 1 051 427 hectares en 2019, soit une baisse de 41,6 % selon le ministère."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Près de 54 % *des* terres *sont* dégradées",
+      "dit": "La région a ainsi perdu 437 265 hectares, avec 1,66 million d'hectares fortement dégradés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des producteurs *décrivent* la même *chute*",
+      "dit": "Sur le terrain, des producteurs décrivent la même chute avec leurs propres mots."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2022",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une étude *relève* une *baisse* des *rendements*",
+      "dit": "Une étude de 2022 menée auprès de 66 agriculteurs relève une baisse des rendements."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "2010",
+        "apres": "2019",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *rendements* en *baisse* entre 2010 et 2019",
+      "dit": "La baisse atteint 15,9 % pour le maïs, 14,2 % pour le coton et 13,8 % pour le sorgho."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *sols* dominés *par* du *sable*",
+      "dit": "Les sols analysés sont dominés à 76,3 % par du sable, avec une faible matière organique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *projets* de *restauration* existent",
+      "dit": "Des projets de restauration existent pour tenter de inverser cette situation difficile."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1320000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *budget* de 1,32 *milliard* FCFA",
+      "dit": "Un projet de la FAO lancé à Garoua en avril 2023 dispose d'un budget de 1,32 milliard FCFA."
+    }
+  ]
+}
