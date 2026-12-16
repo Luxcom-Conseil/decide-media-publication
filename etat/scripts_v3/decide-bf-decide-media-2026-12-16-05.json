@@ -1,0 +1,186 @@
+{
+  "accroches": [
+    "Les locataires du CEGECI ont jusqu'au 31 décembre pour régler leurs arriérés.",
+    "Le CEGECI lance un recouvrement spécial de ses loyers jusqu'au 31 décembre.",
+    "L'opération de recouvrement des loyers a été communiquée deux semaines après son début."
+  ],
+  "titre": "CEGECI : recouvrement des loyers impayés",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "CEGECI",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Les locataires du CEGECI ont jusqu'au 31 décembre pour régler leurs arriérés.",
+      "dit": "Au Burkina Faso, les locataires du CEGECI ont jusqu'au 31 décembre pour régler leurs arriérés."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Une opération sur *tous* les sites",
+      "dit": "Le Centre de gestion des cités mène cette opération spéciale de recouvrement sur l'ensemble de ses sites."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 nov. - 31 déc.",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une période fixée d'*un* *mois*",
+      "dit": "La période retenue par l'établissement s'étend du 30 novembre au 31 décembre 2026 inclus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une annonce diffusée par *Burkina24*",
+      "dit": "Le communiqué officiel du centre a été diffusé par la presse locale Burkina24 le 14 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Fin de l'*exercice* comptable 2026",
+      "dit": "La direction situe cette mesure de recouvrement dans le cadre de la clôture de son exercice 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Améliorer le *recouvrement* des créances",
+      "dit": "Cette démarche exceptionnelle vise prioritairement à améliorer le recouvrement des créances locatives."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *obligation* contractuelle rappelée",
+      "dit": "Le gestionnaire rappelle que le versement du loyer à date fixe représente une obligation contractuelle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Collaborer avec les *équipes* mandatées",
+      "dit": "Il invite l'ensemble des occupants concernés à collaborer directement avec les équipes qu'il a mandatées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *sanction* n'est mentionnée",
+      "dit": "Le document transmis ne mentionne toutefois aucune sanction ni aucun numéro de téléphone à contacter."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "14 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Parution *deux* *semaines* après le début",
+      "dit": "L'avis est paru le 14 décembre 2026, deux semaines après le début affiché de la campagne."
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "Une villa des résidences Dafra à Bobo-Dioulasso coûte 49 080 000 FCFA.",
+    "La SONATUR a lancé 66 villas à Bindougousso le 14 décembre 2026.",
+    "L'avance pour réserver une villa Dafra est de 5 millions de FCFA."
+  ],
+  "titre": "Dafra : villas dès 49 millions",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bobo-Dioulasso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Une villa à *49 080 000 FCFA*",
+      "dit": "Une villa des résidences Dafra à Bobo-Dioulasso coûte 49 080 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "14 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Lancement le *14 décembre 2026*",
+      "dit": "Le lundi 14 décembre 2026, la SONATUR a lancé la commercialisation de ce programme."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Première tranche de *66 villas*",
+      "dit": "Cette première tranche comporte 66 villas construites à Bindougousso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des villas de *type F4*",
+      "dit": "Ce sont des villas de type F4, qui sont extensibles en R+1."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Parcelles de *240 à 400 m²*",
+      "dit": "Le prix varie selon la taille de la parcelle, qui va de 240 à plus de 400 mètres carrés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un programme sur *5 hectares*",
+      "dit": "Le programme s'étend sur 5 hectares dans l'arrondissement numéro 3 de la ville."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une avance de *5 millions*",
+      "dit": "La réservation demande le versement d'une avance de 5 millions de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Paiement sur *24 mois*",
+      "dit": "Le paiement s'échelonne ensuite sur 24 mois au plus selon Burkina24."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *deuxième phase* prévue",
+      "dit": "Le ministre a ordonné le lancement d'une deuxième phase sur environ 20 hectares."
+    }
+  ]
+}

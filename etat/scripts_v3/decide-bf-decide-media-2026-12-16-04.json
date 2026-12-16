@@ -1,0 +1,167 @@
+{
+  "accroches": [
+    "Des contrôles d'importation et d'exportation s'intensifient dans les entrepôts à Ouagadougou.",
+    "Trois numéros verts sont ouverts au Burkina Faso contre la fraude économique.",
+    "La brigade de contrôle inspecte la traçabilité des marchandises à Ouagadougou."
+  ],
+  "titre": "Ouagadougou : contrôles dans les entrepôts",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Contrôles des entrepôts à *Ouagadougou*",
+      "dit": "Des contrôles d'importation et d'exportation s'intensifient dans les entrepôts à Ouagadougou."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Inspection par la *BMCRF*",
+      "dit": "Selon Wakat Séra, la brigade de contrôle économique a publié un texte ce mardi 15 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vérification de la *traçabilité*",
+      "dit": "Les agents vérifient la traçabilité des marchandises qui entrent sur le territoire ou en sortent."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Protéger la *santé* publique",
+      "dit": "La brigade dit vouloir protéger la santé des consommateurs et préserver leur pouvoir d'achat."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Lutte contre la *fraude*",
+      "dit": "Ces interventions visent aussi à lutter contre la fraude et la spéculation sur les marchés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sanctions *prévues* en cas d'infraction",
+      "dit": "Selon le texte de la brigade, tout manquement constaté sur le terrain sera sanctionné."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sanctions non *précisées*",
+      "dit": "Le communiqué officiel ne précise toutefois pas la nature des sanctions prévues."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Trois *numéros verts* ouverts",
+      "dit": "Trois numéros verts sont donnés pour signaler toute suspicion de fraude économique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "80 00 11 84",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Appels au *80 00 11 84*",
+      "dit": "Les citoyens peuvent appeler le 80 00 11 84, le 80 00 11 85 ou le 80 00 11 86."
+    }
+  ]
+}
