@@ -5820,6 +5820,223 @@
     },
     {
       "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-16/20261222-1230.jpg",
+      "format": "long",
+      "formule": "Défi",
+      "id": "20261222-1230",
+      "legende": "Personne ne m'a expliqué ce piège mental qui détruit nos relations.\n\nQuand tout va bien, nous avons tendance à nous attribuer tout le mérite. Mais dès qu'un problème survient, le réflexe naturel est d'accuser le manque de temps, la météo ou les collègues.\n\nPour progresser, l'astuce consiste à inverser ton regard. Après un échec, cherche la part dont tu es responsable. Après un succès, prends le temps de remercier ce qui t'a aidé.\n\nAs-tu déjà remarqué ce réflexe chez toi au travail ?\n\n#psychologie #développementpersonnel #biaiscognitif #relations #travail",
+      "quand": "2026-12-22T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Défi",
+            "texte": "Personne ne m'a expliqué ce piège mental qui détruit nos relations."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois être toujours objectif ? Ton cerveau te ment au quotidien."
+          },
+          {
+            "formule": "Réflexe",
+            "texte": "Ce petit réflexe après un échec te coûte ta progression professionnelle."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "développementpersonnel",
+          "biaiscognitif",
+          "relations",
+          "travail"
+        ],
+        "legende": "Personne ne m'a expliqué ce piège mental qui détruit nos relations.\n\nQuand tout va bien, nous avons tendance à nous attribuer tout le mérite. Mais dès qu'un problème survient, le réflexe naturel est d'accuser le manque de temps, la météo ou les collègues.\n\nPour progresser, l'astuce consiste à inverser ton regard. Après un échec, cherche la part dont tu es responsable. Après un succès, prends le temps de remercier ce qui t'a aidé.\n\nAs-tu déjà remarqué ce réflexe chez toi au travail ?",
+        "question": "As-tu déjà remarqué ce réflexe chez toi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Personne ne m'a expliqué ce piège mental qui détruit nos relations.",
+            "ecran": "Ce *piège* détruit tes relations",
+            "emoji": "😱",
+            "recherche": "man thinking shocked phone",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est qu'on le fait tous sans s'en rendre compte !",
+            "ecran": "Et le pire *arrive* juste après",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce réflexe s'appelle tout simplement le biais d'auto-complaisance.",
+            "ecran": "Le biais d'*auto-complaisance*",
+            "emoji": "🧠",
+            "recherche": "brain visualization concept",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand tu réussis un projet au boulot, tu te dis que c'est grâce à ton talent.",
+            "ecran": "Projet réussi ? Mon *talent* !",
+            "emoji": "💼",
+            "recherche": "office worker celebrating success",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais quand le projet échoue, c'est forcément la faute du client ou de tes collègues.",
+            "ecran": "Projet raté ? La faute des *autres* !",
+            "emoji": "📉",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dans les transports, tu es en retard à cause des ralentissements exceptionnels.",
+            "ecran": "En retard ? Les *bouchons* !",
+            "emoji": "🚗",
+            "recherche": "traffic jam city cars",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais quand un collègue arrive en retard, tu te dis qu'il ne sait pas s'organiser.",
+            "ecran": "L'autre en retard ? Un *paresseux* !",
+            "emoji": "⏰",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "À un examen, une bonne note vient de ta grande intelligence personnelle.",
+            "ecran": "Bonne note ? Je suis *intelligent*",
+            "emoji": "🎓",
+            "recherche": "student happy exam result",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si la note est mauvaise, le sujet était mal posé ou le prof trop sévère.",
+            "ecran": "Mauvaise note ? Le sujet était *injuste*",
+            "emoji": "📝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Réussite",
+            "b": "Échec",
+            "dit": "On attribue nos réussites à nos qualités, et nos échecs aux circonstances extérieures.",
+            "ecran": "Où mets-tu la *responsabilité* ?",
+            "emoji": "⚖️",
+            "recherche": "scales balancing concept",
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourquoi ? Parce que ton cerveau cherche avant tout à protéger ton estime de toi.",
+            "ecran": "Protéger son *amour-propre*",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici deux étapes simples pour sortir enfin de ce piège quotidien.",
+            "ecran": "Reprendre le contrôle : Analyse ta part | Remercie ton entourage | Reste lucide",
+            "emoji": "💡",
+            "recherche": "person writing notebook lightbulb",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Après un échec, demande-toi honnêtement ce qui dépendait vraiment de toi.",
+            "ecran": "Un. Cherche ta *part*",
+            "emoji": "1️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Après une réussite, identifie les facteurs extérieurs et l'aide reçue.",
+            "ecran": "Deux. Remercie les *autres*",
+            "emoji": "2️⃣",
+            "recherche": "friends handshake team gratitude",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En faisant cet exercice, tu deviens plus juste avec toi-même et ton entourage.",
+            "ecran": "Une meilleure *objectivité*",
+            "emoji": "🤝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Responsabilité dans l'échec, gratitude dans le succès.",
+            "ecran": "Responsabilité dans l'échec, gratitude dans le succès.",
+            "emoji": "🎯",
+            "recherche": "man confident walking outdoors",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le biais d'auto-complaisance"
+      },
+      "statut": "programme",
+      "sujet": "statu_ego",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-16/20261222-1230.mp4"
+    },
+    {
+      "angle": "",
       "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-10/20261216-2100.jpg",
       "format": "long",
       "formule": "Contre-pied",
@@ -6001,6 +6218,167 @@
       "sujet": "bible_travailler",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-10/20261216-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-16/20261222-2100.jpg",
+      "format": "long",
+      "formule": "Liste",
+      "id": "20261222-2100",
+      "legende": "3 situations au bureau où tu te trouves des excuses sans t'en rendre compte.\n\nQuand nos actions professionnelles contredisent nos valeurs profondes, notre cerveau panique. Au lieu d'admettre le problème, il préfère tordre la réalité pour te donner raison.\n\nLa solution ? Repérer ces moments de justification facile pour retrouver ta vraie boussole.\n\nQuelle est la dernière excuse que tu t'es trouvée au bureau ?\n\n#psychologie #travail #carriere #developpementpersonnel",
+      "quand": "2026-12-22T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Liste",
+            "texte": "3 situations au bureau où tu te trouves des excuses sans t'en rendre compte."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Valider de mauvais choix au travail peut détruire ta crédibilité professionnelle."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois agir par logique au travail ? C'est souvent l'inverse."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "carriere",
+          "developpementpersonnel"
+        ],
+        "legende": "3 situations au bureau où tu te trouves des excuses sans t'en rendre compte.\n\nQuand nos actions professionnelles contredisent nos valeurs profondes, notre cerveau panique. Au lieu d'admettre le problème, il préfère tordre la réalité pour te donner raison.\n\nLa solution ? Repérer ces moments de justification facile pour retrouver ta vraie boussole.\n\nQuelle est la dernière excuse que tu t'es trouvée au bureau ?",
+        "question": "Quelle est la dernière excuse que tu t'es trouvée au bureau ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "3 situations au bureau où tu te trouves des excuses sans t'en rendre compte.",
+            "ecran": "3 *situations* au bureau",
+            "emoji": "🧠",
+            "recherche": "stressed office worker",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est la troisième. Ton cerveau déteste quand tes actes contredisent tes valeurs.",
+            "ecran": "Et le pire arrive *bientôt*.",
+            "emoji": "🔥",
+            "recherche": "office meeting tension",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ça s'appelle la dissonance cognitive. Quand tes actes et tes convictions se heurtent, tu ressens un malaise.",
+            "ecran": "Ça s'appelle la *dissonance* cognitive.",
+            "emoji": "🤯",
+            "recherche": "confused employee",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Premier cas. Tu acceptes un projet qui va contre tes principes juste pour plaire au chef.",
+            "ecran": "Un choix *difficile* au travail",
+            "emoji": "💼",
+            "recherche": "business handshake",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deuxième cas. Tu passes des heures sur un dossier bancal et tu te dis qu'il est formidable.",
+            "ecran": "Perdre ton *temps* inutilement",
+            "emoji": "⏳",
+            "recherche": "working late office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Troisième cas. Tu fais une erreur avec un collègue et tu penses qu'il l'a bien cherché.",
+            "ecran": "Fuir la *réalité* des faits",
+            "emoji": "❌",
+            "recherche": "frustrated colleague",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour apaiser ce malaise, ton cerveau choisit la facilité et modifie tes convictions plutôt que tes actes.",
+            "ecran": "Modifier tes *convictions* pour apaiser",
+            "emoji": "💡",
+            "recherche": "thinking man office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici l'astuce pour briser ce cercle vicieux en deux étapes simples au quotidien.",
+            "ecran": "Repérer tes *fausses* excuses",
+            "emoji": "✅",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Quand tu te surprends à te trouver de bonnes excuses, stoppe toi net pour analyser.",
+            "ecran": "Observer tes *justifications* internes",
+            "emoji": "🎯",
+            "recherche": "writing notes office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Demande toi si tu ne cherches pas juste à calmer un malaise au lieu d'être honnête.",
+            "ecran": "Chercher la *vraie* cause",
+            "emoji": "🔍",
+            "recherche": "looking computer screen",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Observer tes excuses change tout.",
+            "ecran": "Observer tes excuses change *tout*.",
+            "emoji": "📌",
+            "recherche": "confident professional",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La dissonance cognitive"
+      },
+      "statut": "programme",
+      "sujet": "dissonance",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-16/20261222-2100.mp4"
     }
   ],
   "publications": [
