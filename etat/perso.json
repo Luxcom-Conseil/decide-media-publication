@@ -2330,192 +2330,14 @@
       "formule": "Contre-pied",
       "id": "20261216-2100",
       "legende": "Tu crois que le résultat prouve si ton choix était bon ? C est une erreur fréquente au travail.\n\nUne bonne décision peut parfois mal tourner par pure malchance, tout comme une mauvaise stratégie peut réussir par chance. Pour progresser sans casser ta confiance, change de méthode.\n\nAprès coup, juge toujours ta décision sur les informations que tu avais au moment précis de choisir, et non sur l issue finale.\n\nTe juges tu trop sévèrement quand un projet rate à cause de la malchance ? 👇\n\n#psychologie #travail #carriere #developpementpersonnel",
+      "media_id": "18421433380090536",
+      "publie_le": "2026-12-16T20:02:29+00:00",
       "quand": "2026-12-16T21:00:00+01:00",
       "refait_le": "2026-12-11T03:20:09+00:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que le résultat prouve si ton choix était bon ?"
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Juger tes décisions sur le résultat final va détruire ta confiance."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Une mauvaise décision peut très bien réussir par pure chance."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "carriere",
-          "developpementpersonnel"
-        ],
-        "legende": "Tu crois que le résultat prouve si ton choix était bon ? C est une erreur fréquente au travail.\n\nUne bonne décision peut parfois mal tourner par pure malchance, tout comme une mauvaise stratégie peut réussir par chance. Pour progresser sans casser ta confiance, change de méthode.\n\nAprès coup, juge toujours ta décision sur les informations que tu avais au moment précis de choisir, et non sur l issue finale.\n\nTe juges tu trop sévèrement quand un projet rate à cause de la malchance ? 👇",
-        "question": "Te juges tu trop sévèrement quand un projet rate à cause de la malchance ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu crois que le résultat final prouve si ton choix au travail était bon ?",
-            "ecran": "Tu *crois* que le résultat compte ?",
-            "emoji": "❌",
-            "recherche": "frustrated office worker",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu te trompes complètement sur toute la ligne.",
-            "ecran": "Et le *pire*, c'est la suite.",
-            "emoji": "😱",
-            "recherche": "stressed employee desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand un projet de bureau rate, tu penses tout de suite que tu as mal agi.",
-            "ecran": "Regarde *bien* comment tu penses.",
-            "emoji": "🧠",
-            "recherche": "thinking man office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourtant, une excellente décision peut très bien mal tourner à cause de la malchance.",
-            "ecran": "Pourtant, la *chance* existe aussi.",
-            "emoji": "📉",
-            "recherche": "bad news laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et inversement, une décision prise au hasard peut très bien réussir par chance.",
-            "ecran": "L'inverse *existe* aussi.",
-            "emoji": "🎯",
-            "recherche": "lucky success office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Imagine ton collègue qui prend un risque énorme sans aucune analyse sérieuse.",
-            "ecran": "Imagine avec ton *collègue*.",
-            "emoji": "💼",
-            "recherche": "colleagues talking desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et par un pur coup de chance, son dossier est validé et tout le monde l'acclame.",
-            "ecran": "Et il gagne le *gros* lot.",
-            "emoji": "💰",
-            "recherche": "happy celebration office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Est ce que cela fait pour autant de son choix initial une bonne décision professionnelle ?",
-            "ecran": "Est-ce un *bon* choix ?",
-            "emoji": "🤔",
-            "recherche": "thinking serious man",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Absolument pas. Il faut séparer la qualité du choix de la chance finale.",
-            "ecran": "La *vraie* différence est là.",
-            "emoji": "⚖️",
-            "recherche": "scales of justice",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici la méthode simple pour juger honnêtement ton travail après coup.",
-            "ecran": "Voici comment *faire* vraiment.",
-            "emoji": "📊",
-            "recherche": "data analysis office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Premièrement, analyse uniquement les informations que tu avais au moment de choisir.",
-            "ecran": "Regarde les *infos*.",
-            "emoji": "✅",
-            "recherche": "looking at documents",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxièmement, retire mentalement le résultat final de ton analyse pour rester objectif.",
-            "ecran": "Oublie la *fin*.",
-            "emoji": "🔍",
-            "recherche": "magnifying glass paper",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Troisièmement, demande toi si ton raisonnement logique était solide avec ces données.",
-            "ecran": "Valide la *méthode*.",
-            "emoji": "💡",
-            "recherche": "idea lightbulb office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Juge toujours ta décision sur les informations que tu avais au moment de choisir.",
-            "ecran": "Juge ta *décision*, pas le résultat.",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Juger la décision et non le résultat"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "journal_decision",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhBae8Nxd74/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261216-2100-r.mp4"
     },
     {
@@ -7068,6 +6890,13 @@
       "media_id": "18140625481730892",
       "sujet": "bible_diligence",
       "url": "https://www.instagram.com/reel/DhBJRVGhILF/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-16",
+      "media_id": "18421433380090536",
+      "sujet": "journal_decision",
+      "url": "https://www.instagram.com/reel/DhBae8Nxd74/"
     }
   ]
 }
