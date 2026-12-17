@@ -2347,202 +2347,13 @@
       "formule": "Révélation",
       "id": "20261217-1230",
       "legende": "Ce petit réflexe au bureau te coûte ta prochaine promotion.\n\nAu travail, nous pensons être objectifs. Pourtant, notre cerveau utilise une seule qualité visible pour juger l'ensemble des compétences d'une personne.\n\nUn collègue à l'aise à l'oral paraîtra souvent plus efficace, tandis qu'un profil discret risque d'être sous-estimé. C'est l'effet de halo.\n\nPour éviter ce piège, sépare chaque critère d'évaluation et apporte une attention particulière aux premières secondes d'une rencontre.\n\nAs-tu déjà mal jugé un collègue à cause de son comportement au début ?\n\n#psychologie #travail #management #carrieres",
+      "media_id": "18112618061461035",
+      "publie_le": "2026-12-17T11:32:07+00:00",
       "quand": "2026-12-17T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe au bureau te coûte ta prochaine promotion."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Avoir trop d'assurance au travail peut gâcher ton vrai potentiel."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de juger tes collègues tant que tu n'as pas vu ça."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "management",
-          "carrieres"
-        ],
-        "legende": "Ce petit réflexe au bureau te coûte ta prochaine promotion.\n\nAu travail, nous pensons être objectifs. Pourtant, notre cerveau utilise une seule qualité visible pour juger l'ensemble des compétences d'une personne.\n\nUn collègue à l'aise à l'oral paraîtra souvent plus efficace, tandis qu'un profil discret risque d'être sous-estimé. C'est l'effet de halo.\n\nPour éviter ce piège, sépare chaque critère d'évaluation et apporte une attention particulière aux premières secondes d'une rencontre.\n\nAs-tu déjà mal jugé un collègue à cause de son comportement au début ?",
-        "question": "As-tu déjà mal jugé un collègue à cause de son comportement au début ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce petit réflexe inconscient au bureau te coûte peut-être ta prochaine promotion.",
-            "ecran": "Ce *réflexe* bloque ta promotion",
-            "emoji": "😱",
-            "recherche": "office worker stressed desk",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu penses juger tes collègues avec objectivité, mais la suite va te prouver l'inverse.",
-            "ecran": "La suite va te *surprendre*",
-            "emoji": "🔥",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En psychologie, ce piège s'appelle tout simplement l'effet de halo.",
-            "ecran": "Voici *l'effet de halo*",
-            "emoji": "🧠",
-            "recherche": "brain network psychology concept",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau prend une seule qualité visible et colore tout le reste de la personne.",
-            "ecran": "Un détail *colore* tout",
-            "emoji": "👔",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un collègue très à l'aise à l'oral semble immédiatement plus compétent qu'il ne l'est.",
-            "ecran": "L'assurance masque l'incompétence",
-            "emoji": "💼",
-            "recherche": "confident businessman presentation meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "À l'inverse, un employé discret sera perçu comme moins rigoureux, même s'il est brillant.",
-            "ecran": "Le timide paraît *moins pro*",
-            "emoji": "🤐",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un retard de cinq minutes le premier jour peut te faire passer pour un brouillon pendant un an.",
-            "ecran": "Le piège du *retard*",
-            "emoji": "⏰",
-            "recherche": "man looking at watch late office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Première impression",
-            "b": "Vrais résultats",
-            "dit": "La première impression compte trois fois plus dans l'esprit de ton manager que tes vrais résultats.",
-            "ecran": "L'impact de la *première impression*",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 3,
-            "valeur_b": 1
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourquoi le cerveau fait ça ? Parce qu'il adore aller au plus vite pour économiser son énergie.",
-            "ecran": "Pourquoi le cerveau *triche*",
-            "emoji": "💻",
-            "recherche": "thinking slow motion close up",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Heureusement, tu peux tourner ce mécanisme à ton avantage dès aujourd'hui.",
-            "ecran": "Comment te *protéger*",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Soigne ta première impression à fond. Deux. Évalue tes collaborateurs critère par critère.",
-            "ecran": "3 étapes : Soigne le départ | Sépare les critères | Reste neutre",
-            "emoji": "✅",
-            "recherche": "person writing checklist board",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ne confonds plus la ponctualité, le style vestimentaire et la qualité réelle du travail.",
-            "ecran": "Juge *chaque point* séparément",
-            "emoji": "📝",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et si tu dois passer un entretien, prépare soigneusement tes dix premières secondes.",
-            "ecran": "Quand on te *juge*",
-            "emoji": "🤝",
-            "recherche": "job interview handshake corporate",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Car ton interlocuteur aura déjà pris sa décision avant même que tu n'aies développé tes arguments.",
-            "ecran": "L'image *précède* le talent",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La première impression colore toute la toile.",
-            "ecran": "La première impression *colore* toute la toile",
-            "emoji": "🌟",
-            "recherche": "portrait confident professional smiling",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'effet de halo au travail"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "halo",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhDE30HOLwt/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261217-1230.mp4"
     },
     {
@@ -7286,6 +7097,13 @@
       "media_id": "18421433380090536",
       "sujet": "journal_decision",
       "url": "https://www.instagram.com/reel/DhBae8Nxd74/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-17",
+      "media_id": "18112618061461035",
+      "sujet": "halo",
+      "url": "https://www.instagram.com/reel/DhDE30HOLwt/"
     }
   ]
 }
