@@ -1,0 +1,221 @@
+{
+  "accroches": [
+    "Quatre régions du Cameroun subissent des coupures d'électricité suite à un incendie.",
+    "Un incendie de quincaillerie perturbe le réseau électrique de quatre régions.",
+    "Des flammes ont endommagé une ligne à haute tension au Cameroun."
+  ],
+  "titre": "Incendie et coupures d'électricité",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Douala",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Quatre *régions* touchées par des coupures",
+      "dit": "Quatre régions du Cameroun subissent des coupures d'électricité suite à un incendie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le *Littoral* et trois autres régions",
+      "dit": "Le Littoral, le Sud-Ouest, l'Ouest et le Nord-Ouest sont touchés selon camer.be."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un feu près de *Bomono* Ba Mbengue",
+      "dit": "L'incendie s'est déclaré le 15 décembre dans une quincaillerie de Bomono Ba Mbengue."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une ligne à haute *tension* touchée",
+      "dit": "Le feu a pris près d'une ligne de 225 kilovolts dans le département du Moungo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des conducteurs *rompus* par les flammes",
+      "dit": "Les flammes ont rompu les conducteurs reliant les postes de Logbaba et de Bekoko."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *cause* de l'incendie reste inconnue",
+      "dit": "La cause de cet incendie demeure inconnue pour le moment selon la Sonatrel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les *sapeurs-pompiers* dépêchés sur place",
+      "dit": "Les sapeurs-pompiers ont été dépêchés sur les lieux pour maîtriser le sinistre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des centrales *thermiques* en renfort",
+      "dit": "La Sonatrel mobilise les centrales thermiques de Douala, Limbé et Bamenda."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une mesure *provisoire* pour limiter l'impact",
+      "dit": "Cette mesure provisoire est menée en collaboration avec la Socadel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un retour à la *normale* incertain",
+      "dit": "Le retour à une alimentation normale dépend de l'évolution des travaux de réparation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *Sonatrel* promet un rétablissement rapide",
+      "dit": "Le directeur général Mbemi Nyaknga veut rétablir la disponibilité de la ligne rapidement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *durée* des travaux non précisée",
+      "dit": "La durée exacte des réparations et la date précise du retour à la normale ne sont pas connues."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "accroches": [
+    "Les réserves de change de la BEAC couvrent 4,81 mois d'importations en 2026.",
+    "Le taux de couverture extérieure de la monnaie atteint 69,6 % en 2026.",
+    "La croissance de la sous-région s'établit à 3,2 % pour l'année 2026."
+  ],
+  "titre": "Réserves de la BEAC en 2026",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Banque des États de l'Afrique centrale",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Les réserves couvrent *4,81 mois* d'importations.",
+      "dit": "Les réserves de change de la zone BEAC couvrent 4,81 mois d'importations de biens et services en 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Hausse par rapport à *2025*.",
+      "dit": "Ce chiffre marque une hausse par rapport à l'année précédente où la couverture était de 4,07 mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Publication par *Cameroon Tribune*.",
+      "dit": "Ces prévisions de la Banque des États de l'Afrique centrale ont été rapportées par Cameroon Tribune le 16 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "N'Djamena",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réunion à *N'Djamena* au Tchad.",
+      "dit": "L'information provient de la dernière session du Comité de politique monétaire tenue le 14 décembre 2026 à N'Djamena."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "65,2",
+        "apres": "69,6",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Couverture de la *monnaie* à 69,6 %.",
+      "dit": "Selon la banque centrale, le taux de couverture extérieure de la monnaie s'établit à 69,6 %, contre 65,2 % en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une croissance de *3,2 %*.",
+      "dit": "Pour l'ensemble de la sous-région, la croissance économique est attendue à 3,2 % pour cette année 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une inflation moyenne de *2,1 %*.",
+      "dit": "De son côté, l'inflation moyenne devrait atteindre 2,1 %, restant ainsi sous la norme communautaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Recul du *déficit budgétaire* à 2,8 %.",
+      "dit": "Le déficit budgétaire, en base engagements et hors dons, reculerait quant à lui à 2,8 % du produit intérieur brut."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "4,2",
+        "apres": "0,5",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Chute du *compte courant* à 0,5 %.",
+      "dit": "Le déficit du compte courant tomberait à 0,5 % du produit intérieur brut, contre 4,2 % l'année précédente."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Hausse de la *masse monétaire* de 12,6 %.",
+      "dit": "Enfin, la masse monétaire devrait enregistrer une augmentation de 12,6 % sur l'ensemble de la période."
+    }
+  ]
+}

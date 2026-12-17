@@ -1,0 +1,173 @@
+{
+  "accroches": [
+    "Un plafond d'un million de francs CFA encadre le droit d'enregistrement des entreprises publiques.",
+    "Le projet de loi de finances 2027 fixe un droit d'enregistrement de un pour cent.",
+    "L'administration fiscale attend un milliard de francs CFA de recettes supplémentaires en 2027."
+  ],
+  "titre": "Droit d'enregistrement : plafond d'un million",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un *plafond* d'un million de francs",
+      "dit": "Un plafond d'un million de francs CFA encadre le droit d'enregistrement des entreprises publiques."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un taux de *1* pour cent",
+      "dit": "Le projet de loi de finances 2027 fixe à 1 pour cent ce droit sur les commandes publiques."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plafonné à *1 000 000* FCFA",
+      "dit": "Le texte transmis le 19 novembre 2026 prévoit un prélèvement maximal de 1 000 000 FCFA par acte."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "20 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une commande de *20 millions*",
+      "dit": "Selon Investir au Cameroun, une commande de 20 millions FCFA donnerait un droit de 200 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "50 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un droit de *500 000* FCFA",
+      "dit": "Une commande de 50 millions FCFA entraînerait quant à elle un droit de 500 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "100 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "À partir de *100 millions*",
+      "dit": "À partir de 100 millions FCFA, le prélèvement atteint le plafond maximal fixé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un poids pour les *grosses* commandes",
+      "dit": "Le plafond pèse surtout sur les commandes très importantes, réduisant la part effective."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 décembre 2019",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Supprimé en *2020*",
+      "dit": "La loi de finances 2020 avait supprimé ce droit avant son rétablissement prévu pour 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un milliard de recettes *supplémentaires*",
+      "dit": "La Direction générale des impôts attend de cette mesure 1 milliard FCFA de recettes en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un texte en *attente*",
+      "dit": "Le taux et le plafond ne s'appliqueront qu'après la promulgation de la loi de finances."
+    }
+  ]
+}

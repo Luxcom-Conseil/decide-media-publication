@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "552 milliards FCFA pour la centrale hydroélectrique de Song Dong.",
+    "Un protocole d'accord signé pour la centrale de Song Dong.",
+    "Le financement de la centrale de Song Dong reste inconnu."
+  ],
+  "titre": "Centrale de Song Dong",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "552 milliards FCFA pour *Song Dong*",
+      "dit": "L'État camerounais et Sino G-Stones ont signé un protocole d'accord pour la centrale de Song Dong."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "552 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un investissement d'*environ* 552 milliards",
+      "dit": "Cet investissement de 900 millions de dollars a été avancé par Dieudonné Bougne, patron de Sino G-Stones."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "375 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le chiffrage de *2023* évaluait le projet",
+      "dit": "Un document du Minepat évaluait la réalisation à 375 milliards FCFA, avec un délai de quarante-huit mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "avril 2013",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un projet *ancien* débuté en 2013",
+      "dit": "En avril 2013, le Cameroun signait un accord avec HydroChina Corporation pour des études de faisabilité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un contrat commercial sans *accord* de prêt",
+      "dit": "Un contrat commercial a suivi en 2015, mais il n'a jamais pris effet, faute d'accord de prêt."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "avril 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sino G-Stones intéressé en *avril* dernier",
+      "dit": "Sino G-Stones a manifesté son intérêt en avril 2026 pour reprendre le projet."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "HydroChina a *transféré* ses études",
+      "dit": "HydroChina a accepté de transférer ses études à l'État, que Sino G-Stones doit encore examiner."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les besoins pour le projet de *fer*",
+      "dit": "Les besoins de la première phase du projet de fer de Grand-Zambi sont estimés à deux cents mégawatts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Cinquante mégawatts pour la *mine*",
+      "dit": "Cinquante mégawatts iront à la mine et cent cinquante mégawatts au complexe sidérurgique à Fifinda."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *autorisation* nécessaire par l'ARSEL",
+      "dit": "Selon la loi sur l'électricité, une installation d'autoproduction doit être autorisée par l'ARSEL."
+    }
+  ]
+}

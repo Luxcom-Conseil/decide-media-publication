@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "30 000 conteneurs de fer annoncés au port de Kribi.",
+    "Le port de Kribi annonce 30 000 conteneurs de fer.",
+    "30 000 conteneurs de fer seront exportés depuis Kribi."
+  ],
+  "titre": "Fer à Kribi",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Kribi",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "30 000 *conteneurs* de fer",
+      "dit": "30 000 conteneurs de fer seront exportés depuis Kribi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Annonce du *PAK*",
+      "dit": "L'annonce a été faite le 12 décembre 2026 par Patrice Melom, le directeur général du Port autonome de Kribi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Origine *inconnue*",
+      "dit": "Selon Investir au Cameroun, la période, l'origine des mines et la destination n'ont pas été précisées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "780 000 *tonnes*",
+      "dit": "Ces expéditions représenteraient environ 780 000 tonnes de minerai sur la base de 26 tonnes par conteneur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Objectif *2027*",
+      "dit": "Pour 2027, le port prévoit d'exporter deux millions de tonnes de minerai de fer sur son terminal polyvalent."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Hausse du *trafic*",
+      "dit": "Le fer expliquerait 94 % de la hausse prévue du trafic de ce terminal entre 2025 et 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Projet *Bipindi*",
+      "dit": "De son côté, G-Stones Resources prépare sur le projet Bipindi-Grand-Zambi une unité de concentration."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "68 700 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "68,7 milliards de *FCFA*",
+      "dit": "Son programme d'investissement est de 68,7 milliards de francs CFA, dont 41,2 milliards de crédits bancaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Retards *connus*",
+      "dit": "En avril 2025, environ 600 000 tonnes de minerai brut étaient stockées sur le site de G-Stones."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "août 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Report en *août*",
+      "dit": "Les premières exportations, initialement prévues en juin 2025, avaient été repoussées à août."
+    }
+  ]
+}

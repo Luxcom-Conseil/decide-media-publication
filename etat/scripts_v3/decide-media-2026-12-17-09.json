@@ -1,0 +1,192 @@
+{
+  "accroches": [
+    "231,6 millions de dollars d'indemnisation pour Savannah Energy au Cameroun.",
+    "Savannah Energy obtient 231,6 millions de dollars suite à son éviction de Cotco.",
+    "Une indemnisation de 140,2 milliards FCFA accordée à Savannah Energy."
+  ],
+  "titre": "Indemnisation Cotco",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Indemnisation de *231,6 millions* de dollars",
+      "dit": "231,6 millions de dollars, soit environ 140,2 milliards FCFA, ont été accordés à Savannah Energy."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une *éviction* du capital de Cotco",
+      "dit": "Cette somme fait suite à son éviction du capital de Cotco, selon Investir au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Propriétaire de *l'oléoduc* Tchad-Cameroun",
+      "dit": "Cotco est la société qui exploite la partie camerounaise de cet oléoduc."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une décision du *tribunal* arbitral",
+      "dit": "L'annonce a été faite le 15 décembre 2026, d'après une sentence de la Chambre de commerce internationale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "111 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un principal de *183,4 millions* de dollars",
+      "dit": "L'indemnité principale s'élève à 183,4 millions de dollars, soit 111 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "44 400 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *intérêts* et des frais",
+      "dit": "S'ajoutent 44,4 millions de dollars d'intérêts et 3,8 millions de dollars de frais de procédure."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Seulement *55,6 %* du principal réclamé",
+      "dit": "Selon le calcul d'Investir, le tribunal n'a accordé que 55,6 % de la somme demandée par Savannah."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La SNH parmi les *cinq* défendeurs",
+      "dit": "La Société nationale des hydrocarbures du Cameroun figure parmi les cinq défendeurs de l'arbitrage."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "19 avril 2023",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une convention signée en *2023*",
+      "dit": "La SNH avait signé en avril 2023 une convention pour acquérir 10 % du capital de Cotco."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "26 900 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une créance de *26,9 milliards* FCFA",
+      "dit": "Les comptes de la SNH affichent cette créance au 31 décembre 2025 d'après un rapport consulté."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Cotco exploite *903 km* de pipeline",
+      "dit": "Cotco exploite 903 km de pipeline en territoire camerounais, sans certitude sur la part de la SNH."
+    }
+  ]
+}
