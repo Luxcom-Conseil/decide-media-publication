@@ -6032,6 +6032,407 @@
       "sujet": "illusion_controle",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-16/20261223-1830.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-17/20261223-2100.jpg",
+      "format": "long",
+      "formule": "Contre-pied",
+      "id": "20261223-2100",
+      "legende": "Tu crois que garder ton calme au travail protège ton cerveau ? C'est l'inverse.\n\nAu bureau, ravaler ses frustrations ou sa colère sans rien dire ne fait qu'augmenter le stress interne. Le cerveau continue de tourner en boucle.\n\nPour apaiser la pression, applique cette technique simple : dès qu'une tension monte, identifie le mot le plus précis possible pour qualifier ce que tu ressens (frustration, déception, inquiétude) et complète la phrase avec le raisonnement exact.\n\nNommer précisément ce que tu vis permet à ton esprit de reprendre le contrôle au lieu de subir.\n\nQuelle est l'émotion que tu refoules le plus souvent au travail ?\n\n#psychologie #travail #gestiondustress #développementpersonnel #entreprise",
+      "quand": "2026-12-23T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que garder ton calme au travail protège ton cerveau ?"
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ruminer tes énervements au bureau te coûte ton énergie chaque jour."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de ravaler ta colère en réunion tant que tu n'as pas vu ça."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "gestiondustress",
+          "développementpersonnel",
+          "entreprise"
+        ],
+        "legende": "Tu crois que garder ton calme au travail protège ton cerveau ? C'est l'inverse.\n\nAu bureau, ravaler ses frustrations ou sa colère sans rien dire ne fait qu'augmenter le stress interne. Le cerveau continue de tourner en boucle.\n\nPour apaiser la pression, applique cette technique simple : dès qu'une tension monte, identifie le mot le plus précis possible pour qualifier ce que tu ressens (frustration, déception, inquiétude) et complète la phrase avec le raisonnement exact.\n\nNommer précisément ce que tu vis permet à ton esprit de reprendre le contrôle au lieu de subir.\n\nQuelle est l'émotion que tu refoules le plus souvent au travail ?",
+        "question": "Quelle est l'émotion que tu refoules le plus souvent au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu crois que garder ton calme au travail protège ton cerveau ? C'est l'inverse.",
+            "ecran": "Garder son calme *détruit* ton énergie",
+            "emoji": "🤯",
+            "recherche": "stressed man office meeting",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qui se passe quand tu gardes tout pour toi.",
+            "ecran": "Se taire *amplifie* le stress",
+            "emoji": "🤫",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce réflexe tout simple pour apaiser ton esprit, c'est de nommer tes émotions.",
+            "ecran": "Le pouvoir de *nommer* son émotion",
+            "emoji": "🧠",
+            "recherche": "brain animation concept",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un collègue t'envoie un mail sec. Tu souris poliment, mais à l'intérieur tu bouillons.",
+            "ecran": "Un mail *agressif* reçu à 9h",
+            "emoji": "💻",
+            "recherche": "angry man looking laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En réunion, ton manager te coupe la parole. Tu ne dis rien et tu rumines tout l'après-midi.",
+            "ecran": "Coupé la parole en *réunion*",
+            "emoji": "🗣️",
+            "recherche": "corporate meeting confrontation",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un partenaire oublie de te rendre un dossier à temps. Tu ravales ta colère en silence.",
+            "ecran": "Dossier rendu en *retard*",
+            "emoji": "⏰",
+            "recherche": "person waiting frustrated office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Ruminer",
+            "b": "Nommer",
+            "dit": "Ruminer en silence augmente le stress. Mettre des mots précis calme le cerveau immédiatement.",
+            "ecran": "Ruminer vs *Nommer*",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourquoi ? Parce que transformer un ressenti flou en mot précis réduit l'intensité de la crise.",
+            "ecran": "Pourquoi ton *cerveau* s'apaise",
+            "emoji": "⚡",
+            "recherche": "thoughtful person at desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici exactement comment faire la prochaine fois qu'une tension monte au bureau.",
+            "ecran": "Méthode en *2 étapes*",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Trouve le mot exact. Ne dis pas je suis énervé, dis je suis frustré ou déçu.",
+            "ecran": "La raison claire",
+            "emoji": "📝",
+            "recherche": "writing on notepad desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Complète la phrase. Dis-toi : Je suis frustré parce que mon travail n'a pas été reconnu.",
+            "ecran": "Identifie le *pourquoi*",
+            "emoji": "💬",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Écris-le sur un bloc-notes ou dis-le doucement à toi-même dans les toilettes du bureau.",
+            "ecran": "À voix haute ou sur *papier*",
+            "emoji": "✍️",
+            "recherche": "hand writing note slow motion",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si un collègue est agressif, aide-le à cibler son émotion au lieu de réagir brutalement.",
+            "ecran": "Se *protéger* des attaques",
+            "emoji": "🛡️",
+            "recherche": "two colleagues discussion",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Nommer une émotion, c'est déjà la contrôler.",
+            "ecran": "Nommer une *émotion*, c'est déjà la contrôler.",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Nommer ses émotions"
+      },
+      "statut": "programme",
+      "sujet": "etiqueter",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-17/20261223-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-17/20261224-1230.jpg",
+      "format": "long",
+      "formule": "Révélation",
+      "id": "20261224-1230",
+      "legende": "Ce petit service gratuit de ton collègue va te coûter très cher.\n\nQuand quelqu'un te rend service au travail, ton cerveau ressent immédiatement une dette. C'est la règle de la réciprocité. Donner en premier pousse naturellement l'autre à vouloir rendre l'appareil.\n\nC'est un outil formidable pour collaborer, mais attention aux excès. Rappelle-toi qu'un petit service ne t'oblige pas à tout accepter en retour.\n\nTu as déjà accepté une tâche pénible au travail juste pour rendre service ?\n\n#psychologie #travail #persuasion #vieentreprise #relationstravail",
+      "quand": "2026-12-24T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit service gratuit de ton collègue va te coûter très cher."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête d'accepter ces cafés au bureau tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Démasquer",
+            "texte": "Tes collègues utilisent ce piège psychologique sur toi tous les jours."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "persuasion",
+          "vieentreprise",
+          "relationstravail"
+        ],
+        "legende": "Ce petit service gratuit de ton collègue va te coûter très cher.\n\nQuand quelqu'un te rend service au travail, ton cerveau ressent immédiatement une dette. C'est la règle de la réciprocité. Donner en premier pousse naturellement l'autre à vouloir rendre l'appareil.\n\nC'est un outil formidable pour collaborer, mais attention aux excès. Rappelle-toi qu'un petit service ne t'oblige pas à tout accepter en retour.\n\nTu as déjà accepté une tâche pénible au travail juste pour rendre service ?",
+        "question": "Tu as déjà accepté une tâche pénible au travail juste pour rendre service ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce petit service gratuit de ton collègue va te coûter très cher.",
+            "ecran": "Ce *service* gratuit va te *coûter* cher",
+            "emoji": "☕",
+            "recherche": "office worker coffee spill",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu vas dire merci en souriant.",
+            "ecran": "Un *piège* invisible au bureau",
+            "emoji": "😈",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En psychologie, ce mécanisme s'appelle la règle de la réciprocité.",
+            "ecran": "Le principe de *réciprocité*",
+            "emoji": "🧠",
+            "recherche": "thinking man office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, un collègue t'apporte un café ou te dépanné sur un dossier sans rien demander.",
+            "ecran": "Au bureau le *matin*",
+            "emoji": "🏢",
+            "recherche": "colleagues sharing coffee",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux jours plus tard, il te demande de le remplacer vendredi soir. Impossible de refuser.",
+            "ecran": "Le *piège* se referme",
+            "emoji": "🎒",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourquoi ? Parce que ton cerveau déteste se sentir redevable envers quelqu'un.",
+            "ecran": "Ton cerveau veut *équilibrer*",
+            "emoji": "⚖️",
+            "recherche": "balance scale tension",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Service",
+            "b": "Dette",
+            "dit": "Quand tu reçois une attention, la dette psychologique paraît bien plus lourde.",
+            "ecran": "La *dette* dépasse le don",
+            "emoji": "📈",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 2
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais tu peux aussi utiliser ce principe à ton avantage avec bienveillance.",
+            "ecran": "Utilise ce *pouvoir*",
+            "emoji": "🤝",
+            "recherche": "business handshake deal",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Aide un collègue sincèrement avant d'avoir besoin de son aide.",
+            "ecran": "Donne de la *valeur*",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Donner en premier crée naturellement l'envie chez l'autre de te donner en retour.",
+            "ecran": "Donner en *premier*",
+            "emoji": "🎁",
+            "recherche": "person giving help corporate",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais alors, comment éviter de te faire manipuler par des faux cadeaux ?",
+            "ecran": "Comment se *protéger* ?",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici ton plan en deux étapes simples à appliquer au quotidien.",
+            "ecran": "Ta stratégie : Séparer | Évaluer | Dire non",
+            "emoji": "🎯",
+            "recherche": "person writing checklist",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Sépare le geste de la demande. Un café offert ne vaut pas trois heures d'heures sup.",
+            "ecran": "Un. Separe le *geste*",
+            "emoji": "1️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Garde en tête que tu as toujours le droit de dire non, même si on t'a aidé.",
+            "ecran": "Deux. Le droit de *refuser*",
+            "emoji": "2️⃣",
+            "recherche": "person saying no posture",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un cadeau n'est pas un contrat.",
+            "ecran": "Un *cadeau* n'est pas un *contrat*.",
+            "emoji": "📌",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La règle de la réciprocité au travail"
+      },
+      "statut": "programme",
+      "sujet": "reciprocite",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-17/20261224-1230.mp4"
     }
   ],
   "publications": [
