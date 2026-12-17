@@ -1,0 +1,166 @@
+{
+  "accroches": [
+    "L'inflation moyenne atteindra 2,7 % en 2027 dans l'UMOA.",
+    "La BCEAO maintient son principal taux directeur à 3,00 %.",
+    "Les risques sur l'inflation restent orientés à la hausse selon la BCEAO."
+  ],
+  "titre": "Inflation : les prévisions de la BCEAO",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "L'inflation *atteindra* 2,7 % en 2027",
+      "dit": "L'inflation moyenne atteindra 2,7 % en 2027 dans l'UMOA."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Prévision *publiée* par la BCEAO",
+      "dit": "Selon la BCEAO, ce taux fait suite à une hausse estimée à 1,1 % en 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une hausse *après* 0,0 % en 2025",
+      "dit": "En 2025, l'inflation moyenne dans toute l'Union était mesurée à 0,0 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "16 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Rapport *publié* en décembre 2026",
+      "dit": "Ces chiffres ont été publiés le 16 décembre 2026 dans le rapport sur la politique monétaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Burkina Faso",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Chiffres pour *toute* l'Union",
+      "dit": "Ces estimations s'appliquent à l'ensemble de la zone et non au seul Burkina Faso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "0,4 %",
+        "apres": "1,5 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "1,5 % d'inflation *observée*",
+      "dit": "Au troisième trimestre 2026, l'inflation observée a atteint 1,5 %, après 0,4 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Taux d'intérêt *inchangés*",
+      "dit": "De son côté, le Comité de politique monétaire a laissé ses taux d'intérêt inchangés le 2 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Taux principal *fixé* à 3,00 %",
+      "dit": "Le principal taux de prêt aux banques reste fixé à 3,00 % depuis le 16 mars 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Guichet marginal à 5,00 %",
+      "dit": "Le taux du guichet de prêt marginal demeure également maintenu à 5,00 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des risques *orientés* à la hausse",
+      "dit": "La banque centrale rappelle enfin que les risques sur l'inflation restent orientés à la hausse."
+    }
+  ]
+}

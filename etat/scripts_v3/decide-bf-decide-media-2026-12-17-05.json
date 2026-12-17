@@ -1,0 +1,176 @@
+{
+  "accroches": [
+    "67,4 % des diplômés de Polytechnique Ouaga sont insérés professionnellement.",
+    "Le taux d'insertion à l'École polytechnique baisse selon la promotion.",
+    "L'École polytechnique de Ouagadougou compte cinquante entreprises partenaires."
+  ],
+  "titre": "L'insertion à l'École polytechnique",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "67,4 % d'*insertion* professionnelle",
+      "dit": "67,4 % des diplômés de l'École polytechnique de Ouagadougou sont insérés selon les données de l'établissement."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Cadre de *concertation* EPO",
+      "dit": "Ces résultats couvrent la période de 2022 à 2025 et ont été présentés le 15 décembre à Ouagadougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "83 %",
+        "apres": "56 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "83 % d'*insertion* en 2023",
+      "dit": "Par promotion, le taux d'insertion baisse, passant de 83 % en 2022-2023 à 56 % en 2024-2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un *écart* de 27 points",
+      "dit": "Entre la première et la dernière promotion concernée, l'écart atteint 27 points d'insertion."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "66 % pour 2023-2024",
+      "dit": "Pour la promotion intermédiaire de 2023-2024, le taux d'insertion relevé s'élève à 66 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Cinquante *entreprises* partenaires",
+      "dit": "Selon le directeur général, le professeur Mohamed Seynou, l'école compte plus d'une cinquantaine d'entreprises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Burkina Faso | Ouagadougou",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Cadre EPO-*Entreprises*",
+      "dit": "Ce bilan a été partagé durant la troisième session du cadre de concertation entre l'école et le secteur privé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Moyenne simple à 68,3 %",
+      "dit": "Le calcul de la moyenne simple des trois promotions donne environ 68,3 % d'insertion professionnelle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Effectifs non *précisés*",
+      "dit": "Le quotidien Sidwaya précise que le taux global affiché prend probablement en compte la taille des effectifs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Délai inconnu",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Méthode de *mesure* inconnue",
+      "dit": "Le journal ne mentionne pas la méthode de mesure utilisée ni le délai d'accès à l'emploi après le diplôme."
+    }
+  ]
+}
