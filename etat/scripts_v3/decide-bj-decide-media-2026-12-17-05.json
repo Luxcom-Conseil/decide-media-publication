@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "50 entreprises sont annoncées au Salon de l'Emploi et des Compétences.",
+    "5 000 demandeurs d'emploi sont attendus pour le SALEC 2026.",
+    "Jusqu'à 1 500 offres d'emploi sont annoncées au Bénin."
+  ],
+  "titre": "SALEC 2026 : 50 entreprises annoncées",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abomey-Calavi",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "50 entreprises *annoncées* au SALEC 2026",
+      "dit": "50 entreprises sont annoncées au Salon de l'Emploi et des Compétences."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "11 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Lancé le *11 décembre* à Abomey-Calavi",
+      "dit": "L'événement a été lancé le vendredi 11 décembre 2026 à Abomey-Calavi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Organisé par *l'ANPE* pour l'emploi",
+      "dit": "L'Agence nationale pour l'emploi l'organise pour la Quinzaine nationale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le lancement par *Awaou Baco*",
+      "dit": "Le lancement a été fait par Awaou Baco, ministre des Petites et Moyennes Entreprises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "5 000 demandeurs",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Jusqu'à *5 000* demandeurs d'emploi attendus",
+      "dit": "Jusqu'à 5 000 demandeurs d'emploi sont attendus selon le gouvernement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1 500 offres",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Entre *1 000 et 1 500* offres annoncées",
+      "dit": "Entre 1 000 et 1 500 offres d'emploi sont annoncées pour ce salon."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pas encore *d'embauches* chiffrées",
+      "dit": "La page ne donne ni le nombre d'embauches, ni celui des offres pourvues."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Formation et *accompagnement* des candidats",
+      "dit": "Le salon propose de la formation professionnelle et un accompagnement des candidats."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les entreprises ne sont *pas* nommées",
+      "dit": "La page du gouvernement ne nomme pas les entreprises participantes."
+    }
+  ]
+}

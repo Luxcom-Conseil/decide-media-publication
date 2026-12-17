@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "L'Eco pourrait entrer dans sa phase de lancement à partir de 2027.",
+    "L'Eco serait introduit en 2027 comme simple unité de compte.",
+    "Un lancement de l'Eco est envisagé à l'horizon 2030."
+  ],
+  "titre": "L'Eco prend son temps",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abuja",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "L'Eco *pourrait* se lancer en 2027",
+      "dit": "L'Eco pourrait progressivement entrer dans sa phase de lancement à partir de 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "13 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prise de note à *Abuja*",
+      "dit": "Le 13 décembre 2026 à Abuja, la CEDEAO a pris note de l'Agenda ECO 2027-2030."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "8 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Précisions en *Côte d'Ivoire*",
+      "dit": "Le calendrier le plus détaillé vient de Côte d'Ivoire selon La Nation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Unité de *compte* en 2027",
+      "dit": "En 2027, l'Eco serait introduit comme unité de compte, sans billets ni pièces."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2028",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Paiements régionaux en *2028*",
+      "dit": "En 2028, son usage serait étendu aux paiements et règlements régionaux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2029",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Évaluation prévue en *2029*",
+      "dit": "Une évaluation est prévue en 2029 avant la suite."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2030",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Monnaie physique en *2030*",
+      "dit": "Puis une introduction éventuelle de la monnaie physique est envisagée à l'horizon 2030."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des questions *politiques*",
+      "dit": "Des questions institutionnelles et politiques restent toutefois à résoudre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "23 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Confirmation de la *CEDEAO*",
+      "dit": "La Commission de la CEDEAO a confirmé le 23 novembre que le comité ministériel avait examiné ce calendrier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réunion à *Abidjan*",
+      "dit": "La Conférence charge la Commission de convoquer dans les meilleurs délais à Abidjan une réunion de la Task Force."
+    }
+  ]
+}
