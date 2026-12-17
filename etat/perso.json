@@ -2379,202 +2379,13 @@
       "formule": "Démasquer",
       "id": "20261217-2100",
       "legende": "Ton travail actuel cache ta prochaine grande promotion.\n\nMême si tu te retrouves dans un poste que tu n'as pas choisi, ne fais pas le strict minimum. L'histoire de Joseph nous montre qu'en travaillant avec sérieux et fidélité, même dans l'ombre d'une prison, les opportunités finissent par s'ouvrir.\n\nFais ton travail d'aujourd'hui comme si c'était déjà le bon poste. La régularité et la rigueur finissent toujours par porter leurs fruits.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#foiettravail #motivationchrétienne #développementpersonnel #inspiration",
+      "media_id": "18066243383799178",
+      "publie_le": "2026-12-17T20:02:21+00:00",
       "quand": "2026-12-17T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Démasquer",
-            "texte": "Ton travail actuel cache ta prochaine grande promotion."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Négliger ton poste actuel détruit ta crédibilité future."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que ton chef ne voit rien ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "foiettravail",
-          "motivationchrétienne",
-          "développementpersonnel",
-          "inspiration"
-        ],
-        "legende": "Ton travail actuel cache ta prochaine grande promotion.\n\nMême si tu te retrouves dans un poste que tu n'as pas choisi, ne fais pas le strict minimum. L'histoire de Joseph nous montre qu'en travaillant avec sérieux et fidélité, même dans l'ombre d'une prison, les opportunités finissent par s'ouvrir.\n\nFais ton travail d'aujourd'hui comme si c'était déjà le bon poste. La régularité et la rigueur finissent toujours par porter leurs fruits.\n\nEt toi, comment vis-tu ta foi au travail ?",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton travail actuel cache ta prochaine grande promotion. Laisse-moi t'expliquer pourquoi.",
-            "ecran": "Ton travail cache ta *promotion*",
-            "emoji": "👀",
-            "recherche": "man working office phone",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est qu'on attend souvent le job parfait pour commencer à bien travailler.",
-            "ecran": "Ne sous-estime pas *l'ombre*",
-            "emoji": "⚡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Dans la Bible, Joseph a été vendu par ses propres frères puis jeté en prison injustement.",
-            "ecran": "L'exemple de *Joseph*",
-            "emoji": "🏛️",
-            "recherche": "ancient prison cell concept",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Il s'est retrouvé coincé dans un endroit qu'il n'avait absolument pas choisi.",
-            "ecran": "Coincé en *prison*",
-            "emoji": "🔒",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourtant, au lieu de se plaindre, il a fait son travail avec un sérieux exemplaire.",
-            "ecran": "Travailler avec *sérieux*",
-            "emoji": "💼",
-            "recherche": "serious worker writing notes",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Résultat ? Le chef de la prison lui a confié la responsabilité de tous les détenus.",
-            "ecran": "On lui *confie* tout",
-            "emoji": "🔑",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Genèse 39.23 : parce que l'Éternel était avec lui.",
-            "ecran": "Genèse 39.23 : parce que l'Éternel était avec lui.",
-            "emoji": "📖",
-            "recherche": "open bible table",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu es peut-être bloqué dans un bureau mal chauffé, à faire des tâches répétitives.",
-            "ecran": "Au *bureau* aujourd'hui",
-            "emoji": "🖥️",
-            "recherche": "tired corporate worker laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ou sur un chantier difficile, avec un chef qui ne te félicite jamais pour tes efforts.",
-            "ecran": "Sur le *chantier*",
-            "emoji": "🏗️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu te dis que ce n'est pas le job de tes rêves, alors tu fais le strict minimum.",
-            "ecran": "Dans le *commerce*",
-            "emoji": "🛍️",
-            "recherche": "retail seller shop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais la foi t'invite à changer complètement de posture dès aujourd'hui.",
-            "ecran": "Changer d'*attitude*",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici le secret pour débloquer ta situation en trois étapes simples.",
-            "ecran": "L'astuce : Fais-le bien | Sois constant | Reste fidèle",
-            "emoji": "💡",
-            "recherche": "lightbulb idea mind",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Dans ce poste non choisi, travaille comme si c'était déjà le poste idéal.",
-            "ecran": "1. Fais comme si *c'était bon*",
-            "emoji": "1️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Sois irréprochable dans les petites choses. La fidélité finit toujours par se remarquer.",
-            "ecran": "2. La *fidélité* se voit",
-            "emoji": "2️⃣",
-            "recherche": "handshake trust business",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Sois fidèle là où tu es.",
-            "ecran": "Sois *fidèle* là où tu es.",
-            "emoji": "✨",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Fidèle même dans l'ombre"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "bible_joseph",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhD_QePBsSN/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-08/20261214-1230.mp4"
     },
     {
@@ -7356,6 +7167,13 @@
       "media_id": "18084314711753585",
       "sujet": "steelman",
       "url": "https://www.instagram.com/reel/DhDuI7czC9a/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-17",
+      "media_id": "18066243383799178",
+      "sujet": "bible_joseph",
+      "url": "https://www.instagram.com/reel/DhD_QePBsSN/"
     }
   ]
 }
