@@ -1,0 +1,135 @@
+{
+  "accroches": [
+    "En Tunisie, le nombre de touristes a reculé de 5 % en 2026.",
+    "Les touristes algériens et libyens ont baissé de 10 % en Tunisie.",
+    "En Tunisie, les réservations du Nouvel An ont reculé après le 25 décembre."
+  ],
+  "titre": "Tunisie : bilan du tourisme pour le Nouvel An",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "En Tunisie le *tourisme* baisse de 5 %",
+      "dit": "En Tunisie, le nombre total de touristes a reculé d'environ 4 à 5 % sur l'ensemble de l'année 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les marchés *voisins* ont chuté",
+      "dit": "Selon la fédération du tourisme, les marchés algérien et libyen ont ainsi baissé de plus de 10 % cette année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "25-27 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Recul des *réservations* après Noël",
+      "dit": "Pour les fêtes, la demande a reculé entre le 25 et le 27 décembre, contrairement aux prévisions des hôteliers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Relance pour le *réveillon*",
+      "dit": "Les réservations ont toutefois repris pour les séjours à partir du 31 décembre grâce à un congé prolongé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les *billets* d d'avion coûtent cher",
+      "dit": "La fédération explique ce freinage par le contexte mondial et par la hausse du prix des billets d'avion."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Investissements dans l *hébergement*",
+      "dit": "Les professionnels ont investi dans les services après les coupures d'eau et d'électricité de l'été dernier."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Tabarka",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Succès dans le *Nord-Ouest*",
+      "dit": "De leur côté, les maisons d'hôtes du Nord-Ouest enregistrent une forte affluence cet hiver à Tabarka et Aïn Draham."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Tozeur",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Engouement à *Tozeur* et Douz",
+      "dit": "Cet engouement pour le tourisme alternatif concerne aussi le Sud, notamment dans les villes de Tozeur et de Douz."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Cahiers des charges",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *projets* bloqués depuis des années",
+      "dit": "Pour soutenir l'activité, la fédération demande de publier les cahiers des charges des projets bloqués depuis des années."
+    }
+  ]
+}

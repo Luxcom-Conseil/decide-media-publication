@@ -1,0 +1,181 @@
+{
+  "accroches": [
+    "Au Nigeria, 30 % du budget 2026 sert à rembourser la dette.",
+    "Au Nigeria, le budget 2026 s'élève à 66 450 milliards de nairas.",
+    "Au Nigeria, un écart de 250 milliards apparaît dans le budget 2026."
+  ],
+  "titre": "Nigeria : le budget 2026 signé",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Au Nigeria 30 % du *budget* pour la dette",
+      "dit": "Au Nigeria, 30 % du budget 2026 sert à rembourser la dette."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "29 500 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un budget total de *29 500 milliards* FCFA",
+      "dit": "Le président Bola Ahmed Tinubu a signé le budget amendé de 66 450 milliards de nairas."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "National Assembly (Nigeria)",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un budget qui s'étend jusqu'en *2027*",
+      "dit": "Ce texte couvre l'année budgétaire qui se termine le 31 mars 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "20 200 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *service* de la dette",
+      "dit": "Sur ce total, 20 200 milliards de nairas sont réservés au service de la dette."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "25 400 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les *dépenses* de développement",
+      "dit": "Les dépenses en capital pour le développement reçoivent 25 400 milliards de nairas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "15 700 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les *dépenses* courantes hors dette",
+      "dit": "De leur côté, les dépenses courantes hors dette s'élèvent à 15 700 milliards de nairas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4 900 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les *transferts* statutaires de l'État",
+      "dit": "Enfin, 4 900 milliards de nairas vont directement aux transferts statutaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 250 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *écart* de 250 milliards",
+      "dit": "La somme de ces quatre lignes fait 66 200 milliards de nairas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *addition* sans explication",
+      "dit": "Il existe donc un écart non expliqué de 250 milliards de nairas dans le communiqué."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "16 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Transmission du *texte* le 8 décembre",
+      "dit": "Le greffier de l'Assemblée nationale avait transmis le texte au président le 8 décembre."
+    }
+  ]
+}
