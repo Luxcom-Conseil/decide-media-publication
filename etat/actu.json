@@ -153,7 +153,15 @@
   "https://www.franceinfo.fr/societe/justice/proces-de-vincent-bollore-pour-corruption-quatre-ans-de-prison-avec-sursis-et-cinq-ans-d-interdiction-de-gerer-des-societes-avec-execution-provisoire-requis-contre-le-milliardaire_8332368.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.lefigaro.fr/conso/on-prend-des-paris-comment-les-magasins-de-jouets-tentent-de-denicher-les-futurs-best-sellers-de-noel-20261215",
   "https://www.franceinfo.fr/faits-divers/justice-proces/chantage-a-la-sextape-a-saint-etienne-la-demande-de-remise-en-liberte-de-gael-perdriau-mise-en-delibere-au-30-decembre_8328891.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D",
-  "https://www.franceinfo.fr/economie/immobilier/immobilier-les-logements-neufs-trouvent-de-moins-en-moins-d-acheteurs_8332044.html#xtor=RSS-3-%5Beconomie%5D"
+  "https://www.franceinfo.fr/economie/immobilier/immobilier-les-logements-neufs-trouvent-de-moins-en-moins-d-acheteurs_8332044.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.20minutes.fr/economie/4270733-20261217-alsace-premiere-taxe-poids-lourds-francaise-bientot-mise-service-60-millions-euros-attendus-2027?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/economie/4270442-20261216-agriculture-cereales-pommes-terre-production-nette-baisse-prix-vont-augmenter?at_medium=display&at_campaign=149",
+  "https://www.lefigaro.fr/conso/rayons-vides-chaos-logistique-en-australie-une-cyberattaque-contre-le-geant-des-supermarches-seme-la-pagaille-a-quelques-jours-de-noel-20261217",
+  "https://www.20minutes.fr/economie/4270814-20261217-pourquoi-stellantis-inquiete-salaries-investisseurs?at_medium=display&at_campaign=149",
+  "https://www.bfmtv.com/economie/entreprises/apres-un-accord-entre-les-syndicats-et-la-direction-les-salaries-de-totalenergies-vont-percevoir-une-revalorisation-annuelle-de-2-400-euros-brut-et-une-prime-comprise-entre-3-000-et-5-000-euros_AD-202612170833.html",
+  "https://www.20minutes.fr/economie/4270252-20261215-automobile-eurodeputes-renoncent-interdire-vente-voitures-neuves-thermiques-partir-2035?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/economie/4270817-20261217-pret-porter-pimkie-visee-enquete-abus-biens-sociaux-blanchiment?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/economie/4270779-20261217-ikea-annonce-ouverture-200-nouveaux-magasins-compacts-dont-10-france?at_medium=display&at_campaign=149"
  ],
  "journal": [
   {
@@ -1233,6 +1241,62 @@
    "code": "2b",
    "nom": "actu-2026-12-17-7-2b",
    "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-les-logements-neufs-trouvent-de-moins-en-moins-d-acheteurs_8332044.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-18",
+   "creneau": 0,
+   "code": "1a",
+   "nom": "actu-2026-12-18-0-1a",
+   "url": "https://www.20minutes.fr/economie/4270733-20261217-alsace-premiere-taxe-poids-lourds-francaise-bientot-mise-service-60-millions-euros-attendus-2027?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-18",
+   "creneau": 1,
+   "code": "1b",
+   "nom": "actu-2026-12-18-1-1b",
+   "url": "https://www.20minutes.fr/economie/4270442-20261216-agriculture-cereales-pommes-terre-production-nette-baisse-prix-vont-augmenter?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-18",
+   "creneau": 2,
+   "code": "4a",
+   "nom": "actu-2026-12-18-2-4a",
+   "url": "https://www.lefigaro.fr/conso/rayons-vides-chaos-logistique-en-australie-une-cyberattaque-contre-le-geant-des-supermarches-seme-la-pagaille-a-quelques-jours-de-noel-20261217"
+  },
+  {
+   "jour": "2026-12-18",
+   "creneau": 3,
+   "code": "2a",
+   "nom": "actu-2026-12-18-3-2a",
+   "url": "https://www.20minutes.fr/economie/4270814-20261217-pourquoi-stellantis-inquiete-salaries-investisseurs?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-18",
+   "creneau": 4,
+   "code": "6a",
+   "nom": "actu-2026-12-18-4-6a",
+   "url": "https://www.bfmtv.com/economie/entreprises/apres-un-accord-entre-les-syndicats-et-la-direction-les-salaries-de-totalenergies-vont-percevoir-une-revalorisation-annuelle-de-2-400-euros-brut-et-une-prime-comprise-entre-3-000-et-5-000-euros_AD-202612170833.html"
+  },
+  {
+   "jour": "2026-12-18",
+   "creneau": 5,
+   "code": "5b",
+   "nom": "actu-2026-12-18-5-5b",
+   "url": "https://www.20minutes.fr/economie/4270252-20261215-automobile-eurodeputes-renoncent-interdire-vente-voitures-neuves-thermiques-partir-2035?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-18",
+   "creneau": 6,
+   "code": "7b",
+   "nom": "actu-2026-12-18-6-7b",
+   "url": "https://www.20minutes.fr/economie/4270817-20261217-pret-porter-pimkie-visee-enquete-abus-biens-sociaux-blanchiment?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-18",
+   "creneau": 7,
+   "code": "2b",
+   "nom": "actu-2026-12-18-7-2b",
+   "url": "https://www.20minutes.fr/economie/4270779-20261217-ikea-annonce-ouverture-200-nouveaux-magasins-compacts-dont-10-france?at_medium=display&at_campaign=149"
   }
  ],
  "programmes": [
@@ -2378,6 +2442,27 @@
    "reseau": "youtube",
    "youtube": "FpzIb4UC_yM",
    "heure": "2026-12-17T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-18",
+   "nom": "actu-2026-12-18-1-1b",
+   "reseau": "youtube",
+   "youtube": "cYcVWUIldIY",
+   "heure": "2026-12-18T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-18",
+   "nom": "actu-2026-12-18-4-6a",
+   "reseau": "youtube",
+   "youtube": "hYsFxjjCW6I",
+   "heure": "2026-12-18T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-18",
+   "nom": "actu-2026-12-18-6-7b",
+   "reseau": "youtube",
+   "youtube": "z77gXQUUhVc",
+   "heure": "2026-12-18T19:30:00+01:00"
   }
  ]
 }
