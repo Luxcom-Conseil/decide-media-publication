@@ -2363,169 +2363,13 @@
       "formule": "Défi",
       "id": "20261217-1830",
       "legende": "Personne ne m'a expliqué ça, et ça a changé mes discussions.\n\nOn veut toujours avoir le dernier mot en réunion ou en famille. Le problème, c'est qu'on écoute pour répondre et non pour comprendre.\n\nLa solution est simple : avant de contredire ton interlocuteur, reformule sa pensée jusqu'à ce qu'il valide ton résumé.\n\nQuelle est la dernière discussion qui a mal tourné au travail ?\n\n#psychologie #communication #travail #developpementpersonnel",
+      "media_id": "18084314711753585",
+      "publie_le": "2026-12-17T17:32:41+00:00",
       "quand": "2026-12-17T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Défi",
-            "texte": "Personne ne m'a expliqué ça, et ça a changé mes discussions."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Mal comprendre les autres peut détruire toutes tes relations professionnelles."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois avoir raison face à l'autre ? C'est souvent l'inverse."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "communication",
-          "travail",
-          "developpementpersonnel"
-        ],
-        "legende": "Personne ne m'a expliqué ça, et ça a changé mes discussions.\n\nOn veut toujours avoir le dernier mot en réunion ou en famille. Le problème, c'est qu'on écoute pour répondre et non pour comprendre.\n\nLa solution est simple : avant de contredire ton interlocuteur, reformule sa pensée jusqu'à ce qu'il valide ton résumé.\n\nQuelle est la dernière discussion qui a mal tourné au travail ?",
-        "question": "Quelle est la dernière discussion qui a mal tourné au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Personne ne m'a jamais expliqué ça, et ça a tout changé dans mes discussions.",
-            "ecran": "Personne ne m'a *expliqué* ça !",
-            "emoji": "🔥",
-            "recherche": "man talking seriously",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est qu'on passe notre temps à s'embrouiller pour rien au bureau.",
-            "ecran": "Et le pire, c'est la *suite*.",
-            "emoji": "🧠",
-            "recherche": "office argument stressed",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "On comprend beaucoup mieux un sujet quand on sait expliquer l'avis opposé.",
-            "ecran": "Écouter pour *comprendre* vraiment.",
-            "emoji": "💬",
-            "recherche": "people talking meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En réunion, quand quelqu'un critique ton idée, ton premier réflexe est de couper la parole.",
-            "ecran": "Le piège du *débat* stérile.",
-            "emoji": "📉",
-            "recherche": "business meeting tension",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "On écoute juste pour trouver la faille et prouver qu'on a raison.",
-            "ecran": "On écoute pour *répondre*.",
-            "emoji": "❌",
-            "recherche": "frustrated man working",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourtant, la vraie force est de formuler la meilleure version de l'avis en face.",
-            "ecran": "La meilleure *version* d'en face.",
-            "emoji": "💡",
-            "recherche": "thinking man office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici l'astuce exacte à tester dès demain pour calmer toutes les tensions.",
-            "ecran": "Une *astuce* simple à tester.",
-            "emoji": "🎯",
-            "recherche": "confident man smiling",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Avant de contredire quelqu'un, laisse le temps de tout exposer sans l'interrompre.",
-            "ecran": "Écouter sans couper.",
-            "emoji": "✅",
-            "recherche": "listening carefully",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ensuite, résume son point de vue avec tes propres mots et beaucoup de calme.",
-            "ecran": "Résumer son point.",
-            "emoji": "🔄",
-            "recherche": "explaining to colleague",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Continue jusqu'à ce qu'il te dise clairement oui, c'est exactement ça.",
-            "ecran": "Obtenir le *oui*.",
-            "emoji": "🤝",
-            "recherche": "handshake agreement",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "À ce moment précis, la discussion change totalement de dynamique et devient constructive.",
-            "ecran": "Tout change à ce *moment*.",
-            "emoji": "🚀",
-            "recherche": "happy team working",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Avant de contredire quelqu'un, résume son point de vue jusqu'à ce qu'il te dise oui.",
-            "ecran": "Résume pour *convaincre*.",
-            "emoji": "✨",
-            "recherche": "smiling professional",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Comprendre l'avis contraire"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "steelman",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhDuI7czC9a/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261217-1830.mp4"
     },
     {
@@ -7505,6 +7349,13 @@
       "media_id": "18112618061461035",
       "sujet": "halo",
       "url": "https://www.instagram.com/reel/DhDE30HOLwt/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-17",
+      "media_id": "18084314711753585",
+      "sujet": "steelman",
+      "url": "https://www.instagram.com/reel/DhDuI7czC9a/"
     }
   ]
 }
