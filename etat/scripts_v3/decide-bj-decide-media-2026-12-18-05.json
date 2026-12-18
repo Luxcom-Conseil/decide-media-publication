@@ -1,0 +1,204 @@
+{
+  "accroches": [
+    "Les appels aboutissent dans 99,60 % des cas chez les opérateurs béninois.",
+    "Les trois opérateurs mobiles béninois respectent les seuils de qualité fixés.",
+    "Le débit Internet mobile dépasse les normes réglementaires fixées au Bénin."
+  ],
+  "titre": "Qualité du réseau mobile au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Appels : *99,60 %* de réussite",
+      "dit": "Les appels aboutissent dans 99,60 % des cas chez les opérateurs mobiles au Bénin."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "ARCEP",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Le bilan de *l'ARCEP*",
+      "dit": "Mardi 15 décembre, l'ARCEP a publié son bilan officiel sur la qualité du réseau mobile."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": "MTN | Moov Africa | Celtiis",
+        "b": "Bénin",
+        "texte": "Bénin",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "MTN, Moov et *Celtiis* testés",
+      "dit": "MTN, Moov Africa et Celtiis ont été contrôlés durant une semaine, du 28 novembre au 4 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Seulement *0,09 %* d'échec",
+      "dit": "Le taux quotidien de blocage des appels ne dépasse pas 0,09 % pour les trois opérateurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1",
+        "a": null,
+        "b": null,
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "En dessous de la *limite*",
+      "dit": "Ce résultat reste largement inférieur à la limite réglementaire fixée par le régulateur à 1 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Internet mobile *conforme*",
+      "dit": "Côté Internet, les opérateurs ont également validé les seuils de débit imposés en 3G et en 4G."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Celtiis pointe à *20,26* Mbps",
+      "dit": "Le 4 décembre, le débit 4G atteignait 20,26 mégabits par seconde pour l'opérateur Celtiis."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "MTN à *18,25* et Moov à *17,62*",
+      "dit": "Dans le même temps, MTN et Moov Africa affichaient respectivement 18,25 et 17,62 mégabits."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5",
+        "a": null,
+        "b": null,
+        "texte": "Mbps",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Au-dessus des *5 Mbps* requis",
+      "dit": "Ces mesures dépassent ainsi le seuil de conformité obligatoire fixé par l'ARCEP à 5 mégabits."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Une semaine",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des limites *identifiées*",
+      "dit": "Selon Bénin Web TV, ces chiffres ne mesurent toutefois pas la couverture géographique réelle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une observation *ponctuelle*",
+      "dit": "L'observation porte sur une seule semaine et les débits constatés concernent le 4 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Résultats *détaillés* disponibles",
+      "dit": "Les usagers peuvent consulter les résultats détaillés par opérateur sur le site officiel."
+    }
+  ]
+}

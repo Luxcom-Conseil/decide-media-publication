@@ -1,0 +1,157 @@
+{
+  "accroches": [
+    "Le ministère de la Santé dément tout risque de cancer lié aux moustiquaires.",
+    "Les moustiquaires ne causent pas le cancer selon le ministère de la Santé.",
+    "95 % des décès du paludisme touchent l'Afrique selon l'OMS."
+  ],
+  "titre": "Moustiquaires : pas de cancer",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ministère de la Santé Bénin",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Pas de *cancer* avec les moustiquaires",
+      "dit": "Le ministère de la Santé dément tout risque de cancer lié aux moustiquaires imprégnées d'insecticide."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une vidéo *fausse* a semé le doute",
+      "dit": "Ce communiqué du 12 décembre répond à une vidéo virale sans fondement scientifique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des parents ont *retiré* les moustiquaires",
+      "dit": "À cause de ce doute, certains parents ont retiré les moustiquaires des lits de leurs enfants."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "World Health Organization",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Un produit *évalué* par l'OMS",
+      "dit": "Le ministère rappelle que chaque modèle est préqualifié et évalué sur sa sécurité par l'OMS."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun composé *cancérogène* retenu",
+      "dit": "Les insecticides utilisés ne sont pas classés cancérogènes par le Centre international de recherche sur le cancer."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une exposition *sans danger*",
+      "dit": "Fixé à faible dose, le produit agit sur les moustiques et reste très inférieur aux seuils de risque."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 heures",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*Aérer* 24 heures à l'ombre",
+      "dit": "En cas de légers picotements avec une moustiquaire neuve, il suffit de l'aérer 24 heures à l'ombre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "95 % des *décès* en Afrique",
+      "dit": "Selon l'OMS, l'Afrique a concentré 94 % des cas et 95 % des décès du paludisme en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vérifier auprès des *sources officielles*",
+      "dit": "Le ministère demande aux médias et aux citoyens de vérifier les informations de santé aux sources officielles."
+    }
+  ]
+}
