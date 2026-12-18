@@ -161,7 +161,15 @@
   "https://www.bfmtv.com/economie/entreprises/apres-un-accord-entre-les-syndicats-et-la-direction-les-salaries-de-totalenergies-vont-percevoir-une-revalorisation-annuelle-de-2-400-euros-brut-et-une-prime-comprise-entre-3-000-et-5-000-euros_AD-202612170833.html",
   "https://www.20minutes.fr/economie/4270252-20261215-automobile-eurodeputes-renoncent-interdire-vente-voitures-neuves-thermiques-partir-2035?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/economie/4270817-20261217-pret-porter-pimkie-visee-enquete-abus-biens-sociaux-blanchiment?at_medium=display&at_campaign=149",
-  "https://www.20minutes.fr/economie/4270779-20261217-ikea-annonce-ouverture-200-nouveaux-magasins-compacts-dont-10-france?at_medium=display&at_campaign=149"
+  "https://www.20minutes.fr/economie/4270779-20261217-ikea-annonce-ouverture-200-nouveaux-magasins-compacts-dont-10-france?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/replay-radio/l-interview-eco/c-est-un-budget-executable-qui-permettra-d-atteindre-une-reduction-du-deficit-assure-la-banque-de-france_8313498.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/environnement/energie/energies-fossiles/totalenergies/les-14-000-salaries-de-totalenergies-vont-beneficier-d-une-hausse-de-salaire-de-2-400-euros-et-d-une-prime-exceptionnelle_8335626.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/automobile/la-mairie-de-paris-vote-une-forte-hausse-des-tarifs-de-stationnement-en-surface-pour-les-visiteurs_8335425.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/replay-jt/france-2/13-heures/les-colis-de-noel-seront-ils-livres-a-temps_8335308.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.20minutes.fr/societe/4270917-20261218-cyberattaque-donnees-400-000-utilisateurs-appli-credit-agricole-compromises?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/economie/4271044-20261218-paris-redressement-magasin-bhv-file-vers-liquidation-judiciaire-apres-170-ans-existence?at_medium=display&at_campaign=149",
+  "https://www.bfmtv.com/economie/il-avait-dit-non-a-la-taxe-zucman-lorsqu-il-etait-a-bercy-eric-lombard-propose-desormais-un-impot-minimum-sur-les-fortunes-de-plus-de-5-millions-d-euros_AD-202612180673.html"
  ],
  "journal": [
   {
@@ -1297,6 +1305,62 @@
    "code": "2b",
    "nom": "actu-2026-12-18-7-2b",
    "url": "https://www.20minutes.fr/economie/4270779-20261217-ikea-annonce-ouverture-200-nouveaux-magasins-compacts-dont-10-france?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-19",
+   "creneau": 0,
+   "code": "1c",
+   "nom": "actu-2026-12-19-0-1c",
+   "url": "https://www.franceinfo.fr/replay-radio/l-interview-eco/c-est-un-budget-executable-qui-permettra-d-atteindre-une-reduction-du-deficit-assure-la-banque-de-france_8313498.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-19",
+   "creneau": 1,
+   "code": "1a",
+   "nom": "actu-2026-12-19-1-1a",
+   "url": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/totalenergies/les-14-000-salaries-de-totalenergies-vont-beneficier-d-une-hausse-de-salaire-de-2-400-euros-et-d-une-prime-exceptionnelle_8335626.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-19",
+   "creneau": 2,
+   "code": "6b",
+   "nom": "actu-2026-12-19-2-6b",
+   "url": "https://www.franceinfo.fr/economie/automobile/la-mairie-de-paris-vote-une-forte-hausse-des-tarifs-de-stationnement-en-surface-pour-les-visiteurs_8335425.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-19",
+   "creneau": 3,
+   "code": "5c",
+   "nom": "actu-2026-12-19-3-5c",
+   "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/les-colis-de-noel-seront-ils-livres-a-temps_8335308.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-19",
+   "creneau": 4,
+   "code": "2a",
+   "nom": "actu-2026-12-19-4-2a",
+   "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-19",
+   "creneau": 5,
+   "code": "4b",
+   "nom": "actu-2026-12-19-5-4b",
+   "url": "https://www.20minutes.fr/societe/4270917-20261218-cyberattaque-donnees-400-000-utilisateurs-appli-credit-agricole-compromises?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-19",
+   "creneau": 6,
+   "code": "3b",
+   "nom": "actu-2026-12-19-6-3b",
+   "url": "https://www.20minutes.fr/economie/4271044-20261218-paris-redressement-magasin-bhv-file-vers-liquidation-judiciaire-apres-170-ans-existence?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-19",
+   "creneau": 7,
+   "code": "2c",
+   "nom": "actu-2026-12-19-7-2c",
+   "url": "https://www.bfmtv.com/economie/il-avait-dit-non-a-la-taxe-zucman-lorsqu-il-etait-a-bercy-eric-lombard-propose-desormais-un-impot-minimum-sur-les-fortunes-de-plus-de-5-millions-d-euros_AD-202612180673.html"
   }
  ],
  "programmes": [
@@ -2463,6 +2527,27 @@
    "reseau": "youtube",
    "youtube": "z77gXQUUhVc",
    "heure": "2026-12-18T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-19",
+   "nom": "actu-2026-12-19-1-1a",
+   "reseau": "youtube",
+   "youtube": "suHkGV4FUUw",
+   "heure": "2026-12-19T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-19",
+   "nom": "actu-2026-12-19-4-2a",
+   "reseau": "youtube",
+   "youtube": "xRsk2TdEoh4",
+   "heure": "2026-12-19T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-19",
+   "nom": "actu-2026-12-19-6-3b",
+   "reseau": "youtube",
+   "youtube": "oSRtU21iCmE",
+   "heure": "2026-12-19T19:30:00+01:00"
   }
  ]
 }
