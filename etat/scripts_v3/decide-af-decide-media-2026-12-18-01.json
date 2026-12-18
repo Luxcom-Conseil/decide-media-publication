@@ -1,0 +1,165 @@
+{
+  "accroches": [
+    "Au Nigeria, 7,3 millions de personnes ont rejoint l'assurance maladie.",
+    "Au Nigeria, 24,1 millions de personnes sont inscrites à l'assurance maladie.",
+    "Au Nigeria, l'assurance maladie a gagné 7,3 millions d'adhérents."
+  ],
+  "titre": "Nigeria : 7,3 millions d'adhérents de plus",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "7,3 millions *d'adhérents* en plus",
+      "dit": "Au Nigeria, 7,3 millions de personnes ont rejoint l'assurance maladie entre 2023 et septembre 2026."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abuja",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Annonce officielle à *Abuja*",
+      "dit": "L'Autorité nationale d'assurance maladie l'a annoncé le 17 décembre dans un communiqué publié à Abuja."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "16,8",
+        "apres": "24,1",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "millions",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "De 16,8 à *24,1 millions*",
+      "dit": "Selon l'organisme, le nombre d'adhérents est passé de 16,8 millions à 24,1 millions d'inscrits."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Soins *financés* en partie",
+      "dit": "Un adhérent voit ses frais de santé payés en partie par un fonds commun au lieu de sa poche."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prix de cotisation *inconnu*",
+      "dit": "Le communiqué officiel ne précise pas le prix de la cotisation à payer."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Part de population *inconnue*",
+      "dit": "La proportion de la population nigériane couverte par ce système reste également inconnue."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Utilisation réelle *inconnue*",
+      "dit": "L'organisme ne indique pas combien de nouveaux inscrits ont réellement utilisé cette couverture."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Bilan présenté à *Tokyo*",
+      "dit": "Ces chiffres ont été présentés lors du Forum sur la couverture sanitaire universelle 2026 à Tokyo."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "World Health Organization",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Coorganisé par *l'OMS*",
+      "dit": "Cet événement international est coorganisé par l'Organisation mondiale de la santé et la Banque mondiale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "17 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Annonce du *17 décembre*",
+      "dit": "Le ministre de la Santé Muhammad Ali Pate menait la délégation nigériane lors de cette rencontre."
+    }
+  ]
+}

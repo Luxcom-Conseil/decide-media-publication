@@ -1,0 +1,175 @@
+{
+  "accroches": [
+    "Au Nigeria, l'inflation annuelle a reculé à 13,92 % en novembre 2026.",
+    "L'inflation annuelle a reculé à 13,92 % au Nigeria en novembre.",
+    "Au Nigeria, les prix montent plus lentement avec une inflation à 13,92 %."
+  ],
+  "titre": "Inflation au Nigeria",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Nigeria",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Inflation à *13,92 %* au Nigeria",
+      "dit": "Au Nigeria, l'inflation annuelle a reculé à 13,92 % en novembre 2026, contre 14,06 % en octobre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La *hausse* des prix ralentit",
+      "dit": "Sur un an, les prix montent donc plus lentement, selon Daba Finance, repris par AllAfrica."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Publication du Bureau *national*",
+      "dit": "Le Bureau national des statistiques a publié ces chiffres le 15 décembre dernier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un taux en *recul*",
+      "dit": "Un an plus tôt, en novembre 2025, le taux s'établissait à 17,33 % avant de descendre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "0,43",
+        "apres": "1,10",
+        "montant": null,
+        "a": "octobre",
+        "b": "novembre",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "L'inflation mensuelle *accélère*",
+      "dit": "Mais l'inflation mensuelle est passée de 0,43 % à 1,10 % sur le mois de novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "19,13",
+        "apres": "17,94",
+        "montant": null,
+        "a": "octobre",
+        "b": "novembre",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Moins de hausse pour la *nourriture*",
+      "dit": "Pour la nourriture, l'inflation annuelle est passée de 19,13 % en octobre à 17,94 % en novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": "hausse",
+        "avant": null,
+        "apres": null,
+        "montant": "+ 0,12 %",
+        "a": null,
+        "b": null,
+        "texte": "denrées",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les prix des denrées *augmentent*",
+      "dit": "Les prix des denrées alimentaires ont ainsi augmenté de 0,12 % sur le mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "12,30",
+        "apres": "15,45",
+        "montant": null,
+        "a": "octobre",
+        "b": "novembre",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "L'énergie *coûte* plus cher",
+      "dit": "De son côté, l'inflation liée à l'énergie a grimpé de 12,30 % à 15,45 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'inflation sous-jacente en *hausse*",
+      "dit": "L'inflation sous-jacente, qui exclut l'énergie et les produits volatils, est passée à 11,49 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Taux d'intérêt *maintenu*",
+      "dit": "La Banque centrale du Nigeria a maintenu son taux d'intérêt de référence à 23 % en novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "fin 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Objectif pour *2027*",
+      "dit": "Le gouvernement nigérian vise une inflation à un chiffre d'ici la fin de l'année 2027."
+    }
+  ]
+}
