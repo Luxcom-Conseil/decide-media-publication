@@ -1,0 +1,191 @@
+{
+  "accroches": [
+    "La production de céréales a chuté de 18,6 % au Burkina Faso.",
+    "La récolte de céréales a perdu 1 327 357 tonnes au Burkina Faso.",
+    "La récolte de riz a chuté de 20,9 % au Burkina Faso."
+  ],
+  "titre": "Burkina Faso : baisse de la récolte",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Burkina Faso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La récolte de céréales *chute* de 18,6 %",
+      "dit": "La production de céréales a chuté de 18,6 % pour la campagne 2026 au Burkina Faso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une *perte* de 1 327 357 tonnes",
+      "dit": "Selon le Conseil des ministres du 17 décembre, la récolte a perdu 1 327 357 tonnes en un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un résultat *au-dessus* des cinq ans",
+      "dit": "Le gouvernement précise que le volume produit reste 3,1 % au-dessus de la moyenne des cinq dernières années."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un *recul* face à 2024",
+      "dit": "D'après l'INSD, la récolte passe aussi sous le niveau de 2024-2025 de 4,3 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le maïs *première* céréale récoltée",
+      "dit": "Dans le détail, le Burkina Faso a produit 2 215 899 tonnes de maïs cette année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le riz *recule* de 20,9 %",
+      "dit": "La production de riz est tombée à 798 222 tonnes, soit un recul de 20,9 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "Sorgho",
+        "apres": "-24,9 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le sorgho *fortement* impacté",
+      "dit": "Le sorgho blanc baisse de 24,9 % et le sorgho rouge chute de 25,1 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "Mil",
+        "apres": "-4,5 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le mil *résiste* mieux",
+      "dit": "De son côté, la production de mil limite la baisse à 4,5 % avec 920 562 tonnes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "21 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *sécheresses* dures 21 jours",
+      "dit": "Le ministre de l'Agriculture, Ismaël Sombié, évoque des poches de sécheresse ayant duré jusqu'à 21 jours."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Attaques sur 22 327 *hectares*",
+      "dit": "Des chenilles et des oiseaux granivores ont aussi attaqué des cultures sur 22 327 hectares."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aide de 1 400 *tracteurs*",
+      "dit": "Pour soutenir la campagne, l’État a fourni 1 400 tracteurs et 1 102 motoculteurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Distribution de 74 870 *tonnes* d'engrais",
+      "dit": "Le gouvernement a aussi distribué 12 952 tonnes de semences et 74 870 tonnes d'engrais minéraux."
+    }
+  ]
+}

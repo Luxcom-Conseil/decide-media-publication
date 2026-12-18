@@ -1,0 +1,161 @@
+{
+  "accroches": [
+    "Le Burkina Faso autorise le recrutement de 50 médecins spécialistes.",
+    "Seulement 50 médecins spécialistes recrutés malgré un déficit reconnu.",
+    "Les 50 postes représentent 5 % de l'objectif annuel de santé."
+  ],
+  "titre": "Burkina Faso : 50 médecins recrutés",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Le Burkina *recrute* 50 médecins",
+      "dit": "Le Burkina Faso autorise le recrutement de 50 médecins spécialistes pour l'année 2026."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Burkina Faso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Décision du *Conseil des ministres*",
+      "dit": "Cette décision a été prise par le Conseil des ministres du 17 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *sélection* sur dossiers",
+      "dit": "L'embauche se fera directement par une sélection sur dossiers selon le rapport officiel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réduire le *manque* d'effectifs",
+      "dit": "Le texte indique que ce recrutement répond au déficit constaté dans les hôpitaux du pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Améliorer les *soins*",
+      "dit": "L'objectif affiché par le gouvernement est d'améliorer la qualité de la prise en charge des patients."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1 000 par an",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un plan de *1 000* par an",
+      "dit": "En parallèle, le ministère de la Santé vise la formation de 1 000 spécialistes par an sur 5 ans."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Seulement *5 %* du plan",
+      "dit": "Ces 50 premiers postes représentent 5 % de cette ambition annuelle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Dori",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'exemple à *Dori*",
+      "dit": "À titre d'exemple, l'hôpital de Dori compte désormais 31 spécialistes depuis l'arrivée de 13 médecins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Avant, *3* praticiens",
+      "dit": "Cet établissement régional ne comptait auparavant que 3 praticiens spécialisés dans ses services."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Détails non *précisés*",
+      "dit": "Le compte rendu officiel n'indique pas la date de dépôt des candidatures."
+    }
+  ]
+}
