@@ -1,0 +1,144 @@
+{
+  "accroches": [
+    "432,8 milliards de FCFA pour importer des carburants au premier semestre 2026.",
+    "La facture des importations de carburants a augmenté de 29,9 % au Cameroun.",
+    "Une première cargaison de 30 000 tonnes d'essence est arrivée à Limbé."
+  ],
+  "titre": "Carburants : une facture de 432,8 milliards",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "432,8 milliards de *FCFA* au premier semestre",
+      "dit": "Le Cameroun a dépensé 432,8 milliards de FCFA pour importer des carburants au premier semestre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une hausse de *29,9 %* sur un an",
+      "dit": "Selon le ministère des Finances, la facture était de 333,2 milliards un an plus tôt, soit une hausse de 29,9 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "900 600 tonnes",
+        "apres": "1,19 million de tonnes",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Près de *1,19 million* de tonnes",
+      "dit": "Les quantités importées ont augmenté de 900 600 tonnes à près de 1,19 million de tonnes sur la même période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "807,6 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une facture de *807,6 milliards* en 2025",
+      "dit": "Sur l'ensemble de l'année 2025, la facture des importations avait baissé à 807,6 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*15,4 %* des importations totales en 2025",
+      "dit": "Ces produits représentaient 15,4 % de la facture totale d'importations du pays qui s'élevait à 5 240,1 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "22 octobre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un accord signé le *22 octobre*",
+      "dit": "La Sonara a signé le 22 octobre 2026 à Lagos un contrat initial de 30 mois avec Dangote et MRS Holding."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Environ *40 %* de la demande nationale",
+      "dit": "Ce partenariat couvre environ 40 % de la demande nationale en produits pétroliers raffinés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La raffinerie de *Limbé* à l'arrêt",
+      "dit": "La raffinerie de Limbé est à l'arrêt depuis un incendie survenu le 31 mai 2019."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "7 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Arrivée d'une cargaison le *7 décembre*",
+      "dit": "Une première cargaison de 30 000 tonnes d'essence est arrivée à Limbé le 7 décembre à bord du navire M/T Scala."
+    }
+  ]
+}

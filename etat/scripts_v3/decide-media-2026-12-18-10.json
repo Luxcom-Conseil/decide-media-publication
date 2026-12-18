@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "82 470 cartes d'électeurs attendent d'être retirées dans la région de l'Ouest.",
+    "Seulement 7,4 % des cartes d'électeurs ont été retirées à l'Ouest au Cameroun.",
+    "Plus de neuf cartes sur dix restent en attente de retrait dans la région de l'Ouest."
+  ],
+  "titre": "Cartes d'électeurs non retirées à l'Ouest",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bafoussam",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "82 470 cartes *attendent* à l'Ouest",
+      "dit": "82 470 cartes d'électeurs attendent d'être retirées dans la région de l'Ouest, selon Elecam."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Seulement *7,4 %* des cartes retirées",
+      "dit": "Seules 6 584 cartes ont été retirées, soit environ 7,4 % des cartes disponibles au 1er janvier 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *neuf* cartes sur dix en attente",
+      "dit": "Plus de neuf cartes sur dix sont restées en attente de retrait au 20 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "31 209 cartes *disponibles* dans la Mifi",
+      "dit": "Dans le département de la Mifi, 31 209 cartes restent disponibles, soit environ 96,4 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "7 février 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Double scrutin le *7 février* 2027",
+      "dit": "Le double scrutin, législatives et municipales, est prévu le 7 février 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Chiffres présentés à *Dschang*",
+      "dit": "Ces chiffres ont été présentés à Dschang, lors d'une réunion du Comité de coordination administrative."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Données en cours *d'actualisation*",
+      "dit": "Une source d'Elecam Ouest confirme que ces données sont encore en cours d'actualisation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Voter avec la *carte* nationale d'identité",
+      "dit": "Selon le spécialiste Pierre Omer Kamdjom, le Code électoral permet de voter avec une carte d'identité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Inscription sur les *listes* nécessaire",
+      "dit": "Cette possibilité s'applique aux électeurs qui disposent aussi d'une inscription sur les listes."
+    }
+  ]
+}

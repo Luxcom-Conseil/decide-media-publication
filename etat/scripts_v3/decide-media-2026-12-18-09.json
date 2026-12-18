@@ -1,0 +1,173 @@
+{
+  "accroches": [
+    "Le réseau Mufid a vu son bénéfice net reculer de 19,7 % en 2025.",
+    "Le bénéfice net du réseau Mufid s'est établi à 330,1 millions de FCFA en 2025.",
+    "Les créances en souffrance de Mufid atteignent 29 % de l'encours brut en 2025."
+  ],
+  "titre": "Mufid : bénéfice en baisse",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le bénéfice net *recule* de 19,7 %",
+      "dit": "Le réseau Mufid a vu son bénéfice net reculer de 19,7 % en 2025, à 330,1 millions de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "410900000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un an *plus* tôt, il atteignait 410,9 millions",
+      "dit": "Un an plus tôt, ce bénéfice atteignait 410,9 millions de FCFA, selon Investir au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "16 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ces résultats ont *été* soumis en assemblée",
+      "dit": "Ces résultats provisoires ont été soumis à l'assemblée générale ordinaire du 16 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le résultat brut *progresse* de 21,5 %",
+      "dit": "Le résultat brut d'exploitation a pourtant progressé de 21,5 % sur la même période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1900000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les dotations aux *provisions* atteignent 1,9 milliard",
+      "dit": "La rentabilité a été affectée par les dotations aux provisions, qui ont atteint 1,9 milliard de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "28,1 %",
+        "apres": "29 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les crédits non *remboursés* représentent 29 %",
+      "dit": "Les créances en souffrance représentent 29 % de l'encours brut, contre 28,1 % un an plus tôt."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "34400000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Près de 10 *milliards* sont en souffrance",
+      "dit": "Sur un encours brut de 34,4 milliards de FCFA, près de 10 milliards sont ainsi en souffrance."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "84,8 milliards",
+        "apres": "82,2 milliards",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les dépôts *baissent* à 82,2 milliards",
+      "dit": "Côté épargne, les dépôts sont passés de 84,8 milliards à 82,2 milliards de FCFA, soit 3 % de moins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le nombre de *coopérateurs* augmente",
+      "dit": "Le nombre de coopérateurs est quant à lui passé de 306 707 à 351 438, soit une hausse de 14,6 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 novembre 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La Cobac demande un *plan* de redressement",
+      "dit": "La Commission bancaire de l'Afrique centrale a demandé un plan sur la situation prudentielle le 24 novembre 2025."
+    }
+  ]
+}

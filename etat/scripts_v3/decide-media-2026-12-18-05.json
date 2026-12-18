@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "1 019 280 cas confirmés de paludisme ont été enregistrés au Cameroun.",
+    "Des risques de maladies menacent le Cameroun en décembre.",
+    "Le paludisme menace plusieurs régions du Cameroun en décembre."
+  ],
+  "titre": "Risques de maladies au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "1 019 280 *cas* de paludisme",
+      "dit": "1 019 280 cas confirmés de paludisme ont été enregistrés au Cameroun entre janvier et juin 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "469",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "469 *décès* recensés",
+      "dit": "Le ministère de la Santé publique a également dénombré 469 décès sur la même période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Risque *élevé* de paludisme",
+      "dit": "La Direction de la Météorologie nationale signale des risques élevés de paludisme dans le Littoral, le Sud-Ouest et le Sud."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Menace de *choléra*",
+      "dit": "Le risque de choléra est particulièrement élevé dans le Littoral et dans l'Extrême-Nord."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Risque de *méningite*",
+      "dit": "Pour la méningite, la menace reste élevée dans les trois régions septentrionales du pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "17 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Bulletin *Climat-Santé*",
+      "dit": "Ces prévisions ont été publiées dans le bulletin Climat-Santé de décembre, selon DataCameroon."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pas de *hausse* prouvée",
+      "dit": "Ces prévisions climatiques ne prouvent pas une augmentation réelle des cas de maladies."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Renforcer la *surveillance*",
+      "dit": "Le docteur Sylvestre Eloundou recommande de renforcer la surveillance épidémiologique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Conseils de *prévention*",
+      "dit": "Le docteur Salomon Abomo conseille d'utiliser des moustiquaires et de boire de l'eau potable."
+    }
+  ]
+}

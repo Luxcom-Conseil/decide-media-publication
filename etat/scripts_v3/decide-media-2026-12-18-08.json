@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "3 500 F le kilo de porc dans trois régions camerounaises.",
+    "La demande de viande de porc atteint 77 000 tonnes.",
+    "La production nationale de porc atteint 41 714 tonnes en 2025."
+  ],
+  "titre": "Prix du porc",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "3 500 F le *kilo*",
+      "dit": "3 500 F le kilo de porc dans le Centre, le Littoral et l'Ouest, selon Cameroon Tribune du 17 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "71 % du *marché*",
+      "dit": "Ces trois régions représentent 71 % du marché national et les prix se maintiennent à la hausse."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Demande forte en *décembre*",
+      "dit": "La demande est particulièrement forte pendant les fêtes de fin d'année, indique l'éleveur Maurice Foguem."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "77000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "77 000 tonnes de *demande*",
+      "dit": "La demande s'élève à environ 77 000 tonnes par an, d'après les chiffres publiés par le journal."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "46000",
+        "apres": "49000",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "49 000 tonnes en *2023*",
+      "dit": "Selon le ministère de l'Élevage, la production nationale est passée de 46 000 tonnes en 2022 à près de 49 000 tonnes en 2023."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "41714",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "41 714 tonnes en *2025*",
+      "dit": "Le Baromètre de Cameroon Tribune indique que le pays n'a produit que 41 714 tonnes de porc en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "13500",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un sac à 13 500 F *maximum*",
+      "dit": "Un sac d'aliment de croissance coûte entre 12 500 F et 13 500 F à la provenderie Nourix, à Mfou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "70",
+        "apres": "80",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'aliment pèse *lourd*",
+      "dit": "La provende représente entre 70 et 80 % des investissements de cet éleveur installé à Yaoundé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La peste porcine *décime*",
+      "dit": "La maladie joue aussi un rôle important car la peste porcine africaine décime les élevages du pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "9 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Premier salon à *Yaoundé*",
+      "dit": "Le premier Salon international du porc au Cameroun s'est tenu à Yaoundé du 9 au 11 décembre 2026."
+    }
+  ]
+}
