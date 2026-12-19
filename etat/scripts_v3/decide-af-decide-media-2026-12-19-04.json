@@ -1,0 +1,149 @@
+{
+  "accroches": [
+    "En Afrique centrale, le taux directeur de la BEAC reste à 4,50 %.",
+    "La BEAC fixe la prévision de croissance régionale à 3,2 % en 2026.",
+    "Les réserves de change de la CEMAC grimperont à 4,81 mois d'importations."
+  ],
+  "titre": "La BEAC maintient son taux directeur",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Banque des États de l'Afrique centrale",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "La BEAC maintient son taux à *4,50 %*",
+      "dit": "En Afrique centrale, le taux directeur de la BEAC reste fixé à 4,50 %."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "N'Djamena",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Réunion tenue à *N'Djamena*",
+      "dit": "Le Comité de politique monétaire s'est réuni ce 14 décembre à N'Djamena."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Siège à *Yaoundé*",
+      "dit": "La banque centrale de la zone CEMAC a son siège à Yaoundé, au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prêt marginal à *5,75 %*",
+      "dit": "La facilité de prêt marginal reste à 5,75 % et la facilité de dépôt à 0 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "juin 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Inchangé depuis *juin 2026*",
+      "dit": "Ce taux d'intérêt qui encadre le refinancement des banques n'a pas bougé depuis juin 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réserves obligatoires à *6,50 %*",
+      "dit": "Les réserves obligatoires restent à 6,50 % pour les dépôts à vue et 4 % pour les dépôts à terme."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Croissance prévue à *3,2 %*",
+      "dit": "La BEAC anticipe une croissance régionale de 3,2 % en 2026, après 3,7 % en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Inflation prévue à *2,1 %*",
+      "dit": "L'inflation moyenne devrait atteindre 2,1 % en 2026, tout en restant sous le seuil de 3 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Réserves : *4,81 mois* d'importations",
+      "dit": "Les réserves de change devraient couvrir 4,81 mois d'importations à la fin de l'année 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Taux bancaires *non précisés*",
+      "dit": "Les sources ne précisent pas si les banques commerciales modifieront leurs propres taux pour leurs clients."
+    }
+  ]
+}

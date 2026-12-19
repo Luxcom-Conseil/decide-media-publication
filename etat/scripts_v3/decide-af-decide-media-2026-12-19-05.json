@@ -1,0 +1,124 @@
+{
+  "accroches": [
+    "L'Afrique du Sud a réduit son déficit à 7 290 milliards FCFA.",
+    "Le déficit de caisse sud-africain a baissé à 7 290 milliards FCFA.",
+    "La baisse du déficit sud-africain atteint 7 290 milliards FCFA."
+  ],
+  "titre": "Afrique du Sud : le déficit recule",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Pretoria",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "L'Afrique du Sud réduit son *déficit* à 7 290 milliards FCFA.",
+      "dit": "L'Afrique du Sud a réduit son déficit de caisse à 7 290 milliards FCFA entre avril et septembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un recul par rapport à l'année *précédente*.",
+      "dit": "Ce montant est en baisse par rapport aux 230,5 milliards de rands enregistrés un an plus tôt selon la Banque de réserve."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les *recettes* progressent de 8,7 %.",
+      "dit": "Selon un bulletin publié le 15 décembre et relayé par Ecofin Agency, les recettes ont progressé de 8,7 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "34 200 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Soit environ 34 200 milliards *FCFA* de recettes.",
+      "dit": "Ces recettes atteignent ainsi 988,4 milliards de rands, soit environ 34 200 milliards FCFA sur la période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le besoin d'emprunt net en *baisse*.",
+      "dit": "Dans le même temps, le besoin net d'emprunt de l'administration nationale est passé de 217,1 à 166,5 milliards de rands."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les intérêts de la *dette* augmentent.",
+      "dit": "Les intérêts de la dette suivent une pente inverse et ont augmenté de 5,5 % pour atteindre 217,3 milliards de rands."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "7 510 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Environ 7 510 milliards *FCFA* d'intérêts.",
+      "dit": "Ce montant représente environ 7 510 milliards FCFA, soit 18,1 % des dépenses totales de l'État sud-africain."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "17 600",
+        "a": null,
+        "b": null,
+        "texte": "2029",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une hausse prévue jusqu'en *2029*.",
+      "dit": "Le Trésor prévoit que le service de la dette progresse de 4,9 % par an en moyenne d'ici 2029."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le poids de la dette doit *reculer*.",
+      "dit": "Le poids de la dette dans l'économie devrait pourtant reculer à 72,9 % du PIB d'ici 2029."
+    }
+  ]
+}

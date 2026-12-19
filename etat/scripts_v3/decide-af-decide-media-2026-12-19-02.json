@@ -1,0 +1,155 @@
+{
+  "accroches": [
+    "En Égypte, le taux de dépôt reste fixé à 20 %.",
+    "En Égypte, l'inflation urbaine a grimpé à 14,3 % en novembre.",
+    "L'Égypte maintient son taux directeur principal à 20 % malgré l'inflation."
+  ],
+  "titre": "Égypte : taux d'intérêt et hausse des prix",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Banque centrale d'Égypte",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "En Égypte le taux reste à *20 %*",
+      "dit": "En Égypte, le taux de dépôt reste fixé à 20 %."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Banque centrale d'Égypte",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La Banque centrale *maintient* ses taux",
+      "dit": "Ce jeudi, la Banque centrale d'Égypte a laissé ses taux d'intérêt inchangés, d'après le journal BusinessDay."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le prêt fixé à *21 %*",
+      "dit": "Le taux de dépôt à un jour reste à 20 % et celui du prêt atteint 21 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "octobre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *hausse* décidée en octobre",
+      "dit": "L'institution financière les avait déjà fortement augmentés lors de sa réunion d'octobre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'inflation *repart* à 14,3 %",
+      "dit": "Cette décision survient alors que l'inflation urbaine annuelle est passée de 12,7 % en octobre à 14,3 % en novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 10 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les *carburants* augmentent de 10 %",
+      "dit": "De son côté, le gouvernement a augmenté les prix des carburants d'environ 10 % le 9 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le coût de l'argent *reste* élevé",
+      "dit": "Le taux de dépôt est ce que la banque paye aux établissements financiers. Le coût de l'argent reste élevé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Nouvelle *hausse* attendue en décembre",
+      "dit": "La banque centrale prévoit une nouvelle poussée des prix en décembre à cause du coût du carburant."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er trimestre 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Baisse *prévue* début 2027",
+      "dit": "Selon ses prévisions, l'inflation devrait reprendre sa baisse au cours du premier trimestre 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La croissance *visée* à 5,1 %",
+      "dit": "Pour l'exercice 2026/27, l'institution table sur une croissance économique d'environ 5,1 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ce statut *anticipé* par Reuters",
+      "dit": "Selon BusinessDay, la majorité des économistes sondés par Reuters s'attendaient à ce statut quo."
+    }
+  ]
+}

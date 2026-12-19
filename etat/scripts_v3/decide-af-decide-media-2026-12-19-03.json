@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "L'Éthiopie voit sa note financière relevée à Caa1 par Moody's.",
+    "Moody's relève la note de l'Éthiopie de Caa3 à Caa1.",
+    "L'Éthiopie progresse après sa restructuration de dette selon Moody's."
+  ],
+  "titre": "Éthiopie : Moody's relève la note",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Addis Ababa",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "L'Éthiopie *relevée* par Moody's",
+      "dit": "L'Éthiopie a vu sa note de long terme relevée de Caa3 à Caa1 le 16 décembre par l'agence Moody's."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "613 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *obligation* de 613 milliards FCFA",
+      "dit": "Ce relèvement fait suite à la restructuration d'une obligation internationale de 1 milliard de dollars, soit 613 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un soutien de *98,46 %*",
+      "dit": "Le 14 décembre, le ministère des Finances a annoncé que les détenteurs de 98,46 % du capital soutenaient l'offre d'échange."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le capital d'origine *réduit*",
+      "dit": "L'offre prévoit que le capital d'origine est réduit de 12 % pour les créanciers privés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "539 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "De *nouvelles* obligations émises",
+      "dit": "L'Éthiopie émettra 880 millions de dollars de nouvelles obligations, soit environ 539 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 juillet 2029",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Échéance au *15 juillet 2029*",
+      "dit": "Ces titres arrivent à échéance le 15 juillet 2029 et portent un coupon annuel de 6,15 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "60 900 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Paiement des *intérêts*",
+      "dit": "L'accord prévoit aussi le paiement de 99,375 millions de dollars d'intérêts en retard, soit 60,9 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "S&P relève aussi la *note*",
+      "dit": "De son côté, l'agence S&P a relevé la note de l'Éthiopie de défaut sélectif à CCC+ le 17 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *quatrième* restructuration",
+      "dit": "L'Éthiopie devient ainsi le quatrième pays africain à restructurer sa dette dans le cadre du G20."
+    }
+  ]
+}
