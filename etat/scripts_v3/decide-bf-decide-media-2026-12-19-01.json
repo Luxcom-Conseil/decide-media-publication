@@ -1,0 +1,166 @@
+{
+  "accroches": [
+    "Le PIB du Burkina Faso a progressé de 7,7 % sur un an.",
+    "Les volumes exportés du Burkina Faso ont chuté de 40,8 %.",
+    "Les exportations d'or burkinabè atteignent 2 182,6 milliards FCFA."
+  ],
+  "titre": "Burkina Faso : hausse du PIB et des prix",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le PIB *progresse* de 7,7 %",
+      "dit": "Au deuxième trimestre 2026, le PIB réel du Burkina Faso a progressé de 7,7 % sur un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "Trimestre précédent",
+        "apres": "+ 1,6 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une hausse de *1,6 %* sur le trimestre",
+      "dit": "Sur le seul trimestre, la croissance s'établit à 1,6 %, d'après l'institut national de la statistique."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "INSD",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "L'INSD *explique* la croissance",
+      "dit": "Selon l'INSD, le secteur secondaire progresse de 18,1 % sur un an grâce aux activités extractives."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2 334,4 milliards FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des exportations à *2 334,4 milliards FCFA*",
+      "dit": "Les exportations totales atteignent 2 334,4 milliards FCFA, soit 50,1 % de plus en un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2 182,6 milliards FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'or *représente* 2 182,6 milliards FCFA",
+      "dit": "L'or non monétaire reste le premier produit exporté et rapporte 2 182,6 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 205,8 milliards FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un excédent de *1 205,8 milliards FCFA*",
+      "dit": "De son côté, la balance commerciale dégage un excédent de 1 205,8 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les volumes *chutent* de 40,8 %",
+      "dit": "Pourtant, les volumes exportés reculent de 40,8 % sur un an selon la même note."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les prix *montent* de 37,1 %",
+      "dit": "L'INSD précise que la hausse financière s'explique par un indice des prix à l'exportation en hausse de 37,1 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "Trimestre précédent",
+        "apres": "- 8,3 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La production *recule* de 8,3 %",
+      "dit": "Sur le trimestre, la production industrielle baisse de 8,3 % avec le repli des industries extractives."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "Trimestre précédent",
+        "apres": "+ 14,1 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les taxes *augmentent* de 14,1 %",
+      "dit": "Enfin, la hausse trimestrielle de 1,6 % s'explique surtout par les impôts et taxes nets qui progressent de 14,1 %."
+    }
+  ]
+}

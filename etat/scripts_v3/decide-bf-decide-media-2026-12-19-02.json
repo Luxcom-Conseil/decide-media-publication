@@ -1,0 +1,135 @@
+{
+  "accroches": [
+    "Les prix ont augmenté de 0,5 % au Burkina Faso.",
+    "L'INSD enregistre 0,5 % de hausse des prix.",
+    "Le gasoil est passé à 750 FCFA le litre."
+  ],
+  "titre": "Prix et inflation au Burkina Faso",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Burkina Faso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Les prix *augmentent* de 0,5 %",
+      "dit": "Au deuxième trimestre 2026, les prix à la consommation ont augmenté de 0,5 % sur un an au Burkina Faso."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Institut national de la statistique et de la démographie",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Selon l'INSD *burkinabè*",
+      "dit": "Selon la note de l'Institut national de la statistique, l'indice des prix s'établit ainsi à 105,2."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Hausse de 1,8 % *ce trimestre*",
+      "dit": "Sur le seul trimestre, la hausse globale des prix enregistrée par l'institut atteint 1,8 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*Nourriture* : + 4,7 % en 3 mois",
+      "dit": "Les produits alimentaires et les boissons non alcoolisées montent de 4,7 % en trois mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Moins cher sur *un an*",
+      "dit": "Malgré cette poussée récente, l'alimentation reste 1,1 % moins chère qu'un an plus tôt."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Logement et eau : *+ 2,6 %*",
+      "dit": "Le logement, l'eau, l'électricité et le gaz augmentent pour leur part de 2,6 % sur un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Restaurants : *+ 2,5 %*",
+      "dit": "De leur côté, les prix pratiqués dans les restaurants et l'hébergement progressent de 2,5 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Enseignement : *- 4,2 %*",
+      "dit": "À l'inverse, les coûts liés aux services d'enseignement reculent de 4,2 % sur la même période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Transport : hausse *limitée*",
+      "dit": "Le secteur des transports progresse de 0,3 % grâce au maintien des prix du carburant à la pompe."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Juin 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Données arrêtées en *juin*",
+      "dit": "Cette étude de l'institut statistique s'arrête aux données mesurées à la fin du mois de juin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "750",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Gasoil à *750 FCFA*",
+      "dit": "Selon Sidwaya, le litre de gasoil est passé de 675 à 750 FCFA le lundi 10 août 2026."
+    }
+  ]
+}

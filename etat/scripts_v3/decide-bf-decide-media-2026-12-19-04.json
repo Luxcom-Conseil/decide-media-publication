@@ -1,0 +1,157 @@
+{
+  "accroches": [
+    "Les propriétaires de terrains nus du Kadiogo doivent retirer leurs avis d'imposition.",
+    "La taxe sur les terrains non mis en valeur concerne le Kadiogo.",
+    "Les contribuables doivent retirer leurs avis d'imposition pour les terrains nus."
+  ],
+  "titre": "Taxe foncière : avis à retirer",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Les propriétaires de terrains nus du *Kadiogo* doivent retirer leurs avis d'imposition.",
+      "dit": "Les propriétaires de terrains nus du Kadiogo doivent retirer leurs avis d'imposition."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Direction générale des impôts Burkina Faso",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Un *communiqué* des impôts",
+      "dit": "Le directeur régional des impôts du Kadiogo appelle les titulaires de droits à venir chercher leurs avis d'imposition."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *taxe* sur les terrains",
+      "dit": "Cette procédure concerne la taxe additionnelle sur les terrains non mis en valeur ou insuffisamment mis en valeur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les zones *géographiques* visées",
+      "dit": "Sont visées les parcelles situées dans les arrondissements un à cinq de Ouagadougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Communes rurales *concernées*",
+      "dit": "Les communes rurales de Saaba, de Tanghin-Dassouri ainsi que de Komki-Ipala sont également concernées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Jours ouvrables 8h à 15h",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Retrait des avis *heures* d'ouverture",
+      "dit": "Le retrait s'effectue les jours ouvrables, entre 8 heures et 15 heures, dans les centres des impôts compétents."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *seconde* phase lancée",
+      "dit": "Il s'agit de la deuxième phase de cette taxe, après celle visant les parcelles aménagées par la SONATUR."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *cadre* national fixé",
+      "dit": "Cette opération s'inscrit dans le cadre du communiqué national numéro 2026-007 émis le 13 août 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pas de *montant* communiqué",
+      "dit": "À ce stade, le communiqué régional ne précise ni le taux de la taxe, ni la date limite de paiement."
+    }
+  ]
+}

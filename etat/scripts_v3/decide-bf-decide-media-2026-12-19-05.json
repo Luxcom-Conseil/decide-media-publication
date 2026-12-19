@@ -1,0 +1,190 @@
+{
+  "accroches": [
+    "Quatre boutiques de gaz butane ont été scellées à Ouagadougou.",
+    "La brigade économique a fermé quatre points de vente de gaz.",
+    "Quatre commerçants de gaz sanctionnés à Ouagadougou le 16 décembre."
+  ],
+  "titre": "Gaz butane : 4 boutiques scellées",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Quatre boutiques de gaz *scellées*",
+      "dit": "Quatre boutiques de gaz butane ont été scellées à Ouagadougou."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Opération à *Ouagadougou*",
+      "dit": "La Brigade mobile de contrôle économique et de la répression des fraudes a mené cette opération le 16 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Zones *contrôlées*",
+      "dit": "Les agents sont intervenus dans les quartiers de Marcoussis, de Yagma et de Pazzani."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Défaut d'affichage des *prix*",
+      "dit": "Les autorités ont relevé une absence de publicité des prix dans les points de vente contrôlés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Procédures de vente *non-respectées*",
+      "dit": "Les commerçants ne respectaient pas les procédures légales en matière de commerce de gaz butane."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Fêtes de fin d'année",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Avant les *fêtes*",
+      "dit": "Ces contrôles visaient à vérifier les tarifs pratiqués à l'approche des fêtes de fin d'année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*Documents* légaux vérifiés",
+      "dit": "La brigade a aussi contrôlé les documents autorisant l'exercice du métier de distributeur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Travaux d'*intérêt général*",
+      "dit": "Les vendeurs concernés ont été réquisitionnés pour effectuer des travaux d'intérêt général."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Surveillance des *entrepôts*",
+      "dit": "Le 15 décembre, la brigade avait déjà intensifié la vérification de la traçabilité dans les entrepôts."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sanctions *systématiques*",
+      "dit": "Tout manquement constaté sera désormais sanctionné par la Brigade mobile de contrôle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Signaler les *abus*",
+      "dit": "Les consommateurs peuvent signaler les abus en appelant le numéro vert 80 00 11 84."
+    }
+  ]
+}
