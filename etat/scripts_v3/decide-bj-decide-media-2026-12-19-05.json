@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "90 jours pour récupérer les véhicules enlevés des rues de Cotonou.",
+    "La mairie de Cotonou enlève les véhicules et conteneurs dès ce lundi.",
+    "Les véhicules non réclamés après 90 jours seront vendus aux enchères."
+  ],
+  "titre": "Cotonou enlève les véhicules",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "90 jours pour *récupérer* son véhicule",
+      "dit": "90 jours pour récupérer les véhicules enlevés des espaces publics de Cotonou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "90 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'opération *débute* ce lundi",
+      "dit": "L'opération débute ce lundi 21 décembre 2026 selon la mairie de Cotonou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Poids lourds et *conteneurs* visés",
+      "dit": "Sont visés les poids lourds abandonnés, les remorques et les conteneurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les commerces *sans* autorisation",
+      "dit": "Les ateliers et commerces installés sans autorisation sur les emprises publiques sont aussi concernés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "18 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Date limite au *18* décembre",
+      "dit": "Leurs occupants avaient jusqu'au vendredi 18 décembre pour retirer eux-mêmes leurs installations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Intervention des *forces* de l'ordre",
+      "dit": "Dès ce lundi, les services techniques municipaux procèdent aux enlèvements avec l'appui des forces de l'ordre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Paiement des *amendes* obligatoire",
+      "dit": "La restitution des biens dépend du paiement des amendes et des frais applicables."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "90 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vente aux *enchères* après",
+      "dit": "Passé le délai de 90 jours, la municipalité prévoit de vendre aux enchères ce qui n'a pas été récupéré."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Communiqué signé du *maire*",
+      "dit": "Cette décision provient d'un communiqué du maire Luc Gnacadja signé le 23 novembre."
+    }
+  ]
+}
