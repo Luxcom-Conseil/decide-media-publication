@@ -1,0 +1,134 @@
+{
+  "accroches": [
+    "La BCEAO a maintenu son principal taux directeur à 3,00 %.",
+    "Le taux directeur de la BCEAO reste fixé à 3,00 %.",
+    "Le principal taux directeur de la banque centrale reste à 3,00 %."
+  ],
+  "titre": "Taux directeur maintenu à 3 %",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Taux directeur maintenu à *3 %*",
+      "dit": "Le 2 décembre 2026, la BCEAO a maintenu son principal taux directeur à 3,00 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un taux en baisse par *rapport* à 2025",
+      "dit": "Un an plus tôt, ce taux s'établissait à 3,25 % selon les données disponibles."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "16 mars 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "En vigueur depuis le *16 mars*",
+      "dit": "Ces niveaux de taux sont appliqués dans la région depuis le 16 mars 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le taux du guichet de prêt *marginal*",
+      "dit": "De son côté, le taux du guichet de prêt marginal reste fixé à 5,00 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "0,4 %",
+        "apres": "1,5 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'inflation atteint *1,5 %* au troisième trimestre",
+      "dit": "Concernant l'inflation, elle atteint 1,5 % au troisième trimestre 2026, après 0,4 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une hausse liée aux prix *alimentaires*",
+      "dit": "Cette evolution s'explique par la hausse des prix des produits alimentaires et du transport."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La banque prévoit *1,1 %* en moyenne",
+      "dit": "Pour l'ensemble de l'année 2026, la banque centrale prévoit une hausse de 1,1 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le PIB progresse de *5,8 %*",
+      "dit": "Du côté de l'activité économique, le PIB progresse de 5,8 % au troisième trimestre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les crédits à l'économie *augmentent*",
+      "dit": "Enfin, les crédits octroyés à l'économie augmentent de 5,8 % à fin septembre 2026."
+    }
+  ]
+}

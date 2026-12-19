@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "60 jours sont accordés pour occuper les boutiques vides à Ouagadougou.",
+    "L'administration de l'arrondissement 3 menace de retirer les boutiques inoccupées.",
+    "Les attributaires de hangars vides risquent un retrait de leur place."
+  ],
+  "titre": "Boutiques vides : 60 jours avant retrait",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "60 jours avant *retrait* des boutiques",
+      "dit": "Soixante jours sont accordés pour occuper les boutiques vides à Ouagadougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "60 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un délai de *60 jours* est fixé",
+      "dit": "L'administration de l'arrondissement 3 somme les attributaires de boutiques de les occuper."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Magasins et hangars *inoccupés*",
+      "dit": "Cette mesure concerne aussi les magasins et les hangars restés inoccupés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un communiqué de la *Délégation*",
+      "dit": "L'information provient d'un communiqué de la Délégation spéciale de l'arrondissement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "14 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Signé le *14 décembre*",
+      "dit": "Le document a été signé le 14 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Repris par *Wakat Séra*",
+      "dit": "Le texte a ensuite été repris par Wakat Séra le 15 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Procédure de *retrait* engagée",
+      "dit": "Soixante jours après sa diffusion, l'administration engagera la procédure de retrait."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Ouagadougou",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plusieurs *sites* concernés",
+      "dit": "Le communiqué cite spécifiquement les sites de Tampouy Naab Raaga et Toecin Yaar."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le marché de *Lamoussa*",
+      "dit": "Le marché de Lamoussa Yaar est également mentionné avec le secteur 15."
+    }
+  ]
+}
