@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "Un droit de timbre de 5 FCFA par bouteille est prévu au Cameroun.",
+    "Le projet de loi de finances 2027 instaure 5 FCFA de timbre sur les boissons.",
+    "Les prix des boissons pourraient augmenter dès janvier 2027 selon la presse."
+  ],
+  "titre": "Boissons : 5 francs de timbre",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un droit de *timbre* de 5 FCFA par bouteille.",
+      "dit": "Un droit de timbre de 5 FCFA par bouteille est prévu par le projet de loi de finances 2027 au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Concerne la *bière*, le soda et l'eau.",
+      "dit": "Cette mesure concerne chaque bouteille, canette ou emballage de bière, de soda, d'eau minérale et de tabac."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Entrée en *vigueur* en janvier 2027.",
+      "dit": "Les prix de ces boissons pourraient augmenter à partir du 1er janvier 2027 selon les médias."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "60",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Cela fait 60 FCFA pour une *palette*.",
+      "dit": "Pour le consommateur, cela fait 60 FCFA de plus pour une palette de 12 bouteilles d'eau minérale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "120",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Et 120 FCFA pour un *casier*.",
+      "dit": "Le surcoût atteint 120 FCFA pour un casier de 24 bouteilles de bière, d'après Le Bled Parle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "3650",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un total de 3 650 FCFA par *an*.",
+      "dit": "Le journal calcule 3 650 FCFA par an pour une famille qui boit deux bouteilles d'eau par jour."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les boissons gazeuses perdent leur *abattement*.",
+      "dit": "De leur côté, les boissons gazeuses perdent aussi leur abattement de 10 % sur les droits d'accises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "55",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des prélèvements de 55 FCFA par *litre*.",
+      "dit": "EcoMatin chiffre à 55 FCFA les prélèvements supplémentaires sur un litre de soda local, timbre compris."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le syndicat demande le *retrait* des mesures.",
+      "dit": "Le Syndicat national des débits de boissons a écrit au président Paul Biya pour demander le retrait des taxes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "50000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'administration visait 50 milliards de *recettes*.",
+      "dit": "L'administration fiscale ambitionnait 50 milliards de FCFA de recettes supplémentaires par an."
+    }
+  ]
+}

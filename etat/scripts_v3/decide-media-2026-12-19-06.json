@@ -1,0 +1,163 @@
+{
+  "accroches": [
+    "Les entreprises extractives ont versé 1 073,56 milliards FCFA en 2024 au Cameroun.",
+    "Les reversements des entreprises extractives au Cameroun ont baissé de 12,8 % en 2024.",
+    "L'État a touché 157,03 milliards FCFA de moins auprès des entreprises extractives en 2024."
+  ],
+  "titre": "Extractives : l'État a touché moins",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Les reversements ont baissé de *12,8 %* en 2024",
+      "dit": "Les entreprises extractives établies au Cameroun ont reversé 1 073,56 milliards FCFA à l'État en 2024."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Contre *1 230,59* milliards FCFA en 2023",
+      "dit": "Ce montant s'élevait à 1 230,59 milliards FCFA en 2023, selon le rapport ITIE présenté le 18 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "157,03",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'État a touché *157,03* milliards FCFA de moins",
+      "dit": "D'après ces chiffres, l'État et les entités publiques ont touché 157,03 milliards FCFA de moins sur ce poste."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les recettes budgétaires atteignent *864,42* milliards FCFA",
+      "dit": "Les recettes extractives inscrites au budget de l'État s'élèvent à 864,42 milliards FCFA, soit 17,3 % du total."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "En 2023, elles étaient de *21,4 %*",
+      "dit": "En 2023, ces recettes atteignaient 1 035,85 milliards FCFA, ce qui représentait alors 21,4 % des recettes budgétaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "4,15",
+        "apres": "3,31",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le secteur représente *3,31 %* du PIB",
+      "dit": "Le secteur extractif a représenté 3,31 % du produit intérieur brut en 2024, contre 4,15 % l'année précédente."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "0,62",
+        "apres": "0,70",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'emploi pèse *0,70 %* en 2024",
+      "dit": "De son côté, le secteur pèse 0,70 % de l'emploi total en 2024, contre 0,62 % en 2023."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le ministre Fuh Calistus Gentry a *présenté*",
+      "dit": "Fuh Calistus Gentry, ministre des Mines par intérim, a présenté ce rapport officiel à Yaoundé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le Cameroun est devenu minier en *2025*",
+      "dit": "Il rappelle que le pays est devenu un acteur minier en 2025 avec le fer de Kribi-Lobé et la bauxite."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Démarrage des projets d'or en *2026*",
+      "dit": "En 2026 ont démarré le projet d'or de Bibémi au Nord et celui de Mbéré dans l'Adamaoua."
+    }
+  ]
+}

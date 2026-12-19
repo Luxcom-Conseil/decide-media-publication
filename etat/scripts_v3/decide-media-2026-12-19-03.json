@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "Depuis le 26 novembre 2026, les aéroports de Garoua et de Maroua-Salak ne sont plus ouverts au trafic international régulier.",
+    "La réhabilitation de la seule piste de Garoua a été chiffrée à environ 21 milliards FCFA.",
+    "Garoua et Maroua-Salak perdent leurs vols internationaux réguliers selon un supplément de l'ASECNA."
+  ],
+  "titre": "Aéroports du Cameroun : fin des vols internationaux",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Garoua",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Les aéroports *perdent* leurs vols internationaux",
+      "dit": "Depuis le 26 novembre 2026, les aéroports de Garoua et de Maroua-Salak ne sont plus ouverts au trafic international régulier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une mesure *publiée* par l'ASECNA",
+      "dit": "Cette information provient d'un supplément aéronautique de l'ASECNA publié le 29 octobre selon Investir au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Durée non précisée",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune date de *réouverture*",
+      "dit": "Ni la durée de la suspension ni la date de réouverture ne sont précisées par les autorités."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les vols *domestiques* continuent",
+      "dit": "Le journal précise que cette mesure ne signifie pas la fermeture totale des deux plateformes aéroportuaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un responsable de *l'OACI* confirme",
+      "dit": "Un responsable de l'OACI indique que l'État du Cameroun a mis à jour l'information pour les usagers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "15 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La taxe de *15 000 FCFA* retirée",
+      "dit": "Garoua est aussi retiré de la redevance aéroportuaire de 15 000 FCFA prélevée sur les passagers internationaux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "21 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un coût de *21 milliards*",
+      "dit": "Une source aux Aéroports du Cameroun chiffrait en juin à environ 21 milliards FCFA la réhabilitation de la piste de Garoua."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *besoins* identifiés à Maroua",
+      "dit": "Pour Maroua, les besoins concernent les équipements de navigation aérienne et les dispositifs de sûreté."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "26 nov - 9 déc",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *audit* de l'OACI",
+      "dit": "La suspension est entrée en vigueur le premier jour d'un audit de l'OACI programmé jusqu'au 9 décembre 2026."
+    }
+  ]
+}

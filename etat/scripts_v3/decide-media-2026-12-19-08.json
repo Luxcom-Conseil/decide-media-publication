@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "Le contrat attribué au cabinet SERVOO s'élève à 142,4 millions FCFA TTC.",
+    "Le Cameroun a choisi SERVOO pour bâtir son système d'agrément des transporteurs.",
+    "SERVOO a réduit son offre de 208,7 millions à 142,4 millions FCFA TTC."
+  ],
+  "titre": "Système d'agrément des transporteurs",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le contrat atteint *142,4 millions* FCFA",
+      "dit": "Le contrat attribué au cabinet SERVOO s'élève à 142,4 millions FCFA TTC au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "12 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une durée de *12 mois*",
+      "dit": "La durée d'exécution de ce marché public est fixée à douze mois selon l'avis d'attribution."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Signé par le *coordonnateur* du PCDN",
+      "dit": "L'avis d'attribution du 14 décembre 2026 est signé par le coordonnateur du projet régional PCDN."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Douala | N'Djamena",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le corridor *rail-route*",
+      "dit": "Ce projet vise à améliorer la performance du corridor rail-route entre Douala et N'Djamena."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "208,7 millions",
+        "apres": "142,4 millions",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une réduction de *31,75 pour cent*",
+      "dit": "Le cabinet a ramené son offre initiale de 208,7 millions à 142,4 millions FCFA TTC."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Trois autres *candidats* écartés",
+      "dit": "Trois autres candidats ont été écartés par les services compétents pour insuffisance d'expériences."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2018",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Créé en *2018*",
+      "dit": "De son côté, le cabinet déclare avoir été créé en 2018 pour mener ses activités."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une plateforme au *Bénin*",
+      "dit": "Au Bénin, il a développé une plateforme de gestion du fret routier pour l'agence nationale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "février 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une phase *pilote*",
+      "dit": "Au Tchad, une phase pilote de dématérialisation des procédures a été lancée en février 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *date* de fin",
+      "dit": "L'avis ne précise ni les conditions d'obtention de ces agréments ni leur date de fin exacte."
+    }
+  ]
+}

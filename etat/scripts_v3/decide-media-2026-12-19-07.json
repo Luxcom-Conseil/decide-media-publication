@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "Jusqu'à 80 % de remise sur les dettes d'impôt au Cameroun en 2027.",
+    "Le gouvernement propose une transaction fiscale pour solder d'anciennes dettes.",
+    "L'État prévoit d'effacer une partie des créances fiscales des contribuables."
+  ],
+  "titre": "Fisc : jusqu'à 80 % de remise",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Jusqu'à *80 %* de remise sur les impôts",
+      "dit": "Jusqu'à 80 pour cent de remise sur les dettes d'impôt sont prévus au Cameroun en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un projet de *loi* de finances 2027",
+      "dit": "Le gouvernement a soumis ce dispositif au Parlement dans le projet de loi de finances 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er janvier au 31 décembre 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ouvert du *1er janvier* au 31 décembre",
+      "dit": "Selon EcoMatin, la procédure serait ouverte du premier janvier au trente et un décembre 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "avant le 31 décembre 2023",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pour les créances d'avant *2023*",
+      "dit": "Cette mesure concerne les créances fiscales émises avant le trente et un décembre 2023."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La transaction *fiscale* permet de solder",
+      "dit": "Ce dispositif de transaction fiscale permet de solder d'anciennes dettes avec un abattement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le plafond de *80 %* en justice",
+      "dit": "Le plafond de quatre-vingt pour cent vaut pour les litiges portés devant les juridictions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Douze mois pour *solder* la dette",
+      "dit": "Les entités publiques ont douze mois au maximum pour solder leurs dettes non contestées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *2 milliards* en 2025",
+      "dit": "L'État avait mobilisé plus de deux milliards de francs CFA grâce à ce dispositif en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une renonciation à toute *réclamation*",
+      "dit": "Accepter la transaction emporte une renonciation définitive à toute réclamation ultérieure."
+    }
+  ]
+}

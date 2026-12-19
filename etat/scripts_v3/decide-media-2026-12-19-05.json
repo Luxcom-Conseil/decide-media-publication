@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "La station de Japoma à Douala est à 95 % d'exécution.",
+    "Japoma va apporter 68 000 m³ d'eau supplémentaires à Douala.",
+    "Le gouverneur du Littoral a visité trois chantiers d'eau."
+  ],
+  "titre": "Eau à Douala : Japoma presque prête",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Douala",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La station de Japoma à *95 %*",
+      "dit": "La station de traitement de Japoma est à peu près à 95 % d'exécution selon Cameroon Tribune."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une production de *68 000 m³* supplémentaires",
+      "dit": "Cette station va apporter au moins 68 000 m³ supplémentaires au réseau d'eau potable de Douala."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "12 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des travaux engagés depuis *12 mois*",
+      "dit": "Jeudi 17 décembre 2026, le gouverneur du Littoral a visité trois chantiers pour vérifier les travaux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Douala",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Visite du chantier du *Génie militaire*",
+      "dit": "Sur le site du Génie militaire, le forage F5 doit fournir une production supplémentaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une production de *3 000 m³* par jour",
+      "dit": "Ce forage doit fournir une production de 3 000 m³ par jour, avec un débit de 125 m³ par heure."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un dernier site à la *cité des Palmiers*",
+      "dit": "Le dernier site de la visite du gouverneur se trouve à la cité des Palmiers à Douala."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Tout est mis en *œuvre*",
+      "dit": "Le journal écrit que tout est mis en œuvre pour approvisionner Douala dans les prochains mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Prochains mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *date* de mise en service",
+      "dit": "Cependant, aucune date précise de mise en service de la station de Japoma n'est donnée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *25 m³* injectés par jour",
+      "dit": "Selon Blaise Moussa, directeur général de la CAMWATER, 25 m³ supplémentaires par jour sont injectés."
+    }
+  ]
+}
