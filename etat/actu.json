@@ -169,7 +169,15 @@
   "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.20minutes.fr/societe/4270917-20261218-cyberattaque-donnees-400-000-utilisateurs-appli-credit-agricole-compromises?at_medium=display&at_campaign=149",
   "https://www.20minutes.fr/economie/4271044-20261218-paris-redressement-magasin-bhv-file-vers-liquidation-judiciaire-apres-170-ans-existence?at_medium=display&at_campaign=149",
-  "https://www.bfmtv.com/economie/il-avait-dit-non-a-la-taxe-zucman-lorsqu-il-etait-a-bercy-eric-lombard-propose-desormais-un-impot-minimum-sur-les-fortunes-de-plus-de-5-millions-d-euros_AD-202612180673.html"
+  "https://www.bfmtv.com/economie/il-avait-dit-non-a-la-taxe-zucman-lorsqu-il-etait-a-bercy-eric-lombard-propose-desormais-un-impot-minimum-sur-les-fortunes-de-plus-de-5-millions-d-euros_AD-202612180673.html",
+  "https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/vrai-ou-fake/grande-distribution-les-supermarches-gagnent-ils-vraiment-si-peu-d-argent-sur-nos-achats_8336628.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/un-tiers-des-salaries-37-ont-un-salaire-net-inferieur-a-celui-qu-ils-avaient-en-2021-quand-on-prend-on-compte-l-inflation_8315610.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.20minutes.fr/monde/etats-unis/4271078-20261219-etats-unis-prison-fraude-entrepreneuse-elizabeth-holmes-demande-annulation-peine?at_medium=display&at_campaign=149",
+  "https://www.bfmtv.com/economie/economie-social/des-medicaments-ne-seront-plus-du-tout-pris-en-charge-le-gouvernement-publie-son-arrete-qui-acte-une-vague-de-deremboursements-de-l-assurance-maladie-a-partir-du-1er-janvier-2027_AV-202612190183.html",
+  "https://www.bfmtv.com/economie/giovanni-ferrero-n-est-plus-l-homme-le-plus-riche-d-italie-lui-ses-rochers-ses-kinder-et-son-nutella-se-font-detroner-par-giancarlo-devasini-fondateur-de-la-cryptomonnaie-tether_AN-202612190266.html",
+  "https://www.franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D",
+  "https://www.20minutes.fr/economie/4270864-20261218-banque-france-revoit-prevision-croissance-baisse-2027?at_medium=display&at_campaign=149"
  ],
  "journal": [
   {
@@ -1361,6 +1369,62 @@
    "code": "2c",
    "nom": "actu-2026-12-19-7-2c",
    "url": "https://www.bfmtv.com/economie/il-avait-dit-non-a-la-taxe-zucman-lorsqu-il-etait-a-bercy-eric-lombard-propose-desormais-un-impot-minimum-sur-les-fortunes-de-plus-de-5-millions-d-euros_AD-202612180673.html"
+  },
+  {
+   "jour": "2026-12-20",
+   "creneau": 0,
+   "code": "1b",
+   "nom": "actu-2026-12-20-0-1b",
+   "url": "https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-20",
+   "creneau": 1,
+   "code": "1c",
+   "nom": "actu-2026-12-20-1-1c",
+   "url": "https://www.franceinfo.fr/vrai-ou-fake/grande-distribution-les-supermarches-gagnent-ils-vraiment-si-peu-d-argent-sur-nos-achats_8336628.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-20",
+   "creneau": 2,
+   "code": "2b",
+   "nom": "actu-2026-12-20-2-2b",
+   "url": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/un-tiers-des-salaries-37-ont-un-salaire-net-inferieur-a-celui-qu-ils-avaient-en-2021-quand-on-prend-on-compte-l-inflation_8315610.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-20",
+   "creneau": 3,
+   "code": "4c",
+   "nom": "actu-2026-12-20-3-4c",
+   "url": "https://www.20minutes.fr/monde/etats-unis/4271078-20261219-etats-unis-prison-fraude-entrepreneuse-elizabeth-holmes-demande-annulation-peine?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-20",
+   "creneau": 4,
+   "code": "5a",
+   "nom": "actu-2026-12-20-4-5a",
+   "url": "https://www.bfmtv.com/economie/economie-social/des-medicaments-ne-seront-plus-du-tout-pris-en-charge-le-gouvernement-publie-son-arrete-qui-acte-une-vague-de-deremboursements-de-l-assurance-maladie-a-partir-du-1er-janvier-2027_AV-202612190183.html"
+  },
+  {
+   "jour": "2026-12-20",
+   "creneau": 5,
+   "code": "6c",
+   "nom": "actu-2026-12-20-5-6c",
+   "url": "https://www.bfmtv.com/economie/giovanni-ferrero-n-est-plus-l-homme-le-plus-riche-d-italie-lui-ses-rochers-ses-kinder-et-son-nutella-se-font-detroner-par-giancarlo-devasini-fondateur-de-la-cryptomonnaie-tether_AN-202612190266.html"
+  },
+  {
+   "jour": "2026-12-20",
+   "creneau": 6,
+   "code": "7a",
+   "nom": "actu-2026-12-20-6-7a",
+   "url": "https://www.franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D"
+  },
+  {
+   "jour": "2026-12-20",
+   "creneau": 7,
+   "code": "2a",
+   "nom": "actu-2026-12-20-7-2a",
+   "url": "https://www.20minutes.fr/economie/4270864-20261218-banque-france-revoit-prevision-croissance-baisse-2027?at_medium=display&at_campaign=149"
   }
  ],
  "programmes": [
@@ -2548,6 +2612,27 @@
    "reseau": "youtube",
    "youtube": "oSRtU21iCmE",
    "heure": "2026-12-19T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-20",
+   "nom": "actu-2026-12-20-1-1c",
+   "reseau": "youtube",
+   "youtube": "KC8IGzFg7uA",
+   "heure": "2026-12-20T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-20",
+   "nom": "actu-2026-12-20-4-5a",
+   "reseau": "youtube",
+   "youtube": "2afpb6pRuEo",
+   "heure": "2026-12-20T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-20",
+   "nom": "actu-2026-12-20-6-7a",
+   "reseau": "youtube",
+   "youtube": "UWdkDHSPqRI",
+   "heure": "2026-12-20T19:30:00+01:00"
   }
  ]
 }
