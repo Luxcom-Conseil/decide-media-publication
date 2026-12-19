@@ -30227,5 +30227,37 @@
       "titre": "Bananes : 23 751 tonnes exportées",
       "url": "https://youtu.be/xXNzaQJg4vk"
     }
+  },
+  "decide-media-2026-12-19-soir-01": {
+    "linkedin_buffer": {
+      "lot": "2026-12-19_soir",
+      "maj": "2026-12-19T16:19:11+00:00",
+      "piste": "principale",
+      "post_id": "6b26ae7fba690c34a1e3c37f",
+      "programme_pour": "2026-12-19T19:15:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Mfoundi : la liste du MRC rejetée",
+      "url": "https://publish.buffer.com/channels/6ad88ffd778b240e2f78dad7/schedule"
+    },
+    "tiktok_buffer": {
+      "lot": "2026-12-19_soir",
+      "maj": "2026-12-19T16:19:12+00:00",
+      "piste": "principale",
+      "post_id": "6b26ae80cdca2b4c2a22c88e",
+      "programme_pour": "2026-12-19T19:30:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Mfoundi : la liste du MRC rejetée",
+      "url": "https://publish.buffer.com/channels/6ad8aefe778b240e2f7a1ffd/schedule"
+    },
+    "youtube": {
+      "erreur": "youtube : limite d'envoi du jour atteinte (≈ 10 vidéos/jour) — réessai au prochain passage",
+      "lot": "2026-12-19_soir",
+      "maj": "2026-12-19T16:12:41+00:00",
+      "statut": "echec",
+      "tentatives": 0,
+      "titre": "Mfoundi : la liste du MRC rejetée"
+    }
   }
 }
