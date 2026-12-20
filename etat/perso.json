@@ -6217,6 +6217,568 @@
       "sujet": "prix_9",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-19/20261226-1230.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-20/20261226-1830.jpg",
+      "format": "long",
+      "formule": "Révélation",
+      "id": "20261226-1830",
+      "legende": "Ce petit réflexe te coûte ta promotion sans que tu le saches. 📈\n\nDans le monde du travail, on a souvent tendance à vouloir gravir les échelons le plus vite possible. Pourtant, être très bon à un poste ne garantit pas le succès à l'étage supérieur.\n\nAvant d'accepter une offre, prends le temps de vérifier si elle utilise réellement tes points forts actuels.\n\nAs-tu déjà eu le sentiment d'occuper un poste qui ne te correspondait pas ?\n\n#psychologie #travail #carriere #management",
+      "quand": "2026-12-26T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe te coûte ta promotion sans que tu le saches."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Être très bon dans ton travail peut détruire ta carrière."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que gravir les échelons est toujours une bonne idée ?"
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "carriere",
+          "management"
+        ],
+        "legende": "Ce petit réflexe te coûte ta promotion sans que tu le saches. 📈\n\nDans le monde du travail, on a souvent tendance à vouloir gravir les échelons le plus vite possible. Pourtant, être très bon à un poste ne garantit pas le succès à l'étage supérieur.\n\nAvant d'accepter une offre, prends le temps de vérifier si elle utilise réellement tes points forts actuels.\n\nAs-tu déjà eu le sentiment d'occuper un poste qui ne te correspondait pas ?",
+        "question": "As-tu déjà eu le sentiment d'occuper un poste qui ne te correspondait pas ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce petit réflexe te coûte ta promotion sans que tu le saches.",
+            "ecran": "Ce *réflexe* te coûte ta carrière",
+            "emoji": "🔥",
+            "recherche": "stressed office worker",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire dans tout ça, c'est que tu risques de le regretter amèrement.",
+            "ecran": "Et le pire, c'est la *suite*.",
+            "emoji": "😱",
+            "recherche": "office meeting tension",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dans une entreprise, on a tendance à promouvoir les gens jusqu'à un poste où ils ne sont plus à l'aise.",
+            "ecran": "Le piège de la *promotion*",
+            "emoji": "🧠",
+            "recherche": "corporate ladder frustration",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu es excellent technicien, alors on te nomme chef d'équipe du jour au lendemain.",
+            "ecran": "Tu es bon, donc on te *monte*",
+            "emoji": "💼",
+            "recherche": "happy developer office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Sauf que ce nouveau rôle demande du management, pas de la technique pure.",
+            "ecran": "Le mur de *l'incompétence*",
+            "emoji": "📉",
+            "recherche": "confused worker desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu te retrouves bloqué dans un poste qui te pèse et te fait perdre confiance en toi.",
+            "ecran": "Le *stress* monte chaque jour",
+            "emoji": "⏳",
+            "recherche": "tired man office desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et comme tu donnes l'impression d'être dépassé, ton évolution professionnelle s'arrête net.",
+            "ecran": "La *sanction* invisible",
+            "emoji": "❌",
+            "recherche": "frustrated employee meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, il existe une astuce simple pour vérifier si tu dois accepter ce nouveau poste.",
+            "ecran": "Comment *éviter* le piège",
+            "emoji": "💡",
+            "recherche": "thinking in office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Avant d'accepter une promotion, analyse bien ce qu'on attend réellement de toi.",
+            "ecran": "Vérifie tes *forces* actuelles",
+            "emoji": "🎯",
+            "recherche": "planning board strategy",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Vérifie si ce nouveau rôle demande exactement les mêmes forces que celui que tu maîtrises déjà.",
+            "ecran": "Comparer le poste et le *futur*",
+            "emoji": "🔍",
+            "recherche": "comparing documents desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Parfois, refuser une promotion inadaptée est la meilleure décision pour ta carrière.",
+            "ecran": "Dire *non* pour mieux grandir",
+            "emoji": "✅",
+            "recherche": "confident handshake office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Sois bon là où tu brilles vraiment au lieu de chercher à gravir tous les échelons.",
+            "ecran": "Sois bon là où tu *brilles*",
+            "emoji": "⭐",
+            "recherche": "successful presentation office",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le principe de Peter"
+      },
+      "statut": "programme",
+      "sujet": "peter",
+      "timbre": "habituelle",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-20/20261226-1830.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-20/20261226-2100.jpg",
+      "format": "long",
+      "formule": "Défi",
+      "id": "20261226-2100",
+      "legende": "Personne ne m'a jamais expliqué ça, et ça a tout changé pour mon travail au quotidien.\n\nOn sépare souvent nos journées professionnelles de notre vie spirituelle. Pourtant, l'apôtre Paul nous montre l'exemple en exerçant son métier de ses propres mains.\n\nTon travail n'est pas un frein : c'est le terrain idéal pour exprimer tes valeurs par ta manière d'agir chaque jour.\n\nEt toi, comment vis-tu ta foi au travail ? 🙌\n\n#travail #foi #developpementpersonnel #entrepreneur #salarie",
+      "quand": "2026-12-26T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Défi",
+            "texte": "Personne ne m'a jamais expliqué ça, et ça a tout changé pour mon travail."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que ton travail et ta foi sont deux mondes séparés ?"
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe change tout ce que tu fais au bureau chaque jour."
+          }
+        ],
+        "hashtags": [
+          "travail",
+          "foi",
+          "developpementpersonnel",
+          "entrepreneur",
+          "salarie"
+        ],
+        "legende": "Personne ne m'a jamais expliqué ça, et ça a tout changé pour mon travail au quotidien.\n\nOn sépare souvent nos journées professionnelles de notre vie spirituelle. Pourtant, l'apôtre Paul nous montre l'exemple en exerçant son métier de ses propres mains.\n\nTon travail n'est pas un frein : c'est le terrain idéal pour exprimer tes valeurs par ta manière d'agir chaque jour.\n\nEt toi, comment vis-tu ta foi au travail ? 🙌",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Personne ne m'a jamais expliqué ça, et ça a tout changé pour mon travail au quotidien.",
+            "ecran": "Personne ne m'a *jamais* expliqué ça !",
+            "emoji": "🔥",
+            "recherche": "man stressed office",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que l'on sépare souvent nos journées de travail de notre vie spirituelle.",
+            "ecran": "Et le pire, c'est la *suite*.",
+            "emoji": "⏳",
+            "recherche": "woman working computer",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Que tu sois au bureau, sur un chantier, dans un commerce ou en réunion avec tes collègues.",
+            "ecran": "Au *bureau* ou sur le chantier.",
+            "emoji": "🏢",
+            "recherche": "modern office teamwork",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton métier n'est pas un obstacle à ta foi, c'est le lieu même où tu peux l'exprimer.",
+            "ecran": "Ce n'est pas un *obstacle*.",
+            "emoji": "❌",
+            "recherche": "frustrated worker desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Regarde l'exemple de l'apôtre Paul qui travaillait de ses propres mains pour gagner sa vie.",
+            "ecran": "Regarde *l'exemple* de Paul.",
+            "emoji": "📖",
+            "recherche": "reading ancient book",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Actes 18, verset 3 : Et, comme il avait le même métier, il demeura chez eux et y travailla.",
+            "ecran": "Actes 18.3",
+            "emoji": "📜",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ils étaient faiseurs de tentes, vivant leur activité professionnelle tout en annonçant l'Évangile.",
+            "ecran": "Ils étaient *faiseurs* de tentes.",
+            "emoji": "🔨",
+            "recherche": "craftsman hands working",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "L'astuce est simple mais puissante : vis ta foi là où tu travailles chaque jour.",
+            "ecran": "Vis ta *foi* là-bas.",
+            "emoji": "💡",
+            "recherche": "idea light bulb office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Premièrement, montre l'exemple par ta manière de travailler, avec honnêteté et rigueur.",
+            "ecran": "Par ta *manière* de travailler.",
+            "emoji": "✅",
+            "recherche": "handshake business agreement",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deuxièmement, sois à l'écoute des autres, respectueux avec ton patron et bienveillant avec ton équipe.",
+            "ecran": "Avec tes *collègues*.",
+            "emoji": "🤝",
+            "recherche": "colleagues talking smiling",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Troisièmement, fais chaque tâche avec excellence, comme si tu le faisais pour grand plus grand.",
+            "ecran": "Donne le *meilleur*.",
+            "emoji": "🎯",
+            "recherche": "target success arrow",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est par ton attitude de tous les jours que tu crées un impact réel et durable autour de toi.",
+            "ecran": "Un impact *durable*.",
+            "emoji": "🌱",
+            "recherche": "plant growing sunlight",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton métier n'est pas un obstacle à ta foi : vis-la là où tu travailles.",
+            "ecran": "Ton métier n'est pas un *obstacle*.",
+            "emoji": "✨",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Travail et foi"
+      },
+      "statut": "programme",
+      "sujet": "bible_paul_tentes",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-20/20261226-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-20/20261227-1230.jpg",
+      "format": "long",
+      "formule": "Enjeu",
+      "id": "20261227-1230",
+      "legende": "Juger tes collègues trop vite peut détruire ta réputation au bureau.\n\nOn a tous tendance à accuser le caractère des autres dès qu'un problème survient, en oubliant complètement leur situation réelle.\n\nAvant de t'emporter, prends une seconde pour analyser le contexte. Le problème vient rarement de la personne.\n\nQuelle est la dernière fois où tu as mal jugé un collègue trop vite ?\n\n#psychologie #travail #carriere #management #astuce",
+      "quand": "2026-12-27T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Enjeu",
+            "texte": "Juger tes collègues trop vite peut détruire ta réputation au bureau."
+          },
+          {
+            "formule": "Liste",
+            "texte": "3 erreurs que tu fais avec tes collègues sans t'en rendre compte."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que ton collègue est incompétent ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "carriere",
+          "management",
+          "astuce"
+        ],
+        "legende": "Juger tes collègues trop vite peut détruire ta réputation au bureau.\n\nOn a tous tendance à accuser le caractère des autres dès qu'un problème survient, en oubliant complètement leur situation réelle.\n\nAvant de t'emporter, prends une seconde pour analyser le contexte. Le problème vient rarement de la personne.\n\nQuelle est la dernière fois où tu as mal jugé un collègue trop vite ?",
+        "question": "Quelle est la dernière fois où tu as mal jugé un collègue trop vite ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Juger tes collègues trop vite peut détruire ta réputation au bureau.",
+            "ecran": "Juger tes collègues peut *détruire* ta carrière",
+            "emoji": "⚠️",
+            "recherche": "stressed office worker",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu fais ça tous les jours sans t'en rendre compte.",
+            "ecran": "Et le pire, c'est la *suite*.",
+            "emoji": "🔥",
+            "recherche": "office meeting tension",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "On appelle ça l'erreur fondamentale d'attribution dans ton cerveau.",
+            "ecran": "Erreur fondamentale *d'attribution*",
+            "emoji": "🧠",
+            "recherche": "human brain thinking",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand ton collègue arrive en retard à la réunion de dix heures ce matin.",
+            "ecran": "Il est en *retard*",
+            "emoji": "🏃‍♂️",
+            "recherche": "late employee running",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu te dis immédiatement qu'il est désorganisé et qu'il manque de sérieux.",
+            "ecran": "Tu penses qu'il est *désorganisé*",
+            "emoji": "❌",
+            "recherche": "angry boss pointing",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Alors qu'il était simplement bloqué dans les gros bouchons sur le périphérique.",
+            "ecran": "Bloqué dans les *bouchons*",
+            "emoji": "🚗",
+            "recherche": "traffic jam morning",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ou quand un autre collègue ne répond pas à ton e mail urgent de la journée.",
+            "ecran": "Il ne répond pas au *mail*",
+            "emoji": "✉️",
+            "recherche": "frustrated looking at computer",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses qu'il te ignore exprès et qu'il est arrogant avec son équipe.",
+            "ecran": "Tu penses qu'il te *ignore*",
+            "emoji": "🧊",
+            "recherche": "cold office environment",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Alors qu'il est totalement submergé par trois dossiers urgents en même temps.",
+            "ecran": "Submergé par le *travail*",
+            "emoji": "💻",
+            "recherche": "stressed worker overloaded",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau explique toujours le comportement des autres par leur fichu caractère.",
+            "ecran": "Le cerveau va au *plus simple*",
+            "emoji": "🎯",
+            "recherche": "person thinking hard",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici comment corriger ça en trois étapes simples dès aujourd'hui.",
+            "ecran": "Cherche la *situation*",
+            "emoji": "💡",
+            "recherche": "bright idea lightbulb",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Premièrement, fais une pause avant de tirer des conclusions hâtives sur quelqu'un.",
+            "ecran": "Un. Fais une *pause*",
+            "emoji": "1️⃣",
+            "recherche": "pause button symbol",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deuxièmement, cherche d'abord ce qui dans sa situation a pu le pousser à agir.",
+            "ecran": "Deux. Analyse le *contexte*",
+            "emoji": "2️⃣",
+            "recherche": "analyzing data charts",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Troisièmement, pose la question calmement au lieu de supposer le pire des scénarios.",
+            "ecran": "Trois. Pose la *question*",
+            "emoji": "3️⃣",
+            "recherche": "friendly conversation office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le problème est souvent dans le contexte, pas dans la personne.",
+            "ecran": "Le problème est dans le *contexte*",
+            "emoji": "✅",
+            "recherche": "positive agreement handshake",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'erreur fondamentale d'attribution"
+      },
+      "statut": "programme",
+      "sujet": "attribution",
+      "timbre": "habituelle",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-20/20261227-1230.mp4"
     }
   ],
   "publications": [
