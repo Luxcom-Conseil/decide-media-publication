@@ -2688,202 +2688,13 @@
       "formule": "Liste",
       "id": "20261220-1830",
       "legende": "3 erreurs quotidiennes qui font tromper ton cerveau sans que tu le saches.\n\nCe n'est pas parce que deux événements se produisent en même temps que l'un est la cause de l'autre. Notre cerveau adore créer des liens logiques là où il n'y a parfois qu'une simple coïncidence ou un facteur extérieur.\n\nPour éviter de prendre des décisions basées sur une fausse logique, prends l'habitude de chercher une troisième explication possible avant de tirer une conclusion.\n\nAs-tu déjà fait une fausse déduction en pensant que deux faits étaient liés ?\n\n#psychologie #biaiscognitif #pensermieux #decisions",
+      "media_id": "18140333389710106",
+      "publie_le": "2026-12-20T17:31:36+00:00",
       "quand": "2026-12-20T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Liste",
-            "texte": "3 erreurs quotidiennes qui font tromper ton cerveau sans que tu le saches."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que ces deux événements sont liés ? C'est l'inverse."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce faux lien logique te fait prendre de très mauvaises décisions."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "biaiscognitif",
-          "pensermieux",
-          "decisions"
-        ],
-        "legende": "3 erreurs quotidiennes qui font tromper ton cerveau sans que tu le saches.\n\nCe n'est pas parce que deux événements se produisent en même temps que l'un est la cause de l'autre. Notre cerveau adore créer des liens logiques là où il n'y a parfois qu'une simple coïncidence ou un facteur extérieur.\n\nPour éviter de prendre des décisions basées sur une fausse logique, prends l'habitude de chercher une troisième explication possible avant de tirer une conclusion.\n\nAs-tu déjà fait une fausse déduction en pensant que deux faits étaient liés ?",
-        "question": "As-tu déjà fait une fausse déduction en pensant que deux faits étaient liés ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "3 erreurs quotidiennes qui font tromper ton cerveau sans que tu le saches.",
-            "ecran": "3 *erreurs* de ton cerveau",
-            "emoji": "🧠",
-            "recherche": "man confused looking phone",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et la troisième erreur est la plus piégeuse au travail.",
-            "ecran": "Et la *troisième* est pire",
-            "emoji": "⚠️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce piège s'appelle confondre corrélation et causalité.",
-            "ecran": "*Corrélation* n'est pas cause",
-            "emoji": "🔍",
-            "recherche": "magnifying glass text",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En été, les ventes de glaces explosent et les noyades augmentent aussi.",
-            "ecran": "Soleil et *noyades*",
-            "emoji": "☀️",
-            "recherche": "sunny beach crowd",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Est-ce que manger une glace provoque la noyade ? Évidemment que non.",
-            "ecran": "La glace *tue* ?",
-            "emoji": "🍦",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "C'est la chaleur qui explique les deux en même temps.",
-            "ecran": "Le facteur *caché*",
-            "emoji": "🌡️",
-            "recherche": "thermometer heat wave",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu dors mal après avoir regardé ton téléphone en retard le soir.",
-            "ecran": "Téléphone et *sommeil*",
-            "emoji": "📱",
-            "recherche": "person phone bed dark",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Est-ce l'écran ou le stress de la journée qui t'empêche de dormir ?",
-            "ecran": "L'écran ou le *stress* ?",
-            "emoji": "🤯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au bureau, ton nouveau projet cartonne juste après une hausse des prix.",
-            "ecran": "Nouveau projet et *succès*",
-            "emoji": "💼",
-            "recherche": "office colleagues celebrating",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu penses que l'idée était bonne alors que le marché a simplement grandi.",
-            "ecran": "L'illusion du *résultat*",
-            "emoji": "📈",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau adore créer des histoires simples entre deux événements.",
-            "ecran": "Le cerveau va *vite*",
-            "emoji": "⚡",
-            "recherche": "brain animation fast",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour éviter ce piège, applique ces deux étapes très simples.",
-            "ecran": "Astuce : Stopper | Chercher le 3e | Tester",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Quand deux événements arrivent ensemble, ne conclus pas trop vite.",
-            "ecran": "Un. *Stopper* le réflexe",
-            "emoji": "1️⃣",
-            "recherche": "hand stop sign",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Demande-toi toujours quelle troisième raison cachée peut tout expliquer.",
-            "ecran": "Deux. La *troisième* cause",
-            "emoji": "2️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux choses qui arrivent ensemble ne sont pas forcément liées par une cause.",
-            "ecran": "Ensemble ne veut pas dire *à cause*",
-            "emoji": "🎯",
-            "recherche": "man thinking portrait",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Corrélation n'est pas cause"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "correlation",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhLccRAPxll/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-14/20261220-1830.mp4"
     },
     {
@@ -7907,6 +7718,13 @@
       "media_id": "18079028774486456",
       "sujet": "optimisme",
       "url": "https://www.instagram.com/reel/DhKzQcrugAA/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-20",
+      "media_id": "18140333389710106",
+      "sujet": "correlation",
+      "url": "https://www.instagram.com/reel/DhLccRAPxll/"
     }
   ]
 }
