@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-19T07:29+00:00",
- "jour": "2026-12-19",
+ "maj": "2026-12-20T07:38+00:00",
+ "jour": "2026-12-20",
  "lecture": "Classement des 14 derniers jours. sujets_forts / sujets_faibles : vues cumulées de tous les réseaux par titre. top[].commentaires_du_public : ce que demande le public sous les vidéos TikTok les plus commentées ; facebook_commentees[].commentaires_du_public : la même chose sous les vidéos de la Page Facebook qui ont au moins 2 commentaires (texte brut des internautes : des questions à traiter avec des sources, jamais des faits).",
  "reseaux": {
   "x": {
    "depuis_le_debut": {
     "publies": 396,
-    "vues": 2341,
+    "vues": 2345,
     "moyenne": 6,
     "mediane": 3,
     "reactions": 33,
@@ -14,18 +14,18 @@
     "partages": 2
    },
    "7_derniers_jours": {
-    "publies": 7,
-    "vues": 159,
-    "moyenne": 23,
-    "mediane": 14,
+    "publies": 0,
+    "vues": 0,
+    "moyenne": 0,
+    "mediane": 0,
     "reactions": 0,
     "commentaires": 0,
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 64,
-    "vues": 711,
-    "moyenne": 11,
+    "publies": 61,
+    "vues": 826,
+    "moyenne": 14,
     "mediane": 2,
     "reactions": 3,
     "commentaires": 0,
@@ -34,27 +34,27 @@
   },
   "linkedin": {
    "depuis_le_debut": {
-    "publies": 462,
-    "vues": 2787,
+    "publies": 473,
+    "vues": 2833,
     "moyenne": 6,
     "mediane": 1,
-    "reactions": 49,
-    "commentaires": 18,
+    "reactions": 50,
+    "commentaires": 21,
     "partages": 1
    },
    "7_derniers_jours": {
-    "publies": 63,
-    "vues": 738,
-    "moyenne": 12,
-    "mediane": 2,
-    "reactions": 8,
-    "commentaires": 11,
+    "publies": 67,
+    "vues": 649,
+    "moyenne": 10,
+    "mediane": 1,
+    "reactions": 9,
+    "commentaires": 14,
     "partages": 1
    },
    "7_jours_avant": {
-    "publies": 66,
-    "vues": 67,
-    "moyenne": 1,
+    "publies": 63,
+    "vues": 187,
+    "moyenne": 3,
     "mediane": 1,
     "reactions": 2,
     "commentaires": 0,
@@ -63,58 +63,58 @@
   },
   "tiktok": {
    "depuis_le_debut": {
-    "publies": 463,
-    "vues": 361005,
-    "moyenne": 780,
-    "mediane": 299,
-    "reactions": 15065,
-    "commentaires": 596,
-    "partages": 1596
+    "publies": 475,
+    "vues": 366672,
+    "moyenne": 772,
+    "mediane": 301,
+    "reactions": 15297,
+    "commentaires": 602,
+    "partages": 1615
    },
    "7_derniers_jours": {
-    "publies": 63,
-    "vues": 27874,
-    "moyenne": 442,
-    "mediane": 305,
-    "reactions": 989,
+    "publies": 68,
+    "vues": 30793,
+    "moyenne": 453,
+    "mediane": 324,
+    "reactions": 1102,
     "commentaires": 19,
-    "partages": 44
+    "partages": 50
    },
    "7_jours_avant": {
-    "publies": 65,
-    "vues": 42477,
-    "moyenne": 653,
-    "mediane": 330,
-    "reactions": 1541,
-    "commentaires": 51,
-    "partages": 125
+    "publies": 62,
+    "vues": 37324,
+    "moyenne": 602,
+    "mediane": 326,
+    "reactions": 1384,
+    "commentaires": 38,
+    "partages": 109
    }
   },
   "youtube": {
    "depuis_le_debut": {
-    "publies": 474,
-    "vues": 19658,
+    "publies": 483,
+    "vues": 19819,
     "moyenne": 41,
-    "mediane": 19,
+    "mediane": 18,
     "reactions": 95,
     "commentaires": 12,
     "partages": 0
    },
    "7_derniers_jours": {
-    "publies": 64,
-    "vues": 1905,
-    "moyenne": 30,
-    "mediane": 21,
-    "reactions": 26,
+    "publies": 66,
+    "vues": 1568,
+    "moyenne": 24,
+    "mediane": 16,
+    "reactions": 25,
     "commentaires": 0,
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 66,
-    "vues": 1961,
-    "moyenne": 30,
-    "mediane": 20,
-    "reactions": 12,
+    "publies": 63,
+    "vues": 2126,
+    "moyenne": 34,
+    "mediane": 21,
+    "reactions": 13,
     "commentaires": 0,
     "partages": 0
    }
@@ -122,7 +122,7 @@
   "facebook": {
    "depuis_le_debut": {
     "publies": 373,
-    "vues": 1809,
+    "vues": 1815,
     "moyenne": 5,
     "mediane": 0,
     "reactions": 73,
@@ -130,20 +130,20 @@
     "partages": 0
    },
    "7_derniers_jours": {
-    "publies": 12,
-    "vues": 1555,
-    "moyenne": 130,
-    "mediane": 107,
+    "publies": 5,
+    "vues": 1211,
+    "moyenne": 242,
+    "mediane": 241,
     "reactions": 5,
     "commentaires": 0,
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 66,
-    "vues": 14,
-    "moyenne": 0,
+    "publies": 63,
+    "vues": 357,
+    "moyenne": 6,
     "mediane": 0,
-    "reactions": 1,
+    "reactions": 0,
     "commentaires": 0,
     "partages": 0
    }
@@ -154,110 +154,110 @@
    "titre": "Jeunes : 275 000 FCFA, clôture mercredi",
    "date": "2026-12-06",
    "lien": "https://www.tiktok.com/@decide_media/video/7716178995573804289?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 11928,
-   "reactions": 287,
+   "vues": 11948,
+   "reactions": 288,
    "commentaires": 14,
    "partages": 61,
-   "visionnage_s": 9.97,
+   "visionnage_s": 9.94,
    "reseau": "tiktok"
   },
   {
    "titre": "Courant vers le Tchad : avril 2030",
    "date": "2026-12-16",
-   "lien": "https://tiktok.com/@decide_media/video/7719866592623938834",
-   "vues": 4407,
-   "reactions": 150,
-   "commentaires": 2,
-   "partages": 15,
-   "visionnage_s": 16.94,
+   "lien": "https://www.tiktok.com/@decide_media/video/7719866592623938834?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "vues": 4840,
+   "reactions": 169,
+   "commentaires": 3,
+   "partages": 22,
+   "visionnage_s": 16.96,
    "reseau": "tiktok"
   },
   {
    "titre": "Municipales : 2 recours gagnés sur 14",
    "date": "2026-12-15",
    "lien": "https://www.tiktok.com/@decide_media/video/7719495491691875592?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 4003,
-   "reactions": 58,
+   "vues": 4133,
+   "reactions": 59,
    "commentaires": 0,
    "partages": 3,
-   "visionnage_s": 22.92,
+   "visionnage_s": 22.7,
    "reseau": "tiktok"
   },
   {
    "titre": "Liquidité : les banques demandent davantage",
    "date": "2026-12-06",
    "lien": "https://www.tiktok.com/@decide_media/video/7716225424266661141?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 3404,
-   "reactions": 83,
+   "vues": 3440,
+   "reactions": 84,
    "commentaires": 2,
    "partages": 6,
-   "visionnage_s": 11.54,
-   "reseau": "tiktok"
-  },
-  {
-   "titre": "Paris sportifs : 5 % pour l'État",
-   "date": "2026-12-05",
-   "lien": "https://www.tiktok.com/@decide_media/video/7715760994437369094?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 2677,
-   "reactions": 74,
-   "commentaires": 14,
-   "partages": 1,
-   "visionnage_s": 11.39,
-   "reseau": "tiktok"
-  },
-  {
-   "titre": "Oignon : un sac à 100 000",
-   "date": "2026-12-05",
-   "lien": "https://www.tiktok.com/@decide_media/video/7715919972463070484?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1912,
-   "reactions": 72,
-   "commentaires": 2,
-   "partages": 24,
-   "visionnage_s": 9.82,
+   "visionnage_s": 11.46,
    "reseau": "tiktok"
   },
   {
    "titre": "Experts-comptables : un code QR pour vérifier L'Ordre national des experts-comptables du Cameroun…",
    "date": "2026-12-11",
    "lien": "https://www.tiktok.com/@decide_media/video/7717967231753276678?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1675,
+   "vues": 1685,
    "reactions": 70,
    "commentaires": 2,
    "partages": 9,
-   "visionnage_s": 16.73,
+   "visionnage_s": 13.05,
    "reseau": "tiktok"
   },
   {
    "titre": "VTC : de nouveaux rivaux pour Yango Deux plateformes camerounaises de VTC prévoient de démarrer en…",
    "date": "2026-12-13",
    "lien": "https://www.tiktok.com/@decide_media/video/7718753349666901268?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1266,
-   "reactions": 45,
+   "vues": 1322,
+   "reactions": 47,
    "commentaires": 1,
    "partages": 5,
-   "visionnage_s": 20.66,
+   "visionnage_s": 20.6,
    "reseau": "tiktok"
   },
   {
    "titre": "Ndollè City : aucune validation BEAC La Banque des États de l'Afrique centrale (BEAC) écrit…",
    "date": "2026-12-11",
    "lien": "https://www.tiktok.com/@decide_media/video/7718146526576512277?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1225,
+   "vues": 1230,
    "reactions": 54,
    "commentaires": 1,
    "partages": 2,
-   "visionnage_s": 20.99,
+   "visionnage_s": 14.83,
    "reseau": "tiktok"
   },
   {
    "titre": "Pétrole tchadien : 28,96 milliards perçus",
    "date": "2026-12-07",
    "lien": "https://www.tiktok.com/@decide_media/video/7716662313088060693?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 707,
+   "vues": 709,
    "reactions": 31,
    "commentaires": 1,
    "partages": 1,
-   "visionnage_s": 8.84,
+   "visionnage_s": 8.83,
+   "reseau": "tiktok"
+  },
+  {
+   "titre": "Un emprunt, du décret à la caisse #Dette #Financement #Finances #Budget #Cameroun",
+   "date": "2026-12-18",
+   "lien": "https://www.tiktok.com/@decide_media/video/7720655267347598599?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "vues": 645,
+   "reactions": 25,
+   "commentaires": 0,
+   "partages": 1,
+   "visionnage_s": 10.3,
+   "reseau": "tiktok"
+  },
+  {
+   "titre": "Song Dong : 270 MW, financement inconnu",
+   "date": "2026-12-17",
+   "lien": "https://www.tiktok.com/@decide_media/video/7720355092947389748?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "vues": 629,
+   "reactions": 27,
+   "commentaires": 0,
+   "partages": 0,
+   "visionnage_s": 22.5,
    "reseau": "tiktok"
   }
  ],
@@ -265,118 +265,102 @@
  "sujets_forts": [
   {
    "titre": "Jeunes : 275 000 FCFA, clôture mercredi",
-   "vues": 11971,
+   "vues": 11992,
    "reseaux": {
     "x": 6,
     "linkedin": 4,
-    "tiktok": 11928,
-    "youtube": 32,
+    "tiktok": 11948,
+    "youtube": 33,
     "facebook": 1
    }
   },
   {
    "titre": "Courant vers le Tchad : avril 2030",
-   "vues": 4428,
+   "vues": 4861,
    "reseaux": {
     "linkedin": 2,
-    "tiktok": 4407,
+    "tiktok": 4840,
     "youtube": 19
    }
   },
   {
    "titre": "Municipales : 2 recours gagnés sur 14",
-   "vues": 4076,
+   "vues": 4208,
    "reseaux": {
     "linkedin": 2,
-    "tiktok": 4003,
-    "youtube": 71
+    "tiktok": 4133,
+    "youtube": 73
    }
   },
   {
    "titre": "Liquidité : les banques demandent davantage",
-   "vues": 3428,
+   "vues": 3471,
    "reseaux": {
     "x": 7,
     "linkedin": 1,
-    "tiktok": 3404,
-    "youtube": 15,
+    "tiktok": 3440,
+    "youtube": 22,
     "facebook": 1
    }
   },
   {
-   "titre": "Paris sportifs : 5 % pour l'État",
-   "vues": 2708,
-   "reseaux": {
-    "x": 13,
-    "linkedin": 2,
-    "tiktok": 2677,
-    "youtube": 16,
-    "facebook": 0
-   }
-  },
-  {
-   "titre": "Oignon : un sac à 100 000",
-   "vues": 1978,
-   "reseaux": {
-    "x": 1,
-    "linkedin": 1,
-    "tiktok": 1912,
-    "youtube": 64,
-    "facebook": 0
-   }
-  },
-  {
    "titre": "Experts-comptables : un code QR pour vérifier L'Ordre national des experts-comptables du Cameroun…",
-   "vues": 1675,
+   "vues": 1685,
    "reseaux": {
     "x": 0,
-    "tiktok": 1675
+    "tiktok": 1685
    }
   },
   {
    "titre": "VTC : de nouveaux rivaux pour Yango Deux plateformes camerounaises de VTC prévoient de démarrer en…",
-   "vues": 1266,
+   "vues": 1322,
    "reseaux": {
-    "tiktok": 1266
+    "tiktok": 1322
    }
   },
   {
    "titre": "Ndollè City : aucune validation BEAC La Banque des États de l'Afrique centrale (BEAC) écrit…",
-   "vues": 1225,
+   "vues": 1230,
    "reseaux": {
     "x": 0,
-    "tiktok": 1225
+    "tiktok": 1230
    }
   },
   {
    "titre": "Pétrole tchadien : 28,96 milliards perçus",
-   "vues": 787,
+   "vues": 789,
    "reseaux": {
     "x": 0,
     "linkedin": 2,
-    "tiktok": 707,
+    "tiktok": 709,
     "youtube": 78,
+    "facebook": 0
+   }
+  },
+  {
+   "titre": "Courant : 148 heures de coupure",
+   "vues": 727,
+   "reseaux": {
+    "x": 93,
+    "linkedin": 8,
+    "tiktok": 603,
+    "youtube": 23,
+    "facebook": 0
+   }
+  },
+  {
+   "titre": "Dangote : premier navire à Limbé",
+   "vues": 671,
+   "reseaux": {
+    "x": 15,
+    "linkedin": 27,
+    "tiktok": 550,
+    "youtube": 79,
     "facebook": 0
    }
   }
  ],
  "sujets_faibles": [
-  {
-   "titre": "Fintechs : une retenue de 5,5 %",
-   "vues": 1,
-   "reseaux": {
-    "x": 1,
-    "linkedin": 0,
-    "youtube": 0
-   }
-  },
-  {
-   "titre": "Fret : environ 10 % plus cher Des entreprises agro-industrielles de Yaoundé et de Douala signalent…",
-   "vues": 1,
-   "reseaux": {
-    "x": 1
-   }
-  },
   {
    "titre": "Comptes de l'État : quatrième avis négatif",
    "vues": 1,
@@ -404,12 +388,19 @@
    }
   },
   {
-   "titre": "Fret : environ 10 % plus cher",
-   "vues": 11,
+   "titre": "Nachtigal : l'audit du prix du courant",
+   "vues": 8,
    "reseaux": {
-    "linkedin": 3,
-    "youtube": 6,
-    "facebook": 2
+    "linkedin": 2,
+    "youtube": 6
+   }
+  },
+  {
+   "titre": "Tractafric : le capital coupé en deux",
+   "vues": 10,
+   "reseaux": {
+    "linkedin": 5,
+    "youtube": 5
    }
   },
   {
@@ -417,8 +408,7 @@
    "vues": 11,
    "reseaux": {
     "linkedin": 1,
-    "youtube": 9,
-    "facebook": 1
+    "youtube": 10
    }
   },
   {
@@ -432,20 +422,27 @@
    }
   },
   {
-   "titre": "Subventions étudiantes : comment ça marche",
-   "vues": 15,
-   "reseaux": {
-    "linkedin": 0,
-    "youtube": 15,
-    "facebook": 0
-   }
-  },
-  {
    "titre": "Gré à gré : comment ça marche",
    "vues": 15,
    "reseaux": {
     "linkedin": 2,
     "youtube": 13
+   }
+  },
+  {
+   "titre": "SEMC : l'action attend son fractionnement",
+   "vues": 15,
+   "reseaux": {
+    "linkedin": 8,
+    "youtube": 7
+   }
+  },
+  {
+   "titre": "Porc : 3 500 F le kilo",
+   "vues": 15,
+   "reseaux": {
+    "linkedin": 3,
+    "youtube": 12
    }
   }
  ]
