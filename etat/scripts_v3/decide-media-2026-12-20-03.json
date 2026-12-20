@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "Huit heures sans courant à Maroua à cause du barrage de Lagdo.",
+    "La Socadel applique des délestages rotatifs à Maroua depuis le 6 novembre.",
+    "La Socadel a hérité d'une dette de 850 milliards de francs CFA."
+  ],
+  "titre": "Maroua : huit heures sans courant",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Maroua",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Huit heures sans *courant* à Maroua",
+      "dit": "Huit heures sans courant à Maroua à cause du niveau d'eau trop faible du barrage de Lagdo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "6 novembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des délestages depuis le 6 *novembre*",
+      "dit": "Selon Radio France Internationale, la Société camerounaise d'électricité a mis en place des délestages le 6 novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Juin",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des perturbations attendues jusqu'en *juin*",
+      "dit": "Des perturbations dans la fourniture d'électricité sont ainsi attendues jusqu'au mois de juin prochain."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des machines à l'arrêt pendant *huit* heures",
+      "dit": "Dans son atelier de couture, Philippe voit ses machines à l'arrêt, parfois pendant huit heures d'affilée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les coupures vont de 8h à *16h*",
+      "dit": "Les coupures vont de huit heures à seize heures et parfois même de seize heures à vingt-trois heures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un quartier alimenté pendant environ *8h*",
+      "dit": "François Wassouni, acteur de la société civile, explique qu'on alimente un quartier pendant environ huit heures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Deux délestages vécus en *journée*",
+      "dit": "Il ajoute que cela fait vivre aux habitants deux délestages pratiquement au cours d'une même journée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Dix-huit poulets perdus pour un *restaurant*",
+      "dit": "Marie-Thérèse, qui tient un restaurant, dit avoir perdu dix-huit poulets la semaine passée pour 4000 francs CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des factures payées malgré les *coupures*",
+      "dit": "Radio France Internationale relève que les factures d'électricité restent à payer alors que le service est absent."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "850000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une dette globale de 850 milliards de *francs*",
+      "dit": "De son côté, la Socadel a reconnu un contexte sensible et hérité d'une dette de 850 milliards de francs CFA."
+    }
+  ]
+}

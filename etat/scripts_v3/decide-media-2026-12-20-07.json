@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "30 000 tonnes d'essence de la raffinerie Dangote sont arrivées à Limbé.",
+    "Un navire livre 30 000 tonnes d'essence nigériane au Cameroun.",
+    "Une cargaison de 30 000 tonnes d'essence est arrivée le 7 décembre."
+  ],
+  "titre": "Essence Dangote au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Limbé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "30 000 tonnes *d'essence* arrivées",
+      "dit": "30 000 tonnes d'essence super de la raffinerie Dangote sont arrivées à Limbé le 7 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un déchargement *prévu* le 15 décembre",
+      "dit": "Selon la Sonara, le déchargement de ce navire devait s'achever ce 15 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *accord* signé pour 30 mois",
+      "dit": "Cette livraison lance un accord de 30 mois signé le 22 octobre 2026 à Lagos."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "50",
+        "apres": "40",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Couvrir 40 % des *besoins* nationaux",
+      "dit": "L'accord couvre 50 % de la part de la Sonara et environ 40 % des besoins du Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Tous les deux mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *volumes* ajustés à la demande",
+      "dit": "La directrice commerciale annonce des volumes réguliers de gasoil, d'essence et de carburant d'aviation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "124000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une ligne de *financement* obtenue",
+      "dit": "Le montage repose sur une ligne de financement islamique de 124 milliards de francs CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1400000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *économies* estimées pour l'État",
+      "dit": "Cette cargaison pourrait faire économiser 1,4 milliard de francs CFA à l'État selon des médias."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *prix* reste secret",
+      "dit": "Cependant, la Sonara n'a pas rendu public le prix exact de la cargaison reçue."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 mai 2019",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La raffinerie de *Limbé* à l'arrêt",
+      "dit": "L'article rappelle que la raffinerie de Limbé est à l'arrêt depuis un incendie en mai 2019."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "788,4 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *importations* massives en 2025",
+      "dit": "En 2025, le Cameroun a consacré 788,4 milliards de francs CFA à l'importation de carburants."
+    }
+  ]
+}
