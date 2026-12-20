@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "23 services bancaires sont désormais gratuits en zone CEMAC.",
+    "La COBAC ajoute la consultation mobile aux services bancaires gratuits.",
+    "Les banques devront offrir 23 prestations gratuites dès 2027."
+  ],
+  "titre": "Banque : 23 services gratuits",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Libreville",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "23 *services* bancaires gratuits",
+      "dit": "23 services bancaires sont désormais gratuits en zone CEMAC."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Application dès le *1er janvier 2027*",
+      "dit": "Ce changement s'applique dès le 1er janvier 2027 selon le règlement adopté le 29 octobre 2026 à Libreville."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "22",
+        "apres": "23",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La liste passe de *22 à 23*",
+      "dit": "La liste des prestations obligatoires passe ainsi de 22 à 23 services pour les clients de la sous-région."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ouverture et *tenue* de compte gratuites",
+      "dit": "L'ouverture et la tenue de compte restent gratuites tout comme la domiciliation du salaire en agence."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Consultation *mobile* désormais gratuite",
+      "dit": "La nouveauté intègre la consultation du solde par application mobile, banque en ligne ou code USSD."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "50",
+        "apres": "25",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Chèques gratuits réduits à *25*",
+      "dit": "Le nombre de formules de chèque gratuites par an passe quant à lui de 50 à 25 pour les usagers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Frais de *SMS* facturables",
+      "dit": "Les banques peuvent facturer le coût des SMS envoyés par l'opérateur pour les avis de compte."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Retraits et *virements* payants",
+      "dit": "Des frais s'appliquent aussi sur certains retraits en agence et sur les comptes de paiement mobile."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Transferts de la *diaspora* concernés",
+      "dit": "Les virements internationaux venus de pays hors CEMAC sortent également de la gratuité obligatoire."
+    }
+  ]
+}

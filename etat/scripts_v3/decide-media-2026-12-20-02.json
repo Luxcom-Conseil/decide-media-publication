@@ -1,0 +1,202 @@
+{
+  "accroches": [
+    "500 FCFA de plus payés pour une bouteille de gaz à Yaoundé.",
+    "Une bouteille de gaz de 12,5 kg vendue à 7 000 FCFA.",
+    "500 bouteilles de gaz saisies et vendues publiquement le 15 décembre."
+  ],
+  "titre": "Gaz : 500 F de trop",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "500 FCFA de *trop* pour le gaz",
+      "dit": "Une bouteille de gaz de 12,5 kg a été vendue 7 000 FCFA au lieu de 6 500 FCFA à Yaoundé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le prix réglementaire est de *6 500* FCFA",
+      "dit": "Ce dépassement a été constaté par le journal Lebledparle au quartier Balace Obili."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Intervention après une *dénonciation* anonyme",
+      "dit": "Les agents de la délégation départementale du Commerce du Mfoundi sont alors intervenus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vente publique le *15 décembre* 2026",
+      "dit": "Le délégué départemental a supervisé la vente publique des 500 bouteilles saisies."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "250 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un surcoût de *250 000* FCFA au total",
+      "dit": "Selon le journal, cette majoration aurait représenté ce montant pour l'ensemble du stock."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plusieurs *marques* étaient disponibles",
+      "dit": "L'opération concernait notamment OLA, Afrik Gaz, Tradex, Plein Gaz et Glocal."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des tensions liées aux *approvisionnements*",
+      "dit": "En septembre, de longues files d'attente s'étaient déjà formées dans la capitale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La SCDP avait écarté une *pénurie*",
+      "dit": "La Société camerounaise des dépôts pétroliers avait alors évoqué des difficultés localisées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Multiplier les *déplacements* coûte cher",
+      "dit": "Le journal rappelle que la recherche d'une bouteille entraîne des frais de transport et du temps."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Renforcer la *surveillance* des circuits",
+      "dit": "À l'approche des fêtes, le ministère du Commerce veut surveiller les points de distribution."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Signaler les augmentations *injustifiées*",
+      "dit": "Les consommateurs sont invités à signaler les hausses de prix non autorisées."
+    }
+  ]
+}

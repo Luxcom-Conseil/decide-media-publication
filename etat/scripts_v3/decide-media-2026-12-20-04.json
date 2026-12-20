@@ -1,0 +1,182 @@
+{
+  "accroches": [
+    "437 265 hectares de cultures vivrières perdus en six ans dans le Nord.",
+    "La région du Nord a perdu 41,6 % de ses cultures vivrières.",
+    "La superficie des cultures vivrières est passée à 614 162 hectares."
+  ],
+  "titre": "Nord : 437 265 hectares en moins",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Garoua",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Nord : *437 265* hectares en moins",
+      "dit": "La région du Nord a perdu 437 265 hectares de cultures vivrières en six ans selon la Drader."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "1051427",
+        "apres": "614162",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une baisse de *41,6 %* des surfaces",
+      "dit": "La superficie est ainsi passée de 1 051 427 hectares en 2019 à 614 162 hectares en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "3050000",
+        "apres": "1660000",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Près de *54 %* de terres dégradées",
+      "dit": "Sur 3,05 millions d'hectares de terres arables, 1,66 million sont considérés comme fortement dégradés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des rendements en forte *baisse*",
+      "dit": "À Lagdo, des producteurs constatent une chute nette de leurs récoltes d'arachide et de maïs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "800000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un investissement de *800 000* francs",
+      "dit": "À Badjouma Radié, un agriculteur a investi environ 800 000 francs dans l'oignon pour en récupérer 500 000."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "2010",
+        "apres": "2019",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une étude menée à *Djalingo-Kapsiki*",
+      "dit": "Entre 2010 et 2019, les rendements du maïs ont baissé de 15,9 % et ceux du coton de 14,2 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une production en *baisse*",
+      "dit": "Les auteurs estiment la baisse globale de la production agricole à environ 17 % dans cette zone."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*36 %* des cultivateurs face à la famine",
+      "dit": "Selon la même étude, 36 % des cultivateurs interrogés disent être souvent confrontés à la famine."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Aucune estimation officielle du *coût*",
+      "dit": "Selon Samuel Cédric Nkot, aucune estimation officielle ne permet d'isoler ce coût dans le PIB agricole."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "240000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une simulation de *240 milliards*",
+      "dit": "Il donne une perte hypothétique de 240 milliards de francs, ou 480 milliards selon les simulations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le projet *EcoNorCam* en action",
+      "dit": "Le projet de restauration EcoNorCam est intervenu sur 3 630,16 hectares et a planté 363 016 arbres."
+    }
+  ]
+}
