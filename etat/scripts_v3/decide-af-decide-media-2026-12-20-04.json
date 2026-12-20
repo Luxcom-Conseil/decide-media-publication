@@ -1,0 +1,187 @@
+{
+  "accroches": [
+    "La RDC reçoit 463 milliards FCFA du Fonds monétaire international.",
+    "Le FMI débloque 755 millions de dollars pour la République démocratique du Congo.",
+    "Le conseil du FMI valide 463 milliards FCFA pour la RDC."
+  ],
+  "titre": "463 milliards FCFA du FMI pour la RDC",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Kinshasa",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La RDC reçoit 463 milliards *FCFA*",
+      "dit": "La RDC reçoit 463 milliards FCFA du Fonds monétaire international."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "FMI",
+        "logo": true,
+        "secours": "Fonds monétaire international"
+      },
+      "ecran": "Validation de *deux programmes* d'aide",
+      "dit": "Le 18 décembre, le conseil du FMI a validé deux nouveaux programmes d'aide pour Kinshasa."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Soutien aux *facilités* de crédit",
+      "dit": "Cet argent soutient la Facilité élargie de crédit et la Facilité pour la résilience et la durabilité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "300 milliards",
+        "a": null,
+        "b": null,
+        "texte": "FCFA",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "300 milliards pour la *FEC*",
+      "dit": "La première enveloppe de 300 milliards FCFA est destinée à la Facilité élargie de crédit."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "163 milliards",
+        "a": null,
+        "b": null,
+        "texte": "FCFA",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "163 milliards pour la *FRD*",
+      "dit": "La seconde partie, soit 163 milliards FCFA, appuie la Facilité pour la résilience et la durabilité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": "inquiete",
+        "geste": "repos"
+      },
+      "fond": null,
+      "ecran": "Tensions *budgétaires* en RDC",
+      "dit": "Ce décaissement intervient sur fond de tensions budgétaires, selon le journal Financial Afrik."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "5,7",
+        "apres": "5,2",
+        "montant": null,
+        "a": "2025",
+        "b": "2026",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Croissance prévue à *5,2 %*",
+      "dit": "Le Fonds projette une croissance économique de 5,2 % pour la RDC en 2026, après 5,7 % en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "2,3",
+        "apres": "9,1",
+        "montant": null,
+        "a": "2025",
+        "b": "2026",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Inflation en *hausse*",
+      "dit": "L'inflation, elle, passerait de 2,3 % en 2025 à 9,1 % attendus à la fin de l'année 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": "inquiete",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Lutte contre *Ebola*",
+      "dit": "Les autorités doivent aussi lutter contre Ebola, avec 13 000 cas confirmés au 11 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Épidémie dans *huit* provinces",
+      "dit": "L'épidémie touche actuellement huit provinces congolaises, causant plus de 6 000 décès."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Renforcer les *recettes* nationales",
+      "dit": "Le gouvernement congolais s'engage à renforcer ses recettes et à mieux prioriser ses dépenses."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "accroches": [
+    "Au Sénégal, l'État prépare un calendrier pour payer sa dette aux entreprises.",
+    "Le Sénégal promet de régler une part importante de sa dette d'ici fin 2026.",
+    "Le FMI pourrait débloquer 1 240 milliards FCFA pour le Sénégal la semaine prochaine."
+  ],
+  "titre": "Sénégal : remboursement de la dette aux entreprises",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Dakar",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Au Sénégal, l'État prépare un *calendrier*",
+      "dit": "Au Sénégal, l'État va établir un calendrier de règlement des sommes dues aux entreprises pour l'année 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Calendrier 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le président demande un *planning* de remboursement",
+      "dit": "Le président Bassirou Diomaye Faye a demandé au gouvernement de lui soumettre ce planning au plus vite."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Conseil national du patronat Sénégal",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Une annonce faite aux *Assises* de l'entreprise",
+      "dit": "Cette annonce a été faite ce vendredi 18 décembre à Dakar lors des Assises du Conseil national du patronat."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Présentation après la *loi* de finances rectificative",
+      "dit": "Ce calendrier sera présenté juste après l'adoption de la loi de finances rectificative 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Hommage aux *sociétés* qui créent des emplois",
+      "dit": "À cette occasion, le chef de l'État a salué les sociétés qui continuent d'investir et de préserver les emplois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un paiement partiel promis *fin* 2026",
+      "dit": "Selon le président du patronat, le gouvernement s'est engagé à payer une part importante d'ici la fin de l'année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les *montants* exacts restent non précisés",
+      "dit": "Selon l'APS, ni le montant total de la dette ni la somme versée avant fin décembre ne sont encore précisés."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Fonds monétaire international",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Examen d'un programme de *1 240 milliards* FCFA",
+      "dit": "De son côté, le Fonds monétaire international doit examiner un programme de 1 240 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Semaine prochaine",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Décision attendue du *FMI* la semaine prochaine",
+      "dit": "Cette aide financière de 2,2 milliards de dollars en faveur du Sénégal sera étudiée dès la semaine prochaine."
+    }
+  ]
+}

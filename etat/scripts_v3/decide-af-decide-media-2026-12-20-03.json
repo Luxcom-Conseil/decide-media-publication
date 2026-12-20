@@ -1,0 +1,192 @@
+{
+  "accroches": [
+    "Au Nigeria, les billets d'avion intérieurs coûtent cher à cause du dollar.",
+    "Au Nigeria, la baisse du naira rend les billets d'avion très chers.",
+    "Au Nigeria, les compagnies paient leurs équipements et locations en dollars."
+  ],
+  "titre": "Billets d'avion nigérians en dollars",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Nigeria",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Au Nigeria, les billets *coûtent* cher",
+      "dit": "Au Nigeria, les billets d'avion intérieurs coûtent cher à cause du dollar."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le ministre *explique* la situation",
+      "dit": "Selon le ministre de l'Aviation Festus Keyamo, la baisse de la monnaie locale pèse sur le secteur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les *équipements* se paient en devises",
+      "dit": "La location, l'entretien et les pièces importées se paient en devises étrangères."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "18 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *hausse* du prix du kérosène",
+      "dit": "Il s'exprimait jeudi sur la chaîne Arise News le 18 décembre pour citer aussi une hausse du kérosène."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "100 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Environ *100 000* nairas le billet",
+      "dit": "Il évoque des trajets Lagos-Abuja hors saison à environ 100 000 nairas, soit 44 100 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'État *intervient* pour limiter les prix",
+      "dit": "Il reconnaît que les tarifs restent élevés, mais dit qu'ils le seraient davantage sans l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les compagnies mal *vues* des bailleurs",
+      "dit": "Selon lui, les compagnies nigérianes sont mal vues des bailleurs internationaux d'avions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une location trois *fois* plus chère",
+      "dit": "Certaines recourent à une location avec équipage qui coûte jusqu'à trois fois plus cher."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une nouvelle *société* pour les avions",
+      "dit": "Le gouvernement prévoit de créer la Nigerian Aircraft Leasing Company pour sous-louer en nairas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *experts* citent d'autres causes",
+      "dit": "Des experts citent aussi le carburant, la maintenance, les redevances et une flotte limitée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pas encore de *baisse* pour les passagers",
+      "dit": "Selon le journal Premium Times, ces mesures n'ont pas encore fait baisser les prix pour les passagers."
+    }
+  ]
+}
