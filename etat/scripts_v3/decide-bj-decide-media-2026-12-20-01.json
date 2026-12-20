@@ -1,0 +1,166 @@
+{
+  "accroches": [
+    "32 367 enseignants aspirants sont désormais éligibles au recrutement au Bénin.",
+    "94,5 % des enseignants aspirants sont éligibles au recrutement sans nouveau test.",
+    "Le gouvernement béninois recrute 34 241 enseignants aspirants sans nouveau concours."
+  ],
+  "titre": "Recrutement des enseignants au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Conseil des ministres Bénin",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "32 367 enseignants *aspirants* éligibles",
+      "dit": "32 367 enseignants aspirants sont désormais éligibles au recrutement sans nouveau test au Bénin."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Porto-Novo",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Recrutement *officiel* validé",
+      "dit": "Le 2 décembre, le Conseil des ministres a adopté un décret pour intégrer les aspirants au métier d'enseignant."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le critère d'âge *assoupli*",
+      "dit": "Le calcul de l'âge limite se base sur la première prise de service au lieu de la date du décret."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "surprise",
+        "geste": "montre"
+      },
+      "fond": null,
+      "ecran": "8 298 emplois *supplémentaires* sauvés",
+      "dit": "Ce changement permet de sauver 8 298 emplois supplémentaires par rapport aux projections initiales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Revalorisation *salariale* prévue",
+      "dit": "Les rémunérations seront revalorisées de 51 % pour le primaire et de 47 % pour le secondaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2026-2033",
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Un processus sur *sept ans*",
+      "dit": "Le recrutement se fera par vagues successives et par promotion, entre 2026 et 2033."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Priorité aux *plus anciens*",
+      "dit": "La priorité est donnée aux agents les plus âgés de la promotion 2019."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er janvier 2027",
+        "personnage": "salarie",
+        "expression": "inquiete",
+        "geste": "repos"
+      },
+      "fond": null,
+      "ecran": "Fin des *nouvelles sélections*",
+      "dit": "Dès le 1er janvier 2027, le gouvernement mettra fin à toute nouvelle sélection d'aspirants."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Contrat avec les *communes*",
+      "dit": "Chaque enseignant signera un contrat de droit public avec sa commune utilisatrice."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Financement par les *lois finances*",
+      "dit": "Le ministre chargé du Budget devra prévoir les crédits nécessaires dans les lois de finances."
+    }
+  ]
+}

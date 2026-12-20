@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "La carte biométrique de la CEDEAO sera acceptée aux frontières dès 2027.",
+    "Les chefs d'État de la CEDEAO ont validé la carte biométrique.",
+    "La carte d'identité biométrique servira pour voyager dans la CEDEAO."
+  ],
+  "titre": "Une carte biométrique pour voyager",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abuja",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La carte *biométrique* acceptée aux frontières",
+      "dit": "La carte d'identité biométrique de la CEDEAO doit être reconnue aux frontières dès le 1er janvier 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Application au 1er *janvier* 2027",
+      "dit": "Cette décision vient du sommet d'Abuja qui s'est tenu le 13 décembre dernier selon Banouto."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les chefs *d'État* réunis",
+      "dit": "Les chefs d'État et de gouvernement ont réaffirmé cette mesure lors de leur 70e session ordinaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Toutes les *frontières* concernées",
+      "dit": "La mesure doit s'appliquer à toutes les frontières aériennes, terrestres et maritimes des pays membres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "avril 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une directive d'avril *2026*",
+      "dit": "La directive avait été adoptée en avril 2026 par les ministres chargés de l'immigration et de l'intérieur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La Déclaration de *Freetown*",
+      "dit": "D'après La Nouvelle Tribune, le texte s'appuie sur la Déclaration de Freetown adoptée en novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Voyager dans la *CEDEAO*",
+      "dit": "Les citoyens de l'espace communautaire pourront ainsi utiliser leur carte pour voyager."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Mise en œuvre *immédiate*",
+      "dit": "Les dirigeants demandent aux services d'immigration et aux compagnies aériennes une application rapide."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le carnet de *vaccination* maintenu",
+      "dit": "Pour le carnet de vaccination contre la fièvre jaune, aucune suppression immédiate n'a été décidée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une étude en *cours*",
+      "dit": "Une étude d'assouplissement est confiée à la Commission de la CEDEAO et aux États membres."
+    }
+  ]
+}
