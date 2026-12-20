@@ -1,0 +1,182 @@
+{
+  "accroches": [
+    "L'or artisanal a généré 1 876,9 milliards de FCFA en 2025.",
+    "Seuls 7 sites d'or sur 569 étaient autorisés en 2025.",
+    "La valeur de l'or artisanal a grimpé de 111,5 %."
+  ],
+  "titre": "Burkina : 32,5 tonnes d'or artisanal",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Burkina Faso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "L'or artisanal *rapporte* 1 876,9 milliards",
+      "dit": "L'or artisanal a généré 1 876,9 milliards de FCFA en 2025 au Burkina Faso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La production *atteint* 32,5 tonnes",
+      "dit": "Ces chiffres ont été présentés par l'Institut national de la statistique et de la démographie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "22,8 t (2022)",
+        "apres": "32,5 t (2025)",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *hausse* de 42,5 %",
+      "dit": "La production est passée de 22,8 tonnes en 2022 à 32,5 tonnes en 2025, soit 42,5 % de hausse."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 876,9 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La valeur *augmente* de 111,5 %",
+      "dit": "La valeur globale a augmenté de 111,5 % sur la même période, passant de 887,3 milliards à 1 876,9 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "371 920 emplois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "371 920 personnes *travaillent* dans le secteur",
+      "dit": "Selon l'étude, cette filière fait vivre 371 920 personnes dans le pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "309 574 directs",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "309 574 *emplois* directs recensés",
+      "dit": "Ce total comprend 309 574 emplois directs sur les sites et 62 346 emplois indirects."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 316,1 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "1 316,1 milliards *apportés* à l'économie",
+      "dit": "La contribution directe à la richesse nationale est évaluée à 1 316,1 milliards de FCFA en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Trois régions *concentrent* 61 %",
+      "dit": "Trois régions regroupent 61 % de la production totale d'or artisanal."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le Djôrô *produit* 13,58 tonnes",
+      "dit": "La région du Djôrô vient en tête avec 13,58 tonnes d'or extraites."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "569 sites *d'or* sont actifs",
+      "dit": "L'Institut de la statistique a recensé 752 sites d'or, dont 569 sont actifs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "7 sites légaux",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Seulement 7 sites *sont* autorisés",
+      "dit": "Parmi les 569 sites d'exploitation actifs, seuls sept possédaient une autorisation légale en 2025."
+    }
+  ]
+}

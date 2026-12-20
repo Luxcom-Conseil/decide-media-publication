@@ -1,0 +1,173 @@
+{
+  "accroches": [
+    "Moins de 100 milliards FCFA de factures d'État impayées en octobre 2026.",
+    "Les factures non réglées de l'État sont descendues sous 100 milliards FCFA.",
+    "L'État réduit ses factures impayées à moins de 100 milliards FCFA."
+  ],
+  "titre": "Factures impayées au Burkina Faso",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Moins de 100 *milliards* FCFA d'impayés",
+      "dit": "Moins de 100 milliards FCFA de factures d'État impayées en octobre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "100 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'encours est inférieur à 100 *milliards*",
+      "dit": "Les dernières factures non réglées de l'État remontent au mois d'octobre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les arriérés étaient de 400 *milliards*",
+      "dit": "Le ministre de l'Économie a rappelé que les arriérés de paiement étaient estimés à environ 400 milliards il y a deux ans."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Près de 200 *milliards* l'an dernier",
+      "dit": "Ils s'élevaient ensuite à près de 200 milliards FCFA l'année dernière selon les chiffres officiels."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "7 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Annonce faite le 7 *décembre*",
+      "dit": "Aboubakar Nacanabo a fait cette annonce lors de la montée mensuelle des couleurs du ministère."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": "hausse",
+        "avant": null,
+        "apres": null,
+        "montant": "100 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Objectif de *recouvrement* dépassé",
+      "dit": "À la date du 7 décembre 2026, l'objectif de recouvrement des recettes a été dépassé de près de 100 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Résultats au-dessus des *prévisions*",
+      "dit": "L'Agence de gestion des péages affiche elle aussi des résultats situés au-dessus des prévisions initiales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "CCC+",
+        "apres": "B-",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La note souveraine a *augmenté*",
+      "dit": "Le ministre a également cité le relèvement de la note souveraine du pays par l'agence Standard et Poor's."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La note passe de CCC+ à *B-*",
+      "dit": "Cette évaluation financière est ainsi passée de la catégorie CCC plus à la catégorie B moins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Publication le 8 *décembre*",
+      "dit": "Ces informations proviennent d'un texte de la communication du ministère publié par le site Lefaso point net."
+    }
+  ]
+}

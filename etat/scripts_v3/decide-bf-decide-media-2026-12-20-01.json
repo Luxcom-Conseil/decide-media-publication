@@ -1,0 +1,168 @@
+{
+  "accroches": [
+    "L'État burkinabè enregistre un excédent budgétaire de 210,15 milliards FCFA.",
+    "Les recettes de l'État burkinabè atteignent 3 072,77 milliards FCFA.",
+    "L'épargne budgétaire du Burkina Faso atteint 958,70 milliards FCFA."
+  ],
+  "titre": "Budget : l'État burkinabè en excédent",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Un *excédent* de 210,15 milliards",
+      "dit": "L'État burkinabè enregistre un excédent budgétaire global de 210,15 milliards FCFA à fin septembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "3 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Rapport examiné en *Conseil* restreint",
+      "dit": "Ce chiffre provient du rapport d'exécution du budget examiné en Conseil des ministres le 3 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Recettes : *3 072,77 milliards* récoltés",
+      "dit": "Au 30 septembre 2026, les ressources mobilisées atteignent 3 072,77 milliards FCFA, soit un taux de 112,41 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "590,02 milliards FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les recettes *haussent* encore",
+      "dit": "Ces recettes progressent de 590,02 milliards FCFA par rapport à la même période en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Dépenses : *64,95 %* exécutés",
+      "dit": "De leur côté, les dépenses exécutées s'élèvent à 2 737,81 milliards FCFA, soit un taux de 64,95 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 93,49 milliards FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "+ *93,49 milliards* dépensés",
+      "dit": "En un an, le montant total des dépenses augmente de 93,49 milliards FCFA par rapport à 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "365,80 milliards FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un solde *créditeur* important",
+      "dit": "Le Trésor public affiche un solde créditeur de 365,80 milliards FCFA à la fin du mois de septembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "958,70 milliards FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Épargne : *958,70 milliards* FCFA",
+      "dit": "Selon le gouvernement burkinabè, l'épargne budgétaire de l'État s'établit à 958,70 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *prévision* sur l'année",
+      "dit": "Le compte rendu ministériel ne fournit toutefois aucune prévision de solde pour la fin de l'année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 octobre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Respect des *délais* exigé",
+      "dit": "Le Conseil demande aux ordonnateurs de respecter la circulaire du 15 octobre 2026 pour la clôture."
+    }
+  ]
+}

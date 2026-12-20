@@ -1,0 +1,186 @@
+{
+  "accroches": [
+    "Plus de 200 chauffeurs de véhicule ont été contrôlés par la CNSS.",
+    "La CNSS contrôle la carte d'affiliation des chauffeurs sur les routes.",
+    "La carte d'affiliation de la CNSS est obligatoire depuis février 2023."
+  ],
+  "titre": "Contrôles de la carte CNSS sur les routes",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Plus de *200* chauffeurs contrôlés",
+      "dit": "Plus de 200 chauffeurs et propriétaires de véhicules ont déjà été contrôlés par la CNSS au Burkina Faso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "16 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Opération *nationale* sur les routes",
+      "dit": "Depuis le 16 décembre 2026, la CNSS mène cette opération nationale de contrôle sur la route."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Kaya",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Des contrôles à *Kaya* et Loumbila",
+      "dit": "Des vérifications ont notamment eu lieu le 18 décembre à Kaya, Korsimoro et Loumbila."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 février 2023",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Carte *obligatoire* depuis 2023",
+      "dit": "La carte d'affiliation a été instituée par un décret du 24 février 2023."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Chaque année",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Renouvellement *annuel* obligatoire",
+      "dit": "Ce document est obligatoire pour les transporteurs et doit se renouveler chaque année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Contrôles par la *police*",
+      "dit": "Un arrêté du 19 novembre 2024 prévoit des contrôles ordinaires par la police et la gendarmerie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vérification des *salaires* déclarés",
+      "dit": "Les agents vérifient la déclaration des apprentis, les salaires et le paiement des cotisations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Accès à la *retraite*",
+      "dit": "L'affiliation permet aux chauffeurs d'avoir une pension de retraite et des prestations familiales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prise en charge des *accidents*",
+      "dit": "Elle couvre également les accidents du travail et les maladies professionnelles des travailleurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Saisie de la *carte grise*",
+      "dit": "En cas d'irrégularité, les agents retiennent la carte grise ou la visite technique du véhicule."
+    }
+  ]
+}
