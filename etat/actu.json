@@ -177,7 +177,15 @@
   "https://www.bfmtv.com/economie/economie-social/des-medicaments-ne-seront-plus-du-tout-pris-en-charge-le-gouvernement-publie-son-arrete-qui-acte-une-vague-de-deremboursements-de-l-assurance-maladie-a-partir-du-1er-janvier-2027_AV-202612190183.html",
   "https://www.bfmtv.com/economie/giovanni-ferrero-n-est-plus-l-homme-le-plus-riche-d-italie-lui-ses-rochers-ses-kinder-et-son-nutella-se-font-detroner-par-giancarlo-devasini-fondateur-de-la-cryptomonnaie-tether_AN-202612190266.html",
   "https://www.franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D",
-  "https://www.20minutes.fr/economie/4270864-20261218-banque-france-revoit-prevision-croissance-baisse-2027?at_medium=display&at_campaign=149"
+  "https://www.20minutes.fr/economie/4270864-20261218-banque-france-revoit-prevision-croissance-baisse-2027?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/economie/4271155-20261220-vague-deremboursement-assurance-maladie-partir-1er-janvier-bien-prescrite?at_medium=display&at_campaign=149",
+  "https://www.bfmtv.com/economie/ils-sont-54-a-prevoir-de-moins-depenser-pour-les-cadeaux-les-francais-se-serrent-encore-un-peu-plus-la-ceinture-pour-noel_AV-202612200223.html",
+  "https://www.lefigaro.fr/conso/livrer-des-produits-frais-et-surgeles-en-quatre-heures-comment-amazon-veut-relever-ce-defi-logistique-en-ile-de-france-20261218",
+  "https://www.20minutes.fr/economie/4271047-20261218-totalenergies-prime-moins-3-000-euros-hausse-salaire-15-000-salaries-groupe?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/reportage-tout-est-plus-cher-il-faut-etre-malin-pour-les-fetes-les-chefs-cherchent-des-solutions-pour-proposer-des-menus-abordables_8336760.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/bhv-le-grand-magasin-historique-baisse-le-rideau_8337267.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.lefigaro.fr/societes/noms-adresses-numeros-de-telephone-e-leclerc-victime-d-une-cyberattaque-visant-les-detenteurs-de-cartes-de-fidelite-20261220",
+  "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html#xtor=RSS-3-%5Beconomie%5D"
  ],
  "journal": [
   {
@@ -1425,6 +1433,62 @@
    "code": "2a",
    "nom": "actu-2026-12-20-7-2a",
    "url": "https://www.20minutes.fr/economie/4270864-20261218-banque-france-revoit-prevision-croissance-baisse-2027?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-21",
+   "creneau": 0,
+   "code": "1a",
+   "nom": "actu-2026-12-21-0-1a",
+   "url": "https://www.20minutes.fr/economie/4271155-20261220-vague-deremboursement-assurance-maladie-partir-1er-janvier-bien-prescrite?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-21",
+   "creneau": 1,
+   "code": "1b",
+   "nom": "actu-2026-12-21-1-1b",
+   "url": "https://www.bfmtv.com/economie/ils-sont-54-a-prevoir-de-moins-depenser-pour-les-cadeaux-les-francais-se-serrent-encore-un-peu-plus-la-ceinture-pour-noel_AV-202612200223.html"
+  },
+  {
+   "jour": "2026-12-21",
+   "creneau": 2,
+   "code": "5b",
+   "nom": "actu-2026-12-21-2-5b",
+   "url": "https://www.lefigaro.fr/conso/livrer-des-produits-frais-et-surgeles-en-quatre-heures-comment-amazon-veut-relever-ce-defi-logistique-en-ile-de-france-20261218"
+  },
+  {
+   "jour": "2026-12-21",
+   "creneau": 3,
+   "code": "6a",
+   "nom": "actu-2026-12-21-3-6a",
+   "url": "https://www.20minutes.fr/economie/4271047-20261218-totalenergies-prime-moins-3-000-euros-hausse-salaire-15-000-salaries-groupe?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-21",
+   "creneau": 4,
+   "code": "2c",
+   "nom": "actu-2026-12-21-4-2c",
+   "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/reportage-tout-est-plus-cher-il-faut-etre-malin-pour-les-fetes-les-chefs-cherchent-des-solutions-pour-proposer-des-menus-abordables_8336760.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-21",
+   "creneau": 5,
+   "code": "3b",
+   "nom": "actu-2026-12-21-5-3b",
+   "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/bhv-le-grand-magasin-historique-baisse-le-rideau_8337267.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-21",
+   "creneau": 6,
+   "code": "4a",
+   "nom": "actu-2026-12-21-6-4a",
+   "url": "https://www.lefigaro.fr/societes/noms-adresses-numeros-de-telephone-e-leclerc-victime-d-une-cyberattaque-visant-les-detenteurs-de-cartes-de-fidelite-20261220"
+  },
+  {
+   "jour": "2026-12-21",
+   "creneau": 7,
+   "code": "2b",
+   "nom": "actu-2026-12-21-7-2b",
+   "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ],
  "programmes": [
@@ -2633,6 +2697,27 @@
    "reseau": "youtube",
    "youtube": "UWdkDHSPqRI",
    "heure": "2026-12-20T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-21",
+   "nom": "actu-2026-12-21-1-1b",
+   "reseau": "youtube",
+   "youtube": "WDfoqI2HeNA",
+   "heure": "2026-12-21T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-21",
+   "nom": "actu-2026-12-21-4-2c",
+   "reseau": "youtube",
+   "youtube": "hogwxP7RJFQ",
+   "heure": "2026-12-21T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-21",
+   "nom": "actu-2026-12-21-6-4a",
+   "reseau": "youtube",
+   "youtube": "1qmkgAuOeHY",
+   "heure": "2026-12-21T19:30:00+01:00"
   }
  ]
 }
