@@ -1,0 +1,175 @@
+{
+  "accroches": [
+    "MTN Nigeria augmentera ses dépenses d'infrastructures de 10 à 15 % en 2027.",
+    "MTN Nigeria a investi 1 300 milliards de nairas en 2026.",
+    "La dépense annuelle de MTN Nigeria atteindra 1 430 milliards de nairas en 2027."
+  ],
+  "titre": "MTN Nigeria veut investir en 2027",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abuja",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "MTN Nigeria augmentera ses *dépenses* en 2027",
+      "dit": "MTN Nigeria augmentera ses dépenses d'infrastructures de 10 à 15 % en 2027, selon BusinessDay."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "10",
+        "apres": "15",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Une hausse de 10 à *15 %* prévue",
+      "dit": "Cette augmentation a été annoncée par le directeur général Karl Toriola après une rencontre à Abuja."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "574 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un record de *574 milliards* de francs CFA",
+      "dit": "En 2026, l'entreprise a investi environ 1 300 milliards de nairas, soit environ 574 milliards de francs CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "662 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Jusqu'à *662 milliards* de francs CFA",
+      "dit": "En 2027, la dépense annuelle pourrait atteindre 1 430 à 1 500 milliards de nairas, soit environ 662 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'argent servira à la *fibre optique*",
+      "dit": "L'essentiel de ces fonds ira à l'extension de la fibre optique et à une couverture mobile plus dense."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Répondre à la demande de *données*",
+      "dit": "Ces investissements visent à répondre à la forte demande de données des utilisateurs au Nigeria."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *qualité* de service pourrait s'améliorer",
+      "dit": "Si le haut de la fourchette est atteint, le déploiement de la fibre pourrait s'accélérer nettement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un plan ne garantit pas un réseau *rapide*",
+      "dit": "Pour l'abonné, un plan d'investissement ne se traduit pas encore immédiatement par un réseau plus rapide."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun engagement sur les *prix*",
+      "dit": "BusinessDay mentionne des hausses de tarifs accordées sans rapporter d'engagement précis sur les prix."
+    }
+  ]
+}
