@@ -5863,12 +5863,13 @@
     },
     {
       "angle": "au travail et avec les collègues",
-      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-20/20261227-1230.jpg",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-21/20261227-1230-r.jpg",
       "format": "long",
       "formule": "Enjeu",
       "id": "20261227-1230",
       "legende": "Juger tes collègues trop vite peut détruire ta réputation au bureau.\n\nOn a tous tendance à accuser le caractère des autres dès qu'un problème survient, en oubliant complètement leur situation réelle.\n\nAvant de t'emporter, prends une seconde pour analyser le contexte. Le problème vient rarement de la personne.\n\nQuelle est la dernière fois où tu as mal jugé un collègue trop vite ?\n\n#psychologie #travail #carriere #management #astuce",
       "quand": "2026-12-27T12:30:00+01:00",
+      "refait_le": "2026-12-21T20:11:05+00:00",
       "script": {
         "accroches": [
           {
@@ -6064,8 +6065,741 @@
       },
       "statut": "programme",
       "sujet": "attribution",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-21/20261227-1230-r.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-21/20261227-1830.jpg",
+      "format": "long",
+      "formule": "Liste",
+      "id": "20261227-1830",
+      "legende": "3 choses que tu fais au bureau quand ton cerveau rumine.\n\nOn a tous tendance à rejouer nos réunions et nos échanges professionnels en boucle dans notre tête le soir venu.\n\nLa solution simple consiste à poser les choses par écrit sur un carnet à heure fixe, puis à occuper ses mains pour stopper la machine à penser.\n\nQuelle est la situation pro qui te fait le plus ressasser le soir ?\n\n#psychologie #travail #stress #productivite #bienetre",
+      "quand": "2026-12-27T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Liste",
+            "texte": "3 choses que tu fais au bureau quand ton cerveau rumine."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Repenser sans cesse à ton dernier échange pro peut détruire tes soirées."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de ressasser tes réunions ratées tant que tu n'as pas vu ça."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "stress",
+          "productivite",
+          "bienetre"
+        ],
+        "legende": "3 choses que tu fais au bureau quand ton cerveau rumine.\n\nOn a tous tendance à rejouer nos réunions et nos échanges professionnels en boucle dans notre tête le soir venu.\n\nLa solution simple consiste à poser les choses par écrit sur un carnet à heure fixe, puis à occuper ses mains pour stopper la machine à penser.\n\nQuelle est la situation pro qui te fait le plus ressasser le soir ?",
+        "question": "Quelle est la situation pro qui te fait le plus ressasser le soir ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "3 choses que tu fais au bureau quand ton cerveau rumine en boucle sans t'arrêter.",
+            "ecran": "3 choses que tu *fais* au bureau",
+            "emoji": "🧠",
+            "recherche": "stressed office worker computer",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu penses trouver une solution alors que tu fais juste monter ton stress.",
+            "ecran": "Et le pire, *c'est* la troisième.",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Tu rejoues la même réunion dans ta tête en modifiant tes réponses dix fois de suite.",
+            "ecran": "Le piège de *la* phrase",
+            "emoji": "💬",
+            "recherche": "frustrated worker office desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Tu imagines la pire réaction de ton manager pour la suite des événements.",
+            "ecran": "Minuit au *lit*",
+            "emoji": "⏰",
+            "recherche": "man sleepless in bed",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Tu bloques sur un détail insignifiant dit par un collègue à la machine à café.",
+            "ecran": "Le tourbillon *mental*",
+            "emoji": "🌪️",
+            "recherche": "person thinking hard office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce piège mental s'appelle la rumination. Ton esprit croit qu'il résout le problème.",
+            "ecran": "La rumination *te* bloque",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En réalité, tu restes coincé dans l'anxiété sans avancer d'un seul pouce sur tes dossiers.",
+            "ecran": "En plein *open space*",
+            "emoji": "🏢",
+            "recherche": "busy open space office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici comment t'en sortir concrètement en deux étapes simples dès aujourd'hui.",
+            "ecran": "La méthode *pour* couper",
+            "emoji": "✍️",
+            "recherche": "writing notebook close up",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Première étape. Donne toi un moment bien précis dans ta journée pour penser au problème.",
+            "ecran": "Un temps *fixe*",
+            "emoji": "⏱️",
+            "recherche": "looking at watch office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Écris toutes tes pensées sur papier pour vider ton sac et poser les faits clairement.",
+            "ecran": "Écris tout *par* écrit",
+            "emoji": "📝",
+            "recherche": "writing on paper pen",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deuxième étape. Passe immédiatement à une activité manuelle qui demande ton attention.",
+            "ecran": "Occupe tes *mains*",
+            "emoji": "🛠️",
+            "recherche": "typing keyboard focused",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Range ton bureau, classe des dossiers ou va te faire un thé pour couper net.",
+            "ecran": "Change de *tâche*",
+            "emoji": "☕",
+            "recherche": "making coffee office break",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ressasser donne l'impression d'agir, mais cela entretient juste ton anxiété au travail.",
+            "ecran": "Agis au *lieu* de ressasser",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La rumination au travail"
+      },
+      "statut": "programme",
+      "sujet": "rumination",
       "timbre": "habituelle",
-      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-20/20261227-1230.mp4"
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-21/20261227-1830.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-21/20261227-2100.jpg",
+      "format": "long",
+      "formule": "Ordre",
+      "id": "20261227-2100",
+      "legende": "Arrête de dire oui immédiatement au travail, attends ça.\n\nAu bureau, on se fait souvent piéger par le mécanisme de l'engagement. On accepte une petite faveur, et notre cerveau nous pousse à accepter la suite pour rester cohérent avec notre image de personne serviable.\n\nApprends à refuser les petites demandes qui ne sont pas prioritaires pour protéger ton temps. Et pour atteindre tes objectifs, fais l'inverse : annonce-les à quelqu'un, ton besoin de cohérence t'aidera à les réaliser.\n\nQuelle est la dernière fois où tu as dit oui, alors que tu voulais dire non ?\n\n#psychologie #travail #productivite #developpementpersonnel",
+      "quand": "2026-12-27T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Enjeu",
+            "texte": "Sois très prudent avant de dire oui à ce projet au travail."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de dire oui immédiatement au travail, attends ça."
+          },
+          {
+            "formule": "Démasquer",
+            "texte": "Tes collègues utilisent ton besoin de cohérence contre toi."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "productivite",
+          "developpementpersonnel"
+        ],
+        "legende": "Arrête de dire oui immédiatement au travail, attends ça.\n\nAu bureau, on se fait souvent piéger par le mécanisme de l'engagement. On accepte une petite faveur, et notre cerveau nous pousse à accepter la suite pour rester cohérent avec notre image de personne serviable.\n\nApprends à refuser les petites demandes qui ne sont pas prioritaires pour protéger ton temps. Et pour atteindre tes objectifs, fais l'inverse : annonce-les à quelqu'un, ton besoin de cohérence t'aidera à les réaliser.\n\nQuelle est la dernière fois où tu as dit oui, alors que tu voulais dire non ?",
+        "question": "Quelle est la dernière fois où tu as dit oui, alors que tu voulais dire non ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Arrête de dire oui immédiatement au travail, attends ça.",
+            "ecran": "Arrête de dire oui *immédiatement* au travail",
+            "emoji": "🛑",
+            "recherche": "office worker distracted",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Parce que ce petit réflexe quotidien peut te coûter cher au bureau. Et le pire, c'est la suite.",
+            "ecran": "Le piège te *coûte* cher",
+            "emoji": "⚠️",
+            "recherche": "stressed employee desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est le mécanisme de l'engagement et de la cohérence. Une fois engagé, tu veux rester droit.",
+            "ecran": "L'engagement et la *cohérence*",
+            "emoji": "🧠",
+            "recherche": "brain diagram simple",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un collègue te demande un service minuscule, comme imprimer un document. Tu dis oui.",
+            "ecran": "Le petit *oui* insidieux",
+            "emoji": "☕",
+            "recherche": "office printer paper",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est facile, c'est rapide. Mais là, sans t'en rendre compte, ton cerveau a posé un premier pion.",
+            "ecran": "Tu as *posé* un pion",
+            "emoji": "🧩",
+            "recherche": "chess pieces game",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Une fois que tu as dit oui, tu veux paraître cohérent. Tu veux rester la personne serviable.",
+            "ecran": "Rester *cohérent* avec soi",
+            "emoji": "👔",
+            "recherche": "colleague handshake",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Alors quand il te demande un dossier complexe deux jours après, tu te sens obligé de dire oui.",
+            "ecran": "La *porte* est ouverte",
+            "emoji": "📉",
+            "recherche": "office meeting documents",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses que tu aides, mais en réalité, tu es prisonnier de ton premier petit engagement.",
+            "ecran": "Tu es *prisonnier* de l'accord",
+            "emoji": "⛓️",
+            "recherche": "man locked in office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Apprends à dire non aux petites demandes imprévues. Deux. Sépare ton aide de ton image.",
+            "ecran": "Protège-toi : Étape 1 | Étape 2",
+            "emoji": "🛡️",
+            "recherche": "protection shield icon",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais tu peux aussi utiliser cette force pour avancer sur tes propres objectifs personnels.",
+            "ecran": "Utilise-le pour *toi*",
+            "emoji": "🚀",
+            "recherche": "rocket launch success",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Annonce ton projet à un collègue ou un ami proche. Ça t'engagera à rester cohérent.",
+            "ecran": "Annonce ton *objectif*",
+            "emoji": "📣",
+            "recherche": "talking to colleague",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Parce que ton cerveau déteste l'incohérence, tu vas tout faire pour tenir ta parole publique.",
+            "ecran": "Tu *tiendras* ta parole",
+            "emoji": "🎯",
+            "recherche": "target goal success",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "L'engagement transforme une petite intention en une action concrète.",
+            "ecran": "L'engagement transforme une petite intention en une action concrète.",
+            "emoji": "✅",
+            "recherche": "writing in notebook",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'engagement et la cohérence"
+      },
+      "statut": "programme",
+      "sujet": "engagement",
+      "timbre": "habituelle",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-21/20261227-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-21/20261228-1230.jpg",
+      "format": "long",
+      "formule": "Démasquer",
+      "id": "20261228-1230",
+      "legende": "Les collÃ¨gues toxiques utilisent Ã§a pour te piÃ©ger au bureau.\n\nDire tu dÃ©clenche immÃ©diatement la dÃense chez l'autre en rÃ©union ou par message.\n\nEn remplaÃ§ant par je, tu exprimes ton ressenti sans accuser personne.\n\nUtilises-tu plus souvent tu ou je quand tu es agacÃ© au travail ?\n\n#psychologie #travail #communication #carriere",
+      "quand": "2026-12-28T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "DÃ©masquer",
+            "texte": "Les collÃ¨gues toxiques utilisent Ã§a pour te piÃ©ger au bureau."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Une seule mauvaise phrase peut ruiner ta rÃ©putation au travail."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "arrÃªte de dire tu en rÃ©union tant que tu n'as pas vu Ã§a."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "communication",
+          "carriere"
+        ],
+        "legende": "Les collÃ¨gues toxiques utilisent Ã§a pour te piÃ©ger au bureau.\n\nDire tu dÃ©clenche immÃ©diatement la dÃense chez l'autre en rÃ©union ou par message.\n\nEn remplaÃ§ant par je, tu exprimes ton ressenti sans accuser personne.\n\nUtilises-tu plus souvent tu ou je quand tu es agacÃ© au travail ?",
+        "question": "Utilises-tu plus souvent tu ou je quand tu es agacÃ© au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Les collÃ¨gues toxiques utilisent Ã§a pour te piÃ©ger au bureau. Et le pire, c'est la troisiÃ¨me.",
+            "ecran": "Tu *provoques* tes collÃ¨gues sans le savoir",
+            "emoji": "ðŸ˜¡",
+            "recherche": "stressed office worker",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand tu dis tu ne fais jamais tes rapports, ton collÃ¨gue se ferme direct.",
+            "ecran": "Il faut *changer* ta fÃ§on de parler",
+            "emoji": "ðŸ¤",
+            "recherche": "angry coworker meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau interprÃ¨te immÃ©diatement le tu comme une attaque frontale. C'est automatique.",
+            "ecran": "Le *piÃ¨ge* du mot tu",
+            "emoji": "ðŸ’¬",
+            "recherche": "office argument",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En rÃ©union devant ton manager, dire tu m'as volÃ© mon idÃ©e braque toute l'Ã©quipe.",
+            "ecran": "En *rÃ©union*, Ã§a fait des dÃ©gÃ¢ts",
+            "emoji": "ðŸ“Š",
+            "recherche": "business meeting tension",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Par message pro sur Slack, tu arrives vite au clash sans comprendre pourquoi.",
+            "ecran": "Par *message*, c'est pire",
+            "emoji": "ðŸ“ž",
+            "recherche": "typing on phone stressed",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourquoi on rÃ©agit ainsi. Parce que la critique active le mode survie dans l'esprit.",
+            "ecran": "Ton *cerveau* se protÃ¨ge",
+            "emoji": "ðŸ§",
+            "recherche": "human brain psychology",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La solution consiste simplement Ã  remplacer ce pronom par le mot je.",
+            "ecran": "La *solution* magique",
+            "emoji": "ðŸ”„",
+            "recherche": "smart solution office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un, exprime ton ressenti. Deux, cite les faits. Trois, formule ton besoin.",
+            "ecran": "Trois *Ã©tapes* pour tout changer",
+            "emoji": "âœ…",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dis je me sens dÃ©bordÃ© quand les dossiers arrivent en retard au bureau.",
+            "ecran": "Exemple *concret*",
+            "emoji": "ðŸ“",
+            "recherche": "office desk working",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au lieu de dire tu es en retard, tu dis j'ai besoin de visibilitÃ©.",
+            "ecran": "Ouvre la *discussion*",
+            "emoji": "ðŸ¤",
+            "recherche": "colleagues shaking hands",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu dÃ©samorces les conflits et tu gagnes immÃ©diatement le respect de tes collÃ¨gues.",
+            "ecran": "Gagne le *respect*",
+            "emoji": "ðŸ’¼",
+            "recherche": "professional person smiling",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Je me sens ignorÃ© quand ouvre la discussion. Tu m'accuses la ferme.",
+            "ecran": "Parle de *toi*",
+            "emoji": "âœ¨",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La technique du message en je"
+      },
+      "statut": "programme",
+      "sujet": "je_tu",
+      "timbre": "habituelle",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-21/20261228-1230.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-21/20261228-1830.jpg",
+      "format": "long",
+      "formule": "Contre-pied",
+      "id": "20261228-1830",
+      "legende": "Tu crois que demander ton argent est un manque de foi ?\n\nÊtre payé justement pour son travail n'a rien de honteux, et payer à temps les autres est un devoir essentiel.\n\nOse demander ce qui t'est dû et montre l'exemple autour de toi.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #carriere #argent",
+      "quand": "2026-12-28T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que demander ton argent est un manque de foi ?"
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit blocage au travail te coûte de l'argent chaque mois."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Travailler dur sans être payé à ta juste valeur détruit ton avenir."
+          }
+        ],
+        "hashtags": [
+          "travail",
+          "foi",
+          "carriere",
+          "argent"
+        ],
+        "legende": "Tu crois que demander ton argent est un manque de foi ?\n\nÊtre payé justement pour son travail n'a rien de honteux, et payer à temps les autres est un devoir essentiel.\n\nOse demander ce qui t'est dû et montre l'exemple autour de toi.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu crois que demander ton argent est un manque de foi ?",
+            "ecran": "Tu *crois* tout accepter ?",
+            "emoji": "❌",
+            "recherche": "man stressed office",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu culpabilises alors que tu as juste fourni un travail honnête.",
+            "ecran": "Et le pire, c'est la suite.",
+            "emoji": "💡",
+            "recherche": "frustrated worker desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est un vrai sujet pour nous tous au bureau, sur les chantiers ou dans nos commerces chaque jour.",
+            "ecran": "Un *principe* fort",
+            "emoji": "📖",
+            "recherche": "people working laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Car l'ouvrier mérite son salaire, comme le dit si bien le texte de Luc 10.7.",
+            "ecran": "Luc 10.7",
+            "emoji": "📜",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Être payé justement pour ce que tu fais n'a absolument rien de honteux ni de déplacé.",
+            "ecran": "Un *salaire* juste",
+            "emoji": "💼",
+            "recherche": "business meeting professional",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et dans l'autre sens, payer correctement et à temps ceux qui travaillent avec toi est un devoir.",
+            "ecran": "Un *devoir* pour tous",
+            "emoji": "🤝",
+            "recherche": "handshake office deal",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Combien de fois acceptes tu des heures supplémentaires sans jamais oser parler de rémunération ?",
+            "ecran": "Trop *silencieux*",
+            "emoji": "⚠️",
+            "recherche": "tired worker late night",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Parfois par peur de mal paraître ou par fausse modestie, tu laisses passer des mois sans rien dire.",
+            "ecran": "La *peur* de demander",
+            "emoji": "📉",
+            "recherche": "worried man looking screen",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et quand c'est à ton tour de régler un prestataire, retarde t on le paiement sans raison valable ?",
+            "ecran": "Payer à *temps*",
+            "emoji": "🕒",
+            "recherche": "clock ticking office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici deux choses simples à appliquer dès cette semaine pour changer ta posture professionnelle.",
+            "ecran": "L'*astuce* en deux points",
+            "emoji": "✅",
+            "recherche": "smiling professional worker",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Premièrement, ose demander un prix juste et clair pour ton travail sans baisser les yeux.",
+            "ecran": "Ose un prix *juste*",
+            "emoji": "🎯",
+            "recherche": "confident person talking",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deuxièmement, fais l'effort de payer toujours à temps ceux qui fournissent un service pour toi.",
+            "ecran": "Règle sans *retard*",
+            "emoji": "💳",
+            "recherche": "paying online phone",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est une question de justice, de respect mutuel et de cohérence dans ce que nous faisons au quotidien.",
+            "ecran": "Équilibre et *respect*",
+            "emoji": "⚖️",
+            "recherche": "balance scales justice",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "L'ouvrier mérite son salaire, gardons bien cela en tête pour notre travail de tous les jours.",
+            "ecran": "L'ouvrier mérite son salaire",
+            "emoji": "✨",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'ouvrier mérite son salaire"
+      },
+      "statut": "programme",
+      "sujet": "bible_salaire",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-21/20261228-1830.mp4"
     }
   ],
   "publications": [
