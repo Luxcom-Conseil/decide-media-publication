@@ -1,0 +1,176 @@
+{
+  "accroches": [
+    "Le contournement de Yaoundé a obtenu 126,6 milliards de FCFA européens.",
+    "L'Union européenne finance 193 millions d'euros pour le contournement de Yaoundé.",
+    "Le coût total du projet de contournement est estimé à 257,8 milliards."
+  ],
+  "titre": "Contournement de Yaoundé : 126,6 milliards",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le contournement *obtient* 126,6 milliards FCFA",
+      "dit": "Le contournement de Yaoundé a obtenu 126,6 milliards de FCFA européens."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Banque européenne d'investissement",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Financement *validé* le 10 décembre",
+      "dit": "Le 10 décembre 2026, ce financement a été officiellement validé selon la Banque européenne d'investissement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "150",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "150 millions *d'euros* en prêt",
+      "dit": "Le projet bénéficie d'un prêt de 150 millions d'euros complété par une subvention de 43 millions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "126,6",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'apport *européen* atteint 126,6 milliards",
+      "dit": "Au total, l'appui européen atteint 193 millions d'euros, ce qui équivaut à 126,6 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "3,8",
+        "a": null,
+        "b": null,
+        "texte": "Assistance technique",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "3,8 millions *supplémentaires* pour assistance",
+      "dit": "Une aide technique supplémentaire de 3,8 millions d'euros vient s'ajouter à cette enveloppe globale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "257,8",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Coût global : 257,8 *milliards* FCFA",
+      "dit": "Le coût total du projet est désormais estimé à 393 millions d'euros, soit 257,8 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "22,8 *kilomètres* pour la section T3",
+      "dit": "Le tracé concerne la section T3 longue de 22,8 kilomètres, reliant la nationale 1 à l'autoroute."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Novembre 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Études *arrêtées* depuis novembre 2025",
+      "dit": "L'avancée du chantier a été ralentie par l'arrêt des études environnementales en novembre 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Indemnisations et emprises *retardées*",
+      "dit": "Cette interruption a lourdement retardé les indemnisations des populations et la libération des emprises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2017",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune date de *démarrage* connue",
+      "dit": "Ce projet, étudié depuis 2017, ne dispose toujours pas de date de démarrage pour les travaux."
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "Le projet ajoute 96 mégavoltampères au réseau électrique de Yaoundé.",
+    "Un nouveau poste électrique à Mfou est entré en service le 16 décembre 2026.",
+    "Un financement de 29,5 milliards de FCFA soutient ce projet mené avec l'Espagne."
+  ],
+  "titre": "Yaoundé : le projet ajoute 96 MVA",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaounde",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le projet ajoute 96 *mégavoltampères* au réseau.",
+      "dit": "Le projet ajoute 96 mégavoltampères de capacité au réseau électrique de Yaoundé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "16 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un nouveau poste à *Mfou* en service.",
+      "dit": "Un nouveau poste électrique à Mfou est entré en service le 16 décembre 2026 selon Business in Cameroon."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une ligne de 90 *kilovolts* relie Ahala.",
+      "dit": "Une ligne de 90 kilovolts relie désormais Ahala, Nkolanga et Kondengui pour soulager le réseau."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Cinq postes reliés en *boucle* pour répartir.",
+      "dit": "Cinq postes sont reliés en boucle, ce qui répartit mieux les charges et réduit les risques de surcharge."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La société *SOCADEL* construit 21 lignes.",
+      "dit": "De son côté, la société SOCADEL construit 21 lignes de distribution depuis le poste de Nkolanga."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La première ligne avant la fin de *décembre*.",
+      "dit": "La première de ces lignes doit entrer en service avant la fin du mois de décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le ministre demande une construction plus *rapide*.",
+      "dit": "Le ministre de l'Eau et de l'Énergie, Gaston Eloundou Essomba, a demandé une construction plus rapide."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "29500000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un accord de 29,5 milliards de *FCFA* signé.",
+      "dit": "Un accord de financement de 45 millions d'euros, soit environ 29,5 milliards de FCFA, a été signé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "93,3 % des entreprises subissent des *coupures*.",
+      "dit": "D'après une enquête de la Banque mondiale, 93,3 % des entreprises camerounaises ont subi des coupures."
+    }
+  ]
+}

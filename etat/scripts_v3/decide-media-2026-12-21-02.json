@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "L'Union européenne absorbe 90 % du cacao exporté du Cameroun.",
+    "Dès le 30 décembre 2026, l'Europe exige la traçabilité du cacao.",
+    "La production de cacao a atteint 247 914 tonnes au Cameroun."
+  ],
+  "titre": "Cacao : l'Europe exige la parcelle",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Douala",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "L'Europe absorbe *90 %* du cacao",
+      "dit": "L'Union européenne absorbe près de 90 % du cacao exporté par le Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Application au *30 décembre 2026*",
+      "dit": "Dès le 30 décembre 2026, les opérateurs devront prouver que leurs produits ne contribuent pas à la déforestation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Baisse de *19,9 %* de la production",
+      "dit": "Entre août 2025 et juillet 2026, la production commercialisée de cacao a atteint 247 914 tonnes, en baisse de 19,9 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Chute des *exportations* de cacao",
+      "dit": "Selon les données de l'ONCC, les exportations ont chuté de 34,65 %, à 125 469 tonnes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le règlement européen sur la *déforestation*",
+      "dit": "Ce règlement européen, adopté en 2023, impose que le cacao ne provienne pas de parcelles déboisées après 2020."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Traçabilité exigée jusqu'à la *parcelle*",
+      "dit": "Le texte exige aussi que le produit respecte la législation du pays et soit traçable jusqu'à la parcelle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Douala",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Lancement de la plateforme *CamerTrace*",
+      "dit": "Le 9 décembre 2026 à Douala, le CICC et son partenaire European Forest Institute ont lancé cette plateforme."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "19 octobre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Campagne d'information dans le *Centre*",
+      "dit": "Une campagne d'information pour les producteurs a débuté le 19 octobre et s'est achevée à Obala."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Demande de *financement* pour la mise en conformité",
+      "dit": "L'association FODER réclame un financement dédié pour couvrir les coûts de géolocalisation des plantations."
+    }
+  ]
+}
