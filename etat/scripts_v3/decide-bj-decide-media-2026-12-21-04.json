@@ -1,0 +1,202 @@
+{
+  "accroches": [
+    "Les entreprises béninoises suivront leurs paiements en ligne dès janvier prochain.",
+    "L'État lancera une plateforme numérique de paiement dès janvier au Bénin.",
+    "Le gouvernement béninois automatise le suivi des factures des entreprises en janvier."
+  ],
+  "titre": "Suivi des paiements de l'État au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Porto-Novo",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Paiements de l'État *suivis en ligne*",
+      "dit": "Les entreprises béninoises suivront leurs paiements en ligne dès janvier prochain."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Janvier 2027",
+        "personnage": "commercante",
+        "expression": "contente",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Lancement *dès janvier 2027*",
+      "dit": "Le 14 décembre, le gouvernement a annoncé ce nouvel outil numérique devant les députés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "commercante",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Traçage des *factures* en temps réel",
+      "dit": "Cette plateforme automatisée permettra de mieux tracer les factures des prestataires de l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "commercante",
+        "expression": "inquiete",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Retards de paiement : une *calamité*",
+      "dit": "Le ministre Romuald Wadagni a qualifié les retards de paiements de véritable calamité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'État a les *moyens financiers*",
+      "dit": "Selon lui, ce ne sont pas les fonds qui manquent à l'État pour payer ses dettes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "commercante",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Blocages liés aux *procédures administratives*",
+      "dit": "Le blocage vient des lourdes procédures administratives, selon La Nouvelle Tribune."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "commercante",
+        "expression": "contente",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Moins de démarches pour les *entreprises*",
+      "dit": "Les entreprises pourront vérifier l'état de paiement sans multiplier les démarches inutiles."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "55%",
+        "personnage": "commercante",
+        "expression": "pensive",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "55 % du financement *privé attendu*",
+      "dit": "Le secteur privé est appelé à financer 55 % du programme gouvernemental 2026-2033."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "commercante",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Ministres responsables du *suivi administratif*",
+      "dit": "Les ministres devront veiller personnellement au bon traitement des dossiers en cours."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "commercante",
+        "expression": "pensive",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Réforme pour *moderniser l'administration*",
+      "dit": "Banouto classe cette mesure parmi les réformes de modernisation de l'administration."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Délais de traitement",
+        "personnage": "commercante",
+        "expression": "pensive",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Délais de traitement : *clé du succès*",
+      "dit": "L'efficacité de l'outil dépendra surtout de la rigueur des administrations dans les délais."
+    }
+  ]
+}

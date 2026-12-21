@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "Le prix moyen du kilo de maïs a grimpé de 25 % au Bénin en novembre dernier.",
+    "Le kilo de maïs coûte 176 FCFA en moyenne selon le bulletin du Sim-Agricole.",
+    "La hausse du prix du maïs atteint 25 % en un mois au Bénin."
+  ],
+  "titre": "Hausse des prix du maïs au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le prix moyen du maïs *grimpe* de 25 %",
+      "dit": "Le prix moyen du kilo de maïs a grimpé de 25 % au Bénin en novembre dernier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "commercante",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Une hausse *confirmée* par les chiffres",
+      "dit": "Le tarif est passé de 140 à 176 FCFA le kilo, selon le bulletin du Sim-Agricole diffusé le 18 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "artisan",
+        "expression": "inquiete",
+        "geste": "repos"
+      },
+      "fond": null,
+      "ecran": "Offre en *baisse* et forte demande",
+      "dit": "Cette hausse soudaine s'explique par une baisse de l'offre nationale et un intérêt fort des acheteurs étrangers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "commercante",
+        "expression": "inquiete",
+        "geste": "montre"
+      },
+      "fond": null,
+      "ecran": "Tous les maillons *concernés*",
+      "dit": "Le renchérissement touche tous les maillons, avec 27 % de hausse sur les marchés de regroupement du pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "inquiete",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Les centres urbains *impactés*",
+      "dit": "Dans les centres de consommation urbains, l'augmentation atteint 25 % sur la même période de référence."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "36,7 % de hausse à *Cotonou*",
+      "dit": "L'Institut national de la statistique a relevé 242 FCFA le kilo de maïs à Cotonou, soit une hausse de 36,7 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Cotonou|Porto-Novo|Lokossa|Natitingou",
+        "personnage": "etudiante",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Des prix en *hausse* partout",
+      "dit": "Les relevés indiquent aussi 237 FCFA à Porto-Novo, 229 FCFA à Lokossa et 204 FCFA à Natitingou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "commercante",
+        "expression": "inquiete",
+        "geste": "tient_billet"
+      },
+      "fond": null,
+      "ecran": "La *tomate* aussi plus chère",
+      "dit": "La tomate fraîche augmente également de 9 % pour atteindre 455 FCFA le kilo avec la saison sèche."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": "hausse",
+        "avant": null,
+        "apres": null,
+        "montant": "5667",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "inquiete",
+        "geste": "tient_billet"
+      },
+      "fond": null,
+      "ecran": "Le gaz dépasse le *tarif officiel*",
+      "dit": "Le gaz domestique, lui, reste vendu au-dessus des tarifs officiels, atteignant 5 667 FCFA la bouteille de 6 kg."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "novembre",
+        "personnage": "artisan",
+        "expression": "pensive",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Surveillance des marchés *demandée*",
+      "dit": "La Cellule technique de suivi demande une surveillance accrue des marchés avant la période de soudure."
+    }
+  ]
+}

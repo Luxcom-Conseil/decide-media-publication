@@ -1,0 +1,166 @@
+{
+  "accroches": [
+    "Les coupures d'électricité ont augmenté de 35 % au Bénin.",
+    "La durée des coupures d'électricité a progressé de près de 93 %.",
+    "À Cotonou, la fréquence des coupures a bondi de 72 %."
+  ],
+  "titre": "Coupures d'électricité au Bénin",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Les coupures *augmentent* de 35 %",
+      "dit": "Les coupures d'électricité ont été environ 35 % plus fréquentes entre janvier et octobre 2026 au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La durée *progresse* de 93 %",
+      "dit": "L'indice de durée des interruptions a lui progressé de près de 93 % selon les calculs de Bénin Web TV."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "4,45",
+        "apres": "6,02",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "indice",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Le cumul *passe* à 6,02",
+      "dit": "Le cumul de l'indicateur de fréquence passe ainsi de 4,45 à 6,02 sur la même période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "15,08",
+        "apres": "29,07",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "indice",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "La durée *atteint* 29,07",
+      "dit": "Celui de la durée progresse également en passant de 15,08 à 29,07 selon les tableaux de la SBEE."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "octobre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Octobre est le *pire* mois",
+      "dit": "Octobre se révèle être le plus mauvais mois avec une fréquence qui atteint 0,72 contre 0,28 un an plus tôt."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Cotonou",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "À Cotonou la *fréquence* grimpe",
+      "dit": "À Cotonou dans les zones du Littoral prises en compte, le cumul de la fréquence bondit de 72 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des défaillances *techniques* invoquées",
+      "dit": "Le 15 décembre à Porto-Novo, Wilfried Maffon pour la SBEE a évoqué des défaillances chez un fournisseur nigérian."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "14 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une promesse *présidentielle* formulée",
+      "dit": "Le 14 décembre, le président Romuald Wadagni a promis qu'au terme de son septennat le pays n'aurait plus de coupures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "10 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des tableaux *publiés* en ligne",
+      "dit": "Ces données proviennent de tableaux mensuels mis en ligne le 10 décembre par la Société béninoise de production."
+    }
+  ]
+}

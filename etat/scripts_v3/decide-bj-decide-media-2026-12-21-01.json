@@ -1,0 +1,184 @@
+{
+  "accroches": [
+    "Un budget 2027 de 4 757 milliards de FCFA voté au Bénin.",
+    "Le budget 2027 du Bénin augmente de 14,7 %.",
+    "Le budget 2027 du Bénin atteint 4 757 milliards de FCFA."
+  ],
+  "titre": "Le budget 2027 change de braquet",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Porto-Novo",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Un budget *2027* de 4 757 milliards",
+      "dit": "Un budget 2027 de 4 757 milliards de FCFA a été voté au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une hausse de *14,7* pour cent",
+      "dit": "Cela représente une hausse de 14,7 pour cent par rapport à la loi de finances rectificative 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "608,7",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des ressources en *plus* sans impôts",
+      "dit": "Selon Sika Finance, ces 608,7 milliards de FCFA de ressources en plus viennent d'une meilleure collecte intérieure."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le social prend la plus *grosse* part",
+      "dit": "Les dépenses à sensibilité sociale atteignent 1 597,5 milliards de FCFA, soit 24 pour cent de plus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1,9 million",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les cantines scolaires *touchent* plus d'écoliers",
+      "dit": "D'après Sika Finance, les cantines scolaires passent de 1,4 à 1,9 million d'écoliers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "200",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Soixante-trois nouveaux bus *roulent* pour étudiants",
+      "dit": "Pour les étudiants, 63 nouveaux bus doivent rouler avec un tarif de 200 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "37,4",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Trente-sept milliards pour *l'emploi* des jeunes",
+      "dit": "Côté emploi, 37,4 milliards de FCFA sont prévus pour placer 2 000 jeunes diplômés par an en entreprise."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La dotation de la *santé* recule",
+      "dit": "Bénin Web TV relève que la dotation du ministère de la Santé recule à 174,826 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "octobre",
+        "apres": "projet",
+        "montant": null,
+        "a": "Numérique",
+        "b": "Tourisme",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Les crédits du numérique *baissent*",
+      "dit": "Les crédits de la transformation digitale baissent de 28,7 pour cent et ceux du tourisme de 37,8 pour cent."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "583,4",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le déficit s'établit à *583,4* milliards",
+      "dit": "Le déficit s'établit à 583,4 milliards de FCFA, ce qui pèse 2,8 pour cent du PIB."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "2",
+        "apres": "7,5",
+        "montant": null,
+        "a": "Inflation",
+        "b": "Croissance",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Le budget retient une *croissance*",
+      "dit": "Le budget retient une croissance de 7,5 pour cent et une inflation de 2 pour cent pour l'année."
+    }
+  ]
+}

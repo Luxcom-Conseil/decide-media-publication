@@ -1,0 +1,221 @@
+{
+  "accroches": [
+    "Cotonou libère ses voies publiques dès ce lundi 21 décembre 2026.",
+    "90 jours pour récupérer les biens saisis par la mairie de Cotonou.",
+    "La mairie de Cotonou démantèle les installations gênant le domaine public."
+  ],
+  "titre": "Libération des voies publiques à Cotonou",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Cotonou libère ses *voies publiques*",
+      "dit": "Cotonou libère ses voies publiques dès ce lundi 21 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": "Cotonou",
+        "b": null,
+        "texte": "Cotonou",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Opération de *libération* en cours",
+      "dit": "L'opération lancée par la mairie de la ville concerne toutes les emprises publiques."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "18 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le délai *a expiré*",
+      "dit": "Le délai officiel laissé aux occupants pour partir a expiré le vendredi 18 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les *forces* de l'ordre mobilisées",
+      "dit": "Les forces de l'ordre appuient les services techniques pour le démantèlement immédiat."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Véhicules et *conteneurs* visés",
+      "dit": "Sont visés les poids lourds, remorques et conteneurs stationnés sur la voie publique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Kiosques et *ateliers* visés",
+      "dit": "Les hangars, kiosques et divers ateliers de mécanique sont également concernés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Domaine public *libéré*",
+      "dit": "Toute installation de fortune gênant le domaine public est désormais sous surveillance."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Enlèvement en *fourrière*",
+      "dit": "Les véhicules et biens saisis sont conduits en fourrière par la municipalité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "90 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*90 jours* pour récupérer",
+      "dit": "Selon 24 Heures au Bénin, les propriétaires ont 90 jours pour récupérer leurs biens."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*Frais* à payer",
+      "dit": "La récupération impose le paiement des amendes ainsi que des frais d'enlèvement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vente aux *enchères*",
+      "dit": "Passé ce délai, les objets saisis seront vendus aux enchères par la mairie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Contacter la *mairie*",
+      "dit": "La mairie donne l'adresse mairiecotonou.infos@gouv.bj pour toute information."
+    }
+  ]
+}
