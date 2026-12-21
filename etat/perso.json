@@ -2944,192 +2944,13 @@
       "formule": "Révélation",
       "id": "20261221-2100",
       "legende": "Ce petit réflexe de pensée te coûte plus d'amis que tu ne le crois.\n\nNous avons tous tendance à croire que nos goûts, nos choix et nos opinions sont partagés par la majorité. C'est ce qu'on appelle l'effet de faux consensus. Ton cerveau prend tes proches comme référence et en fait une généralité.\n\nPour éviter de créer des tensions inutiles au travail ou à la maison, prends l'habitude de tester tes certitudes. Avant d'affirmer une idée, demande l'avis de personnes qui ont des parcours complètement différents du tien.\n\nT'est-il déjà arrivé d'être convaincu que tout le monde était d'accord avec toi ?\n\n#psychologie #biaiscognitif #communication #développementpersonnel #relations",
+      "media_id": "18036720176683952",
+      "publie_le": "2026-12-21T20:02:45+00:00",
       "quand": "2026-12-21T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe de pensée te coûte plus d'amis que tu ne crois."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Imposer tes idées au travail peut détruire ta carrière sans que tu le saches."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête d'affirmer que tout le monde est d'accord tant que tu n'as pas vu ça."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "biaiscognitif",
-          "communication",
-          "développementpersonnel",
-          "relations"
-        ],
-        "legende": "Ce petit réflexe de pensée te coûte plus d'amis que tu ne le crois.\n\nNous avons tous tendance à croire que nos goûts, nos choix et nos opinions sont partagés par la majorité. C'est ce qu'on appelle l'effet de faux consensus. Ton cerveau prend tes proches comme référence et en fait une généralité.\n\nPour éviter de créer des tensions inutiles au travail ou à la maison, prends l'habitude de tester tes certitudes. Avant d'affirmer une idée, demande l'avis de personnes qui ont des parcours complètement différents du tien.\n\nT'est-il déjà arrivé d'être convaincu que tout le monde était d'accord avec toi ?",
-        "question": "T'est-il déjà arrivé d'être convaincu que tout le monde était d'accord avec toi ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce petit réflexe de pensée te coûte plus d'amis que tu ne le crois.",
-            "ecran": "Ce *réflexe* te coûte tes amis",
-            "emoji": "😱",
-            "recherche": "stressed person looking at phone",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est qu'on le fait tous au bureau comme en famille.",
-            "ecran": "Le pire piège *social*",
-            "emoji": "🔥",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce piège psychologique s'appelle l'effet de faux consensus.",
-            "ecran": "L'effet de *faux consensus*",
-            "emoji": "🧠",
-            "recherche": "brain animation thinking",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "C'est quand tu es persuadé que la majorité des gens partage tes opinions.",
-            "ecran": "Tout le monde *pense* comme toi ?",
-            "emoji": "🗣️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu penses que tout le monde trouve ce trajet en métro insupportable.",
-            "ecran": "Dans les *transports*",
-            "emoji": "🚗",
-            "recherche": "person subway commuters",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu commandes pour le groupe en disant que tout le monde adore ça.",
-            "ecran": "Au *restaurant*",
-            "emoji": "🍕",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu affirmes que c'est évidents que l'équipe préfère telle option.",
-            "ecran": "En réunion de *travail*",
-            "emoji": "💼",
-            "recherche": "office meeting debate",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Ton avis",
-            "b": "Autre avis",
-            "dit": "Ton cerveau surestime toujours le nombre de personnes d'accord avec toi.",
-            "ecran": "Ce que tu *crois* vs la *réalité*",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 3,
-            "valeur_b": 1
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourquoi ? Parce qu'on fréquente surtout des gens qui nous ressemblent.",
-            "ecran": "Pourquoi ton *cerveau* fait ça ?",
-            "emoji": "🔍",
-            "recherche": "friends talking coffee shop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Résultat, tu prends ton entourage restreint pour la norme générale.",
-            "ecran": "Une fausse *réalité*",
-            "emoji": "❌",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour éviter de froisser ton entourage ou tes collègues, applique ceci.",
-            "ecran": "Comment sortir du *piège* ?",
-            "emoji": "🎯",
-            "recherche": "man thinking thoughtful",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un, arrête de dire tout le monde pense que. Deux, pose des questions ouvertes.",
-            "ecran": "Méthode : 1. Stopper | 2. Questionner | 3. Écouter",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois, va demander l'avis à des personnes très différentes de toi.",
-            "ecran": "Demande aux *autres*",
-            "emoji": "🌍",
-            "recherche": "diverse group discussion",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton avis est une perspective, pas une vérité absolue.",
-            "ecran": "Ton avis n'est pas la *norme*",
-            "emoji": "📌",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'effet de faux consensus"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "faux_consensus",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhOSfPrNWXM/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-15/20261221-2100.mp4"
     },
     {
@@ -7394,6 +7215,13 @@
       "media_id": "18137571418750497",
       "sujet": "recul_retrospectif",
       "url": "https://www.instagram.com/reel/DhOBPuJTWcO/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-21",
+      "media_id": "18036720176683952",
+      "sujet": "faux_consensus",
+      "url": "https://www.instagram.com/reel/DhOSfPrNWXM/"
     }
   ]
 }
