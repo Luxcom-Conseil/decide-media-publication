@@ -1,0 +1,168 @@
+{
+  "accroches": [
+    "Les salariés payent 2,5 % de salaire pour l'assurance maladie.",
+    "L'assurance maladie universelle prend 5 % des salaires au Burkina Faso.",
+    "L'indépendant de l'informel paye 4 000 FCFA par mois d'assurance."
+  ],
+  "titre": "Cotisations à l'assurance maladie universelle",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "5 % du salaire pour l'*assurance*",
+      "dit": "Au Burkina Faso, le taux de cotisation à l'assurance maladie universelle est fixé à 5 % du salaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "2,5 % pour l'*employeur*",
+      "dit": "Pour les salariés du public et du privé, cette somme est partagée en deux : 2,5 % pour l'employeur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "2,5 % pour le *travailleur*",
+      "dit": "Le travailleur paie les 2,5 % restants, selon les informations de la chronique du gouvernement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "4 000 FCFA par *mois*",
+      "dit": "Pour les travailleurs indépendants de l'informel, la cotisation est un forfait de 4 000 FCFA par mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "15 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "15 000 FCFA dans le *formel*",
+      "dit": "Dans le secteur formel, les travailleurs indépendants versent un montant forfaitaire de 15 000 FCFA par mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Générale et *spécialisée*",
+      "dit": "Le panier de soins prévu comprend notamment les consultations de médecine générale et spécialisée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er juillet 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Cotisations depuis *juillet*",
+      "dit": "Aux Éditions Sidwaya, les prélèvements sur le salaire ont débuté le 1er juillet 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er octobre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Droits ouverts en *octobre*",
+      "dit": "Les droits à la couverture sont ouverts pour ces agents depuis le 1er octobre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "3 000 structures *conventionnées*",
+      "dit": "En novembre 2026, le réseau rassemble plus de 3 000 structures de soins et 300 pharmacies partenaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un simple *QR code*",
+      "dit": "Pour vérifier la validité de ses droits, la personne inscrite scanne le QR code figurant sur sa carte."
+    }
+  ]
+}
