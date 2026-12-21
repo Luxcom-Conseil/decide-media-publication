@@ -2911,171 +2911,14 @@
       "formule": "Démasquer",
       "id": "20261221-1230",
       "legende": "Ton travail au bureau ne devrait pas être une bataille solitaire.\n\nLa Bible nous rappelle l'importance d'avoir un soutien dans nos efforts quotidiens pour éviter l'épuisement et avancer ensemble.\n\nPrends le temps de trouver une personne de confiance avec qui partager tes défis de la semaine.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #entrepreneur #productivite #conseil",
+      "media_id": "18434534347149599",
+      "publie_le": "2026-12-21T11:32:12+00:00",
       "quand": "2026-12-21T12:30:00+01:00",
       "refait_le": "2026-12-11T00:59:17+00:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Démasquer",
-            "texte": "Ton travail au bureau ne devrait pas être une bataille solitaire."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Travailler toujours tout seul peut détruire ton énergie."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe change complètement ta vision du travail."
-          }
-        ],
-        "hashtags": [
-          "travail",
-          "foi",
-          "entrepreneur",
-          "productivite",
-          "conseil"
-        ],
-        "legende": "Ton travail au bureau ne devrait pas être une bataille solitaire.\n\nLa Bible nous rappelle l'importance d'avoir un soutien dans nos efforts quotidiens pour éviter l'épuisement et avancer ensemble.\n\nPrends le temps de trouver une personne de confiance avec qui partager tes défis de la semaine.\n\nEt toi, comment vis-tu ta foi au travail ?",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton travail au bureau ne devrait pas être une bataille solitaire.",
-            "ecran": "Ton *travail* ne devrait pas être solitaire",
-            "emoji": "🏢",
-            "recherche": "man stressed office desk",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire dans tout ça, c'est que tu finis par t'épuiser sans que personne ne le remarque.",
-            "ecran": "Et le pire c'est *l'épuisement*",
-            "emoji": "🔥",
-            "recherche": "tired worker computer",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Il existe pourtant un principe simple et puissant pour traverser les difficultés professionnelles.",
-            "ecran": "Un *principe* change tout",
-            "emoji": "💡",
-            "recherche": "colleagues talking office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail.",
-            "ecran": "Ecclésiaste *4.9-10*",
-            "emoji": "📖",
-            "recherche": "reading book close up",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Car, s'ils tombent, l'un relève son compagnon.",
-            "ecran": "Si l'un *tombe*",
-            "emoji": "🤝",
-            "recherche": "handshake teamwork",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever.",
-            "ecran": "Malheur à *celui* qui est seul",
-            "emoji": "⚠️",
-            "recherche": "lonely man office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au bureau, sur un chantier ou dans ton commerce, c'est exactement la même chose.",
-            "ecran": "Dans la *vie* de tous les jours",
-            "emoji": "☕",
-            "recherche": "workers talking site",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand les dossiers s'accumulent et que la pression monte avec le patron, la solitude pèse lourd.",
-            "ecran": "Quand la *charge* est lourde",
-            "emoji": "📉",
-            "recherche": "stressed person paperwork",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici l'astuce : trouve un collègue ou un ami de confiance avec qui faire le point.",
-            "ecran": "Trouve un *partenaire*",
-            "emoji": "✅",
-            "recherche": "colleagues smiling meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Prenez un moment chaque semaine pour parler de vos projets et de vos difficultés professionnelles.",
-            "ecran": "Chaque *semaine*",
-            "emoji": "🗓️",
-            "recherche": "calendar planning office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Cela permet de vider son sac, d'avoir un regard extérieur et de ne plus porter tout sur ses épaules.",
-            "ecran": "Partager *aide* vraiment",
-            "emoji": "🗣️",
-            "recherche": "people conversing table",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux valent mieux qu'un, parce qu'ils retirent un bon salaire de leur travail.",
-            "ecran": "Deux *valent* mieux qu'un",
-            "emoji": "🎯",
-            "recherche": "teamwork success modern",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Deux valent mieux qu'un"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "bible_deux_valent_mieux",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhNYEEFAw_P/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-11/20261221-1230-r.mp4"
     },
     {
@@ -7727,6 +7570,13 @@
       "media_id": "18140333389710106",
       "sujet": "correlation",
       "url": "https://www.instagram.com/reel/DhLccRAPxll/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-21",
+      "media_id": "18434534347149599",
+      "sujet": "bible_deux_valent_mieux",
+      "url": "https://www.instagram.com/reel/DhNYEEFAw_P/"
     }
   ]
 }
