@@ -50,15 +50,34 @@ def test_script_information_accepte():
 def test_refuse_question_adresse_analyse_et_chiffre_invente():
     from agent.gabarit_v3 import controler_v3
     fin = ("Elle était de 15 %.", "Le changement date du 3 mars.", "La mairie a publié le texte.")
-    for hook, attendu in (("La taxe va-t-elle doubler ?", "question"), ("Ta taxe passe à 30 %.", "spectateur"),
-                          ("Voici la nouvelle taxe à 30 %.", "analyse"), ("La taxe passe à 2 %.", "chiffres absents")):
+    for hook, attendu in (("La taxe va-t-elle doubler ?", "question"), ("Votre taxe passe à 30 %.", "vouvoiement"),
+                          ("À retenir : la taxe est à 30 %.", "creuse"), ("La taxe passe à 2 %.", "chiffres absents")):
         assert any(attendu in p for p in controler_v3(_script(hook, *fin), ARTICLE)), hook
+
+
+def test_ton_editorial_questions_et_tutoiement_mais_jamais_d_accusation_ajoutee(monkeypatch):
+    """Ton demandé par Stéphane le 22/12/2026 : offensif, jamais vindicatif ; l'accusation reste interdite sans source."""
+    from agent.gabarit_v3 import controler_v3
+    monkeypatch.delenv("DECIDE_ANTENNE", raising=False)
+    hook, suite = "La taxe passe à 30 % à Douala.", ["Elle était de 15 %.", "Regarde bien la date : le 3 mars.",
+                                                      "La mairie a publié le texte.", "Et toi, tu étais au courant ?",
+                                                      "Le texte est là. Le débat, lui, manque.", "Le montant reste inconnu.",
+                                                      "La taxe passe de 15 % à 30 %.", "Le texte date de lundi."]
+    assert controler_v3(_script(hook, *suite), ARTICLE) == []
+    trop = [s + " Vraiment ?" for s in suite]
+    assert any("questions" in p for p in controler_v3(_script(hook, *trop), ARTICLE))
+    accuse = suite[:-1] + ["La mairie a caché le texte exprès."]
+    assert any("accusation" in p for p in controler_v3(_script(hook, *accuse), ARTICLE))
+    armee = suite[:-1] + ["L'argent ira à l'armée."]
+    assert controler_v3(_script(hook, *armee), ARTICLE) == []
+    monkeypatch.setenv("DECIDE_ANTENNE", "burkina")
+    assert any("sensible" in p for p in controler_v3(_script(hook, *armee), ARTICLE))
 
 
 def test_refuse_trop_de_parties_et_personnage():
     from agent.gabarit_v3 import controler_v3
     fait = "La mairie a publié le texte."
-    assert any("scènes" in p for p in controler_v3(_script(*[fait] * 14), ARTICLE))
+    assert any("scènes" in p for p in controler_v3(_script(*[fait] * 15), ARTICLE))
     s = _script("La taxe passe à 30 % à Douala.", fait, fait, fait)
     s["scenes"][1].update(type="explication", fond=None, illustration={"type": "personnage"})
     assert any("dessin" in p for p in controler_v3(s, ARTICLE))

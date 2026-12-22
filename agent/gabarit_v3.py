@@ -30,20 +30,30 @@ _TXT_NUL = {"anyOf":[{"type": "string"}, {"type": "null"}]}
 DESSINS = ("photo", "carte", "pourcent", "pile", "frais", "calendrier")  # le visuel du lot, ou un fait : lieu, chiffre, somme, date
 _ILLUSTRATION = copy.deepcopy(SCHEMA_V2["properties"]["scenes"]["items"]["properties"]["illustration"])
 _ILLUSTRATION["anyOf"][1]["properties"]["type"]["enum"] = list(DESSINS)
-VOIX_MAX = 1050  # caractères (essai du 21/11 : 763 caractères lus en 52 s, soit 14,7 par seconde) ; 65 s environ (demande de Stéphane du 21/11/2026), 30 s avant
+VOIX_MAX = 1280  # caractères ; la voix vive du 22/12/2026 lit environ 19 caractères par seconde, soit 65 s environ
 # Un Short dure 30 s au moins (demande du 12/11/2026 : « une information a besoin de respirer »). Les lots du 11 et du
 # 12/11 lisaient 270 à 486 caractères pour des vidéos de 18 à 29 s : le script vise donc 450 caractères au moins, et
 # etirer() garde l'image un peu plus longtemps après chaque phrase si la voix reste courte.
-VOIX_MIN = 950
+VOIX_MIN = 1130
 DUREE_MIN = 62.0  # secondes, générique compris : 65 s environ avec la voix
 TENUE_MAX = 2.0   # secondes d'image ajoutées au plus après une phrase
 GENERIQUE_MAX = 3.0  # secondes ajoutées au générique au plus, en lecture continue (lot test du 21/11/2026)
-PHRASE_MAX = 110
+PHRASE_MAX = 130
 INTERDIT = re.compile(r"\b(prenons un exemple|voici|voilà|ce que ça change|la leçon|il faut|en clair|autrement dit|"
                       r"(cela|ça) (signifie|veut dire)|attention|pourquoi|imagine|à retenir|concrètement)\b", re.I)
 ADRESSE = re.compile(r"\b(tu|te|ton|ta|tes|toi|vous|vos|votre)\b", re.I)
 # phrases de méthode, et phrases qui ne se comprennent pas seules (lecture sans IA)
 HORS_FAIT = re.compile(r"cet article|n'a pas été vérifi|^(ils?|elles?|ce|cela|ces|cette|et|mais)\b", re.I)
+# Script écrit par l'IA depuis le 22/12/2026 : ton d'éditorial (questions et « tu » permis), ces formules restent creuses
+CREUX = re.compile(r"\b(prenons un exemple|(?:l'|cet )article|la leçon|à retenir|ce que ça change|n'oublie pas|sans plus attendre)\b", re.I)
+VOUS = re.compile(r"\b(vous|vos|votre)\b", re.I)
+QUESTIONS_MAX = 2
+# Le parti pris porte sur les faits. Un mot qui accuse n'est permis que si l'article l'emploie déjà (avec sa source).
+ACCUSATION = re.compile(r"\b(corrup\w*|corrom\w*|détourn\w*|vole(?:r|nt|urs?|uses?)|volé\w*|escroc\w*|arnaqu\w*|fraud\w*|truqu\w*|"
+                        r"menson\w*|mentir|menti|ment|menteu\w*|complot\w*|complic\w*|magouill\w*|mafi\w*|dictat\w*|tyran\w*|"
+                        r"crimin\w*|délibérément|volontairement|sciemment|exprès|incompéten\w*|traîtr\w*|bourreau\w*)\b", re.I)
+# Burkina : règle de prudence de l'antenne, au-dessus du ton
+SENSIBLE_BF = re.compile(r"\b(armée|militaires?|soldats?|sécurit\w*|terroris\w*|djihad\w*|junte|putsch\w*|coup d'État|VDP)\b", re.I)
 MOTS_BANNIS = re.compile(r"\b(assur(?!anc)\w*|transform(?!ation|ateur)\w*|parcours)\b", re.I)
 
 SCHEMA = {
@@ -72,33 +82,50 @@ SCHEMA = {
     "additionalProperties": False,
 }
 
-SYSTEME = f"""Tu écris le script d'un flash d'information en vidéo verticale (Short) de DECIDE média. La voix lit l'information \
-comme au journal, d'un seul tenant, sans parties ni rubriques. Les gens regardent en faisant défiler : la première phrase \
-doit les arrêter, et elle doit déjà donner l'information : les 3 premières secondes portent l'information la plus forte.
+SYSTEME = f"""Tu écris le script d'une vidéo verticale (Short) de DECIDE média, dite par une seule voix, d'un seul tenant. Ce \
+n'est pas une dépêche lue : c'est un éditorial qui ne dit pas son nom. DECIDE prend le parti de la logique, de la raison, \
+des droits des gens et de la justice. Offensif, jamais vindicatif : on attaque un problème, une contradiction, un manque, \
+jamais une personne. Les gens regardent en faisant défiler : la première phrase doit les arrêter.
 
 1. LE HOOK. Écris trois accroches (champ « accroches ») : le chiffre le plus fort de l'article, l'information clé, le fait \
-le plus inattendu. Chacune énonce le fait, en phrase affirmative de 12 mots au plus : \
-« 7 ménages sur 10 n'ont pas de compteur. » Pas de question, pas de promesse de la suite, pas de chiffre sans intérêt \
-(« 1 budget rejeté »). Le plus fort est ce qui touche le porte-monnaie ou la vie du spectateur : quand l'article donne \
-une somme par personne, par ménage ou par mois, c'est elle (« 275 000 FCFA par jeune »). Garde la plus forte : elle \
-devient la première scène (type « accroche »), écran = dit = l'accroche. L'accroche garde le périmètre du chiffre : \
-de qui il parle, sur quelle période, selon qui. À l'essai du 21/11/2026, « Seulement 22 % des emplois promis ont été \
-créés au Cameroun » généralisait un bilan des seuls projets agréés par l'API de 2014 à 2024 : il fallait « 22 % des \
-emplois prévus par les projets agréés depuis 2014 ». Pas de « seulement » ni de « enfin » qui jugent à la place du public.
+le plus inattendu. Chacune énonce un fait, en 12 mots au plus : « 7 ménages sur 10 n'ont pas de compteur. » Pas de \
+question, pas de promesse de la suite. Le plus fort est ce qui touche le porte-monnaie ou la vie du spectateur. Garde la \
+plus forte : elle devient la première scène (type « accroche »), écran = dit = l'accroche. L'accroche garde le périmètre du \
+chiffre : de qui il parle, sur quelle période, selon qui.
 
-2. LES FAITS. Entre 8 et 12 scènes de plus, une phrase par scène, du plus important au moins important : qui, quoi, combien, \
-où, quand, d'où ça vient (le contexte que l'article donne), qui dit quoi, ce que ça change pour le public quand l'article \nle dit, ce qui est prévu ensuite. Chaque phrase apporte un fait nouveau et suit la précédente comme dans une dépêche. \
-Mis bout à bout, les « dit » forment le texte d'un reportage du journal de 20 heures, lu d'un seul tenant : les phrases \
-s'enchaînent, avec un mot de liaison simple quand l'article le permet (« ce jeudi », « à Douala », « de son côté », \
-« selon le ministère »), jamais une liste de constats. \
-La dernière scène donne un détail concret de l'article : une date, un lieu, une démarche, un délai, un montant par \
-personne. Si l'article n'en donne aucun, le dernier fait le plus utile. La vidéo s'arrête là : pas de conclusion.
+2. LE SQUELETTE. Entre 10 et 12 scènes de plus, deux phrases courtes par scène le plus souvent, dans cet ordre :
+- le fait : qui, quoi, combien, où, quand, selon quelle source ;
+- le point saillant : le chiffre, le mot ou la promesse sur quoi tout repose, et ce qu'il veut dire pour les gens ;
+- le rebond : ce qui coince, ce qui manque ou ce qui contredit, montré avec les faits de l'article mis face à face \
+(« Le budget est voté. Le chantier, lui, n'a pas commencé. ») ;
+- l'autre côté, si l'article le donne : ce que répond l'institution, dit honnêtement ;
+- la position : une ou deux phrases qui tranchent sur la logique des faits (« Un droit qu'on ne peut pas exercer, ce n'est \
+pas un droit. »). Quand la nouvelle est bonne, le parti pris le dit aussi, puis demande la suite : le délai, la preuve, qui en profite ;
+- la fin : un détail concret de l'article, une date, un lieu, une démarche, un montant par personne.
 
-Règles de journaliste : seulement les faits de l'article, attribués à leur source ; quand l'article donne deux points de vue, \ndonne les deux. Règles de communication : un seul sujet, l'essentiel d'abord, une idée par phrase, des mots de tous les \njours ; un mot technique s'explique en une phrase simple tirée de l'article. Sont interdits : avis, exemple inventé, \npersonnage, conséquence supposée, \
-leçon, conseil, question, annonce de la suite (« voici », « voilà »), appel au spectateur. Ne t'adresse jamais au spectateur : \
-ni « tu » ni « vous ».
+3. LE RYTHME. Une conversation, vive et dense. Phrases courtes, de longueurs différentes. Chaque phrase rebondit sur la \
+précédente (« Sauf que », « Et pourtant », « Résultat », « Regarde bien le chiffre »). Tu peux tutoyer, deux ou trois fois ; \
+jamais « vous ». {QUESTIONS_MAX} questions au plus, courtes, qui relancent, et la phrase suivante y répond. Pas d'exclamations. \
+N'annonce jamais que c'est un avis, une analyse ou un éditorial.
 
-3. Les images. Aucune image hors contexte : une image montre ce que l'article nomme, sinon le visuel de l'article.
+Le ton exact, sur un sujet imaginaire (n'en reprends ni les faits ni les phrases) :
+« Le bus coûte 300 francs. Le salaire, lui, n'a pas bougé. / 300 francs, c'est rien ? Fais le compte. Deux trajets par jour, \
+vingt-six jours. / La mairie parle d'un ajustement. Un ajustement, ça se discute. Celui-là est tombé un dimanche soir. / Elle \
+répond que le carburant a augmenté. C'est vrai. / Sauf que le carburant a augmenté en mars, et le ticket en juin. / Un prix \
+qui monte sans explication, ce n'est pas une décision. C'est un fait accompli. »
+Vois comment ça avance : chaque phrase prend un mot de la précédente et le retourne ; un fait, puis ce qu'il veut dire ; \
+une concession honnête, puis l'objection. Une suite de constats sans lien, ou une morale molle (« il faut des chiffres \
+vérifiables »), est un échec. La position est une phrase qu'on retient, propre à ce sujet.
+
+4. LA LIMITE. Le parti pris vient de la comparaison des faits, jamais d'un fait ajouté. N'accuse personne : aucune intention \
+prêtée à quelqu'un, aucun mot comme « corruption », « mensonge », « fraude », « exprès », sauf si l'article l'attribue à une \
+source officielle. Pas de moquerie, pas d'insulte, pas de camp politique, pas d'appel à voter ou à manifester. Aucune citation \
+que l'article ne donne pas mot pour mot. Aucune conséquence présentée comme certaine si l'article ne le dit pas. Ne parle jamais de « l'article » ni du « texte lu » : \
+un manque se dit du point de vue des gens et de celui qui a la réponse (« Le ministère ne dit pas combien. »), et seulement si \
+l'article dit lui-même que l'information manque. Un mot \
+technique s'explique en une phrase simple tirée de l'article.
+
+5. LES IMAGES. Aucune image hors contexte : une image montre ce que l'article nomme, sinon le visuel de l'article.
 - « accroche » : la première scène, avec un « fond », ou fond null si l'article ne nomme aucun lieu ni institution.
 - « media » : une vraie photo vérifiée (champ « fond »), illustration null, seulement pour une chose que l'ARTICLE NOMME : une ville, un bâtiment, une université, une institution. « source » = « commons ». « recherche » = son nom exact (« Université de Yaoundé I », « Douala », « port de Douala »), jamais une région ou un secteur administratif. « logo » = true pour le logo officiel d'une institution ou d'une entreprise nommée (« recherche » = son sigle ou son nom). « secours » = null. Une même recherche une seule fois par vidéo. Jamais de personnes nommées, de chaînes de télévision ou de médias.
 - « explication » : toutes les autres scènes, fond null, avec le dessin qui montre le fait (champ « illustration ») ; aucun dessin ne convient : « photo », le visuel de l'article. Le chiffre d'un dessin est celui de la phrase lue dans la même scène. « pourcent » seulement pour une évolution dont l'article donne l'avant et l'après, jamais pour une part d'un total.
@@ -114,8 +141,7 @@ Exactitude (impératif) :
 - Ne nomme aucune personne qui n'est pas nommée dans l'article.
 
 Format de chaque scène :
-- « dit » : la voix, {PHRASE_MAX} caractères au plus ; le total des « dit » fait entre {VOIX_MIN} et {VOIX_MAX} caractères (environ 65 secondes) : une information \
-complète, lue sans se presser.
+- « dit » : la voix, deux phrases courtes le plus souvent, 90 à {PHRASE_MAX} caractères par scène, 12 ou 13 scènes ; le total des « dit » fait entre {VOIX_MIN} et {VOIX_MAX} caractères (environ 65 secondes).
 - « ecran » : le texte affiché en grand, 6 mots au plus (sauf l'accroche), avec le mot clé entre astérisques \
 (« Le crédit *coûte* plus cher »). Les chiffres s'affichent en orange d'eux-mêmes.
 - « illustration » (scènes « explication » seulement, sinon null) : remplis seulement les paramètres utiles, les autres à null.
@@ -147,6 +173,11 @@ def _reparer(script: dict) -> dict:
     for sc in script.get("scenes") or []:
         il = sc.get("illustration") or {}
         lu = _nombres(f"{_sans_etoiles(sc.get('ecran'))} {sc.get('dit', '')}")
+        # essai du 22/12/2026 : deux scripts sur quatre refusés trois fois pour un dessin inconnu ou un écran trop long
+        if sc.get("type") == "explication" and il.get("type") not in DESSINS:
+            il = sc["illustration"] = {"type": "photo"}
+        if sc.get("type") != "accroche" and len(_sans_etoiles(sc.get("ecran")).split()) > 8:
+            sc["ecran"] = ecran_secours(sc.get("dit", ""))
         if il.get("type") == "carte" and not all(lieu_connu(n) for n in str(il.get("texte") or "").split("|")):
             sc["illustration"] = {"type": "photo"}
         elif il.get("type") == "pourcent" and not (il.get("sens") and il.get("avant") and il.get("apres")
@@ -202,7 +233,16 @@ def consignes_reponse(article: dict) -> str:
             f"est cette question, mot pour mot : « ecran » = « dit » = la question, avec son point d'interrogation. Les "
             f"accroches du champ « accroches » sont trois fois cette question. La deuxième scène donne la réponse tout de "
             f"suite, en reprenant cette phrase de l'article : « {appui} ». Puis les faits qui l'appuient. Les autres règles "
-            f"restent : aucune autre question, pas de « tu » ni de « vous » hors de la question.")
+            f"restent : aucune autre question, pas de « vous » hors de la question.")
+
+
+def prudence_antenne() -> str:
+    """Burkina : le ton reste vif, mais la règle de prudence de l'antenne passe avant (ni armée, ni sécurité, ni accusations)."""
+    if os.environ.get("DECIDE_ANTENNE") != "burkina":
+        return ""
+    return ("\n\nAntenne Burkina, règle au-dessus du ton : le parti pris porte sur le quotidien des gens (prix, délais, accès, "
+            "services, argent public tel que l'article le chiffre). Aucune critique des dirigeants, de l'armée ou de la "
+            "sécurité, aucun mot sur ces sujets si l'article n'en parle pas. Demande la suite et la preuve, sans juger les personnes.")
 
 
 def controler_v3(script: dict, article: dict) -> list[str]:
@@ -212,8 +252,8 @@ def controler_v3(script: dict, article: dict) -> list[str]:
     problemes = []
     if question and scenes and _sans_etoiles(scenes[0].get("dit")).strip() != question:
         problemes.append(f"la première scène doit être la question du public, mot pour mot : « {question} »")
-    if not 9 <= len(scenes) <= 13:
-        problemes.append(f"{len(scenes)} scènes (9 à 13 attendues : l'accroche, puis 8 à 12 faits)")
+    if not 9 <= len(scenes) <= 14:
+        problemes.append(f"{len(scenes)} scènes (9 à 14 attendues : l'accroche, puis le squelette)")
     if not scenes or scenes[0].get("type") != "accroche":
         problemes.append("la première scène doit être le hook (type « accroche »)")
     elif not question and len(_sans_etoiles(scenes[0].get("ecran")).split()) > 13:
@@ -224,9 +264,9 @@ def controler_v3(script: dict, article: dict) -> list[str]:
     if voix > VOIX_MAX + 50:  # tolérance : 50 caractères de plus ne valent pas un refus
         problemes.append(f"voix trop longue ({voix} caractères, {VOIX_MAX} au plus)")
     # trop court : refusé seulement si l'article a de quoi dire plus ; sinon etirer() tient la durée
-    if voix < VOIX_MIN - 50 and len(article.get("body") or "") >= 1.4 * VOIX_MIN:  # 2 × avant le 21/11 : 650 caractères lus pour 2 000
-        problemes.append(f"voix trop courte ({voix} caractères, {VOIX_MIN} au moins) : ajoute un fait de l'article, "
-                         "par exemple une date, un lieu, une démarche ou un montant par personne")
+    if voix < VOIX_MIN - 50 and len(article.get("body") or "") >= 900:  # la démonstration s'ajoute aux faits (22/12/2026)
+        problemes.append(f"voix trop courte ({voix} caractères, {VOIX_MIN} au moins) : ajoute un fait de l'article "
+                         "(date, lieu, démarche, montant par personne) ou développe le rebond et la position")
     textes = [script.get("titre", "")]
     for k, sc in enumerate(scenes):
         if question and k == 0:  # la question du public : seule phrase permise avec « ? » ou « vous »
@@ -247,11 +287,21 @@ def controler_v3(script: dict, article: dict) -> list[str]:
             if inconnus or not str(il.get("texte") or "").strip():
                 problemes.append(f"scène {k + 1} : carte avec des lieux inconnus ({', '.join(inconnus) or 'aucun lieu'}) : "
                                  "prends une photo")
-    tout = " ".join(textes)
-    if "?" in tout:
-        problemes.append("pas de question : énonce le fait")
-    for motif, message in ((INTERDIT, "formule d'analyse ou d'annonce interdite"), (ADRESSE, "ne t'adresse pas au spectateur"),
-                           (MOTS_BANNIS, "mot interdit")):
+    tout = " | ".join(textes)  # « 500 » à l'écran puis « 500 francs » dits ne font pas 500500 (essai du 22/12/2026)
+    if "?" in _sans_etoiles(scenes[0].get("dit") if scenes and not question else ""):
+        problemes.append("le hook n'est pas une question : énonce le fait")
+    nb = sum(str(sc.get("dit") or "").count("?") for sc in scenes[1:])
+    if nb > (0 if question else QUESTIONS_MAX):
+        problemes.append(f"{nb} questions ({0 if question else QUESTIONS_MAX} au plus)")
+    if os.environ.get("DECIDE_ANTENNE") == "burkina":
+        ajout = next((m.group(0) for m in SENSIBLE_BF.finditer(tout) if m.group(0).lower() not in source.lower()), None)
+        if ajout:
+            problemes.append(f"sujet sensible absent de l'article : « {ajout} »")
+    for m in ACCUSATION.finditer(tout):
+        if not re.search(rf"\b{re.escape(m.group(0))}\b", source, re.I):
+            problemes.append(f"accusation absente de l'article : « {m.group(0)} » ; critique le fait, pas l'intention")
+            break
+    for motif, message in ((CREUX, "formule creuse"), (VOUS, "vouvoiement : tutoie"), (MOTS_BANNIS, "mot interdit")):
         trouve = motif.search(tout)
         if trouve:
             problemes.append(f"{message} : « {trouve.group(0)} »")
@@ -259,6 +309,44 @@ def controler_v3(script: dict, article: dict) -> list[str]:
     if inventes:
         problemes.append("chiffres absents de l'article : " + ", ".join(inventes))
     return problemes
+
+
+def voix_fournie(article: dict) -> list[str]:
+    """Champ `voix_short` du manifeste (22/12/2026) : les phrases du Short, écrites par la production avec les sources sous
+    les yeux. Gemini, qui n'a que l'article, donnait un ton plat et des chutes bancales."""
+    return [str(p).strip() for p in article.get("voix_short") or [] if str(p).strip()]
+
+
+def script_fourni(article: dict, cfg: dict, journal=print) -> dict | None:
+    """Script dit mot pour mot, images choisies par Gemini (visuel et photos du thème s'il ne répond pas). None si une
+    phrase ne passe pas les contrôles : le script est alors écrit comme avant."""
+    phrases = voix_fournie(article)
+    if not phrases:
+        return None
+    base = {"accroches": [phrases[0]] * 3, "titre": article.get("title", ""), "scenes": [
+        {"type": "explication" if k else "accroche", "illustration": {"type": "photo"} if k else None, "fond": None,
+         "ecran": ecran_secours(p) if k else p, "dit": p} for k, p in enumerate(phrases)]}
+    problemes = [x for x in controler_v3(base, article) if not x.startswith("voix trop courte")]
+    if problemes:
+        journal("    ↺ voix_short écartée : " + " ; ".join(problemes)[:300])
+        return None
+    consigne = ("la voix est déjà écrite. Rends exactement une scène par phrase, dans cet ordre, « dit » recopié mot pour mot ; "
+                "tu choisis seulement « type », « illustration », « fond » et « ecran » :\n" + "\n".join(phrases))
+    try:
+        images = _reparer(_demander_gemini(article, cfg, [consigne]))
+        if len(images.get("scenes") or []) != len(phrases):
+            raise ValueError(f"{len(images.get('scenes') or [])} scènes pour {len(phrases)} phrases")
+        images = _reparer({**base, "scenes": [{**sc, "dit": p, "type": "accroche" if not k else
+                                              ("explication" if sc.get("type") == "accroche" else sc.get("type")),
+                                              **({} if k else {"ecran": p, "illustration": None})}
+                                             for k, (sc, p) in enumerate(zip(images["scenes"], phrases))]})
+        reste = [x for x in controler_v3(images, article) if not x.startswith("voix trop courte")]
+        if reste:
+            raise ValueError(" ; ".join(reste))
+        return images
+    except Exception as e:  # la voix compte plus que le choix des images
+        journal(f"    ↪ images par défaut pour voix_short ({str(e)[:160]})")
+        return base
 
 
 def script_secours(article: dict) -> dict | None:
@@ -386,11 +474,12 @@ def script_v3(article: dict, cfg: dict, journal=print, cache: Path | None = None
         if "question" not in garde:  # un script de l'ancien modèle se réécrit
             return _reparer(garde)  # les règles de dessin ajoutées depuis valent aussi pour un script gardé
     import agent.script_video as sv
-    if not os.environ.get("GEMINI_API_KEY") or sv._IA_HORS_SERVICE:  # Gemini saturé plus tôt dans ce passage : pas d'attente
+    gemini = bool(os.environ.get("GEMINI_API_KEY")) and not sv._IA_HORS_SERVICE  # saturé plus tôt : pas d'attente
+    if not gemini and not voix_fournie(article):
         return None
     systeme, schema = sv.SYSTEME, sv.SCHEMA
     # même appel Gemini (modèles de secours, pauses), autres consignes ; la date du jour pour ne pas écrire au présent un fait ancien
-    sv.SYSTEME = SYSTEME + f"\n\nDate du jour : {date.today().isoformat()}. Un fait daté de plus de 7 jours s'écrit au passé, hook compris." + consignes_reponse(article) + (
+    sv.SYSTEME = SYSTEME + f"\n\nDate du jour : {date.today().isoformat()}. Un fait daté de plus de 7 jours s'écrit au passé, hook compris." + consignes_reponse(article) + prudence_antenne() + (
         "\n\nAntenne Afrique (tout le continent) : l'accroche nomme le pays de l'article dès ses premiers mots "
         "(« L'Égypte… », « Au Nigeria… »), avec le chiffre ou le fait qui touche le plus le public. Une carte du pays et "
         "son drapeau sont ajoutés automatiquement après l'accroche : n'en mets pas toi-même." if antenne_afrique() else "") + (
@@ -402,7 +491,12 @@ def script_v3(article: dict, cfg: dict, journal=print, cache: Path | None = None
     remarques: list[str] = []
     court = None  # meilleur script dont le seul défaut est une voix un peu courte
     try:
-        for essai in range(3):
+        ecrit = fourni = script_fourni(article, cfg, journal)
+        if fourni:
+            journal("    ✍️ voix du Short écrite par la production")
+        elif not gemini:
+            return None
+        for essai in range(0 if fourni else 3):
             ecrit = _reparer(_demander_gemini(article, cfg, remarques))
             remarques = controler_v3(ecrit, article)
             if remarques and all(r.startswith("voix trop courte") for r in remarques):
@@ -412,7 +506,7 @@ def script_v3(article: dict, cfg: dict, journal=print, cache: Path | None = None
             if not remarques:
                 break
             journal(f"    ↺ script V3 refusé ({essai + 1}/3) : " + " ; ".join(remarques)[:300])
-        else:
+        if not fourni and remarques:
             # lot test du 21/11/2026 : 830 à 875 caractères refusés trois fois, puis le script de secours en lisait 450.
             # Un script juste mais un peu court vaut mieux que le secours.
             if not court:
@@ -726,28 +820,38 @@ def rendre_v3(article: dict, image: Path, sortie: Path, journal=print, ecrit: di
                        "illustration": {"type": "photo"}})
         dits.append({"cle": f"s{len(scenes) - 1}", "texte": f"{q} Dis-le en commentaire."})
     scenes.append({"type": "outro", "duree": 3.5})
-    dits.append({"cle": f"s{len(scenes) - 1}", "texte": "Décide média. Abonne-toi."})
+    dits.append({"cle": f"s{len(scenes) - 1}", "texte": "C'était Décide Média. Abonne-toi."})
     pistes, colle = {}, False
     from .config import charger_config
     from .voix import _reglages
     cfg_voix = _reglages()
-    if cfg_voix.get("journal_tv") and (cfg_voix.get("active") or essai):
-        # ton du 20 h, d'un seul tenant (demande du 21/11/2026) : une prise Gemini, même voix Schedar, découpée aux silences
-        from .voix_conseil import STYLE_JT, narration as narration_jt
+    vif = bool(cfg_voix.get("vif"))
+
+    def par_chirp() -> dict:
+        try:
+            return {p["cle"]: p for p in Voix(journal).narration(dits, dossier, "voix", forcer=essai, vif=vif) or []}
+        except Exception as e:  # la voix ne bloque jamais la vidéo
+            journal(f"⚠️ voix Chirp indisponible : {str(e)[:160]}")
+            return {}
+
+    if vif:  # voix et rythme approuvés par Stéphane le 22/12/2026, toutes antennes
+        pistes = par_chirp()
+        colle = bool(pistes)
+    if not pistes and cfg_voix.get("journal_tv") and (cfg_voix.get("active") or essai):
+        # secours : une seule prise Gemini, même voix Schedar, même ton, découpée aux silences
+        from .voix_conseil import STYLE_EDITO, STYLE_JT, narration as narration_jt
         try:
             pistes = {p["cle"]: p for p in narration_jt(charger_config(MOTION.parent / "config.yaml"), dits, dossier, "voix",
-                                                        journal, style=STYLE_JT, continu=True,
+                                                        journal, style=STYLE_EDITO if vif else STYLE_JT, continu=True,
                                                         modeles=cfg_voix.get("modeles_jt"),
                                                         voix=cfg_voix.get("gemini"))}  # voix propre à l'antenne
             colle = True
         except Exception as e:
-            journal(f"    ↺ voix du 20 h indisponible ({str(e)[:120]}), voix phrase par phrase")
+            journal(f"    ↺ voix Gemini indisponible ({str(e)[:120]})")
+    if not pistes and not vif:
+        pistes = par_chirp()
     if not pistes:
-        try:
-            pistes = {p["cle"]: p for p in Voix(journal).narration(dits, dossier, "voix", forcer=essai) or []}
-        except Exception as e:  # la voix ne bloque jamais la vidéo
-            journal(f"⚠️ Voix off indisponible, Short sans voix : {e}")
-            pistes = {}
+        journal("⚠️ Voix off indisponible, Short sans voix")
     for k, sc in enumerate(scenes):
         if f"s{k}" in pistes:
             sc["voix"] = {"src": pistes[f"s{k}"]["src"], "duree": pistes[f"s{k}"]["duree"], **({"colle": True} if colle else {})}

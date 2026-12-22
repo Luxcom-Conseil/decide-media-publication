@@ -37,3 +37,17 @@ def test_elisions_collees_au_mot_suivant():
 
 def test_preparer_garde_les_elisions_pour_la_voix_de_conseil():
     assert preparer("Dans l'État, c'est d'abord l’argent.", [], coller=False) == "Dans l'État, c'est d'abord l'argent."
+
+
+def test_couper_silences_garde_la_voix_et_reduit_le_blanc(tmp_path):
+    import math
+    import struct
+    import wave
+
+    from agent.voix import couper_silences
+    son = b"".join(struct.pack("<h", int(12000 * math.sin(i / 8))) for i in range(24000))  # 1 s
+    f = tmp_path / "a.wav"
+    with wave.open(str(f), "wb") as w:
+        w.setnchannels(1), w.setsampwidth(2), w.setframerate(24000)
+        w.writeframes(son + b"\0\0" * 24000 + son)
+    assert 2.2 < couper_silences(f, 0.3) < 2.4  # 3 s avant

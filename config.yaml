@@ -73,7 +73,10 @@ voix:
   active: true                # Short d'essai validé par Stéphane le 24/10/2026 (le Short d'essai a toujours la voix)
   nom: fr-FR-Chirp3-HD-Schedar
   vitesse: 1.0                # 0.25 à 2.0
-  journal_tv: true            # ton du 20 h, une seule prise Gemini (même voix Schedar), demande du 21/11/2026 ; Chirp phrase par phrase en secours
+  # Voix et rythme de la vidéo longue « Mfoundi », étendus à toutes les antennes (Stéphane, 22/12/2026) : Chirp Schedar,
+  # une prise par phrase, un peu plus vite, silences coupés. Remplace le ton du 20 h (Gemini), qui sert de secours.
+  vif: {vitesse: 1.06, silence_max: 0.30}
+  journal_tv: true            # secours : une seule prise Gemini (même voix Schedar) si Chirp échoue ou atteint son plafond
   modeles_jt: [gemini-3.8-flash-tts, gemini-3.1-flash-tts-preview, gemini-2.5-flash-preview-tts]  # relais si quota épuisé
   plafond_mensuel: 900000     # caractères, marge de 10 % sous la gratuité
 
@@ -281,9 +284,7 @@ antennes:
     journal: etat/lots_af.json
     photos_utilisees: etat/photos_utilisees_af.json
     prefixe_id: decide-af-          # identifiants des articles : jamais les mêmes que ceux du Cameroun et du Burkina
-    voix:                           # voix féminine, demande de Stéphane du 23/11/2026 (Cameroun et Burkina gardent Schedar)
-      gemini: Kore                  # voix du 20 h (Gemini), une prise
-      nom: fr-FR-Chirp3-HD-Kore     # secours Chirp, phrase par phrase
+    # voix : Schedar comme les autres antennes depuis le 22/12/2026 (Kore, voix féminine, du 23/11 au 22/12)
     buffer:
       canaux:
         tiktok_buffer: 6b04340c8541f09ecb75911a    # TikTok @decide_media_afrique (mention IA), fuseau Africa/Lagos

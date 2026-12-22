@@ -25,9 +25,9 @@ def test_la_question_ouvre_la_reponse_et_echappe_aux_regles_du_hook():
     assert any("question du public" in p for p in controler_v3(_script("275 000 FCFA par jeune."), ARTICLE))
 
 
-def test_une_question_reste_interdite_dans_un_short_ordinaire():
+def test_une_question_en_ouverture_reste_interdite_dans_un_short_ordinaire():
     ordinaire = {k: v for k, v in ARTICLE.items() if k not in ("editorial_type", "reponse")}
-    assert any("pas de question" in p for p in controler_v3(_script(Q), ordinaire))
+    assert any("hook n'est pas une question" in p for p in controler_v3(_script(Q), ordinaire))
 
 
 def test_secours_et_legende_tiktok():

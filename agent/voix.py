@@ -123,6 +123,17 @@ def duree_wav(chemin: Path) -> float:
         return w.getnframes() / float(w.getframerate())
 
 
+def couper_silences(chemin: Path, maximum: float) -> float:
+    """Ramène chaque silence du WAV à `maximum` secondes (0,1 s au début et à la fin). Rend la nouvelle durée."""
+    from .voix_conseil import resserrer
+    with wave.open(str(chemin), "rb") as w:
+        reglages, pcm = w.getparams(), w.readframes(w.getnframes())
+    with wave.open(str(chemin), "wb") as w:
+        w.setparams(reglages)
+        w.writeframes(resserrer(pcm, plafond=maximum, nb_voulus=0))
+    return duree_wav(chemin)
+
+
 class Voix:
     def __init__(self, journal=print):
         self.cfg = _reglages()
@@ -176,9 +187,11 @@ class Voix:
         sortie.write_bytes(base64.b64decode(r.json()["audioContent"]))
         return duree_wav(sortie)
 
-    def narration(self, dits: list[dict], dossier: Path, prefixe: str, forcer: bool = False) -> list[dict] | None:
+    def narration(self, dits: list[dict], dossier: Path, prefixe: str, forcer: bool = False,
+                  vif: bool = False) -> list[dict] | None:
         """Une piste par scène : [{"cle", "src", "duree"}], src relatif à public/. None si la voix est coupée.
-        `forcer` : Short d'essai, avec voix même si elle n'est pas encore activée pour la production."""
+        `forcer` : Short d'essai, avec voix même si elle n'est pas encore activée pour la production.
+        `vif` : débit et silences du bloc voix.vif (rythme de conversation des vidéos DECIDE, 22/12/2026)."""
         if not (self.cfg.get("active") or forcer):
             return None
         lexique = _lexique()
@@ -188,8 +201,14 @@ class Voix:
         if total > self.reste():
             self.journal(f"⚠️ Voix off coupée : plafond mensuel atteint ({self.consommes()} caractères ce mois-ci)")
             return None
+        reglage = (self.cfg.get("vif") or {}) if vif else {}
+        if reglage.get("vitesse"):
+            self.cfg = {**self.cfg, "vitesse": reglage["vitesse"]}
         pistes = []
         for cle, t in textes:
             nom = f"{prefixe}-{cle}.wav"
-            pistes.append({"cle": cle, "src": f"{dossier.name}/{nom}", "duree": round(self.dire(t, dossier / nom), 3)})
+            duree = self.dire(t, dossier / nom)
+            if reglage.get("silence_max"):
+                duree = couper_silences(dossier / nom, float(reglage["silence_max"]))
+            pistes.append({"cle": cle, "src": f"{dossier.name}/{nom}", "duree": round(duree, 3)})
         return pistes

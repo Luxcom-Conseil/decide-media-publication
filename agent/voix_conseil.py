@@ -192,6 +192,15 @@ STYLE_JT = (
     "de suspense, pas de ton publicitaire.\n- Les retours à la ligne ne sont pas des pauses." + _FIN_NOTES)
 
 
+# Ton des vidéos DECIDE depuis le 22/12/2026 (vidéo longue « Mfoundi » approuvée par Stéphane) : consigne du secours Gemini.
+STYLE_EDITO = (
+    "# PROFIL DE VOIX\nUn éditorialiste qui parle à quelqu'un, en français de France. Voix ferme, vivante, convaincue, "
+    "jamais lisse.\n\n## NOTES DU RÉALISATEUR\n- Rythme de conversation, vif et dense : les phrases rebondissent l'une sur "
+    "l'autre, courte respiration seulement.\n- Appuyer franchement sur les chiffres, les contrastes et le mot qui compte.\n"
+    "- Les questions sont de vraies questions, posées à celui qui écoute.\n- De la conviction, sans colère, sans cri, sans "
+    "ton publicitaire.\n- Les retours à la ligne ne sont pas des pauses." + _FIN_NOTES)
+
+
 def tempo(pcm: bytes, facteur: float) -> bytes:
     """Accélère la voix de `facteur` sans changer sa hauteur (ffmpeg atempo)."""
     import subprocess

@@ -105,17 +105,14 @@ def test_carte_connait_les_54_pays():
     assert len(pays) == 54 and not [p for p in pays if cle(p) not in lieux]
 
 
-def test_voix_feminine_pour_l_afrique_seulement(monkeypatch):
-    """Demande de Stéphane du 23/11/2026 : voix féminine pour l'Afrique ; Cameroun et Burkina gardent Schedar."""
+def test_meme_voix_et_meme_rythme_pour_toutes_les_antennes(monkeypatch):
+    """Demande de Stéphane du 22/12/2026 : la voix de la vidéo longue « Mfoundi » partout (Kore n'est plus celle de l'Afrique)."""
     from agent.voix import _reglages
-    monkeypatch.delenv("DECIDE_ANTENNE", raising=False)
-    assert _reglages()["nom"] == "fr-FR-Chirp3-HD-Schedar" and "gemini" not in _reglages()
-    monkeypatch.setenv("DECIDE_ANTENNE", "burkina")
-    assert _reglages()["nom"] == "fr-FR-Chirp3-HD-Schedar" and "gemini" not in _reglages()
-    monkeypatch.setenv("DECIDE_ANTENNE", "afrique")
-    r = _reglages()
-    assert r["gemini"] == "Kore" and r["nom"] == "fr-FR-Chirp3-HD-Kore"
-    assert r["journal_tv"] and r["active"]  # le reste du bloc voix ne change pas
+    for antenne in ("", "burkina", "afrique", "benin"):
+        monkeypatch.setenv("DECIDE_ANTENNE", antenne)
+        r = _reglages()
+        assert r["nom"] == "fr-FR-Chirp3-HD-Schedar" and "gemini" not in r
+        assert r["vif"] == {"vitesse": 1.06, "silence_max": 0.30} and r["active"]
 
 
 def test_benin_youtube_seul_son_drive_sa_banque_et_active(cfg):

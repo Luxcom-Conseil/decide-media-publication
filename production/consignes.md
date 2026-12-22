@@ -56,3 +56,61 @@ Les règles ne bougent pas : chaque fait et chaque citation viennent d'une sourc
 ne s'affirme pas, elle se déduit à voix haute des faits sourcés (« ça ressemble à une cible ») ; aucune citation
 inventée, même pour une accroche. Noms à bien prononcer : Ndé, Mfoundi.
 
+**Modèle validé** (Stéphane, 22/12/2026) : la vidéo « Kamto écarté du Mfoundi : la loi n'a jamais dit ça »
+(https://youtu.be/72UBCPXeZaU, 4 min 30) est le cadre des prochaines vidéos longues :
+- voix Chirp Schedar, vitesse 1,06 (1,0 pour la signature), une prise par segment, silences coupés vers 0,3 s ;
+- extrait d'ouverture de 15 à 20 s, puis le titre ; 2 autres extraits de 13 à 20 s, dont un pour chaque camp ;
+- 6 chapitres courts, la meilleure objection du camp d'en face donnée honnêtement puis démontée par les faits ;
+- « ces mots n'y sont pas » ne s'écrit qu'après une recherche dans le texte entier de la loi ;
+- description : chapitres minutés, toutes les sources lues, crédits des images, « Voix de synthèse ».
+
+### 3. Le ton DECIDE — toutes antennes, à partir du 23/12/2026, sans date de fin
+
+Décision de Stéphane du 22/12/2026 : les publications paraissaient fades. Le ton de la vidéo « Mfoundi » vaut pour tous
+les articles et tous les Shorts : du rythme, des rebonds sur les points saillants, une position. Offensif, jamais
+vindicatif. Cette consigne l'emporte sur « jamais comme une opinion » de la section 1 pour les faits, les décisions et
+les textes ; elle ne change rien pour les personnes.
+
+Dans le corps de chaque article (sauf une démarche ou un service pratique, qui reste simple) :
+- **le point saillant** : le chiffre, le mot ou la promesse sur quoi tout repose, dit tôt et expliqué ;
+- **le rebond** : un deuxième fait sourcé qui contredit, relativise ou éclaire le premier (la promesse et le bilan, le prix
+  et le salaire, la règle et son application, l'annonce et la date) ;
+- **la réponse de l'autre côté**, si une source lue la donne, dans ses propres mots ;
+- **la position** : une ou deux phrases qui tranchent sur la logique des faits, du côté des droits des gens, de la raison
+  et de la justice. Une bonne nouvelle se dit aussi franchement, suivie de ce qu'il reste à prouver.
+Phrases courtes, chaque phrase répond à la précédente. Pas de « cet article », pas d'annonce d'une analyse ou d'un avis.
+
+**La voix du Short, champ `voix_short`** : ajoute à chaque article du manifeste (lot du matin et lot du soir, sauf
+`serie_pays` et `reponse`) un tableau de 11 à 13 phrases, celles que la voix dira, mot pour mot. C'est toi qui les écris,
+car tu as lu les sources. L'agent ne choisit que les images. Règles, contrôlées par l'agent (une faute et le champ est écarté) :
+- entre 1 130 et 1 280 caractères en tout ; 130 au plus par entrée, souvent deux phrases courtes ;
+- la première : le fait le plus fort, 12 mots au plus, sans question ; elle s'affiche en grand ;
+- la suite : le fait, le point saillant, le rebond, l'autre côté, la position, et pour finir un détail utile ;
+- chaque chiffre figure dans le corps de l'article, écrit de la même façon ; aucun fait qui n'y est pas ;
+- tutoiement permis deux ou trois fois, jamais « vous » ; 2 questions au plus, suivies d'une réponse ;
+- jamais « l'article », « à retenir », « la leçon », « ce que ça change » ; pas de « Abonne-toi », l'agent l'ajoute ;
+- relis à voix haute : chaque phrase reprend un mot ou une idée de la précédente ; aucune chute vague.
+
+Exemple tiré de l'article « Gaz : 500 F de trop » du 20/12/2026 : « Gaz : 7 000 FCFA la bouteille. Le prix légal est
+6 500. / 6 500 FCFA pour 12,5 kilos, ce n'est pas un conseil. C'est le prix réglementaire. / 500 francs de trop, c'est
+rien ? Sur tout le stock, ça aurait fait 250 000 FCFA de plus à payer. / Ici, tout est parti d'un appel anonyme. Un prix
+légal ne devrait pas dépendre du courage d'un voisin. »
+
+Limites, au-dessus du ton :
+- la position critique une décision, un texte, un délai, un manque : jamais l'honnêteté ou les intentions d'une personne ;
+- aucun mot d'accusation (corruption, mensonge, fraude, détournement) sans source officielle citée ;
+- pas de camp politique : le pouvoir et l'opposition passent par le même contrôle ; aucun appel à voter ou à manifester ;
+- **Burkina** : la prudence de l'antenne d'abord. La position porte sur le quotidien (prix, délais, accès, services),
+  jamais sur les dirigeants, l'armée ou la sécurité.
+
+### 4. Contre-lectures : les faire, puis les écrire — toutes antennes, à partir du 23/12/2026
+
+Le 22/12/2026, le lot du Cameroun n'est pas parti : le manifeste annonçait des contre-lectures qui n'avaient pas été
+faites pour tous les articles, et la commande a été refusée, à raison. Le verdict « confirmée » est un résultat, jamais
+une case à remplir.
+- Fais la contre-lecture de **chaque** article (WebFetch sur la source, ou recherche de la phrase et du chiffre dans le
+  texte téléchargé de la page), juste après l'avoir rédigé, pas à la fin du lot.
+- N'écris dans `contre_lecture` que les phrases vraiment relues, avec le verdict réellement obtenu.
+- Le temps manque : retire l'article du lot et dis-le dans `excluded`. Un lot de 6 articles relus part ; un lot de 10
+  articles non relus ne part pas. N'écris jamais qu'une recherche a été faite si elle ne l'a pas été.
+- Une commande refusée par le contrôle des permissions ne se contourne pas : corrige ce que le manifeste affirme à tort.
