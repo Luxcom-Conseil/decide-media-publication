@@ -1,0 +1,184 @@
+{
+  "accroches": [
+    "Au Sénégal, le FMI accorde 1 230 milliards FCFA d'aide.",
+    "Au Sénégal, la dette publique a atteint 132 % du PIB.",
+    "Au Sénégal, la croissance hors hydrocarbures est tombée à 2,4 %."
+  ],
+  "titre": "Sénégal : le FMI accorde 1 230 milliards FCFA",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "FMI",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Au Sénégal, 1 230 milliards FCFA accordés",
+      "dit": "Au Sénégal, le FMI a approuvé un programme de 1 230 milliards FCFA sur 36 mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "224 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un premier versement de *224 milliards*",
+      "dit": "Un premier versement de 224 milliards FCFA est autorisé immédiatement pour financer le budget."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "36 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des versements échelonnés sous *conditions*",
+      "dit": "Le reste arrivera par tranches sur 36 mois. Mais chaque versement dépendra de conditions précises."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ministère de l'Économie et des Finances (Sénégal)",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "3 milliards d'appuis *espérés*",
+      "dit": "Le ministère de l'Économie compte aussi sur 3 milliards de dollars d'appuis de ses partenaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une dette publique à *132 %*",
+      "dit": "Ce soutien arrive après la découverte d'une dette non déclarée. Fin 2024, elle atteignait 132 % du PIB."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'accès aux marchés *fermé*",
+      "dit": "Résultat ? Le Sénégal a perdu son accès aux marchés internationaux selon l'institution."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une croissance tirée par le *pétrole*",
+      "dit": "En 2025, la croissance a atteint 6,5 %. Mais sans les hydrocarbures, elle tombe à 2,4 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un *ralentissement* prévu à 3,5 %",
+      "dit": "Pour la suite, le FMI prévoit un ralentissement à 3,5 %. Tu vois le décalage ?"
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Prix de l'énergie et *assiette fiscale*",
+      "dit": "L'institution demande de réformer le prix de l'énergie et d'élargir l'assiette fiscale dès 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une aide sociale sans *montant*",
+      "dit": "Le FMI promet d'aider les ménages vulnérables. Sauf qu'aucun montant précis n'est fixé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Protéger les gens exige des *chiffres*",
+      "dit": "Protéger la population avec des intentions sans budget, ce n'est pas une garantie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Calendrier inconnu",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *date* pour les tranches",
+      "dit": "Le traitement de la dette au G20 est en cours, et le calendrier des versements n'est pas publié."
+    }
+  ]
+}
