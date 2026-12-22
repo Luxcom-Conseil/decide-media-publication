@@ -19,4 +19,28 @@ besoin d'être répétées ici.
 
 ## Consignes en vigueur
 
-Aucune pour le moment.
+### 1. Ouvrir le média à un public voisin — toutes antennes, à partir du 23/12/2026, sans date de fin
+
+Décision de Stéphane du 22/12/2026. DECIDE garde ses rubriques et ne les renomme pas : aucune « nouvelle rubrique »
+annoncée, ni dans les titres, ni dans les textes. Ce qui change, ce sont les angles : on ouvre le média à un public
+proche de la cible de cœur, qui s'intéresse à la politique, à la société et aux enjeux du pays et du continent.
+
+Dans le choix des sujets du lot (étape 3), à côté du porte-monnaie et des buzz, prends aussi :
+- **l'analyse d'une déclaration publique** : ce qu'un responsable a dit (citation mot pour mot, nom et fonction),
+  ce que ça veut dire et ce que ça change ;
+- **l'enquête documentaire** : croiser budgets, rapports, textes officiels, promesses et résultats, sans terrain ;
+- **les enjeux** politiques, géopolitiques et géoéconomiques (organisations régionales, monnaie, matières premières,
+  élections, accords, dette), toujours ramenés à ce qu'ils changent pour le lecteur ;
+- **le commentaire d'actualité** : présenté comme une analyse (« ce qu'il faut en retenir »), séparé des faits,
+  jamais comme une opinion personnelle de DECIDE sur une personne.
+
+Rien ne change dans les règles : sources lues, deux camps quand il y a désaccord, aucune accusation sans source
+officielle, prudence de l'antenne d'abord (au Burkina : ni armée, ni sécurité, ni accusations).
+
+### 2. Vidéos longues YouTube — Cameroun et Burkina
+
+Décision de Stéphane du 22/12/2026 : 2 vidéos longues de 6 à 10 minutes par jour sur la chaîne YouTube du Cameroun
+et sur celle du Burkina, en plus des Shorts (ramenés à 4 par jour sur YouTube ; TikTok ne change pas). Le format et
+son contrat de production sont en cours de construction : tant que cette section ne dit pas « en production », ne
+produis rien pour les vidéos longues.
+

@@ -94,6 +94,9 @@ lots:
   # Facebook (visuels et Shorts) et X arrêtés le 12/12/2026 à la demande de Stéphane (« on y reviendra peut-être
   # plus tard ») : pour reprendre, remettre facebook, facebook_shorts et x_buffer dans la liste.
   reseaux: [youtube, linkedin_buffer, tiktok_buffer]   # sans accès : ignoré
+  # 22/12/2026 (Stéphane) : 4 Shorts YouTube par jour, matin et soir ensemble, pour laisser au quota de quoi envoyer
+  # les 2 vidéos longues quotidiennes (≈ 1 600 unités par envoi, 10 000 par jour). TikTok reste à 10.
+  max_par_jour: {youtube: 4}
   max_par_lot:
     youtube: 10                # limite d'envoi constatée le 21/10 : 10 vidéos/jour ; au-delà, réessai le lendemain
     facebook_shorts: 10        # 5 actualités + 3 dossiers + réponses, 10 au plus (protocole 2.2)
@@ -260,7 +263,7 @@ antennes:
       reseaux: [youtube_bf, tiktok_buffer]   # YouTube en direct par l'API depuis le 23/11/2026 (projet Google decide-media-burkina-youtube)
       max_par_lot: {youtube_bf: 10, tiktok_buffer: 10}   # Buffer limitait YouTube à 2 posts par jour (refus du 22/11/2026)
       # décision de Stéphane du 24/11/2026 : YouTube Burkina 5 vidéos par jour (matin et soir ensemble), TikTok 10
-      max_par_jour: {youtube_bf: 5, tiktok_buffer: 10}  # TikTok repassé à 10 par jour le 19/12/2026 (Stéphane) après la pause à 3 du 01/12
+      max_par_jour: {youtube_bf: 4, tiktok_buffer: 10}  # YouTube 4 Shorts/jour depuis le 22/12/2026 (place pour 2 vidéos longues) ; TikTok repassé à 10 par jour le 19/12/2026 (Stéphane) après la pause à 3 du 01/12
       rattrapage: {actif: false}
       fuseau_creneaux: Africa/Ouagadougou     # UTC+0 toute l'année (Buffer l'affiche « Abidjan »)
       # mêmes heures locales que le Cameroun, une heure plus tard à Paris
