@@ -44,3 +44,15 @@ et sur celle du Burkina, en plus des Shorts (ramenés à 4 par jour sur YouTube 
 son contrat de production sont en cours de construction : tant que cette section ne dit pas « en production », ne
 produis rien pour les vidéos longues.
 
+**Ligne éditoriale des vidéos longues Cameroun** (Stéphane, 22/12/2026, après l'essai « Mfoundi ») : un éditorial
+qui ne dit pas son nom, même habillage, mêmes couleurs. DECIDE prend le parti de la logique et de la raison, des droits
+de l'homme, de la liberté et de la contestation de l'injustice : pas un média lisse, sans ton ni âme. Concrètement :
+- ouvrir sur un extrait fort (une phrase de la décision, d'un discours, d'une audience), puis la thèse en une phrase ;
+- dérouler une démonstration, texte en main : ce que dit la loi, ce qu'elle ne dit pas, ce qu'en ont fait les acteurs ;
+- donner la parole aux deux camps en extraits, puis trancher sur la logique des faits ;
+- rythme de conversation vif et dense, phrases courtes, questions qui relancent ; voix d'éditorialiste, pas de lecteur ;
+- fin : une question au public, puis « Décide Média. Comprendre pour décider. » prononcé d'un seul souffle.
+Les règles ne bougent pas : chaque fait et chaque citation viennent d'une source lue ; une intention ou une manœuvre
+ne s'affirme pas, elle se déduit à voix haute des faits sourcés (« ça ressemble à une cible ») ; aucune citation
+inventée, même pour une accroche. Noms à bien prononcer : Ndé, Mfoundi.
+
