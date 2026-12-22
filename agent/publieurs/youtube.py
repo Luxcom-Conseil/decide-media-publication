@@ -15,6 +15,7 @@ class YouTube(Publieur):
     nom = "youtube"
     suffixe = ""  # YouTubeBurkina : variables YOUTUBE_…_BURKINA (autre chaîne, autre projet Google Cloud, autre quota)
     variables = ("YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN")
+    chaine_attendue = "UCax2FITjXPaxoHtK_74IQIA"  # DECIDE MEDIA (Cameroun)
 
     def _service(self):
         from google.oauth2.credentials import Credentials
@@ -30,6 +31,20 @@ class YouTube(Publieur):
             scopes=SCOPES,
         )
         return build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+
+    def _controler_chaine(self) -> None:
+        """Le 22/12/2026, une réautorisation du Bénin s'est liée à « Lux Communication » : sans ce contrôle, les vidéos
+        du Bénin seraient parties sur la chaîne perso. Une unité de quota par passage."""
+        if not self.chaine_attendue:
+            return
+        if not hasattr(self, "_cid"):
+            items = self._service().channels().list(part="id,snippet", mine=True).execute().get("items") or []
+            self._cid = items[0]["id"] if items else ""
+            self._cnom = items[0]["snippet"]["title"] if items else "aucune chaîne"
+        if self._cid != self.chaine_attendue:
+            raise ErreurPublication(f"{self.nom} : le jeton est lié à « {self._cnom} », pas à la chaîne attendue : "
+                                    "envoi bloqué, réautorisation nécessaire (scripts/jeton_youtube.py)")
 
     def _lien_abonnement(self) -> str:
         """« Abonne-toi : … » en fin de description (demande de Stéphane du 22/12/2026). Le lien ouvre directement la
@@ -58,6 +73,7 @@ class YouTube(Publieur):
         from googleapiclient.http import MediaFileUpload
 
         self.valider(post)
+        self._controler_chaine()
         video = post.videos[0]
         titre = (post.titre or texte.strip().split("\n")[0])[:100].replace("<", "").replace(">", "")
         corps = {
@@ -100,6 +116,7 @@ class YouTube(Publieur):
 
         from ..scenario import short_en_cache
 
+        self._controler_chaine()
         article = article or {}
         titre = _titre_youtube(article.get("title") or texte.split("\n")[0])
         hashtags = [h.lstrip("#") for h in article.get("hashtags", [])]
@@ -168,6 +185,7 @@ class YouTubeBurkina(YouTube):
     nom = "youtube_bf"
     suffixe = "_BURKINA"
     variables = ("YOUTUBE_CLIENT_ID_BURKINA", "YOUTUBE_CLIENT_SECRET_BURKINA", "YOUTUBE_REFRESH_TOKEN_BURKINA")
+    chaine_attendue = "UCLHFVs51ms-MYFUkb8UYpLw"
 
 
 class YouTubeHistoires(YouTube):
@@ -221,3 +239,4 @@ class YouTubeBenin(YouTube):
     nom = "youtube_bj"
     suffixe = "_BENIN"
     variables = ("YOUTUBE_CLIENT_ID_BENIN", "YOUTUBE_CLIENT_SECRET_BENIN", "YOUTUBE_REFRESH_TOKEN_BENIN")
+    chaine_attendue = "UCA9AQf78WXPAJTSSxGnbutQ"
