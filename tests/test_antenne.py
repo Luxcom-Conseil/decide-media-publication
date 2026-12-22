@@ -112,7 +112,7 @@ def test_meme_voix_et_meme_rythme_pour_toutes_les_antennes(monkeypatch):
         monkeypatch.setenv("DECIDE_ANTENNE", antenne)
         r = _reglages()
         assert r["nom"] == "fr-FR-Chirp3-HD-Schedar" and "gemini" not in r
-        assert r["vif"] == {"vitesse": 1.06, "silence_max": 0.30} and r["active"]
+        assert r["vif"] == {"vitesse": 1.10, "silence_max": 0.15} and r["active"]
 
 
 def test_benin_youtube_seul_son_drive_sa_banque_et_active(cfg):

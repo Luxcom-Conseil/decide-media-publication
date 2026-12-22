@@ -75,7 +75,8 @@ voix:
   vitesse: 1.0                # 0.25 à 2.0
   # Voix et rythme de la vidéo longue « Mfoundi », étendus à toutes les antennes (Stéphane, 22/12/2026) : Chirp Schedar,
   # une prise par phrase, un peu plus vite, silences coupés. Remplace le ton du 20 h (Gemini), qui sert de secours.
-  vif: {vitesse: 1.06, silence_max: 0.30}
+  # Soir du 22/12 : la voix s'arrêtait 0,28 s à chaque point (7 s de vide sur 62). Pauses ramenées à 0,15 s, débit 1,10.
+  vif: {vitesse: 1.10, silence_max: 0.15}
   journal_tv: true            # secours : une seule prise Gemini (même voix Schedar) si Chirp échoue ou atteint son plafond
   modeles_jt: [gemini-3.8-flash-tts, gemini-3.1-flash-tts-preview, gemini-2.5-flash-preview-tts]  # relais si quota épuisé
   plafond_mensuel: 900000     # caractères, marge de 10 % sous la gratuité

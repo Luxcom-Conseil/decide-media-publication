@@ -50,15 +50,15 @@ de l'homme, de la liberté et de la contestation de l'injustice : pas un média 
 - ouvrir sur un extrait fort (une phrase de la décision, d'un discours, d'une audience), puis la thèse en une phrase ;
 - dérouler une démonstration, texte en main : ce que dit la loi, ce qu'elle ne dit pas, ce qu'en ont fait les acteurs ;
 - donner la parole aux deux camps en extraits, puis trancher sur la logique des faits ;
-- rythme de conversation vif et dense, phrases courtes, questions qui relancent ; voix d'éditorialiste, pas de lecteur ;
+- rythme de conversation vif et dense, phrases courtes mais **liées** (règle du rythme, section 7), questions qui relancent ; voix d'éditorialiste, pas de lecteur ;
 - fin : une question au public, puis « Décide Média. Comprendre pour décider. » prononcé d'un seul souffle.
 Les règles ne bougent pas : chaque fait et chaque citation viennent d'une source lue ; une intention ou une manœuvre
 ne s'affirme pas, elle se déduit à voix haute des faits sourcés (« ça ressemble à une cible ») ; aucune citation
 inventée, même pour une accroche. Noms à bien prononcer : Ndé, Mfoundi.
 
 **Modèle validé** (Stéphane, 22/12/2026) : la vidéo « Kamto écarté du Mfoundi : la loi n'a jamais dit ça »
-(https://youtu.be/72UBCPXeZaU, 4 min 30) est le cadre des prochaines vidéos longues :
-- voix Chirp Schedar, vitesse 1,06 (1,0 pour la signature), une prise par segment, silences coupés vers 0,3 s ;
+(https://youtu.be/-bGJEunxYfo, 4 min 38) est le cadre des prochaines vidéos longues :
+- voix Chirp Schedar, vitesse 1,10 (1,0 pour la signature), une prise par segment, silences coupés vers 0,15 s ;
 - extrait d'ouverture de 15 à 20 s, puis le titre ; 2 autres extraits de 13 à 20 s, dont un pour chaque camp ;
 - 6 chapitres courts, la meilleure objection du camp d'en face donnée honnêtement puis démontée par les faits ;
 - « ces mots n'y sont pas » ne s'écrit qu'après une recherche dans le texte entier de la loi ;
@@ -143,3 +143,14 @@ reprendre et commenter ses émissions. Chaîne : https://www.youtube.com/@decryp
   source avant d'être repris. Une attaque contre une personne ne se reprend pas, même citée.
 - L'accord porte sur leurs propres images. Un extrait d'une autre chaîne diffusé dans l'émission n'est pas couvert.
 - Au plus une reprise par jour et par antenne. La prudence du Burkina reste au-dessus de cette règle.
+
+### 7. Le rythme : ne pas casser la voix à chaque point — toutes antennes, à partir du 23/12/2026, sans date de fin
+
+Stéphane, 22/12/2026 : « dans la lecture, la rapidité est sacrifiée à l'autel de la fin des phrases ». La voix s'arrête et
+ralentit à chaque point : dix phrases de quatre mots font dix arrêts.
+- Relie par une virgule les phrases courtes qui portent la même idée. À éviter : « Juillet 2002. Une liste est rejetée. Un
+  seul candidat autochtone. La Cour confirme. » À écrire : « Juillet 2002, une liste est rejetée, elle ne comptait qu'un
+  seul candidat autochtone, et la Cour confirme. »
+- Une idée par phrase, 12 à 28 mots en général. Un point quand l'idée change, pas pour faire de l'effet.
+- Une phrase d'un à trois mots (« Zéro. ») reste possible, une fois ou deux par vidéo, sur le moment le plus fort.
+- La question suivie de sa réponse courte est gardée : elle relance.
