@@ -327,53 +327,38 @@ const Entete: React.FC<{ s: ScriptV3; sansTitre?: boolean }> = ({ s, sansTitre }
 );
 
 // Miniature YouTube (27/11/2026, demande de Stéphane : « les miniatures annoncent clairement le titre de chaque sujet ») :
-// une image fixe à part, plus l'image 15 de la vidéo. Le titre de la vidéo en très gros au centre (chiffres en orange),
-// sur la photo du sujet ; en-tête DECIDE en haut ; antenne Afrique : drapeau et nom du pays au-dessus du titre.
-// Tout le texte tient entre y 430 et 1500, la zone que gardent les grilles de chaîne et la recherche.
+// une image fixe à part. Style adopté par Stéphane le 22/12/2026, le même que scripts/miniature.py : fond blanc, titre épais en
+// minuscules, chiffres surlignés au marqueur, photo du sujet dans un aplat orange ; antenne Afrique : drapeau et nom du pays.
+// Tout le texte tient entre y 300 et 1500, la zone que gardent les grilles de chaîne et la recherche.
 export type MiniatureV3Props = ScriptV3 & { titre_miniature?: string };
+const JAUNE_MARQUEUR = "#FFD21F", ORANGE_VIF = "#FF5A00";
 export const MiniatureV3: React.FC<MiniatureV3Props> = (s) => {
   const titre = (s.titre_miniature || s.titre || "").trim();
   const photo = s.scenes.map((sc) => sc.media).find((m) => m && !m.video && !m.logo && !m.portrait);
   const n = titre.length;
-  const taille = ajusteTaille(titre, n <= 20 ? 200 : n <= 30 ? 160 : n <= 45 ? 130 : n <= 65 ? 106 : 84, 1080 - 2 * G);
+  const taille = ajusteTaille(titre, n <= 20 ? 176 : n <= 30 ? 146 : n <= 45 ? 128 : n <= 65 ? 110 : 92, 1080 - 2 * G);
   return (
-    <AbsoluteFill style={{ backgroundColor: NOIR, fontFamily }}>
-      {photo ? (
-        <AbsoluteFill>
-          <Img src={staticFile(photo.src)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: "scale(1.04)" }} />
-          <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(14,14,14,0.7) 0%, rgba(14,14,14,0) 24%, " +
-            "rgba(14,14,14,0.1) 40%, rgba(14,14,14,0.88) 60%, rgba(14,14,14,0.97) 100%)" }} />
-        </AbsoluteFill>
-      ) : (
-        <>
-          <Fond />
-          <div style={{ position: "absolute", top: 440, left: 290, width: 500, height: 500, borderRadius: 24, overflow: "hidden",
-            border: `6px solid ${ORANGE}`, boxShadow: "0 30px 80px rgba(0,0,0,0.6)" }}>
-            <Img src={staticFile(s.image)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-          </div>
-        </>
-      )}
-      <Entete s={s} sansTitre />
-      <div style={{ position: "absolute", top: 880, bottom: 490, left: G, right: G, display: "flex", flexDirection: "column",
-        justifyContent: "center", alignItems: "center", gap: 28 }}>
-        {s.couverture && (
-          <div style={{ display: "flex", alignItems: "center", gap: 22 }}>
-            {s.couverture.drapeau && <Drapeau src={s.couverture.drapeau} largeur={120} />}
-            <span style={{ fontWeight: 900, fontSize: 54, letterSpacing: 2, color: BLANC, background: ORANGE, padding: "4px 22px",
-              borderRadius: 12 }}>{s.couverture.pays}</span>
-          </div>
-        )}
-        <div style={{ textAlign: "center", fontFamily: anton, fontWeight: 400, textTransform: "uppercase", fontSize: taille, lineHeight: 1.1, color: BLANC,
-          textShadow: "0 6px 28px rgba(0,0,0,0.8)" }}>
+    <AbsoluteFill style={{ backgroundColor: BLANC, fontFamily, flexDirection: "column" }}>
+      <div style={{ position: "absolute", top: 1010, bottom: 0, left: 540, right: 0, background: ORANGE_VIF }} />
+      <div style={{ position: "absolute", top: 290, left: G, right: G, height: 640, display: "flex", flexDirection: "column", justifyContent: "flex-end", gap: 34 }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
+          {s.couverture?.drapeau && <Drapeau src={s.couverture.drapeau} largeur={96} />}
+          <span style={{ fontWeight: 800, fontSize: 42, letterSpacing: -1, color: BLANC, background: ORANGE_VIF, padding: "8px 24px", borderRadius: 12 }}>
+            {s.couverture?.pays || s.rubrique}</span>
+        </div>
+        <div style={{ fontWeight: 900, fontSize: taille, lineHeight: 1.02, letterSpacing: "-0.045em", color: "#0A0A0A" }}>
           {motsCles(titre).map(([m, cle], k) => (
-            <span key={k} style={{ display: "inline-block", margin: `0 ${taille * 0.12}px ${taille * 0.1}px`,
-              background: cle ? ORANGE : "transparent", padding: cle ? "0 16px" : 0, transform: cle ? "rotate(-1.5deg)" : undefined }}>{m}</span>
+            <React.Fragment key={k}><span style={{ display: "inline-block", background: cle ? JAUNE_MARQUEUR : "transparent",
+              padding: cle ? "0 14px" : 0, margin: cle ? "0 -6px" : 0 }}>{m}</span>{" "}</React.Fragment>
           ))}
         </div>
       </div>
-      {/* crédit en haut : en bas, il passait sur le titre */}
-      {photo?.credit && <div style={{ position: "absolute", top: 318, left: G, right: G, fontSize: 19, fontWeight: 600, color: BLANC, opacity: 0.85,
-        textShadow: "0 1px 6px #000" }}>{photo.credit}</div>}
+      <div style={{ position: "absolute", top: 980, bottom: 0, left: 0, right: 70, overflow: "hidden", boxShadow: "0 0 50px rgba(0,0,0,0.35)" }}>
+        <Img src={staticFile(photo ? photo.src : s.image)} style={{ width: "100%", height: "100%", objectFit: "cover",
+          filter: "contrast(1.12) saturate(1.12)" }} />
+        {photo?.credit && <div style={{ position: "absolute", top: 0, left: 0, right: 0, padding: `14px ${G}px 34px`, fontSize: 19, fontWeight: 600,
+          color: BLANC, background: "linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0))" }}>{photo.credit}</div>}
+      </div>
     </AbsoluteFill>
   );
 };

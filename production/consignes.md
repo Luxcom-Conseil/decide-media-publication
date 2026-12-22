@@ -159,10 +159,16 @@ ralentit à chaque point : dix phrases de quatre mots font dix arrêts.
 
 Stéphane, 22/12/2026 : « je veux des miniatures percutantes à chaque fois ». Une miniature se lit en une seconde, en tout petit.
 - Shorts : la miniature reprend le titre. Vise 20 à 45 caractères, avec le chiffre ou le conflit devant : « Gaz : 500 F de trop ».
-- Vidéos longues : `scripts/miniature.py`. 2 à 5 mots énormes, un mot surligné, une seule image réelle en grand, un visage de
-  préférence, dans son contexte (l'audience, la visite, le discours dont parle la vidéo). Relire l'image à 320 pixels de large.
-- La miniature nomme toujours le sujet central, en toutes lettres : une question seule ne suffit pas. Modèle, d'après le retour de
-  Stéphane le 22/12/2026 : « LA RÈGLE A CHANGÉ ? » en énorme, « COMPOSANTES SOCIOLOGIQUES » dans la bande jaune, et la
-  capture du juge à l'audience.
+- Style adopté par Stéphane le 22/12/2026, Shorts et vidéos longues : fond blanc, titre très épais en minuscules, un aplat de
+  couleur vive, les mots importants surlignés au marqueur jaune. Refusé le même jour, « trop arriéré » : capitales étroites, bloc
+  penché, bande jaune, capture brute dans un cadre. La couverture des Shorts applique déjà ce style, rien à faire.
+- Vidéos longues : `scripts/detourer.py` découpe la personne dans une vraie capture (l'audience, la visite, le discours dont parle
+  la vidéo), puis `scripts/miniature.py` dessine : titre de 2 à 5 mots, et une seule preuve tirée de la source, soit la phrase exacte
+  du texte (`--loi`), soit une recherche (`--recherche`). Relire l'image à 320 pixels de large.
+- La preuve est vraie : citation recopiée mot pour mot depuis le texte ouvert, « 0 résultat » seulement après avoir cherché le mot
+  dans tout le document.
+- La miniature nomme toujours le sujet central, en toutes lettres : une question seule ne suffit pas. Modèles : « La règle a
+  changé ? » avec « composantes sociologiques » surligné dans l'article 151 ; « Pas dans la loi ! » avec « Mfoundi : Kamto écarté ».
+- Le nom d'une personne ne se place jamais au-dessus ou à côté du visage d'une autre.
 - Elle ne promet rien que la vidéo ne montre pas. Pas de citation inventée, pas d'accusation, pas de visage hors contexte,
-  pas de photo retouchée d'une personne. Une question reste une question : « La règle a changé ? ».
+  pas de visage retouché (découper et passer en noir et blanc, oui). Une question reste une question : « La règle a changé ? ».

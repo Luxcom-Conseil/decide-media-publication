@@ -1,64 +1,86 @@
-"""Miniature YouTube 1280x720 percutante : une image réelle en grand, 2 à 5 mots énormes, un mot surligné.
+"""Miniature YouTube 1280x720 (style adopté par Stéphane le 22/12/2026) : sujet découpé en noir et blanc, aplat de couleur,
+titre épais en minuscules, une preuve tirée de la source.
 
-python scripts/miniature.py --image F.jpg --lignes "LA RÈGLE" "A" "*CHANGÉ ?*" --tampon "24 ANS DE DÉCISIONS" --sortie F.jpg [--cadre x,y,l,h]
---cadre : partie de l'image à garder (pixels), pour écarter un bandeau de chaîne. *mot* = surligné en orange.
+python scripts/miniature.py --sujet DECOUPE.png --lignes "La règle" "a changé ?" --couleur orange --sortie F.jpg
+    --loi "…tenir compte des différentes|*composantes sociologiques*|de la circonscription concernée."
+ ou --recherche "variable d'ajustement" --resultat "0 résultat"   [--nomme "Mfoundi : Kamto écarté"]
+--sujet : PNG à fond transparent (scripts/detourer.py). *mots* = surlignés au marqueur ; | = à la ligne.
+Une citation se recopie mot pour mot ; « 0 résultat » seulement après une vraie recherche dans le texte.
 """
 import argparse
+import html
+import os
+import re
+import shutil
+import subprocess
+import tempfile
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
+from PIL import Image
 
 RACINE = Path(__file__).resolve().parent.parent
-O, N, W, H = (255, 106, 0), (13, 12, 11), 1280, 720
+COULEURS = {"orange": "#ff5a00", "vert": "#0b7a45", "bleu": "#1746d1", "rouge": "#d3202a"}
+CSS = """@font-face{font-family:M;src:url(%s);font-weight:100 900}
+*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;background:#fff;font-family:M;color:#0a0a0a}
+.a{position:absolute;white-space:nowrap}
+.t{left:52px;top:52px;font-weight:900;letter-spacing:-.045em;line-height:.92;font-size:152px}
+.p{left:56px;bottom:52px;width:690px}
+.s{position:absolute;width:905px;left:606px;bottom:-6px;filter:grayscale(1) contrast(1.22) brightness(1.08) drop-shadow(5px 0 0 #fff) drop-shadow(-5px 0 0 #fff) drop-shadow(0 -5px 0 #fff) drop-shadow(0 18px 30px #0006)}
+.l{font:500 47px/1.36 Georgia,serif;letter-spacing:-.01em;color:#8b8b8b;margin-bottom:78px}
+mark{color:#0a0a0a;font-weight:700;background:linear-gradient(100deg,#ffd21f00 0,#ffd21f 2%%,#ffd21f 98%%,#ffd21f00);padding:.02em .16em;margin:0 -.16em}
+.r{display:flex;align-items:center;gap:14px;width:660px;height:96px;border:4px solid #0a0a0a;border-radius:48px;padding:0 26px;font-weight:700;font-size:46px;letter-spacing:-.03em}
+.z{font-weight:900;font-size:68px;letter-spacing:-.045em;line-height:1;color:#d92500;margin-top:20px}
+.n{font-weight:800;font-size:44px;letter-spacing:-.03em;line-height:1;margin-top:26px}"""
+LOUPE = ('<svg width=42 height=42 viewBox="0 0 42 42" fill=none stroke=#0a0a0a stroke-width=6 stroke-linecap=round>'
+         '<circle cx=17 cy=17 r=13 /><path d="M27 27L38 38"/></svg>')
+AJUSTE = """<script>document.fonts.load("900 50px M").then(()=>{const f=(e,l)=>{let t=parseFloat(getComputedStyle(e).fontSize);
+while(e.scrollWidth>l&&t>20)e.style.fontSize=(t-=2)+"px"};f(document.querySelector(".t"),745);
+document.querySelectorAll(".l,.n").forEach(e=>{e.style.width="max-content";let t=parseFloat(getComputedStyle(e).fontSize);while(e.offsetWidth>672&&t>20)e.style.fontSize=(t-=1)+"px"});
+const q=document.querySelector(".q");if(q){let t=46;while(q.offsetWidth>550&&t>20)q.style.fontSize=(t-=1)+"px"}})</script>"""
 
 
-def police(taille: int) -> ImageFont.FreeTypeFont:
-    f = next(p for p in RACINE.glob("**/Anton-Regular.ttf") if "node_modules" not in p.parts)
-    return ImageFont.truetype(str(f), taille)
+def navigateur() -> str:
+    for c in (os.environ.get("NAVIGATEUR"), shutil.which("google-chrome"), shutil.which("chromium"),
+              r"C:\Program Files\Google\Chrome\Application\chrome.exe", r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"):
+        if c and Path(c).exists():
+            return c
+    raise RuntimeError("aucun navigateur pour dessiner la miniature : renseigne NAVIGATEUR")
 
 
-def miniature(image: str, lignes: list[str], tampon: str, sortie: str, cadre: str = "") -> None:
-    assert 1 <= len(lignes) <= 3 and sum(len(x.strip("*").split()) for x in lignes) <= 5, "2 à 5 mots, 3 lignes au plus"
-    src = Image.open(image).convert("RGB")
-    if cadre:
-        x, y, l, h = map(int, cadre.split(","))
-        src = src.crop((x, y, x + l, y + h))
-    droite = ImageOps.fit(src, (740, H), Image.LANCZOS)
-    droite = ImageEnhance.Contrast(ImageEnhance.Color(droite).enhance(1.15)).enhance(1.18).filter(ImageFilter.UnsharpMask(3, 90, 2))
-    im = Image.new("RGB", (W, H), N)
-    masque = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(masque).polygon([(690, 0), (W, 0), (W, H), (560, H)], fill=255)
-    fond = Image.new("RGB", (W, H), N)
-    fond.paste(droite, (W - 740, 0))
-    im.paste(fond, (0, 0), masque)
-    d = ImageDraw.Draw(im)
-    d.polygon([(690, 0), (706, 0), (576, H), (560, H)], fill=O)
-    zone = (H - 60 - (130 if tampon else 0)) // len(lignes)
-    for i, brut in enumerate(lignes):
-        fort, mot = brut.startswith("*"), brut.strip("*")
-        taille = int(zone / 1.12)
-        while d.textlength(mot, font=police(taille)) > 660 or taille > 250:
-            taille -= 4
-        f, y = police(taille), 30 + i * zone
-        g, h, dr, b = d.textbbox((50, y), mot, font=f)
-        if fort:
-            d.polygon([(g - 22, h - 4), (dr + 22, h - 14), (dr + 16, b + 16), (g - 16, b + 22)], fill=O)
-        d.text((50, y), mot, font=f, fill="white", stroke_width=0 if fort else 7, stroke_fill=N)
-    if tampon:
-        f = police(62)
-        g, h, dr, b = d.textbbox((60, 606), tampon, font=f)
-        d.rectangle((0, h - 18, dr + 30, b + 18), fill=(255, 214, 0))
-        d.text((60, 606), tampon, font=f, fill=N)
-    im.save(sortie, quality=93)
+def page(sujet: str, lignes: list[str], couleur: str, loi: str = "", recherche: str = "", resultat: str = "", nomme: str = "") -> str:
+    assert 1 <= len(lignes) <= 2 and 2 <= len(re.findall(r"[^\W_]+(?:['’][^\W_]+)?", " ".join(lignes))) <= 5, "2 à 5 mots, 2 lignes au plus"
+    assert bool(loi) != bool(recherche), "une preuve et une seule : --loi ou --recherche"
+    e = html.escape
+    police = RACINE / "scripts/polices/Montserrat-wght.ttf"
+    if loi:
+        preuve = '<div class=l>' + re.sub(r"\*(.+?)\*", r"<mark>\1</mark>", e(loi)).replace("|", "<br>") + "</div>"
+    else:
+        preuve = f'<div class=r>{LOUPE}<span class=q>{e(recherche)}</span></div><div class=z>{e(resultat or "0 résultat")}</div>'
+    if nomme:
+        preuve += f"<div class=n>{e(nomme)}</div>"
+    return (f'<meta charset=utf-8><style>{CSS % police.as_uri()}</style><body><div style="position:absolute;left:818px;top:0;width:470px;height:720px;'
+            f'background:{COULEURS.get(couleur, couleur)}"></div><div class="a p">{preuve}</div><img class=s src="{Path(sujet).resolve().as_uri()}">'
+            f'<div class="a t">{"<br>".join(map(e, lignes))}</div>{AJUSTE}')
+
+
+def miniature(sortie: str, **k) -> None:
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
+        f, png = Path(d) / "m.html", Path(d) / "m.png"
+        f.write_text(page(**k), encoding="utf-8")
+        subprocess.run([navigateur(), "--headless=new", "--disable-gpu", "--hide-scrollbars", "--allow-file-access-from-files",
+                        f"--user-data-dir={Path(d) / 'p'}", "--window-size=1400,900", "--virtual-time-budget=3000",
+                        f"--screenshot={png}", f.as_uri()], capture_output=True, timeout=60)
+        im = Image.open(png).convert("RGB").crop((0, 0, 1280, 720))
+        im.save(sortie, quality=94)
     assert Path(sortie).stat().st_size < 2_000_000
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    for a in ("image", "sortie"):
-        p.add_argument("--" + a, required=True)
+    p.add_argument("--sujet", required=True)
+    p.add_argument("--sortie", required=True)
     p.add_argument("--lignes", nargs="+", required=True)
-    p.add_argument("--tampon", default="")
-    p.add_argument("--cadre", default="")
-    a = p.parse_args()
-    miniature(a.image, a.lignes, a.tampon, a.sortie, a.cadre)
+    p.add_argument("--couleur", default="orange")
+    for a in ("loi", "recherche", "resultat", "nomme"):
+        p.add_argument("--" + a, default="")
+    miniature(**vars(p.parse_args()))
