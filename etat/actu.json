@@ -193,7 +193,15 @@
   "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.franceinfo.fr/environnement/energie/gaz-les-stocks-francais-au-plus-bas-descendent-a-un-record-historique-faut-il-s-inquieter_8338724.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.franceinfo.fr/faits-divers/police/deux-jeunes-mis-en-examen-pour-un-projet-d-attentat-visant-notamment-des-personnalites-de-lfi_8338326.html#xtor=RSS-3-%5Bfaits-divers%5D",
-  "https://www.20minutes.fr/politique/4271468-20261221-budget-2027-pourquoi-droite-gauche-parlementaires-saisissent-conseil-constitutionnel?at_medium=display&at_campaign=149"
+  "https://www.20minutes.fr/politique/4271468-20261221-budget-2027-pourquoi-droite-gauche-parlementaires-saisissent-conseil-constitutionnel?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/economie/medias/des-salaries-pleurent-dans-les-couloirs-les-personnels-de-la-rts-denoncent-une-destruction-brutale-du-media-de-service-public-suisse-apres-l-annonce-d-une-refonte-des-programmes-de-la-radio_8340539.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/votre-argent/une-mesure-de-bon-sens-on-vous-explique-pourquoi-il-est-recommande-de-garder-un-peu-d-argent-liquide-chez-soi-pas-seulement-face-aux-cyberattaques_8340020.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.lefigaro.fr/secteur/high-tech/ombre-de-la-coree-du-nord-ia-les-vols-de-cryptomonnaies-ont-atteint-des-records-en-2026-20261222",
+  "https://www.franceinfo.fr/environnement/energie/prix-de-l-electricite-a-qui-l-offre-tempo-est-elle-adaptee_8340119.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.20minutes.fr/economie/4271415-20261221-budget-2027-allez-devoir-payer-impots-supplementaires-rupture-conventionnelle-signee-2025?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/monde/grece/tout-ce-que-j-ai-pu-prendre-c-est-une-photo-et-une-valise-en-grece-l-expulsion-d-une-femme-de-91-ans-suscite-une-vague-d-emotion_8340617.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/on-peut-nous-trouver-partout-que-deviennent-les-donnees-volees-lors-de-cyberattaques_8340065.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
+  "https://www.20minutes.fr/societe/4271493-20261221-france-travail-syndicats-inquiets-900-suppressions-postes-annoncees-2027?at_medium=display&at_campaign=149"
  ],
  "journal": [
   {
@@ -1553,6 +1561,62 @@
    "code": "2c",
    "nom": "actu-2026-12-22-7-2c",
    "url": "https://www.20minutes.fr/politique/4271468-20261221-budget-2027-pourquoi-droite-gauche-parlementaires-saisissent-conseil-constitutionnel?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-23",
+   "creneau": 0,
+   "code": "1b",
+   "nom": "actu-2026-12-23-0-1b",
+   "url": "https://www.franceinfo.fr/economie/medias/des-salaries-pleurent-dans-les-couloirs-les-personnels-de-la-rts-denoncent-une-destruction-brutale-du-media-de-service-public-suisse-apres-l-annonce-d-une-refonte-des-programmes-de-la-radio_8340539.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-23",
+   "creneau": 1,
+   "code": "1c",
+   "nom": "actu-2026-12-23-1-1c",
+   "url": "https://www.franceinfo.fr/economie/votre-argent/une-mesure-de-bon-sens-on-vous-explique-pourquoi-il-est-recommande-de-garder-un-peu-d-argent-liquide-chez-soi-pas-seulement-face-aux-cyberattaques_8340020.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-23",
+   "creneau": 2,
+   "code": "6c",
+   "nom": "actu-2026-12-23-2-6c",
+   "url": "https://www.lefigaro.fr/secteur/high-tech/ombre-de-la-coree-du-nord-ia-les-vols-de-cryptomonnaies-ont-atteint-des-records-en-2026-20261222"
+  },
+  {
+   "jour": "2026-12-23",
+   "creneau": 3,
+   "code": "5a",
+   "nom": "actu-2026-12-23-3-5a",
+   "url": "https://www.franceinfo.fr/environnement/energie/prix-de-l-electricite-a-qui-l-offre-tempo-est-elle-adaptee_8340119.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-23",
+   "creneau": 4,
+   "code": "2b",
+   "nom": "actu-2026-12-23-4-2b",
+   "url": "https://www.20minutes.fr/economie/4271415-20261221-budget-2027-allez-devoir-payer-impots-supplementaires-rupture-conventionnelle-signee-2025?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-23",
+   "creneau": 5,
+   "code": "3b",
+   "nom": "actu-2026-12-23-5-3b",
+   "url": "https://www.franceinfo.fr/monde/grece/tout-ce-que-j-ai-pu-prendre-c-est-une-photo-et-une-valise-en-grece-l-expulsion-d-une-femme-de-91-ans-suscite-une-vague-d-emotion_8340617.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-23",
+   "creneau": 6,
+   "code": "4c",
+   "nom": "actu-2026-12-23-6-4c",
+   "url": "https://www.franceinfo.fr/economie/on-peut-nous-trouver-partout-que-deviennent-les-donnees-volees-lors-de-cyberattaques_8340065.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D"
+  },
+  {
+   "jour": "2026-12-23",
+   "creneau": 7,
+   "code": "2a",
+   "nom": "actu-2026-12-23-7-2a",
+   "url": "https://www.20minutes.fr/societe/4271493-20261221-france-travail-syndicats-inquiets-900-suppressions-postes-annoncees-2027?at_medium=display&at_campaign=149"
   }
  ],
  "programmes": [
@@ -2803,6 +2867,27 @@
    "reseau": "youtube",
    "youtube": "vwEiMoCguHo",
    "heure": "2026-12-22T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-23",
+   "nom": "actu-2026-12-23-1-1c",
+   "reseau": "youtube",
+   "youtube": "YBKGnJBmg6Q",
+   "heure": "2026-12-23T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-23",
+   "nom": "actu-2026-12-23-4-2b",
+   "reseau": "youtube",
+   "youtube": "-J3IeRpEyXg",
+   "heure": "2026-12-23T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-23",
+   "nom": "actu-2026-12-23-6-4c",
+   "reseau": "youtube",
+   "youtube": "6uXhSOvkoMk",
+   "heure": "2026-12-23T19:30:00+01:00"
   }
  ]
 }
