@@ -255,7 +255,7 @@ const enMots = (m: string) => {
   if (!/^\d+$/.test(n)) return m;
   if (n.length > 9 && /000000000$/.test(n)) return `${Number(n.slice(0, -9)).toLocaleString("fr-FR")} milliard${n.length > 10 || n[0] !== "1" ? "s" : ""}`;
   if (n.length > 6 && /000000$/.test(n)) return `${Number(n.slice(0, -6)).toLocaleString("fr-FR")} million${n.length > 7 || n[0] !== "1" ? "s" : ""}`;
-  return m;
+  return n.replace(/\B(?=(\d{3})+$)/g, "\u00a0"); // « 250000 » se lit « 250 000 » (Short d'essai du 22/12/2026)
 };
 const montant = (m?: string) => enMots(sansUnite(m));
 const largeurTexte = (t: string) => [...t].reduce((n, c) => n + (/\s/.test(c) ? 0.3 : /[A-Z0-9]/.test(c) ? 0.74 : 0.62), 0);

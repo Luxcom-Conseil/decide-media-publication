@@ -64,6 +64,11 @@ inventée, même pour une accroche. Noms à bien prononcer : Ndé, Mfoundi.
 - « ces mots n'y sont pas » ne s'écrit qu'après une recherche dans le texte entier de la loi ;
 - description : chapitres minutés, toutes les sources lues, crédits des images, « Voix de synthèse ».
 
+**Sujets des vidéos longues Cameroun** (Stéphane, 22/12/2026) : ceux qui ouvrent un débat politique, économique, juridique,
+stratégique ou géostratégique, ou qui donnent du relief à un débat en cours. Aller plus loin que l'actualité : ce que les
+juges ont déjà décidé, ce que disent les juristes (les deux écoles), comment font des pays comparables. Le précédent qui
+gêne notre thèse se dit en premier, puis se discute.
+
 ### 3. Le ton DECIDE — toutes antennes, à partir du 23/12/2026, sans date de fin
 
 Décision de Stéphane du 22/12/2026 : les publications paraissaient fades. Le ton de la vidéo « Mfoundi » vaut pour tous
@@ -114,3 +119,27 @@ une case à remplir.
 - Le temps manque : retire l'article du lot et dis-le dans `excluded`. Un lot de 6 articles relus part ; un lot de 10
   articles non relus ne part pas. N'écris jamais qu'une recherche a été faite si elle ne l'a pas été.
 - Une commande refusée par le contrôle des permissions ne se contourne pas : corrige ce que le manifeste affirme à tort.
+
+### 5. La position de chaque personne citée se relit à la source — toutes antennes, à partir du 23/12/2026
+
+Le 22/12/2026, une vidéo longue prêtait à un ministre l'opinion qu'il combattait : il résumait la décision avec ironie, et
+un article ne citait que cette phrase. Corrigé avant publication, une heure avant l'heure prévue.
+- Avant d'écrire « X défend », « X assume » ou « X critique », lis la déclaration entière, ou deux sources qui
+  concordent sur le **camp** de la personne, pas seulement sur la phrase.
+- Une formule ironique, une question ou une caricature ne se cite jamais comme l'avis de celui qui la prononce.
+- Un doute sur le camp : retire la citation.
+
+### 6. Média partenaire : Décrypter l'Afrique — toutes antennes, à partir du 23/12/2026, sans date de fin
+
+Décision de Stéphane du 22/12/2026 : « Décrypter l'Afrique », avec Théophile Kouamouo, est un média partenaire. DECIDE peut
+reprendre et commenter ses émissions. Chaîne : https://www.youtube.com/@decrypterlafrique
+- **Toujours citer** : dit dans la voix (« Nos confrères de Décrypter l'Afrique »), écrit à l'écran sur l'extrait, et dans
+  la description avec le titre de l'émission et son lien exact.
+- **Toujours inviter à s'y abonner**, une phrase dans la voix et le lien de la chaîne dans la description.
+- Nommer la personne qui parle vraiment dans l'émission : ce n'est pas toujours Théophile Kouamouo.
+- Ne commenter qu'une émission lue ou écoutée en entier (sous-titres compris). Impossible de la lire : autre sujet.
+- DECIDE **apporte** quelque chose : un texte de loi, un chiffre, une objection. Pas de simple résumé.
+- Un propos d'invité est une opinion, attribuée à son auteur. Un fait entendu dans l'émission se vérifie à une autre
+  source avant d'être repris. Une attaque contre une personne ne se reprend pas, même citée.
+- L'accord porte sur leurs propres images. Un extrait d'une autre chaîne diffusé dans l'émission n'est pas couvert.
+- Au plus une reprise par jour et par antenne. La prudence du Burkina reste au-dessus de cette règle.
