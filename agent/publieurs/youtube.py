@@ -31,6 +31,18 @@ class YouTube(Publieur):
         )
         return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
+    def _lien_abonnement(self) -> str:
+        """« Abonne-toi : … » en fin de description (demande de Stéphane du 22/12/2026). Le lien ouvre directement la
+        fenêtre d'abonnement de la chaîne (?sub_confirmation=1). Une unité de quota, une fois par passage ; en cas
+        d'échec, rien n'est ajouté et l'envoi continue."""
+        if not hasattr(self, "_abo"):
+            try:
+                cid = self._service().channels().list(part="id", mine=True).execute()["items"][0]["id"]
+                self._abo = f"\n\n🔔 Abonne-toi : https://www.youtube.com/channel/{cid}?sub_confirmation=1"
+            except Exception:
+                self._abo = ""
+        return self._abo
+
     def verifier(self) -> str:
         items = self._service().channels().list(part="snippet", mine=True).execute().get("items", [])
         if not items:
@@ -51,7 +63,7 @@ class YouTube(Publieur):
         corps = {
             "snippet": {
                 "title": titre,
-                "description": texte[:5000].replace("<", "").replace(">", ""),
+                "description": (texte[:4800] + self._lien_abonnement()).replace("<", "").replace(">", ""),
                 "tags": post.tags[:30],
                 "categoryId": str(self.cfg["youtube"]["categorie"]),
                 "defaultLanguage": "fr",
@@ -91,7 +103,7 @@ class YouTube(Publieur):
         article = article or {}
         titre = _titre_youtube(article.get("title") or texte.split("\n")[0])
         hashtags = [h.lstrip("#") for h in article.get("hashtags", [])]
-        description = (texte + "\n\n#Shorts").replace("<", "").replace(">", "")[:5000]
+        description = (texte[:4800] + self._lien_abonnement() + "\n\n#Shorts").replace("<", "").replace(">", "")
         # motion design explicatif (Remotion), sans voix, avec mélodie de fond à 10 % ; gardé pour X et LinkedIn
         video = short_en_cache({**article, "title": article.get("title") or titre}, image)
         corps = {
