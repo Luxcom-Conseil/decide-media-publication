@@ -161,6 +161,8 @@ Stéphane, 22/12/2026 : « je veux des miniatures percutantes à chaque fois ».
 - Shorts : la miniature reprend le titre. Vise 20 à 45 caractères, avec le chiffre ou le conflit devant : « Gaz : 500 F de trop ».
 - Vidéos longues : `scripts/miniature.py`. 2 à 5 mots énormes, un mot surligné, une seule image réelle en grand, un visage de
   préférence, dans son contexte (l'audience, la visite, le discours dont parle la vidéo). Relire l'image à 320 pixels de large.
-- La miniature dit autre chose que le titre YouTube et le complète.
+- La miniature nomme toujours le sujet central, en toutes lettres : une question seule ne suffit pas. Modèle validé par
+  Stéphane le 22/12/2026 : « LA RÈGLE A CHANGÉ ? » en énorme, « COMPOSANTES SOCIOLOGIQUES » dans la bande jaune, et la
+  capture du juge à l'audience.
 - Elle ne promet rien que la vidéo ne montre pas. Pas de citation inventée, pas d'accusation, pas de visage hors contexte,
   pas de photo retouchée d'une personne. Une question reste une question : « La règle a changé ? ».
