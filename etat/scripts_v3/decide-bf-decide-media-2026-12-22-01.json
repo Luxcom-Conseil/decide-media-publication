@@ -1,0 +1,221 @@
+{
+  "accroches": [
+    "25 centres médicaux communaux sont en construction au Burkina Faso.",
+    "L'Initiative présidentielle pour la santé prévoit 55 centres médicaux communaux.",
+    "Une dizaine de centres sur 55 sont achevés et équipés."
+  ],
+  "titre": "Santé : 25 centres en chantier",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Burkina Faso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "25 *centres* en chantier",
+      "dit": "25 centres médicaux communaux sont en construction au Burkina Faso selon le gouvernement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 janvier 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Lancé le 31 *janvier 2025*",
+      "dit": "Le programme de l'Initiative présidentielle pour la santé a été lancé le 31 janvier 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Prévoyant *55* centres médicaux",
+      "dit": "Ce projet prévoit au total 55 centres médicaux communaux pour rapprocher les soins des habitants."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "20 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *dizaine* de centres achevés",
+      "dit": "À la date du 20 décembre 2026, une dizaine de ces structures sont achevées et équipées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *bâtiments* à un étage",
+      "dit": "Dans plusieurs communes, les anciens bâtiments laissent place à des constructions à un étage."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un bloc *opératoire* inclus",
+      "dit": "Chaque centre comprend notamment un bloc opératoire, un service d'urgence et un laboratoire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Banque de *sang* et pharmacie",
+      "dit": "Les infrastructures intègrent aussi une banque de sang, un service d'imagerie et une pharmacie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "30",
+        "apres": "7",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*7* salles d'hospitalisation",
+      "dit": "Le plan architectural intègre 7 salles d'hospitalisation offrant un total de 30 lits."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "9 juin 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Visite du *9 juin*",
+      "dit": "Lors d'une visite sur quatre sites du Kadiogo le 9 juin 2026, les chantiers avançaient déjà."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "70",
+        "apres": "75",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Jusqu'à *75 %* de réalisation",
+      "dit": "Le taux de réalisation de ces travaux a été évalué entre 70 et 75 % selon Wakat Séra."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Bassinko",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Quatre *sites* contrôlés",
+      "dit": "Cette évaluation concernait les sites de Bassinko, Pabré, Gampèla et Nagrin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun *coût* total communiqué",
+      "dit": "Le texte du Service d'information du gouvernement ne donne ni le coût total ni la date de fin."
+    }
+  ]
+}

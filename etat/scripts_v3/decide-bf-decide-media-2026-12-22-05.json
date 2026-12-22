@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "La Ligue des consommateurs a enregistré plus de 700 plaintes en 2026.",
+    "95 % des plaintes des consommateurs ont connu une issue favorable.",
+    "Deux nouvelles sections de la Ligue des consommateurs seront créées en 2027."
+  ],
+  "titre": "Plus de 700 plaintes en 2026",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Plus de 700 *plaintes* enregistrées",
+      "dit": "La Ligue des consommateurs a enregistré plus de 700 plaintes en 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Communiqué à *Ouagadougou*",
+      "dit": "Ces chiffres officiels ont été rendus publics ce 21 décembre par la structure basée à Ouagadougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*95 %* des plaintes résolues",
+      "dit": "Selon les données de la Ligue, 95 % de ces réclamations ont connu une issue favorable pour le client."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les dossiers *en attente*",
+      "dit": "Une petite partie, soit 5 % des dossiers, reste encore en attente d'une solution de règlement final."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Litiges dans la *téléphonie*",
+      "dit": "Ces litiges encore en cours concernent majoritairement les services liés à la téléphonie mobile."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prix *abusifs* sur les motos",
+      "dit": "La Ligue des consommateurs alerte aussi sur des prix qu'elle juge abusifs pour la vente de motocyclettes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Recueillies dans les *provinces*",
+      "dit": "Les dossiers ont été recueillis par le siège national ainsi que dans ses nombreuses antennes provinciales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Collecte via des *plateformes*",
+      "dit": "Des plateformes numériques ont également permis de centraliser ces centaines de requêtes des citoyens."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Renforcement des *sections* en 2027",
+      "dit": "Pour l'année 2027, la Ligue prévoit de renforcer l'autonomie et l'intervention de ses 45 sections provinciales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Création de *deux nouvelles* sections",
+      "dit": "Deux nouvelles unités locales seront créées pour tenir compte du tout nouveau découpage territorial du pays."
+    }
+  ]
+}

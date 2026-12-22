@@ -1,0 +1,154 @@
+{
+  "accroches": [
+    "88 100 000 euros ont été octroyés au Burkina Faso par l'IDA.",
+    "Un crédit de 57 789 811 700 FCFA a été adopté au Burkina Faso.",
+    "Le Burkina Faso a adopté un accord de crédit de 88,1 millions d'euros."
+  ],
+  "titre": "Crédit de 88,1 millions d'euros",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Burkina Faso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "88 100 000 euros pour le *Burkina Faso*",
+      "dit": "88 100 000 euros ont été octroyés au Burkina Faso par l'IDA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "57 789 811 700",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Soit 57 789 811 700 *FCFA*",
+      "dit": "Cela représente 57 789 811 700 FCFA selon le gouvernement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "17 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Adopté le 17 décembre *2026*",
+      "dit": "Le Conseil des ministres a adopté cette ordonnance le 17 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "25 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Signé le 25 novembre *2026*",
+      "dit": "L'accord a été signé le 25 novembre 2026 entre l'État et l'IDA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un financement pour le *PUDTR*",
+      "dit": "Il s'agit du deuxième financement additionnel du Projet d'urgence de développement territorial."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Six régions *concernées*",
+      "dit": "Le projet se concentre notamment dans les régions de Nakambé, Nando et Goulmou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Sirba, Sourou et *Bankui*",
+      "dit": "Les zones de Sirba, Sourou et Bankui sont aussi concernées par ces investissements."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "3 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une durée de trois *ans*",
+      "dit": "La durée de mise en œuvre est fixée à trois ans à compter de sa mise en vigueur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Améliorer l'accès aux *services*",
+      "dit": "Le projet vise à améliorer l'accès des communautés aux services sociaux et aux infrastructures."
+    }
+  ]
+}

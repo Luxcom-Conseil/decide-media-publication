@@ -1,0 +1,174 @@
+{
+  "accroches": [
+    "98 animaux déclarés sains à l'abattoir de Ouagadougou.",
+    "Un cas de charbon bactéridien détecté à l'abattoir.",
+    "Toutes les carcasses présentes sur le site ont été détruites."
+  ],
+  "titre": "Abattoir : 98 animaux déclarés sains",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "98 animaux déclarés *sains*",
+      "dit": "98 animaux déclarés sains après un cas de charbon bactéridien à l'abattoir de Ouagadougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un cas *confirmé*",
+      "dit": "Un cas de charbon bactéridien a été confirmé sur une seule carcasse de bovin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Annonce du *ministère*",
+      "dit": "L'annonce a été faite par le ministère de l'Agriculture dans un communiqué publié le 20 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Carasses *détruites*",
+      "dit": "Par précaution, toutes les carcasses présentes sur le site ont été détruites par les services."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Animaux en *quarantaine*",
+      "dit": "Les 98 animaux vivants du parc de stabulation ont été mis en quarantaine pour des examens."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Analyses de *laboratoire*",
+      "dit": "Des prélèvements et des analyses de laboratoire ont été réalisés sur ces animaux vivants."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *trace*",
+      "dit": "Aucune trace de la bactérie responsable n'a été détectée dans les échantillons examinés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Abattoir sous *scellés*",
+      "dit": "Par précaution, l'abattoir demeure sous scellés pendant que les équipes désinfectent les lieux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Respect des *prescriptions*",
+      "dit": "Le ministère invite les acteurs de la filière bétail au strict respect des prescriptions sanitaires."
+    }
+  ]
+}

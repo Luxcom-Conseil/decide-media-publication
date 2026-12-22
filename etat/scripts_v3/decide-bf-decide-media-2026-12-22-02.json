@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "30 à 50 milliards de francs CFA sont injectés chaque année dans l'agriculture au Burkina.",
+    "Le réseau des Caisses populaires finance le secteur agricole avec 30 à 50 milliards de francs CFA.",
+    "Entre 30 et 50 milliards de francs CFA soutiennent l'agriculture burkinabè chaque année."
+  ],
+  "titre": "Crédit agricole au Burkina",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "30 à 50 *milliards* pour l'agriculture",
+      "dit": "30 à 50 milliards de francs CFA sont injectés chaque année dans l'agriculture au Burkina."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un *financement* de la production au commerce",
+      "dit": "Ce financement couvre toute la chaîne agricole, de la production à la commercialisation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "21 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un chiffre publié par le journal *Sidwaya*",
+      "dit": "Selon Sidwaya ce 21 décembre 2026, l'information vient de Romain Tougma, directeur crédits de la FCPB."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La filière *coton* reçoit 4 milliards",
+      "dit": "La filière coton reçoit à elle seule 4 milliards de francs CFA par an de ce même réseau."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "40 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de 40 ans de *présence*",
+      "dit": "Le réseau affirme financer le secteur agricole depuis plus de 40 ans dans le pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "10 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un crédit pour acheter un *tracteur*",
+      "dit": "Un producteur de semences témoigne avoir acheté un tracteur à 9 millions grâce à un crédit de 10 millions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "100 000",
+        "apres": "10 000 000",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *prêts* annuels qui augmentent",
+      "dit": "Un producteur de tomates est ainsi passé de prêts annuels de 100 000 francs à 10 millions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "15 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des crédits jusqu'à 15 *millions*",
+      "dit": "De son côté, une vendeuse de poisson a débuté avec 2 000 francs et obtient aujourd'hui 15 millions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des taux adaptés à *l'agriculture*",
+      "dit": "L'article ne précise ni les taux ni le nombre de caisses, mais indique que les tarifs sont adaptés."
+    }
+  ]
+}

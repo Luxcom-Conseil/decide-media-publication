@@ -1,0 +1,164 @@
+{
+  "accroches": [
+    "Des perturbations d'eau touchent Ouagadougou ce mardi 22 décembre 2026.",
+    "L'ONEA annonce des coupures d'eau dans plusieurs villes ce mardi.",
+    "Une intervention technique perturbe la distribution d'eau ce mardi."
+  ],
+  "titre": "Eau : perturbation à Ouagadougou",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Des *perturbations* d'eau à Ouagadougou ce mardi.",
+      "dit": "Des perturbations d'eau touchent Ouagadougou ce mardi 22 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les villes de Ziniaré et *Pabré* touchées.",
+      "dit": "Les villes de Ziniaré et Pabré sont également concernées par ces perturbations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *intervention* technique programmée par l'ONEA.",
+      "dit": "La cause est une intervention technique programmée sur les installations de la station de Ziga."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "23 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Retour à la normale ce *mercredi*.",
+      "dit": "Un retour progressif à la normale est annoncé au cours de la journée du mercredi 23 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Constituer des *réserves* d'eau dès maintenant.",
+      "dit": "L'ONEA invite les usagers concernés à constituer des réserves d'eau."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *excuses* présentées pour les désagréments.",
+      "dit": "L'entreprise présente ses excuses pour les désagréments causés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun *horaire* précis communiqué pour l'instant.",
+      "dit": "Le communiqué ne donne aucun horaire précis pour ces coupures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *liste* des quartiers non précisée.",
+      "dit": "La liste exacte des quartiers touchés n'a pas non plus été communiquée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "20 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un communiqué publié le 20 *décembre*.",
+      "dit": "Ces informations ont été publiées dans un communiqué officiel le 20 décembre."
+    }
+  ]
+}
