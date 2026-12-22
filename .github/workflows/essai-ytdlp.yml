@@ -1,0 +1,25 @@
+name: Essai yt-dlp (sources vidéo)
+
+# 22/12/2026 : vérifie que les serveurs GitHub peuvent récupérer un extrait de vidéo officielle (vidéos longues).
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Vidéo à essayer"
+        default: "https://www.youtube.com/watch?v=tkA5eF33EJo"
+
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - run: pip install -q -U yt-dlp && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Métadonnées
+        run: yt-dlp --skip-download --print "%(title)s | %(uploader)s | %(duration)s s" "${{ inputs.url }}"
+      - name: Extrait de 20 s en 720p
+        run: |
+          yt-dlp -f "bv*[height<=720]+ba/b[height<=720]" --merge-output-format mp4 \
+            --download-sections "*60-80" -o extrait.mp4 "${{ inputs.url }}"
+          ls -la extrait.mp4
+      - name: Sous-titres automatiques
+        run: yt-dlp --skip-download --write-auto-subs --sub-langs fr --sub-format vtt -o st "${{ inputs.url }}" && ls -la st* || true
