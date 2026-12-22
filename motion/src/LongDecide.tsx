@@ -32,9 +32,10 @@ const CREDITS: Record<string, string> = {
   palais: "Palais des Congrès, Yaoundé, 2006 · Ruediger Nassauer · domaine public", yaounde: "Yaoundé, 2022 · Kateregga1 · CC BY-SA 4.0 · recadrée",
 };
 
+/** Photos préparées d'avance (ffmpeg) : <photo>-f0 nette, -f1, -f2, -f5 floutées. Le flou calculé à chaque image ralentissait trop le rendu. */
 const Fond: React.FC<{ photo?: string; fr: number; n: number; sombre?: number; flou?: number }> = ({ photo, fr, n, sombre = 0.8, flou = 5 }) => (
   <AbsoluteFill style={{ background: N }}>
-    {photo && <Img src={f(photo + ".jpg")} style={{ position: "absolute", inset: -60, width: W + 120, height: H + 120, objectFit: "cover", filter: `blur(${flou}px) saturate(.75)`, transform: `scale(${1.04 + 0.07 * (fr / n)}) translateX(${-14 * (fr / n)}px)` }} />}
+    {photo && <Img src={f(`${photo}-f${flou}.jpg`)} style={{ position: "absolute", inset: -60, width: W + 120, height: H + 120, objectFit: "cover", transform: `scale(${1.04 + 0.07 * (fr / n)}) translateX(${-14 * (fr / n)}px)` }} />}
     <AbsoluteFill style={{ background: `rgba(13,12,11,${sombre})` }} />
     <div style={{ position: "absolute", width: 1300, height: 1300, left: -500 + 60 * Math.sin(fr / 50), top: 380, borderRadius: "50%", background: "radial-gradient(circle, rgba(255,106,0,.20), rgba(255,106,0,0) 65%)" }} />
     <AbsoluteFill style={{ opacity: 0.1, backgroundImage: "radial-gradient(rgba(255,255,255,.55) 1.2px, transparent 1.6px)", backgroundSize: "26px 26px", backgroundPosition: `${-fr * 0.35}px 0` }} />
@@ -80,7 +81,7 @@ const Chiffre: React.FC<{ s: Scene; fr: number; n: number }> = ({ s, fr, n }) =>
   const z = fr < CHOC ? interpolate(fr, [0, CHOC], [1.7, 0.94], { easing: Easing.in(Easing.quad) }) : 0.94 + 0.06 * r, o = va(fr, CHOC, 18, Easing.linear);
   return <AbsoluteFill style={{ transform: secousse(fr) }}>
     <div style={{ position: "absolute", right: 0, top: 0, width: 1010, height: H, overflow: "hidden", clipPath: `polygon(${100 - 84 * e}% 0, 100% 0, 100% 100%, ${100 - 100 * e}% 100%)` }}>
-      <Img src={f(s.photo + ".jpg")} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${1.16 - 0.1 * (fr / n)})` }} />
+      <Img src={f(s.photo + "-f0.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${1.16 - 0.1 * (fr / n)})` }} />
       <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(13,12,11,.88), rgba(13,12,11,.05) 45%, rgba(13,12,11,.05) 78%, rgba(13,12,11,.85))" }} />
     </div>
     <div style={{ position: "absolute", right: 60, bottom: 74, textAlign: "right", opacity: va(fr, 12, 10), transform: `translateX(${(1 - va(fr, 12, 14)) * 80}px)` }}>
