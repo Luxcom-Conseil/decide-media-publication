@@ -137,7 +137,12 @@ def traiter_chaine(nom: str, suffixe: str, journal: dict, simulation: bool, log=
     vus = journal.setdefault(nom, {})
     yt = _service(suffixe)
     try:
-        chaine = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+        items = yt.channels().list(part="id,snippet", mine=True).execute().get("items") or []
+        if not items:
+            log(f"  {nom} : ce compte Google n'a pas de chaîne YouTube : réautoriser en choisissant la bonne chaîne")
+            return bilan
+        chaine = items[0]["id"]
+        log(f"  {nom} : chaîne « {items[0]['snippet']['title']} »")
         fils = yt.commentThreads().list(part="snippet", allThreadsRelatedToChannelId=chaine, maxResults=100,
                                         order="time", textFormat="plainText").execute().get("items", [])
     except HttpError as e:
