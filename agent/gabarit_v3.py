@@ -921,7 +921,10 @@ def rendre_v3(article: dict, image: Path, sortie: Path, journal=print, ecrit: di
 
 def miniature_titre(article: dict, defaut: str = "") -> str:
     """Le titre affiché sur la miniature : celui de la vidéo YouTube (le titre de l'article), sans balises ni étoiles."""
-    t = str(article.get("title") or defaut or "").replace("<", "").replace(">", "").replace("*", "")
+    net = lambda x: " ".join(str(x or "").replace("<", "").replace(">", "").replace("*", "").split())  # noqa: E731
+    t, court = net(article.get("title")) or net(defaut), net(defaut)
+    if len(t) > 45 and 8 <= len(court) < len(t):  # miniature percutante (Stéphane, 22/12/2026) : le titre court de la vidéo
+        t = court
     return _insecables(" ".join(t.split()))  # « 18 000 FCFA », « +7,7 % » : un seul bloc, jamais coupés
 
 

@@ -154,3 +154,13 @@ ralentit à chaque point : dix phrases de quatre mots font dix arrêts.
 - Une idée par phrase, 12 à 28 mots en général. Un point quand l'idée change, pas pour faire de l'effet.
 - Une phrase d'un à trois mots (« Zéro. ») reste possible, une fois ou deux par vidéo, sur le moment le plus fort.
 - La question suivie de sa réponse courte est gardée : elle relance.
+
+### 8. Des miniatures percutantes, à chaque vidéo — toutes antennes, à partir du 23/12/2026, sans date de fin
+
+Stéphane, 22/12/2026 : « je veux des miniatures percutantes à chaque fois ». Une miniature se lit en une seconde, en tout petit.
+- Shorts : la miniature reprend le titre. Vise 20 à 45 caractères, avec le chiffre ou le conflit devant : « Gaz : 500 F de trop ».
+- Vidéos longues : `scripts/miniature.py`. 2 à 5 mots énormes, un mot surligné, une seule image réelle en grand, un visage de
+  préférence, dans son contexte (l'audience, la visite, le discours dont parle la vidéo). Relire l'image à 320 pixels de large.
+- La miniature dit autre chose que le titre YouTube et le complète.
+- Elle ne promet rien que la vidéo ne montre pas. Pas de citation inventée, pas d'accusation, pas de visage hors contexte,
+  pas de photo retouchée d'une personne. Une question reste une question : « La règle a changé ? ».

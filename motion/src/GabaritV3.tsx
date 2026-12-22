@@ -5,10 +5,12 @@
 // en-tête 230–400, contenu 430–1240, sous-titres 1270–1430, crédit ~1450, rien d'important dans les 150 px de droite.
 import React from "react";
 import { AbsoluteFill, Audio, Img, Loop, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { loadFont as loadAnton } from "@remotion/google-fonts/Anton";
 import { loadFont } from "@remotion/google-fonts/Montserrat";
 import { Dessin, type Illustration } from "./Illustrations";
 
 const { fontFamily } = loadFont("normal", { weights: ["600", "700", "800", "900"], subsets: ["latin", "latin-ext"] });
+const { fontFamily: anton } = loadAnton("normal", { weights: ["400"], subsets: ["latin", "latin-ext"] }); // miniatures
 
 export const FPS = 30;
 const NOIR = "#0E0E0E";
@@ -333,14 +335,14 @@ export const MiniatureV3: React.FC<MiniatureV3Props> = (s) => {
   const titre = (s.titre_miniature || s.titre || "").trim();
   const photo = s.scenes.map((sc) => sc.media).find((m) => m && !m.video && !m.logo && !m.portrait);
   const n = titre.length;
-  const taille = ajusteTaille(titre, n <= 28 ? 124 : n <= 45 ? 108 : n <= 65 ? 92 : 78, 1080 - 2 * G);
+  const taille = ajusteTaille(titre, n <= 20 ? 200 : n <= 30 ? 160 : n <= 45 ? 130 : n <= 65 ? 106 : 84, 1080 - 2 * G);
   return (
     <AbsoluteFill style={{ backgroundColor: NOIR, fontFamily }}>
       {photo ? (
         <AbsoluteFill>
           <Img src={staticFile(photo.src)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: "scale(1.04)" }} />
-          <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(14,14,14,0.7) 0%, rgba(14,14,14,0.15) 22%, " +
-            "rgba(14,14,14,0.35) 40%, rgba(14,14,14,0.85) 62%, rgba(14,14,14,0.95) 100%)" }} />
+          <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(14,14,14,0.7) 0%, rgba(14,14,14,0) 24%, " +
+            "rgba(14,14,14,0.1) 40%, rgba(14,14,14,0.88) 60%, rgba(14,14,14,0.97) 100%)" }} />
         </AbsoluteFill>
       ) : (
         <>
@@ -352,7 +354,7 @@ export const MiniatureV3: React.FC<MiniatureV3Props> = (s) => {
         </>
       )}
       <Entete s={s} sansTitre />
-      <div style={{ position: "absolute", top: 960, bottom: 490, left: G, right: G, display: "flex", flexDirection: "column",
+      <div style={{ position: "absolute", top: 880, bottom: 490, left: G, right: G, display: "flex", flexDirection: "column",
         justifyContent: "center", alignItems: "center", gap: 28 }}>
         {s.couverture && (
           <div style={{ display: "flex", alignItems: "center", gap: 22 }}>
@@ -361,15 +363,17 @@ export const MiniatureV3: React.FC<MiniatureV3Props> = (s) => {
               borderRadius: 12 }}>{s.couverture.pays}</span>
           </div>
         )}
-        <div style={{ textAlign: "center", fontWeight: 900, fontSize: taille, lineHeight: 1.1, color: BLANC,
+        <div style={{ textAlign: "center", fontFamily: anton, fontWeight: 400, textTransform: "uppercase", fontSize: taille, lineHeight: 1.1, color: BLANC,
           textShadow: "0 6px 28px rgba(0,0,0,0.8)" }}>
           {motsCles(titre).map(([m, cle], k) => (
             <span key={k} style={{ display: "inline-block", margin: `0 ${taille * 0.12}px ${taille * 0.1}px`,
-              background: cle ? ORANGE : "transparent", padding: cle ? "0 14px" : 0, borderRadius: 10 }}>{m}</span>
+              background: cle ? ORANGE : "transparent", padding: cle ? "0 16px" : 0, transform: cle ? "rotate(-1.5deg)" : undefined }}>{m}</span>
           ))}
         </div>
       </div>
-      <Credit texte={photo?.credit} />
+      {/* crédit en haut : en bas, il passait sur le titre */}
+      {photo?.credit && <div style={{ position: "absolute", top: 318, left: G, right: G, fontSize: 19, fontWeight: 600, color: BLANC, opacity: 0.85,
+        textShadow: "0 1px 6px #000" }}>{photo.credit}</div>}
     </AbsoluteFill>
   );
 };
