@@ -1,0 +1,183 @@
+{
+  "accroches": [
+    "15 jours pour payer les soins impayés au CNHU et CHU-MEL.",
+    "Les patients du CNHU et du CHU-MEL ont 15 jours pour payer.",
+    "Des procédures de recouvrement lancées contre les patients du CNHU-HKM."
+  ],
+  "titre": "Bénin : factures d'hôpitaux à solder",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "15 jours pour *payer* les soins",
+      "dit": "Quinze jours pour régler les factures de soins impayés au CNHU-HKM et au CHU-MEL au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *délai* fixé par l'État",
+      "dit": "Ce délai a été fixé par l'Agent judiciaire de l'État dans un communiqué publié le 21 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Qui est *visé* par cette mesure",
+      "dit": "La mesure vise les anciens patients de ces deux hôpitaux qui n'ont pas respecté leur échéancier de paiement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *engagements* de paiement non tenus",
+      "dit": "Ces personnes étaient rentrées chez elles en s'engageant à rembourser leurs soins par versements échelonnés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des *procédures* de recouvrement annoncées",
+      "dit": "Passé cette période de deux semaines, l'Agent judiciaire prévoit d'engager des procédures contre les débiteurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Régulariser *intégralement* les sommes",
+      "dit": "Pour régulariser leur situation, les patients doivent régler l'intégralité des sommes restantes dues."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Comment effectuer le *règlement*",
+      "dit": "Le paiement se réalise par un versement sur les comptes bancaires initialement communiqués lors de l'engagement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Contacter le service *financier*",
+      "dit": "Les concernés peuvent également s'adresser au service financier de leur hôpital pour obtenir les modalités."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Préserver les *moyens* de l'État",
+      "dit": "Ces frais correspondent à des soins préfinancés par l'État, que l'institution qualifie de deniers publics."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *recouvrement* des fonds publics",
+      "dit": "L'objectif affiché par l'Agent judiciaire est de préserver les moyens financiers consacrés aux soins hospitaliers."
+    }
+  ]
+}
