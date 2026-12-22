@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "La CEDEAO reporte l'émission des billets de l'Eco à l'horizon 2030.",
+    "L'année 2027 marquera une utilisation de l'Eco comme unité de compte.",
+    "Aucune discussion sur l'impression des billets n'a eu lieu à Abuja."
+  ],
+  "titre": "L'Eco sans les billets",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abuja",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La CEDEAO reporte l'émission des *billets* à 2030",
+      "dit": "La CEDEAO reporte l'émission des billets de l'Eco à l'horizon 2030."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'année 2027 servira d'étape *préparatoire*",
+      "dit": "L'année 2027 ne correspond pas à une mise en circulation des pièces mais peut marquer une première étape."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'Eco sera une simple unité de *compte*",
+      "dit": "La monnaie servira alors d'unité de compte pour exprimer des valeurs communes entre les États membres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "18 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un communiqué publié le 18 *décembre*",
+      "dit": "Selon un communiqué de la commission rendu public le 18 décembre, l'agenda de travail retient la période 2027-2030."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun débat sur l'impression à *Abuja*",
+      "dit": "Aucune discussion n'a eu lieu lors du sommet du 13 décembre 2026 à Abuja sur l'impression des billets."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les structures techniques examineront la *fabrication*",
+      "dit": "De leur côté, les structures techniques compétentes examineront les questions de fabrication plus tard."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le projet repose sur des critères de *convergence*",
+      "dit": "Le projet monétaire repose sur des critères de convergence stricts fixés par la CEDEAO."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une inflation annuelle maintenue à un *chiffre*",
+      "dit": "Ces critères retiennent notamment une inflation annuelle moyenne à un chiffre et un déficit budgétaire encadré."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Peu d'États respectent l'ensemble des *exigences*",
+      "dit": "Cependant, très peu d'États membres respectent simultanément l'ensemble de ces exigences économiques."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La Guinée conserve son franc *guinéen*",
+      "dit": "Le gouvernement guinéen a indiqué vouloir continuer à décider de son avenir économique à travers le franc guinéen."
+    }
+  ]
+}

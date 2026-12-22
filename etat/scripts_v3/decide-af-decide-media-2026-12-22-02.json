@@ -1,0 +1,178 @@
+{
+  "accroches": [
+    "Au Nigeria, le budget 2026 a été réduit de 1 870 milliards de nairas.",
+    "Le Nigeria a baissé son budget 2026 à 66 450 milliards de nairas.",
+    "Le Nigeria a réduit son budget 2026 de 833 milliards FCFA."
+  ],
+  "titre": "Le Nigeria réduit son budget 2026",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Nigeria",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le Nigeria *réduit* son budget 2026",
+      "dit": "Au Nigeria, le budget 2026 a été réduit de 1 870 milliards de nairas, selon un communiqué du 17 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "68 320",
+        "apres": "66 450",
+        "montant": null,
+        "a": "Avant",
+        "b": "Après",
+        "texte": "milliards nairas",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Le budget *baisse* à 66 450 milliards",
+      "dit": "Ce montant représente environ 833 milliards FCFA. Le total général passe ainsi de 68 320 à 66 450 milliards de nairas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 mars 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Loi signée le *16 décembre*",
+      "dit": "Selon le Rio Times, le président Bola Tinubu a signé la loi révisée le 16 décembre dernier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 mars 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Dépenses valables jusqu'au *31 mars 2027*",
+      "dit": "Cette loi permet de dépenser les fonds publics jusqu'au 31 mars 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Priorité aux *projets en cours*",
+      "dit": "D'après le ministère, la priorité va à l'achèvement des projets en cours sans en lancer de nouveaux sans financement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "32 200",
+        "apres": "25 400",
+        "montant": null,
+        "a": "Avant",
+        "b": "Après",
+        "texte": "milliards nairas",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Baisse des dépenses *d'équipement*",
+      "dit": "Cette coupe pèse sur l'investissement. Les dépenses d'équipement tombent de 32 200 à 25 400 milliards de nairas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "15 800",
+        "apres": "20 200",
+        "montant": null,
+        "a": "Avant",
+        "b": "Après",
+        "texte": "milliards nairas",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "La *dette* monte à 20 200 milliards",
+      "dit": "Le service de la dette monte de son côté de 15 800 à 20 200 milliards de nairas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "15 400",
+        "apres": "15 700",
+        "montant": null,
+        "a": "Avant",
+        "b": "Après",
+        "texte": "milliards nairas",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Hausse des dépenses *courantes*",
+      "dit": "Les dépenses courantes, qui incluent les salaires et le fonctionnement, passent de 15 400 à 15 700 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "23 % à 30 %",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La dette pèse *30 %* du budget",
+      "dit": "Selon les calculs du Rio Times, le service de la dette représente désormais 30 % du budget, contre 23 % en avril."
+    }
+  ]
+}

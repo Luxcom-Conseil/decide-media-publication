@@ -1,0 +1,144 @@
+{
+  "accroches": [
+    "Au Kenya, la dette absorbe 34 % des recettes de l'État.",
+    "La dette publique atteint 13 530 milliards de shillings au Kenya.",
+    "Le FMI projette une croissance de 4,8 % pour le Kenya."
+  ],
+  "titre": "FMI : alerte sur la dette au Kenya",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Nairobi",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Au Kenya, la dette *absorbe* 34 % des recettes",
+      "dit": "Au Kenya, les intérêts de la dette ont absorbé 34 % des recettes de l'État sur l'exercice 2025/26."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un chiffre *rapporté* par The Standard",
+      "dit": "Ce chiffre a été rapporté le 16 décembre par The Standard, selon le chef de mission du FMI, Pablo Lopez-Murphy."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 nov",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une mission *menée* à Nairobi",
+      "dit": "Le Fonds monétaire international était en mission à Nairobi du 30 novembre au 11 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une croissance *prévue* à 4,8 %",
+      "dit": "L'institution projette une croissance de 4,8 % en 2026 pour le pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des réserves pour *cinq* mois",
+      "dit": "Les réserves de change couvrent plus de cinq mois d'importations, un coussin face aux chocs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le FMI *demande* de réduire les déficits",
+      "dit": "Selon Kenyans.co.ke, le FMI veut une consolidation budgétaire large et demande de réduire les déficits."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "13 530",
+        "a": null,
+        "b": null,
+        "texte": "milliards",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La dette *atteint* 13 530 milliards",
+      "dit": "Selon le Trésor, la dette publique atteint 13 530 milliards de shillings kényans en décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Soit 72,7 % *du* produit intérieur brut",
+      "dit": "Ce montant représente 72,7 % du PIB, soit environ 63 700 milliards de francs CFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "11 déc",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *rencontre* avec le président Ruto",
+      "dit": "Le 11 décembre, la délégation du FMI a rencontré le président William Ruto et des responsables."
+    }
+  ]
+}
