@@ -194,6 +194,7 @@ class YouTubeHistoires(YouTube):
     nom = "youtube_hv"
     suffixe = "_HISTOIRES"
     variables = ("YOUTUBE_CLIENT_ID_HISTOIRES", "YOUTUBE_CLIENT_SECRET_HISTOIRES", "YOUTUBE_REFRESH_TOKEN_HISTOIRES")
+    chaine_attendue = ""  # identifiant de chaîne non relevé : pas de contrôle (sinon l'ID Cameroun hérité bloquerait tout)
 
     def __init__(self, cfg: dict | None = None):  # utilisé hors de l'orchestrateur (agent/histoires.py)
         self.cfg = cfg or {}
@@ -231,6 +232,7 @@ class YouTubeAfrique(YouTube):
     nom = "youtube_af"
     suffixe = "_AFRIQUE"
     variables = ("YOUTUBE_CLIENT_ID_AFRIQUE", "YOUTUBE_CLIENT_SECRET_AFRIQUE", "YOUTUBE_REFRESH_TOKEN_AFRIQUE")
+    chaine_attendue = ""  # identifiant de chaîne non relevé : pas de contrôle (sinon l'ID Cameroun hérité bloquerait tout)
 
 
 class YouTubeBenin(YouTube):

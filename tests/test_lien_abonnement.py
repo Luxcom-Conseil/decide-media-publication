@@ -34,3 +34,9 @@ def test_mauvaise_chaine_bloque_l_envoi():
     y._service = lambda: S()
     with pytest.raises(ErreurPublication):
         y._controler_chaine()
+
+
+def test_afrique_et_histoires_n_heritent_pas_de_la_chaine_cameroun():
+    from agent.publieurs.youtube import YouTube, YouTubeAfrique, YouTubeHistoires
+    assert YouTubeAfrique.chaine_attendue != YouTube.chaine_attendue
+    assert YouTubeHistoires.chaine_attendue != YouTube.chaine_attendue
