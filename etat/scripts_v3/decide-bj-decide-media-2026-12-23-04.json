@@ -1,0 +1,203 @@
+{
+  "accroches": [
+    "Le kilo de bœuf : 2 500 FCFA en moyenne en novembre.",
+    "Le kilo de bœuf : 2 500 FCFA en moyenne en novembre.",
+    "Le kilo de bœuf : 2 500 FCFA en moyenne en novembre."
+  ],
+  "titre": "Le kilo de bœuf grimpe encore",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le kilo de bœuf : 2 500 FCFA en moyenne en novembre.",
+      "dit": "Le kilo de bœuf : 2 500 FCFA en moyenne en novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "6",
+        "apres": "12",
+        "montant": null,
+        "a": "octobre",
+        "b": "un an",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Hausse de *12 %* sur un an.",
+      "dit": "C'est 6 % de plus qu'en octobre, et 12 % de plus qu'il y a un an, selon le bulletin du Sim-Bétail."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": "hausse",
+        "avant": null,
+        "apres": null,
+        "montant": "3 100",
+        "a": null,
+        "b": null,
+        "texte": "FCFA",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le mouton à *3 100 FCFA* le kilo.",
+      "dit": "Le mouton monte plus vite : 3 100 FCFA le kilo, 22 % de plus en un an, et 6 % en un mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "1",
+        "apres": "2",
+        "montant": null,
+        "a": "bovins",
+        "b": "caprins",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Les bovins sur pied prennent *1 %*.",
+      "dit": "Chez l'éleveur, les bovins sur pied ont pris 1 % en novembre, les caprins 2 %, et les ovins n'ont pas bougé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "24",
+        "apres": "27",
+        "montant": null,
+        "a": "caprins",
+        "b": "ovins",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Jusqu'à *27 %* de hausse sur un an.",
+      "dit": "Sur un an, c'est plus net : 6 % pour les bovins, 24 % pour les caprins et 27 % pour les ovins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des frais de *transport* plus chers.",
+      "dit": "Le bulletin explique la hausse des petits ruminants par des frais de transport plus chers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'indice FAO *recule* de 0,6 %.",
+      "dit": "Mais regarde le monde : l'indice FAO des prix de la viande recule de 0,6 % sur un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "124,8",
+        "a": null,
+        "b": null,
+        "texte": "points",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "À *124,8 points* en novembre 2026.",
+      "dit": "Il est à 124,8 points en novembre 2026, stable sur un mois. La hausse béninoise ne suit donc pas un mouvement mondial général."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2,4",
+        "a": null,
+        "b": null,
+        "texte": "sacs de maïs",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un bouc pour *2,4 sacs* de maïs.",
+      "dit": "Pour l'éleveur, ça se complique : un bouc moyen permettait d'acheter 2,4 sacs de maïs de 100 kg en novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une dégradation de *12 %* en un mois.",
+      "dit": "En octobre, c'était 2,8 sacs. Une dégradation de 12 % des termes de l'échange en un mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une hausse de *16 %* sur un an.",
+      "dit": "Sur un an, ils s'améliorent quand même de 16 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une hausse d'abord *locale*.",
+      "dit": "Le consommateur, lui, paie une hausse d'abord locale, pas une hausse venue du marché mondial de la viande."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les prix de décembre sont *inconnus*.",
+      "dit": "Jusqu'à quand ? Le bulletin ne le dit pas. Les prix de décembre, eux, sont inconnus."
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "accroches": [
+    "Produit périmé ou en panne : la loi te protège.",
+    "Produit périmé ou en panne : la loi te protège.",
+    "Produit périmé ou en panne : la loi te protège."
+  ],
+  "titre": "Produit périmé : les recours",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Produit périmé ou en panne : la loi te protège.",
+      "dit": "Produit périmé ou en panne : la loi te protège."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "5 février 2025",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vendre des produits *périmés* est interdit",
+      "dit": "La Nation cite la loi du 5 février 2025 sur la concurrence : vendre, et même détenir, des produits périmés est interdit."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Réclamer une *facture* pour tout achat",
+      "dit": "Premier réflexe : réclamer une facture. Selon La Nation, tu en as le droit pour tout achat."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Garder le *ticket* et l'étiquette",
+      "dit": "Ensuite, garde le ticket, et photographie l'étiquette avec la date de péremption."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Saisir la direction du *Commerce*",
+      "dit": "Signale le problème au vendeur. S'il refuse, tu peux saisir la direction nationale ou départementale du Commerce."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "avril 2024",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Appeler le numéro vert *113*",
+      "dit": "Tu peux aussi appeler le numéro vert 113, ouvert en avril 2024 pour les plaintes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Contacter l'*association* des consommateurs",
+      "dit": "Ou contacter l'Association béninoise pour la défense du consommateur, qui reçoit les plaintes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Demander une *réparation* ou un échange",
+      "dit": "Pour un appareil en panne, demande une réparation, un remplacement ou un remboursement, selon la garantie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "loi de 2007",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pas de *remboursement* automatique",
+      "dit": "Attention : la loi de 2007 ne prévoit pas expressément de remboursement, d'après La Nation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Changer d'*avis* ne suffit pas",
+      "dit": "Et changer d'avis ne donne pas automatiquement droit à un remboursement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Se constituer *partie civile*",
+      "dit": "Si des poursuites ont lieu, une victime peut se constituer partie civile."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "23 janvier 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un contrôle *renforcé* de l'État",
+      "dit": "Le ministère du Commerce avait aussi annoncé un contrôle renforcé, après des coffrets cadeaux périmés en janvier 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le *ticket* avant tout",
+      "dit": "Sans preuve d'achat, pas de dossier. Le ticket de caisse vient avant la plainte, et avant tout le reste."
+    }
+  ]
+}

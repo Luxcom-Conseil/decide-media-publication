@@ -1,0 +1,201 @@
+{
+  "accroches": [
+    "Retraites de l'État : 24,45 milliards FCFA de déficit.",
+    "Retraites de l'État : 24,45 milliards FCFA de déficit.",
+    "Retraites de l'État : 24,45 milliards FCFA de déficit."
+  ],
+  "titre": "Retraites : le trou se réduit",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Retraites de l'État : 24,45 milliards FCFA de déficit.",
+      "dit": "Retraites de l'État : 24,45 milliards FCFA de déficit."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un recul de *5 %*",
+      "dit": "C'est 1,29 milliard de moins qu'il y a un an. Un recul de 5 %, mais regarde de plus près."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Recettes en *baisse*",
+      "dit": "Les recettes du fonds baissent aussi : 901,7 millions de moins en un an, à 40,91 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "40,89",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "tient_billet"
+      },
+      "fond": null,
+      "ecran": "L'essentiel vient des *salaires*",
+      "dit": "Presque tout vient des salaires : 40,89 milliards sont issus des prélèvements sur les salaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Dépenses en *recul*",
+      "dit": "Les dépenses ordonnancées, elles, tombent à 65,36 milliards. C'est 2,19 milliards de moins qu'avant."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "inquiete",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Des charges en *baisse*",
+      "dit": "Le déficit recule car les charges baissent plus que les ressources. Selon la DGB, les départs à la retraite pèsent aussi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "61,9",
+        "apres": "62,6",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "FCFA",
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "reflechit",
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "62,6 francs pour *100* dépensés",
+      "dit": "Pour 100 francs de dépenses, le fonds avait 62,6 francs de recettes. Un an plus tôt, 61,9 francs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un solde *négatif*",
+      "dit": "Le fonds ne couvre donc pas ses charges avec ses seules recettes, et son solde entre dans le déficit de l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "29,955",
+        "a": null,
+        "b": null,
+        "texte": "milliards FCFA",
+        "personnage": "salarie",
+        "expression": "inquiete",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Déficit annuel *prévisionnel*",
+      "dit": "La loi de finances rectificative prévoit pour 2026 un déficit annuel de 29,955 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 septembre",
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "*81,6 %* du déficit constaté",
+      "dit": "À la fin septembre, 81,6 % de ce montant est déjà constaté, sur un résultat non définitif. Il reste un trimestre de pensions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Pas un relevé *effectif*",
+      "dit": "Attention : ce sont des ordonnancements budgétaires, pas un relevé des paiements aux bénéficiaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une situation *fragile*",
+      "dit": "Un déficit qui baisse de 5 % pendant que les recettes reculent reste fragile."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "inquiete",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Le budget de l'État *en jeu*",
+      "dit": "Si les dépenses repartent, l'écart se creuse de nouveau, et le solde pèse sur le budget de l'État."
+    }
+  ]
+}
