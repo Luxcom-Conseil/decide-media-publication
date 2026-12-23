@@ -1,0 +1,222 @@
+{
+  "accroches": [
+    "En CEMAC, 2 tiers des taxes prévues manquent fin octobre 2026.",
+    "La CEMAC n'a perçu que 35,3 % de sa taxe à fin octobre 2026.",
+    "Les États accumulent 263,5 milliards de FCFA d'arriérés en 2025."
+  ],
+  "titre": "CEMAC : le recouvrement de la taxe s'effondre",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "En CEMAC *2 tiers* des taxes manquent",
+      "dit": "En CEMAC, deux tiers des recettes de la taxe communautaire manquent à l'appel. Le constat est sans appel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "50,24",
+        "apres": "17,72",
+        "montant": null,
+        "a": "attendu",
+        "b": "perçu",
+        "texte": "milliards FCFA",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Seulement *17,72 milliards* perçus",
+      "dit": "À fin octobre 2026, la zone a recouvré 17,72 milliards de FCFA sur les 50,24 milliards prévus, selon Financial Afrik."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une taxe de *1 %* aux douanes",
+      "dit": "Le principe est simple. C'est un prélèvement de 1 % sur la valeur des marchandises importées hors de la zone."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "59,9",
+        "apres": "35,3",
+        "montant": null,
+        "a": "2025",
+        "b": null,
+        "texte": "% recouvré",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Le taux tombe à *35,3 %*",
+      "dit": "En 2025, le taux de réalisation atteignait 59,9 %. Là, il s'effondre à 35,3 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "263 500 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Arriérés : *263,5 milliards* de FCFA",
+      "dit": "Et le trou s'agrandit. À fin 2025, les arriérés des États membres totalisaient 263,5 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Centrafrique | Cameroun",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Centrafrique : *61,8 milliards* impayés",
+      "dit": "La Centrafrique cumule 61,8 milliards de FCFA de dette, suivie de près par le Cameroun avec près de 60 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Congo | Tchad | Gabon",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le Gabon à *6,1 milliards*",
+      "dit": "Le Congo doit 52,2 milliards, le Tchad 49,1 milliards, la Guinée équatoriale 34,1 milliards. Le Gabon ferme le rang."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "N'Djamena",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Réunion au *Tchad* à N'Djamena",
+      "dit": "L'information a été révélée après les réunions ministérielles du 17 décembre à N'Djamena."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "85,924",
+        "apres": "73,638",
+        "montant": null,
+        "a": "2026",
+        "b": "2027",
+        "texte": "milliards FCFA",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Le budget *baisse* pour 2027",
+      "dit": "Résultat ? Le projet de budget 2027 baisse à 73,638 milliards, contre 85,924 milliards en 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'insuffisance *pèse* sur le budget",
+      "dit": "Cette chute des recettes a directement pesé sur les arbitrages des ministres. Tu comprends l'impact ?"
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des institutions *sous tension*",
+      "dit": "Une taxe qui rentre à ce niveau ne finance pas des projets communs, elle asphyxie les institutions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "17 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Chiffres issus du *17 décembre*",
+      "dit": "Les arbitrages du 17 décembre montrent l'urgence. Sans recouvrement réel, les décisions restent théoriques."
+    }
+  ]
+}

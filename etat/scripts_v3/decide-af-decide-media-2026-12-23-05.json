@@ -1,0 +1,247 @@
+{
+  "accroches": [
+    "Éthiopie : plus de café vendu, mais pas plus cher.",
+    "Éthiopie : plus de café vendu, mais pas plus cher.",
+    "Éthiopie : plus de café vendu, mais pas plus cher."
+  ],
+  "titre": "Éthiopie : le café gagne en volume",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Éthiopie : plus de café vendu, mais pas plus cher.",
+      "dit": "Éthiopie : plus de café vendu, mais pas plus cher."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "712 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "712 milliards *FCFA* entre juillet et octobre 2026.",
+      "dit": "De juillet à octobre 2026, 1,16 milliard de dollars d'exportations de café, environ 712 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "13 novembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Communiqué du *13 novembre* de l'Autorité éthiopienne.",
+      "dit": "C'est ce que dit l'Autorité éthiopienne du café et du thé, dans un communiqué du 13 novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 157,2M",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "157,2 millions de *dollars* de plus qu'avant.",
+      "dit": "Soit 157,2 millions de dollars de plus que sur la même période de l'année précédente."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 24 600",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "167 800 tonnes de *café* exportées.",
+      "dit": "Le pays a exporté 167 800 tonnes de café sur ces quatre mois, soit 24 600 tonnes de plus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "6 900",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Environ *6 900* dollars la tonne.",
+      "dit": "Le rebond : croisés entre eux, ces chiffres donnent un prix moyen d'environ 6 900 dollars la tonne."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "7 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Contre 7 000 dollars *un an* plus tôt.",
+      "dit": "Contre environ 7 000 dollars la tonne un an plus tôt."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *calcul* de DECIDE sur les chiffres.",
+      "dit": "C'est un calcul de DECIDE, à partir des chiffres de l'Autorité éthiopienne du café et du thé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "15,7",
+        "apres": "17,2",
+        "montant": null,
+        "a": "recette",
+        "b": "volumes",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "La recette progresse de *15,7* %.",
+      "dit": "La recette progresse d'environ 15,7 %, les volumes d'environ 17,2 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La hausse vient des *quantités* vendues.",
+      "dit": "La hausse vient donc des quantités vendues, pas d'un meilleur prix : la récolte compte autant que le marché."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "10,7",
+        "apres": "13,4",
+        "montant": null,
+        "a": "2025/26",
+        "b": "2026/27",
+        "texte": "milliards",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Le ministère vise *13,4* milliards de dollars.",
+      "dit": "Le ministère du Commerce vise 13,4 milliards de dollars de recettes d'exportation pour 2026/27, contre 10,7 milliards en 2025/26."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un volume qui dépend de la *récolte*.",
+      "dit": "Une recette qui monte avec le volume dépend de la récolte autant que du marché, et un prix en baisse la fragilise."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le360 ne dit pas les pays *acheteurs*.",
+      "dit": "Le360 ne dit ni les pays acheteurs, ni le prix payé aux producteurs."
+    }
+  ]
+}
