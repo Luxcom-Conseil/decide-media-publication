@@ -201,7 +201,15 @@
   "https://www.20minutes.fr/economie/4271415-20261221-budget-2027-allez-devoir-payer-impots-supplementaires-rupture-conventionnelle-signee-2025?at_medium=display&at_campaign=149",
   "https://www.franceinfo.fr/monde/grece/tout-ce-que-j-ai-pu-prendre-c-est-une-photo-et-une-valise-en-grece-l-expulsion-d-une-femme-de-91-ans-suscite-une-vague-d-emotion_8340617.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.franceinfo.fr/economie/on-peut-nous-trouver-partout-que-deviennent-les-donnees-volees-lors-de-cyberattaques_8340065.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
-  "https://www.20minutes.fr/societe/4271493-20261221-france-travail-syndicats-inquiets-900-suppressions-postes-annoncees-2027?at_medium=display&at_campaign=149"
+  "https://www.20minutes.fr/societe/4271493-20261221-france-travail-syndicats-inquiets-900-suppressions-postes-annoncees-2027?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/economie/les-virements-entre-les-banques-seront-bloques-entre-le-25-et-le-28-decembre-puis-entre-le-1er-et-le-4-janvier_8341646.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.bfmtv.com/economie/entreprises/energie/un-contrat-a-plus-de-10-milliards-d-euros-edf-et-orano-s-entendent-pour-securiser-l-approvisionnement-et-le-traitement-des-combustibles-nucleaires-au-dela-de-2040_AD-202612230619.html",
+  "https://www.franceinfo.fr/politique/budget-2027-il-y-a-quand-meme-27-milliards-d-impots-et-de-taxes-regrette-le-senateur-herve-marseille_8341148.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/fuites-de-donnees-en-belgique-un-bouclier-anti-phishing-alimente-par-les-signalements-des-utilisateurs-permet-de-proteger-la-population_8340689.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
+  "https://www.bfmtv.com/economie/entreprises/assurance-banque/elle-empochait-100-euros-de-primes-pour-5-4-euros-de-remboursement-la-banque-postale-sanctionnee-d-une-amende-de-6-5-millions-d-euros-pour-des-manquements-sur-des-contrats-d-assurance_AD-202612230573.html",
+  "https://www.franceinfo.fr/economie/repas-de-noel-c-est-vraiment-le-dernier-moment-pour-faire-les-courses-conseille-marie-amandine-stevenin-presidente-de-que-choisir-ensemble_8341181.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.bfmtv.com/economie/economie-social/elle-contenait-46-000-flacons-de-contrefacons-les-services-des-douanes-ont-decouvert-une-usine-clandestine-de-parfums-en-seine-saint-denis_AD-202612230557.html",
+  "https://www.franceinfo.fr/economie/votre-argent/livret-a/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-a-cause-de-son-taux-juge-moins-attractif-que-d-autres-placements_8341241.html#xtor=RSS-3-%5Beconomie%5D"
  ],
  "journal": [
   {
@@ -1617,6 +1625,62 @@
    "code": "2a",
    "nom": "actu-2026-12-23-7-2a",
    "url": "https://www.20minutes.fr/societe/4271493-20261221-france-travail-syndicats-inquiets-900-suppressions-postes-annoncees-2027?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-24",
+   "creneau": 0,
+   "code": "1a",
+   "nom": "actu-2026-12-24-0-1a",
+   "url": "https://www.franceinfo.fr/economie/les-virements-entre-les-banques-seront-bloques-entre-le-25-et-le-28-decembre-puis-entre-le-1er-et-le-4-janvier_8341646.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-24",
+   "creneau": 1,
+   "code": "1b",
+   "nom": "actu-2026-12-24-1-1b",
+   "url": "https://www.bfmtv.com/economie/entreprises/energie/un-contrat-a-plus-de-10-milliards-d-euros-edf-et-orano-s-entendent-pour-securiser-l-approvisionnement-et-le-traitement-des-combustibles-nucleaires-au-dela-de-2040_AD-202612230619.html"
+  },
+  {
+   "jour": "2026-12-24",
+   "creneau": 2,
+   "code": "2c",
+   "nom": "actu-2026-12-24-2-2c",
+   "url": "https://www.franceinfo.fr/politique/budget-2027-il-y-a-quand-meme-27-milliards-d-impots-et-de-taxes-regrette-le-senateur-herve-marseille_8341148.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-24",
+   "creneau": 3,
+   "code": "4a",
+   "nom": "actu-2026-12-24-3-4a",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/fuites-de-donnees-en-belgique-un-bouclier-anti-phishing-alimente-par-les-signalements-des-utilisateurs-permet-de-proteger-la-population_8340689.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D"
+  },
+  {
+   "jour": "2026-12-24",
+   "creneau": 4,
+   "code": "6a",
+   "nom": "actu-2026-12-24-4-6a",
+   "url": "https://www.bfmtv.com/economie/entreprises/assurance-banque/elle-empochait-100-euros-de-primes-pour-5-4-euros-de-remboursement-la-banque-postale-sanctionnee-d-une-amende-de-6-5-millions-d-euros-pour-des-manquements-sur-des-contrats-d-assurance_AD-202612230573.html"
+  },
+  {
+   "jour": "2026-12-24",
+   "creneau": 5,
+   "code": "5c",
+   "nom": "actu-2026-12-24-5-5c",
+   "url": "https://www.franceinfo.fr/economie/repas-de-noel-c-est-vraiment-le-dernier-moment-pour-faire-les-courses-conseille-marie-amandine-stevenin-presidente-de-que-choisir-ensemble_8341181.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-24",
+   "creneau": 6,
+   "code": "7b",
+   "nom": "actu-2026-12-24-6-7b",
+   "url": "https://www.bfmtv.com/economie/economie-social/elle-contenait-46-000-flacons-de-contrefacons-les-services-des-douanes-ont-decouvert-une-usine-clandestine-de-parfums-en-seine-saint-denis_AD-202612230557.html"
+  },
+  {
+   "jour": "2026-12-24",
+   "creneau": 7,
+   "code": "2b",
+   "nom": "actu-2026-12-24-7-2b",
+   "url": "https://www.franceinfo.fr/economie/votre-argent/livret-a/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-a-cause-de-son-taux-juge-moins-attractif-que-d-autres-placements_8341241.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ],
  "programmes": [
@@ -2888,6 +2952,27 @@
    "reseau": "youtube",
    "youtube": "6uXhSOvkoMk",
    "heure": "2026-12-23T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-24",
+   "nom": "actu-2026-12-24-1-1b",
+   "reseau": "youtube",
+   "youtube": "_JQEbIFgeuA",
+   "heure": "2026-12-24T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-24",
+   "nom": "actu-2026-12-24-4-6a",
+   "reseau": "youtube",
+   "youtube": "IUQ3hpQ34Gs",
+   "heure": "2026-12-24T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-24",
+   "nom": "actu-2026-12-24-6-7b",
+   "reseau": "youtube",
+   "youtube": "XWpnUhPC6gs",
+   "heure": "2026-12-24T19:30:00+01:00"
   }
  ]
 }
