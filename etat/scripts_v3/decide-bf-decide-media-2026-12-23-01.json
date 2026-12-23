@@ -1,0 +1,194 @@
+{
+  "accroches": [
+    "102,18 % : l'État a déjà dépassé son objectif de recettes.",
+    "102,18 % : l'État a déjà dépassé son objectif de recettes.",
+    "102,18 % : l'État a déjà dépassé son objectif de recettes."
+  ],
+  "titre": "L'État dépasse son objectif de recettes",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "102,18 % : l'État a déjà dépassé son objectif de recettes.",
+      "dit": "102,18 % : l'État a déjà dépassé son objectif de recettes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "3 717,92 *milliards* FCFA mobilisés",
+      "dit": "Au 30 novembre, les régies avaient mobilisé 3 717,92 milliards FCFA, pour un objectif annuel de 3 638,530 milliards."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ministère de l'Économie et des Finances Burkina Faso",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Un *bilan* présenté en décembre",
+      "dit": "Le ministre Aboubakar Nacanabo a présenté ce bilan le 16 décembre, selon Sidwaya."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "79 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": "Surplus",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*79 milliards* de surplus",
+      "dit": "La cible est dépassée d'environ 79 milliards FCFA, avec un mois à venir. Ce sont des ressources propres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Détails absents",
+        "personnage": null,
+        "expression": "pensive",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Qui *paie* davantage ?",
+      "dit": "Des recettes que l'État collecte lui-même. Mais qui a payé davantage ? Le bilan ne détaille ni les impôts ni les secteurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "358 000",
+        "a": null,
+        "b": null,
+        "texte": "Aide par personne",
+        "personnage": "artisan",
+        "expression": null,
+        "geste": "tient_billet"
+      },
+      "fond": null,
+      "ecran": "358 000 *FCFA* par personne",
+      "dit": "Même bilan, autre chiffre : 4,3 milliards FCFA pour près de 12 000 personnes, soit environ 358 000 FCFA par personne."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "100 000",
+        "a": null,
+        "b": null,
+        "texte": "Crédit par personne",
+        "personnage": "commercante",
+        "expression": "inquiete",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Un *coup de pouce* limité",
+      "dit": "L'initiative LAFIA, elle, donne environ 100 000 FCFA à chacun des 23 000 bénéficiaires. Un coup de pouce, pas un capital."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "549 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": "Financements signés",
+        "personnage": null,
+        "expression": null,
+        "geste": "montre"
+      },
+      "fond": null,
+      "ecran": "549 *milliards* FCFA d'accords",
+      "dit": "Le ministre cite aussi 17 accords de financement signés, pour près de 549 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "16 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": "Appui aux entreprises",
+        "personnage": null,
+        "expression": null,
+        "geste": "repos"
+      },
+      "fond": null,
+      "ecran": "16 *milliards* pour les entreprises",
+      "dit": "Plus de 16 milliards FCFA ont été débloqués au profit de 97 grandes entreprises et PME."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "24 *guichets* automatiques",
+      "dit": "Il cite 24 guichets automatiques pour le Trésor, dont 23 déjà installés à Ouagadougou et dans 11 chefs-lieux de régions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*14 %* de hausse pour 2027",
+      "dit": "Pour 2027, l'objectif monte à 4 157,455 milliards FCFA, environ 14 % de plus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "La suite ?",
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Reste à *savoir* la suite",
+      "dit": "La cible 2026 est atteinte, c'est vrai. Reste à savoir ce que cet argent en plus finance."
+    }
+  ]
+}

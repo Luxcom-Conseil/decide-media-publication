@@ -1,0 +1,202 @@
+{
+  "accroches": [
+    "Six mois au plus pour payer ou perdre son terrain.",
+    "La taxe sur les terrains vides entre dans sa deuxième phase.",
+    "Le retrait de la parcelle menace les propriétaires."
+  ],
+  "titre": "Terrains vides : le compte à rebours",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Six mois au plus pour *payer* ou perdre son terrain.",
+      "dit": "Six mois au plus pour payer ou perdre son terrain. La taxe sur les terrains vides entre dans sa deuxième phase."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "18 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*18*",
+      "dit": "Un communiqué publié le 18 décembre 2026 fixe les délais. Il vient de la direction régionale des impôts du Kadiogo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*1*",
+      "dit": "Sont visés les arrondissements 1 à 5 de Ouagadougou. Et les communes de Saaba, Tanghin-Dassouri et Komki-Ipala."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "3 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La taxe doit être payée en deux *mois*.",
+      "dit": "La taxe doit être payée en deux mois après l'avis. Sauf que le communiqué tient lieu de notification officielle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "10 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un sursis de trois mois avec une *pénalité*.",
+      "dit": "Un sursis de trois mois s'ouvre ensuite avec une pénalité de 10 % du montant. Sans paiement, la parcelle est retirée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La parcelle rejoint le domaine de *l'État*.",
+      "dit": "La parcelle rejoint le domaine de l'État. Une sanction lourde pour un terrain jugé insuffisamment mis en valeur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*2000*",
+      "dit": "La première phase visait les parcelles de la SONATUR à Ouaga 2000. Même mécanique, même sanction de retrait."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "14 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La date limite précédente était le 14 *novembre*.",
+      "dit": "La date limite précédente était le 14 novembre 2026. Le communiqué ne donne pas le taux exact de la taxe."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le montant se lit *parcelle* par parcelle.",
+      "dit": "Le montant se lit parcelle par parcelle en ligne. Regarde bien sur etitre2.dgi.bf pour savoir combien tu dois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "8 h à 15 h",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*8*",
+      "dit": "Les avis se retirent de 8 h à 15 h aux centres des impôts. Deux numéros répondent aussi aux questions des usagers."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "",
+      "dit": "Un droit qu'on ne peut pas vérifier à temps n'est rien. Chaque titulaire a intérêt à consulter son montant maintenant."
+    }
+  ]
+}
