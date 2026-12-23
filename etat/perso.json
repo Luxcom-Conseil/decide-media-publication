@@ -5722,12 +5722,13 @@
     },
     {
       "angle": "au travail et avec les collègues",
-      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-21/20261227-2100.jpg",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-23/20261227-2100-r.jpg",
       "format": "long",
       "formule": "Ordre",
       "id": "20261227-2100",
       "legende": "Arrête de dire oui immédiatement au travail, attends ça.\n\nAu bureau, on se fait souvent piéger par le mécanisme de l'engagement. On accepte une petite faveur, et notre cerveau nous pousse à accepter la suite pour rester cohérent avec notre image de personne serviable.\n\nApprends à refuser les petites demandes qui ne sont pas prioritaires pour protéger ton temps. Et pour atteindre tes objectifs, fais l'inverse : annonce-les à quelqu'un, ton besoin de cohérence t'aidera à les réaliser.\n\nQuelle est la dernière fois où tu as dit oui, alors que tu voulais dire non ?\n\n#psychologie #travail #productivite #developpementpersonnel",
       "quand": "2026-12-27T21:00:00+01:00",
+      "refait_le": "2026-12-23T17:25:42+00:00",
       "script": {
         "accroches": [
           {
@@ -5900,8 +5901,8 @@
       },
       "statut": "programme",
       "sujet": "engagement",
-      "timbre": "habituelle",
-      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-21/20261227-2100.mp4"
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-23/20261227-2100-r.mp4"
     },
     {
       "angle": "au travail et avec les collègues",
@@ -6679,6 +6680,535 @@
       "sujet": "respiration",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-22/20261229-1230.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-23/20261229-1830.jpg",
+      "format": "long",
+      "formule": "Enjeu",
+      "id": "20261229-1830",
+      "legende": "Faire confiance aveuglément à ton chef peut détruire ta carrière. On pense souvent qu'un titre est un gage de vérité absolue.\n\nMais ton cerveau te joue des tours : il préfère suivre l'autorité pour économiser son énergie. Résultat ? Tu valides des erreurs sans poser de questions.\n\nLa solution est simple : sépare la personne de son argument, et ose demander des preuves concrètes. Et toi, valorise tes propres résultats sans attendre qu'on te donne la permission.\n\nQuelle est la fois où tu as suivi quelqu'un les yeux fermés et que tu l'as regretté ?\n\n#psychologie #developpementprofessionnel #carriere #travail #mindset",
+      "quand": "2026-12-29T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Enjeu",
+            "texte": "Faire confiance aveuglément à ton chef peut détruire ta carrière."
+          },
+          {
+            "formule": "Démasquer",
+            "texte": "Certains collègues utilisent un simple titre pour manipuler tes décisions."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que l'expert a toujours raison ? C'est souvent l'inverse."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "developpementprofessionnel",
+          "carriere",
+          "travail",
+          "mindset"
+        ],
+        "legende": "Faire confiance aveuglément à ton chef peut détruire ta carrière. On pense souvent qu'un titre est un gage de vérité absolue.\n\nMais ton cerveau te joue des tours : il préfère suivre l'autorité pour économiser son énergie. Résultat ? Tu valides des erreurs sans poser de questions.\n\nLa solution est simple : sépare la personne de son argument, et ose demander des preuves concrètes. Et toi, valorise tes propres résultats sans attendre qu'on te donne la permission.\n\nQuelle est la fois où tu as suivi quelqu'un les yeux fermés et que tu l'as regretté ?",
+        "question": "Quelle est la fois où tu as suivi quelqu'un les yeux fermés et que tu l'as regretté ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Faire confiance aveuglément à ton chef peut détruire ta carrière. Et le pire, c'est que tu ne vois rien venir.",
+            "ecran": "Faire confiance aveuglément peut *détruire* ta carrière.",
+            "emoji": "⚠️",
+            "recherche": "stressed office worker phone",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ça s'appelle le biais d'autorité. C'est quand ton cerveau valide automatiquement ce qu'une personne en position de force affirme.",
+            "ecran": "C'est le *biais d'autorité*.",
+            "emoji": "🧠",
+            "recherche": "serious businessman speaking",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu l'as déjà vécu. Un collègue avec un titre important ou une blouse blanche parle, et soudain, tu éteins ton sens critique.",
+            "ecran": "Le titre fait *tout* le travail.",
+            "emoji": "👔",
+            "recherche": "colleague in office meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu te dis qu'il sait mieux que toi. Alors tu acceptes ses chiffres, sa stratégie, même si un détail te semble louche.",
+            "ecran": "Tu valides sans *vérifier*.",
+            "emoji": "📉",
+            "recherche": "office worker looking at computer",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau préfère économiser son énergie en suivant la voie du plus gradé plutôt que de tout vérifier par lui-même.",
+            "ecran": "Pourquoi ton cerveau fait *ça* ?",
+            "emoji": "🤔",
+            "recherche": "thinking face silhouette",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le souci, c'est qu'un titre, une ancienneté ou un diplôme ne garantissent pas que la personne a raison aujourd'hui.",
+            "ecran": "L'autorité n'est pas la *vérité*.",
+            "emoji": "🚫",
+            "recherche": "bad news at work",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici comment reprendre le contrôle en deux étapes simples dès demain.",
+            "ecran": "Comment ne plus *subir* ce biais",
+            "emoji": "💡",
+            "recherche": "professional person thinking",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Sépare la personne de son titre. Demande-toi : quel est son argument concret ici ? Pas qui parle, mais quoi.",
+            "ecran": "Étape 1 : Sépare le *titre*.",
+            "emoji": "1️⃣",
+            "recherche": "writing on notebook",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Si c'est important, pose une question de clarification. Quelque chose comme : comment arrives-tu à ce résultat ?",
+            "ecran": "Étape 2 : Vérifie les *faits*.",
+            "emoji": "2️⃣",
+            "recherche": "asking question meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et pour toi, c'est pareil. Arrête la fausse modestie. Montre tes résultats, tes compétences, et impose-toi sans attendre une permission.",
+            "ecran": "Valorise *tes* compétences.",
+            "emoji": "🚀",
+            "recherche": "confident woman professional",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "L'expertise se prouve, le titre se porte.",
+            "ecran": "L'expertise se prouve, *le titre* se porte.",
+            "emoji": "🎯",
+            "recherche": "handshake professional",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le piège de l'autorité au travail"
+      },
+      "statut": "programme",
+      "sujet": "autorite",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-23/20261229-1830.mp4"
+    },
+    {
+      "angle": "",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-23/20261229-2100.jpg",
+      "format": "long",
+      "formule": "Liste",
+      "id": "20261229-2100",
+      "legende": "3 erreurs que tu fais au travail sans comprendre ta foi.\n\nLe travail est un moyen noble d'assumer sa vie et d'exprimer sa foi. Cependant, il faut distinguer celui qui refuse l'effort de celui qui traverse une période difficile sans emploi.\n\nFais ta part avec sérieux au quotidien. Tends la main à ceux qui cherchent un travail au lieu de les critiquer.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #motivation #viechretienne #entrepreneuriat",
+      "quand": "2026-12-29T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Liste",
+            "texte": "3 erreurs que tu fais au travail sans comprendre ta foi."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Tu risques de ruiner ton témoignage au travail sans le savoir."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que le travail est une punition ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "travail",
+          "foi",
+          "motivation",
+          "viechretienne",
+          "entrepreneuriat"
+        ],
+        "legende": "3 erreurs que tu fais au travail sans comprendre ta foi.\n\nLe travail est un moyen noble d'assumer sa vie et d'exprimer sa foi. Cependant, il faut distinguer celui qui refuse l'effort de celui qui traverse une période difficile sans emploi.\n\nFais ta part avec sérieux au quotidien. Tends la main à ceux qui cherchent un travail au lieu de les critiquer.\n\nEt toi, comment vis-tu ta foi au travail ?",
+        "question": "Et toi, comment vis-tu ta foi au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici 3 erreurs que tu fais au travail sans comprendre ta foi.",
+            "ecran": "3 *erreurs* au travail",
+            "emoji": "😱",
+            "recherche": "stressed man office worker",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et la troisième piège énormément de chrétiens au quotidien.",
+            "ecran": "La *troisième* change tout",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La foi ne nous dispense pas de travailler, elle donne de la valeur à nos efforts.",
+            "ecran": "Le travail est *digne*",
+            "emoji": "💼",
+            "recherche": "man working laptop office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Attendre que les autres fassent ton boulot à ta place.",
+            "ecran": "Erreur *un*",
+            "emoji": "⏰",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau ou sur un chantier, refuser d'agir par paresse pose problème.",
+            "ecran": "Refuser d'*agir*",
+            "emoji": "🛑",
+            "recherche": "lazy worker looking phone",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Juger sévèrement ceux qui galèrent à trouver un emploi.",
+            "ecran": "Erreur *deux*",
+            "emoji": "🗣️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pointer du doigt au lieu de tendre la main détruit la solidarité.",
+            "ecran": "Manquer de *compassion*",
+            "emoji": "🤝",
+            "recherche": "people discussing meeting corporate",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Compter sur l'aide des collègues en croisant les bras.",
+            "ecran": "Erreur *trois*",
+            "emoji": "📉",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si quelqu'un ne veut pas travailler, qu'il ne mange pas non plus.",
+            "ecran": "2 Thessaloniciens 3.10",
+            "emoji": "📖",
+            "recherche": "open bible table",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce verset vise ceux qui refusent d'agir, pas ceux qui subissent le chômage.",
+            "ecran": "Une nuance *essentielle*",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Refus",
+            "b": "Recherche",
+            "dit": "Il y a une grande différence entre refuser l'effort et chercher sans trouver.",
+            "ecran": "Refuser vs Ne pas *pouvoir*",
+            "emoji": "⚖️",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Alors concrètement, comment bien appliquer ce principe ?",
+            "ecran": "Astuce : Fais ta part | Aide ceux qui cherchent | Ne juge pas",
+            "emoji": "✅",
+            "recherche": "teamwork helping hand office",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Donne ton maximum dans ton activité avec honnêteté et rigueur.",
+            "ecran": "Fais ta *part*",
+            "emoji": "🚀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et aide activement ceux qui cherchent du travail plutôt que de les juger.",
+            "ecran": "Soutiens la *recherche*",
+            "emoji": "🤍",
+            "recherche": "friends supporting each other",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Fais ta part et aide les autres.",
+            "ecran": "Fais ta part et *aide* les autres.",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Travailler pour vivre dignement"
+      },
+      "statut": "programme",
+      "sujet": "bible_travailler",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-23/20261229-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-23/20261230-1230.jpg",
+      "format": "long",
+      "formule": "Ordre",
+      "id": "20261230-1230",
+      "legende": "Arrête de paniquer sur ce dossier tant que tu n'as pas vu ça.\n\nTon cerveau joue contre toi. Parce qu'un événement est récent ou marquant, tu crois qu'il est fréquent. C'est l'heuristique de disponibilité. \n\nAu travail, cela te fait surestimer des risques ou mal juger les compétences de tes collègues. La solution ? Cherche les chiffres avant de tirer des conclusions.\n\nEt si tu veux convaincre quelqu'un ? Raconte une histoire, c'est bien plus puissant qu'une statistique.\n\nQuelle est la peur irrationnelle que tu as eue récemment au travail ?\n\n#psychologie #travail #productivite #developpementpersonnel",
+      "quand": "2026-12-30T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de paniquer sur ce dossier tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que ton collègue est incompétent ? C'est une illusion."
+          },
+          {
+            "formule": "Démasquer",
+            "texte": "Les médias utilisent ce mécanisme contre toi pour te faire peur."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "productivite",
+          "developpementpersonnel"
+        ],
+        "legende": "Arrête de paniquer sur ce dossier tant que tu n'as pas vu ça.\n\nTon cerveau joue contre toi. Parce qu'un événement est récent ou marquant, tu crois qu'il est fréquent. C'est l'heuristique de disponibilité. \n\nAu travail, cela te fait surestimer des risques ou mal juger les compétences de tes collègues. La solution ? Cherche les chiffres avant de tirer des conclusions.\n\nEt si tu veux convaincre quelqu'un ? Raconte une histoire, c'est bien plus puissant qu'une statistique.\n\nQuelle est la peur irrationnelle que tu as eue récemment au travail ?",
+        "question": "Quelle est la peur irrationnelle que tu as eue récemment au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Arrête de paniquer sur ce dossier tant que tu n'as pas vu ça.",
+            "ecran": "Arrête de *paniquer* sur ce dossier",
+            "emoji": "🛑",
+            "recherche": "stressed office worker",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses que ton projet va échouer parce qu'un collègue a raté le sien la semaine dernière. Et le pire, c'est la suite.",
+            "ecran": "Et le pire, c'est la suite",
+            "emoji": "📉",
+            "recherche": "colleague talking frustrated",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ça s'appelle l'heuristique de disponibilité. Ton cerveau croit qu'une chose est fréquente juste parce qu'elle te marque.",
+            "ecran": "L'illusion de fréquence",
+            "emoji": "🧠",
+            "recherche": "brain neon sign",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un collègue fait une erreur spectaculaire lors d'une réunion, tout le monde en parle pendant trois jours, et hop !",
+            "ecran": "Exemples frappants",
+            "emoji": "🏢",
+            "recherche": "office meeting room",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton esprit se dit immédiatement : tout le monde est incompétent ici. Alors que c'est juste un événement récent.",
+            "ecran": "Le piège mental",
+            "emoji": "🚨",
+            "recherche": "person thinking hard",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Parce que notre cerveau adore les raccourcis. Il préfère ce qui est facile à imaginer plutôt que les faits réels.",
+            "ecran": "Pourquoi ça arrive ?",
+            "emoji": "📰",
+            "recherche": "fast thinking concept",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Une seule erreur marquante ne définit pas une tendance globale, mais ton cerveau, lui, s'en souvient très fort.",
+            "ecran": "La réalité est froide",
+            "emoji": "📊",
+            "recherche": "data chart office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Alors, voici comment faire. Un : cherche les vrais chiffres. Deux : prends du recul. Trois : analyse avant de décider.",
+            "ecran": "Comment sortir de là : 1. Vrai chiffres | 2. Recul | 3. Analyse",
+            "emoji": "💡",
+            "recherche": "checklist man",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et si c'est toi qui veux convaincre tes collègues d'un danger ou d'une opportunité, utilise la même astuce inversée.",
+            "ecran": "Pour convaincre les autres",
+            "emoji": "🗣️",
+            "recherche": "man presenting ideas",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ne balance pas un tableau Excel illisible. Raconte une histoire concrète et marquante, ça pèse beaucoup plus lourd.",
+            "ecran": "Raconte une histoire",
+            "emoji": "✨",
+            "recherche": "storytelling presentation",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ne confonds jamais ce qui est spectaculaire avec ce qui est réel.",
+            "ecran": "Ne confonds jamais ce qui est spectaculaire avec ce qui est réel.",
+            "emoji": "🎯",
+            "recherche": "target arrow",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'illusion de fréquence"
+      },
+      "statut": "programme",
+      "sujet": "disponibilite",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-23/20261230-1230.mp4"
     }
   ],
   "publications": [
