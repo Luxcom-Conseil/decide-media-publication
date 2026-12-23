@@ -1,0 +1,203 @@
+{
+  "accroches": [
+    "Gaz domestique : 6 500 FCFA la bouteille, grâce à la subvention.",
+    "Gaz domestique : 6 500 FCFA la bouteille, grâce à la subvention.",
+    "Gaz domestique : 6 500 FCFA la bouteille, grâce à la subvention."
+  ],
+  "titre": "Gaz : 6 500 FCFA, l'État avance",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Gaz domestique : 6 500 FCFA la bouteille, grâce à la subvention.",
+      "dit": "Gaz domestique : 6 500 FCFA la bouteille, grâce à la subvention."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "38 400 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La subvention atteint *38,4 milliards* de FCFA.",
+      "dit": "La subvention atteint 38,4 milliards de FCFA à fin septembre 2026, selon la CSPH, citée par Ecomatin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un an plus tôt : *36,9 milliards*.",
+      "dit": "Un an plus tôt : 36,9 milliards. Soit 1,5 milliard de plus, une hausse de 4 %, selon la même source."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "1 734",
+        "apres": "2 477",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La subvention moyenne passe à *2 477 FCFA*.",
+      "dit": "Par bouteille de 12,5 kg, la subvention moyenne passe de 1 734 à 2 477 FCFA, soit 42,8 % de plus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "9 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sans soutien, la bonbonne vaudrait *9 000 FCFA*.",
+      "dit": "Ménages : tu paies 6 500 FCFA la bonbonne. Sans soutien, elle aurait atteint environ 9 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pourquoi la facture *grimperait* ?",
+      "dit": "Pourquoi ça grimpe ? Une source proche du dossier, non nommée, cite deux facteurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Hausse de *24,4 %* du GPL importé.",
+      "dit": "Premier facteur : la cotation du GPL importé, en hausse de 24,4 % entre janvier-septembre 2025 et la même période de 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La consommation monte de *7 %*.",
+      "dit": "Second facteur : la consommation, de 159 984 à 171 616 tonnes métriques en neuf mois, soit 7 % de plus."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Chiffres présentés le *21 décembre* à Yaoundé.",
+      "dit": "Ces chiffres ont été présentés le 21 décembre à Yaoundé, au conseil d'administration de la CSPH."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "124 600 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Budget 2027 : *124,6 milliards* de FCFA.",
+      "dit": "Son budget 2027 : 124,6 milliards de FCFA, soit 20,2 milliards de plus qu'en 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "6500 FCFA",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Jusqu'à *quand* ce tarif ?",
+      "dit": "Jusqu'à quand le prix de 6 500 FCFA sera-t-il maintenu ? Ecomatin ne le dit pas, et ne nomme pas sa source sur les causes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un prix qui tient par *soutien*.",
+      "dit": "Le prix tient grâce à ce soutien, pas à un marché stable."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Ce que tu ne payes pas, l'*État* l'avance.",
+      "dit": "Ce que tu ne paies pas à la bonbonne, l'État l'avance."
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "accroches": [
+    "Grades universitaires : 1 254 dossiers à examiner.",
+    "Grades universitaires : 1 254 dossiers à examiner.",
+    "Grades universitaires : 1 254 dossiers à examiner."
+  ],
+  "titre": "Universités : 1 254 dossiers de grade",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroun",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Grades universitaires : 1 254 dossiers à examiner.",
+      "dit": "Grades universitaires : 1 254 dossiers à examiner."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le comité *termine* le 24 décembre",
+      "dit": "Le comité consultatif des institutions universitaires termine ses travaux le jeudi 24 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "1 200",
+        "apres": "1 254",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *hausse* des dossiers",
+      "dit": "L'année dernière : 1 200 dossiers. Cette année : 1 254."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Trois grades *concernés*",
+      "dit": "466 pour chargé de cours, 593 pour maître de conférences, 195 pour professeur titulaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "3 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "3 000 rapports à *dépouiller*",
+      "dit": "Il faut dépouiller 3 000 rapports d'expertise et auditionner 320 candidats."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ministère de l'Enseignement supérieur",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Présidé par Jacques *Fame Ndongo*",
+      "dit": "Les travaux sont présidés par le ministre d'État Jacques Fame Ndongo. Ils concernent trois grades."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'importance de l'*objectivité*",
+      "dit": "Il demande davantage d'objectivité : chaque cas doit être étudié sur la base du droit."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La vérité *insensible* aux passions",
+      "dit": "Il le dit ainsi : la vérité scientifique est insensible aux passions."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bertoua | Ebolowa | Garoua",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Recrutements spéciaux *prévus*",
+      "dit": "Selon le Minesup, la tendance devrait se poursuivre, avec le recrutement spécial de Bertoua, d'Ebolowa et de Garoua."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Hommage aux *22 enseignants*",
+      "dit": "À l'ouverture, une minute de silence : 22 enseignants sont décédés en 2026, dont 20 encore en activité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Quels *effets* sur les carrières ?",
+      "dit": "Et les résultats ? Aucune décision n'est connue, ni l'effet sur les carrières."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une charge *lourde* à traiter",
+      "dit": "Aucune décision n'est connue, et rien n'est dit des salaires. Quatre jours pour 1 254 dossiers, c'est une charge lourde."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *rigueur* attendue le 24",
+      "dit": "La rigueur se mesurera dans les décisions du 24 décembre, et dans la façon dont elles seront motivées."
+    }
+  ]
+}

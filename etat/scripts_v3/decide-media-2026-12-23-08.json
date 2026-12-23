@@ -1,0 +1,209 @@
+{
+  "accroches": [
+    "La justice annule certains rejets de listes décidés par Elecam.",
+    "Des décisions de justice forcent Elecam à revoir ses rejets.",
+    "Le Conseil constitutionnel annule des rejets de listes d'Elecam."
+  ],
+  "titre": "Elecam face aux décisions de justice",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "La justice *annule* certains rejets",
+      "dit": "La justice annule certains rejets de listes décidés par Elecam. Les recours devant les tribunaux s'accumulent."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Une *session* de plein droit",
+      "dit": "Le Conseil électoral s'est réuni à Yaoundé, le 21 décembre. Le journal Cameroon Tribune a suivi les échanges."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "L'institution *se conforme* aux règles",
+      "dit": "Son président, Enow Abrams Egbe, a déclaré que l'institution se conforme aux décisions. C'est la règle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "inquiete",
+        "geste": "repos"
+      },
+      "fond": null,
+      "ecran": "Des *dossiers* toujours en suspens",
+      "dit": "Ces annulations de rejets touchent plusieurs dossiers, dont le nombre exact reste encore flou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "commercante",
+        "expression": "surprise",
+        "geste": "montre"
+      },
+      "fond": null,
+      "ecran": "Le cas de *l'UNDP*",
+      "dit": "Prends l'exemple du Mayo-Kani Nord : le Conseil constitutionnel a tranché en faveur de l'UNDP."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Rectifier l'*ordre* des noms",
+      "dit": "L'ordre des candidats devait être rectifié selon la liste d'investiture déposée par le parti."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "artisan",
+        "expression": "pensive",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Des *erreurs* qui bloquent",
+      "dit": "Ce cas montre que des erreurs matérielles ou administratives bloquaient des listes entières."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les *contentieux* sont en cours",
+      "dit": "Les contentieux se poursuivent encore, dans les dix tribunaux administratifs du pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "23 janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *campagne* approche vite",
+      "dit": "Le temps presse, car la campagne officielle doit démarrer le 23 janvier 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "7 février 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un scrutin le *7 février*",
+      "dit": "Le scrutin est fixé au 7 février, soit quinze jours après le début de cette campagne."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Une justice *concrète*",
+      "dit": "Une décision de justice n'a de valeur que si elle est appliquée sur le terrain."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "pensive",
+        "geste": "tient_billet"
+      },
+      "fond": null,
+      "ecran": "Sur le *bulletin* final",
+      "dit": "Elle ne sert à rien si elle ne se retrouve pas, concrètement, sur le bulletin de vote final."
+    }
+  ]
+}
