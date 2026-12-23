@@ -3194,180 +3194,13 @@
       "formule": "Démasquer",
       "id": "20261223-1830",
       "legende": "Les jeux de hasard utilisent cette faille pour vider ton compte.\n\nOn pense souvent qu'en agissant d'une certaine manière, on va influencer le destin. C'est le piège classique de notre cerveau qui déteste ne pas savoir.\n\nLa solution est de faire le tri dans tes priorités pour ne plus t'épuiser pour rien.\n\nDans quelle situation du quotidien as-tu l'impression de tout contrôler alors que non ?\n\n#psychologie #developpementpersonnel #biaiscognitif #productivite",
+      "media_id": "18133087342853438",
+      "publie_le": "2026-12-23T17:32:06+00:00",
       "quand": "2026-12-23T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Démasquer",
-            "texte": "Les jeux de hasard utilisent cette faille pour vider ton compte."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Croire que tu contrôles tout dans ta vie va te ruiner."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu penses influencer ta chance alors que tu subis le hasard."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "developpementpersonnel",
-          "biaiscognitif",
-          "productivite"
-        ],
-        "legende": "Les jeux de hasard utilisent cette faille pour vider ton compte.\n\nOn pense souvent qu'en agissant d'une certaine manière, on va influencer le destin. C'est le piège classique de notre cerveau qui déteste ne pas savoir.\n\nLa solution est de faire le tri dans tes priorités pour ne plus t'épuiser pour rien.\n\nDans quelle situation du quotidien as-tu l'impression de tout contrôler alors que non ?",
-        "question": "Dans quelle situation du quotidien as-tu l'impression de tout contrôler alors que non ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Les jeux de hasard utilisent cette faille pour vider ton compte.",
-            "ecran": "Les jeux *piègent* ton cerveau !",
-            "emoji": "🎰",
-            "recherche": "person playing slot machine",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu fais exactement la même chose au bureau.",
-            "ecran": "Et le pire, c'est la suite.",
-            "emoji": "🔥",
-            "recherche": "stressed office worker",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ça s'appelle l'illusion de contrôle. Ton cerveau veut absolument tout maîtriser.",
-            "ecran": "Tu *crois* tout contrôler.",
-            "emoji": "🧠",
-            "recherche": "human brain glowing",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "On croit avoir de l'influence sur des événements qui dépendent en réalité du pur hasard.",
-            "ecran": "Le hasard *existe* vraiment.",
-            "emoji": "🎲",
-            "recherche": "rolling dice close up",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Regarde au supermarché quand tu choisis ta caisse en pensant qu'elle ira plus vite.",
-            "ecran": "Au supermarché aussi.",
-            "emoji": "🛒",
-            "recherche": "person shopping supermarket",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu penses que ton choix compte alors que la file d'à côté avance exactement pareil.",
-            "ecran": "C'est une *illusion* totale.",
-            "emoji": "⏳",
-            "recherche": "waiting in queue",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au travail, tu t'inquiètes pour des projets qui ne dépendent que de tes collègues.",
-            "ecran": "Au *travail* c'est pareil.",
-            "emoji": "💼",
-            "recherche": "office meeting tension",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu dépenses une quantité folle d'énergie pour essayer de changer l'inchangeable.",
-            "ecran": "Tu perds ton *énergie*.",
-            "emoji": "💨",
-            "recherche": "tired businessman",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Heureusement, il existe une méthode simple pour arrêter de gaspiller ton temps.",
-            "ecran": "Il faut *stopper* ça.",
-            "emoji": "🛑",
-            "recherche": "stop sign hand",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Première étape, sépare ce qui dépend vraiment de toi de ce qui n'en dépend pas.",
-            "ecran": "*Trier* tes projets.",
-            "emoji": "📝",
-            "recherche": "writing notes paper",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mets toute ton énergie dans ce premier groupe, là où tu as un vrai pouvoir d'action.",
-            "ecran": "Concentre-toi sur *toi*.",
-            "emoji": "🎯",
-            "recherche": "dart board hitting target",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et pour le reste, accepte simplement que tu ne peux rien y faire. C'est libérateur.",
-            "ecran": "Lâche *prise* enfin.",
-            "emoji": "🧘",
-            "recherche": "relaxed person breathing",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mets ton énergie là où tu agis.",
-            "ecran": "Mets ton énergie là où tu agis.",
-            "emoji": "💡",
-            "recherche": "light bulb glowing",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'illusion de contrôle"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "illusion_controle",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhTK156xLoN/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-16/20261223-1830.mp4"
     },
     {
@@ -8386,6 +8219,13 @@
       "media_id": "17977393758186829",
       "sujet": "reactance",
       "url": "https://www.instagram.com/reel/DhShvaRhW-N/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-23",
+      "media_id": "18133087342853438",
+      "sujet": "illusion_controle",
+      "url": "https://www.instagram.com/reel/DhTK156xLoN/"
     }
   ]
 }
