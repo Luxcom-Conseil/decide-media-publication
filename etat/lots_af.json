@@ -3355,6 +3355,14 @@
     }
   },
   "decide-af-decide-media-2026-12-23-04": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-23",
+      "maj": "2026-12-23T12:56:36+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Riyad : TGCC attend son contrat"
+    },
     "youtube_af": {
       "lot": "2026-12-23",
       "maj": "2026-12-23T08:24:48+00:00",
@@ -3368,6 +3376,14 @@
     }
   },
   "decide-af-decide-media-2026-12-23-05": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-23",
+      "maj": "2026-12-23T13:03:14+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Éthiopie : le café gagne en volume"
+    },
     "youtube_af": {
       "lot": "2026-12-23",
       "maj": "2026-12-23T08:30:17+00:00",
@@ -3378,6 +3394,16 @@
       "tentatives": 0,
       "titre": "Éthiopie : le café gagne en volume",
       "url": "https://youtu.be/HxGvMPBK3nk"
+    }
+  },
+  "decide-af-decide-media-2026-12-23-06": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-23",
+      "maj": "2026-12-23T13:10:01+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Diaspora : l'envoi qui coûte cher"
     }
   }
 }

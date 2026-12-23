@@ -1,0 +1,231 @@
+{
+  "accroches": [
+    "Envoyer de l'argent au Bénin : près de 17 % de frais.",
+    "Envoyer de l'argent au Bénin : près de 17 % de frais.",
+    "Envoyer de l'argent au Bénin : près de 17 % de frais."
+  ],
+  "titre": "Diaspora : l'envoi qui coûte cher",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Envoyer de l'argent au Bénin : près de 17 % de frais.",
+      "dit": "Envoyer de l'argent au Bénin : près de 17 % de frais."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*17 %*",
+      "dit": "Selon la Banque mondiale et des calculs du FMI, au Bénin, les frais d'envoi avoisinent 17 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "5",
+        "apres": "4",
+        "montant": null,
+        "a": null,
+        "b": "actuel",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "*4*",
+      "dit": "En Côte d'Ivoire, au Sénégal et au Mali, on est autour de 4 à 5 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "",
+      "dit": "Ce sont des estimations lues sur un graphique, et le rapport n'explique pas le niveau élevé observé au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "",
+      "dit": "Qui fixe ce prix ? Le prestataire que tu choisis."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*2025*",
+      "dit": "Le FMI relève qu'au troisième trimestre 2025, les banques étaient de loin les plus chères dans le monde."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "",
+      "dit": "Le canal d'envoi compte dans le prix, selon le FMI."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "",
+      "dit": "Pour payer moins : le numérique, selon le FMI."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "200",
+        "a": null,
+        "b": null,
+        "texte": "dollars",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*2022*",
+      "dit": "En 2022, un envoi de 200 dollars vers l'Afrique subsaharienne coûtait nettement moins cher en numérique qu'en espèces."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "",
+      "dit": "Sikafinance prévient aussi que ces chiffres sont à lire avec prudence, et pas comme des valeurs exactes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "",
+      "dit": "Où ça coince ? Dans les chiffres : le rapport ne donne pas de tableau avec la valeur exacte pour chaque pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "",
+      "dit": "Sikafinance juge préférable de les comparer aux tarifs affichés par les prestataires avant toute décision."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "",
+      "dit": "Plus de trois fois plus cher au Bénin qu'au Sénégal : une part du salaire d'un proche reste en route. Compare avant d'envoyer."
+    }
+  ]
+}
