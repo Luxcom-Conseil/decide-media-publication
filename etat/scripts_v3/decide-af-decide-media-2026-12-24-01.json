@@ -1,0 +1,192 @@
+{
+  "accroches": [
+    "Égypte : 36,6 % de pauvres en 2023/24.",
+    "Égypte : 36,6 % de pauvres en 2023/24.",
+    "Égypte : 36,6 % de pauvres en 2023/24."
+  ],
+  "titre": "En Égypte, la pauvreté grimpe encore",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Égypte",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Égypte : 36,6 % de pauvres en 2023/24.",
+      "dit": "Égypte : 36,6 % de pauvres en 2023/24."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "En 2021/22, ils étaient *33,5* %.",
+      "dit": "En 2021/22, ils étaient 33,5 %. Plus d'un Égyptien sur trois est donc pauvre, et la part monte."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Inflation à *40,3* % en septembre 2023.",
+      "dit": "Africanews rapporte une inflation à 40,3 % en septembre 2023."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Prix alimentaires en hausse de *74* %.",
+      "dit": "Les prix alimentaires en ville ont augmenté de près de 74 % à leur plus haut niveau. Le texte ne dit pas sur quelle période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "31,1",
+        "apres": "40,2",
+        "montant": null,
+        "a": "2019/20",
+        "b": null,
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Alimentation : *40,2* % des dépenses.",
+      "dit": "Résultat dans les budgets : l'alimentation et les boissons pèsent 40,2 % des dépenses des ménages, contre 31,1 % en 2019/20."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Moins d'argent pour les *soins*.",
+      "dit": "Le repas prend plus de place, et il reste moins d'argent pour se soigner, se loger ou payer l'école."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les aides réduisent la *pauvreté*.",
+      "dit": "Les subventions et les aides en espèces ont réduit la pauvreté d'environ 10 points de pourcentage."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Sans aides, le taux serait à *46,9* %.",
+      "dit": "Sans elles, le taux aurait atteint 46,9 %. Les aides servent donc, c'est un fait."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le taux *monte* quand même.",
+      "dit": "Mais le taux monte quand même. Elles amortissent le choc, elles ne l'empêchent pas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "21,3",
+        "apres": "23,8",
+        "montant": null,
+        "a": "avant",
+        "b": "après",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Privations en *hausse* à 23,8 %.",
+      "dit": "Selon Reuters, l'indice des privations en santé, éducation et logement passe de 21,3 % à 23,8 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Accès aux *soins* et au toit.",
+      "dit": "La pauvreté se voit aussi dans l'accès aux soins et au toit, pas seulement en livres égyptiennes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Quel est le *coût* des aides ?",
+      "dit": "Reste une question : combien coûtent ces aides, et jusqu'à quand ? Africanews ne donne ni le coût ni le calendrier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le filet tiendra-t-il en *2027* ?",
+      "dit": "Sans ces deux chiffres, personne ne peut dire si ce filet tiendra en 2027."
+    }
+  ]
+}

@@ -3426,5 +3426,94 @@
       "titre": "Zambie : la limite à l'applaudimètre",
       "url": "https://youtu.be/zbhsTaziw4g"
     }
+  },
+  "decide-af-decide-media-2026-12-24-01": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T08:17:24+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "En Égypte, la pauvreté grimpe encore"
+    },
+    "youtube_af": {
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T07:52:16+00:00",
+      "piste": "principale",
+      "post_id": "PGP_8SAV030",
+      "programme_pour": "2026-12-24T11:00:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "En Égypte, la pauvreté grimpe encore",
+      "url": "https://youtu.be/PGP_8SAV030"
+    }
+  },
+  "decide-af-decide-media-2026-12-24-02": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T08:21:14+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Le gaz marocain reste à 50 dirhams"
+    },
+    "youtube_af": {
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T07:56:34+00:00",
+      "piste": "principale",
+      "post_id": "HP3bbYjJ20g",
+      "programme_pour": "2026-12-24T14:00:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Le gaz marocain reste à 50 dirhams",
+      "url": "https://youtu.be/HP3bbYjJ20g"
+    }
+  },
+  "decide-af-decide-media-2026-12-24-03": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T08:25:04+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Le dollar frôle 1 400 nairas"
+    },
+    "youtube_af": {
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T08:01:40+00:00",
+      "piste": "principale",
+      "post_id": "zMdTiQhUoNI",
+      "programme_pour": "2026-12-24T17:00:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Le dollar frôle 1 400 nairas",
+      "url": "https://youtu.be/zMdTiQhUoNI"
+    }
+  },
+  "decide-af-decide-media-2026-12-24-04": {
+    "youtube_af": {
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T08:07:30+00:00",
+      "piste": "principale",
+      "post_id": "3eF56rLcuQI",
+      "programme_pour": "2026-12-24T20:00:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Yoho : le GNL flottant démarre",
+      "url": "https://youtu.be/3eF56rLcuQI"
+    }
+  },
+  "decide-af-decide-media-2026-12-24-05": {
+    "youtube_af": {
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T08:11:47+00:00",
+      "piste": "principale",
+      "post_id": "9rvn4H_C9wQ",
+      "programme_pour": "2026-12-24T12:30:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "KCB entre au capital de Pesapal",
+      "url": "https://youtu.be/9rvn4H_C9wQ"
+    }
   }
 }

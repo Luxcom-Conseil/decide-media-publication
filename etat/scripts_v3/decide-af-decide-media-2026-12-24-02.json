@@ -1,0 +1,212 @@
+{
+  "accroches": [
+    "Maroc : le gaz reste à 50 dirhams en 2027.",
+    "Maroc : le gaz reste à 50 dirhams en 2027.",
+    "Maroc : le gaz reste à 50 dirhams en 2027."
+  ],
+  "titre": "Le gaz marocain reste à 50 dirhams",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Maroc",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Maroc : le gaz reste à 50 dirhams en 2027.",
+      "dit": "Maroc : le gaz reste à 50 dirhams en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2 970",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La bonbonne de *butane* coûte 50 dirhams.",
+      "dit": "La bonbonne de butane coûte 50 dirhams, environ 2 970 FCFA. Sans subvention, elle coûterait 123 dirhams."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "19,4 milliards pour le *butane*, sucre et farine.",
+      "dit": "Pour ça, le rapport sur la compensation prévoit 19,4 milliards de dirhams : butane, sucre et farine."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Pas de plafond sur le *carburant*.",
+      "dit": "Le gouvernement a écarté un plafond sur les prix à la pompe. Il aurait coûté environ 58 milliards de dirhams."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "35",
+        "apres": "40",
+        "montant": null,
+        "a": "avant",
+        "b": "après",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Les grandes *entreprises* paient plus d'impôts.",
+      "dit": "Alors qui paie ? Les grandes entreprises. L'impôt sur les sociétés passerait de 35 % à 40 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "100 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Bénéfice net supérieur à 100 *millions*.",
+      "dit": "Seules seraient concernées celles dont le bénéfice net dépasse 100 millions de dirhams."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "101 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Retraite minimale de 1 700 *dirhams* dès janvier.",
+      "dit": "Côté revenus, une retraite minimale de 1 700 dirhams par mois, environ 101 000 FCFA, dès janvier 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2031",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*3 000*",
+      "dit": "Le gouvernement veut la porter à 3 000 dirhams d'ici 2031. Les veuves recevront la pension complète, contre 50 % aujourd'hui."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "1,9",
+        "apres": "2,9",
+        "montant": null,
+        "a": "octobre",
+        "b": "novembre",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "L'inflation atteint 2,9 % en *novembre*.",
+      "dit": "Pendant ce temps, l'inflation passe de 1,9 % en octobre à 2,9 % en novembre, selon le Haut-Commissariat au Plan."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les transports montent de 12,3 *pour cent*.",
+      "dit": "Les transports montent le plus, de 12,3 % sur un an. L'alimentation, de 2,4 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Garder le gaz à 50 *dirhams* protège.",
+      "dit": "Garder le gaz à 50 dirhams protège d'abord les ménages qui cuisinent au butane. La décision est claire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une aide payée par les *entreprises*.",
+      "dit": "Mais une aide de 19,4 milliards de dirhams se paie ailleurs. Ici, par un impôt plus lourd sur les grosses entreprises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "inconnu",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *date* de la hausse reste inconnue.",
+      "dit": "Et la date de la hausse d'impôt ? Ecofin ne la donne pas."
+    }
+  ]
+}

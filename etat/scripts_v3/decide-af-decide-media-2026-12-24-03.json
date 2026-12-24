@@ -1,0 +1,216 @@
+{
+  "accroches": [
+    "Naira : le dollar frôle 1 400 nairas.",
+    "Naira : le dollar frôle 1 400 nairas.",
+    "Naira : le dollar frôle 1 400 nairas."
+  ],
+  "titre": "Le dollar frôle 1 400 nairas",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Nigeria",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Naira : le dollar frôle 1 400 nairas.",
+      "dit": "Naira : le dollar frôle 1 400 nairas."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Central Bank of Nigeria",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "1 399,94 nairas le *dollar*",
+      "dit": "Exactement 1 399,94 nairas, le plus bas niveau du naira en 12 mois sur le marché officiel, mercredi 23 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un recul de *1,35* naira",
+      "dit": "Mais le recul du jour est petit : 1,35 naira de plus que mardi, où le dollar valait 1 398,59 nairas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": "pensive",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "L'écart avec le *marché* parallèle",
+      "dit": "Le vrai chiffre, c'est l'écart avec le marché parallèle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "1530",
+        "apres": "1495",
+        "montant": null,
+        "a": "veille",
+        "b": "jour",
+        "texte": "nairas",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Le naira *gagne* 2,34 %",
+      "dit": "Là, le dollar a fini à 1 495 nairas, contre 1 530 la veille. Le naira y gagne 2,34 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "9,59",
+        "apres": "6,86",
+        "montant": null,
+        "a": "veille",
+        "b": "jour",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "L'écart *tombe* à 96 nairas",
+      "dit": "L'écart avec le taux officiel tombe à 96 nairas, soit 6,86 %. La veille, il était de 134 nairas, soit 9,59 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "inquiete",
+        "geste": "tient_billet"
+      },
+      "fond": null,
+      "ecran": "Regarde les *réserves*",
+      "dit": "Bonne nouvelle pour qui achète des dollars. Mais regarde maintenant les réserves de la banque centrale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "55,26",
+        "apres": "50,95",
+        "montant": null,
+        "a": "octobre",
+        "b": "décembre",
+        "texte": "milliards $",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Moins 7,79 % depuis *octobre*",
+      "dit": "Elles sont à 50,95 milliards de dollars au 22 décembre. C'est 7,79 % de moins que le pic de 55,26 milliards, le 27 octobre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Plus 12,62 % sur un *an*",
+      "dit": "Elles restent 12,62 % au-dessus d'il y a un an, quand elles étaient à 45,24 milliards de dollars."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "semaine",
+        "personnage": null,
+        "expression": null,
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Un naira *stable* cette semaine",
+      "dit": "Coronation Merchant Bank décrit un naira presque stable sur la semaine : 0,04 % de recul."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "artisan",
+        "expression": "inquiete",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Une demande toujours *insatisfaite*",
+      "dit": "Coronation y voit pourtant une demande non satisfaite hors du marché officiel, à cause de l'écart élargi et des réserves."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Défendre le *naira*",
+      "dit": "Ces réserves donnent aussi à la banque centrale la capacité de défendre le naira, écrit BusinessDay."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "janvier",
+        "personnage": null,
+        "expression": null,
+        "geste": "montre"
+      },
+      "fond": null,
+      "ecran": "À suivre en *janvier*",
+      "dit": "Un écart qui se referme, un stock de dollars qui diminue. À suivre en janvier."
+    }
+  ]
+}
