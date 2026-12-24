@@ -1,0 +1,218 @@
+{
+  "accroches": [
+    "Budget 2027 : 619 milliards FCFA de déficit prévus.",
+    "Budget 2027 : 619 milliards FCFA de déficit prévus.",
+    "Budget 2027 : 619 milliards FCFA de déficit prévus."
+  ],
+  "titre": "Budget 2027 : le déficit grossit",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Budget 2027 : 619 milliards FCFA de déficit prévus.",
+      "dit": "Budget 2027 : 619 milliards FCFA de déficit prévus."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Burkina Faso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Loi de finances 2027 *votée*",
+      "dit": "Le 22 décembre 2026, l'Assemblée législative du peuple a adopté la loi de finances 2027 à l'unanimité, selon Sidwaya."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Recettes : +10,9 % à 4 133,5 *milliards*",
+      "dit": "Les recettes sont estimées à 4 133,5 milliards FCFA, en hausse de 10,9 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Dépenses : +12,7 % à 4 752,5 *milliards*",
+      "dit": "Les dépenses sont estimées à 4 752,5 milliards, en hausse de 12,7 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+27,2 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le déficit grossit de *27,2 %*",
+      "dit": "Les dépenses montent plus vite que les recettes, donc le déficit grossit : 27,2 % de plus qu'en 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *prévisions* officielles",
+      "dit": "Ce sont des prévisions, selon le ministère de l'Économie et des Finances, cité par Lefaso.net."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Financement sur le *marché* financier",
+      "dit": "Selon Sidwaya, le déficit permet de faire des investissements, et il sera mobilisé via le marché financier régional."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "405 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Recettes : +405 milliards *FCFA*",
+      "dit": "Les recettes progressent de 405 milliards FCFA par rapport aux prévisions révisées de 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 100 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Épargne : plus de 1 100 *milliards*",
+      "dit": "Il reste une épargne budgétaire, les recettes ordinaires moins les dépenses ordinaires : plus de 1 100 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 851 800 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Investissements : 1 851,8 *milliards*",
+      "dit": "Mais elle ne couvre pas les 1 851,8 milliards de dépenses en capital, celles d'investissement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'épargne n'efface pas le *déficit*",
+      "dit": "Une épargne qui grossit ne fait pas disparaître le déficit."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Croissance et pression fiscale *inconnues*",
+      "dit": "Ce que personne ne rapporte : le taux de croissance retenu pour 2027, ni la pression fiscale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "619 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "619 milliards de plus à *dépenser*",
+      "dit": "Alors, le chiffre à garder : en 2027, l'État prévoit de dépenser 619 milliards FCFA de plus que ce qu'il compte encaisser."
+    }
+  ]
+}

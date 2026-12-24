@@ -1,0 +1,220 @@
+{
+  "accroches": [
+    "Au Burkina, les prix montent de 4,7 % sur un an.",
+    "Au Burkina, les prix montent de 4,7 % sur un an.",
+    "Au Burkina, les prix montent de 4,7 % sur un an."
+  ],
+  "titre": "Prix : le Burkina à 4,7 %",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Au Burkina, les prix montent de 4,7 % sur un an.",
+      "dit": "Au Burkina, les prix montent de 4,7 % sur un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "21 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Chiffre d'octobre 2026 selon la *BCEAO*.",
+      "dit": "C'est le chiffre d'octobre 2026, selon la note de conjoncture de la BCEAO publiée le 21 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La hausse s'est *accélérée* en un mois.",
+      "dit": "En septembre, c'était 3,6 % : la hausse s'est donc accélérée en un mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Plus forte hausse de *l'UEMOA*.",
+      "dit": "C'est la plus forte hausse des huit pays de l'Union monétaire ouest-africaine, l'UEMOA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Mali | Niger | Togo | Bénin",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les autres pays de *l'Union*.",
+      "dit": "Le Mali suit à 3,9 %, le Niger à 3,3 %, le Togo à 3,2 %, le Bénin à 2,5 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "1,9 %",
+        "apres": "2,4 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pour *l'ensemble* de l'Union.",
+      "dit": "Pour l'ensemble de l'Union, le taux est de 2,4 %, après 1,9 % en septembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Au-dessus de la *moyenne*.",
+      "dit": "Le Burkina est donc presque deux fois au-dessus de la moyenne de l'Union."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "104 700",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le coût d'un *panier* type.",
+      "dit": "Concrètement, un panier à 100 000 FCFA en octobre 2025 coûtait en moyenne 104 700 FCFA un an plus tard."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 10,2 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Essence et *transport* en hausse.",
+      "dit": "Dans l'Union, l'essence monte de 10,2 %, le gasoil de 8,5 %, les transports routiers de 7,4 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "9,0 %",
+        "apres": "26,3 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Légumes et *viandes* en hausse.",
+      "dit": "Les légumes frais montent de 26,3 %, les viandes fraîches de 9,0 %, toujours dans l'ensemble de l'Union."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pas de *détail* pays par pays.",
+      "dit": "La note ne détaille pas ces produits pays par pays : on ne sait pas lesquels pèsent le plus au Burkina."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Novembre - Décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les *prévisions* de la BCEAO.",
+      "dit": "La BCEAO prévoit 2,6 % en novembre et 2,9 % en décembre pour l'Union, pas pour le Burkina seul."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "3,00 %",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le taux directeur *reste* fixe.",
+      "dit": "Le chiffre de novembre pour le Burkina n'est pas encore dans cette note, qui garde le taux directeur à 3,00 %."
+    }
+  ]
+}

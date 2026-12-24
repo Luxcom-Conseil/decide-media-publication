@@ -3923,5 +3923,109 @@
       "tentatives": 3,
       "titre": "Céréales : une campagne en recul"
     }
+  },
+  "decide-bf-decide-media-2026-12-24-01": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T07:20:13+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Budget 2027 : le déficit grossit"
+    },
+    "youtube_bf": {
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T07:00:47+00:00",
+      "piste": "principale",
+      "post_id": "EB-2jPXcOIk",
+      "programme_pour": "2026-12-24T08:00:00+00:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Budget 2027 : le déficit grossit",
+      "url": "https://youtu.be/EB-2jPXcOIk"
+    }
+  },
+  "decide-bf-decide-media-2026-12-24-02": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T07:23:44+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Budget 2027 : qui doit encaisser"
+    },
+    "youtube_bf": {
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T07:05:53+00:00",
+      "piste": "principale",
+      "post_id": "aUoUvQVQPsI",
+      "programme_pour": "2026-12-24T11:00:00+00:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Budget 2027 : qui doit encaisser",
+      "url": "https://youtu.be/aUoUvQVQPsI"
+    }
+  },
+  "decide-bf-decide-media-2026-12-24-03": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T07:26:53+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "AES : l'An III, côté porte-monnaie"
+    },
+    "youtube_bf": {
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T07:10:33+00:00",
+      "piste": "principale",
+      "post_id": "hVEjG5PQ9Lo",
+      "programme_pour": "2026-12-24T14:00:00+00:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "AES : l'An III, côté porte-monnaie",
+      "url": "https://youtu.be/hVEjG5PQ9Lo"
+    }
+  },
+  "decide-bf-decide-media-2026-12-24-04": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T07:30:02+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "BRVM : 30 ans, 48 sociétés cotées"
+    },
+    "youtube_bf": {
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T07:15:16+00:00",
+      "piste": "principale",
+      "post_id": "9QzN_e3s65M",
+      "programme_pour": "2026-12-24T17:00:00+00:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "BRVM : 30 ans, 48 sociétés cotées",
+      "url": "https://youtu.be/9QzN_e3s65M"
+    }
+  },
+  "decide-bf-decide-media-2026-12-24-05": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T07:38:08+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Charbon : sept tests négatifs"
+    }
+  },
+  "decide-bf-decide-media-2026-12-24-06": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-24",
+      "maj": "2026-12-24T07:47:01+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Prix : le Burkina à 4,7 %"
+    }
   }
 }
