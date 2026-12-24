@@ -3242,191 +3242,13 @@
       "formule": "Défi",
       "id": "20261224-1830",
       "legende": "Personne ne m'a jamais expliqué ça, et ça a changé mes réunions.\n\nEn réunion ou lors de discussions tendues au bureau, nous avons souvent le réflexe de préparer notre réplique au lieu d'écouter.\n\nL'écoute active change tout. En reformulant ce que l'autre dit, tu désamores les conflits et gagnes le respect.\n\nCoupes-tu souvent la parole en réunion sans t'en rendre compte ?\n\n#psychologie #travail #communication #carriere",
+      "media_id": "18000667343843255",
+      "publie_le": "2026-12-24T17:31:46+00:00",
       "quand": "2026-12-24T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Défi",
-            "texte": "Personne ne m'a jamais expliqué ça, et ça a changé mes réunions."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Mal écouter tes collègues peut détruire tes projets en équipe."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de couper la parole tant que tu n'as pas vu ça."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "communication",
-          "carriere"
-        ],
-        "legende": "Personne ne m'a jamais expliqué ça, et ça a changé mes réunions.\n\nEn réunion ou lors de discussions tendues au bureau, nous avons souvent le réflexe de préparer notre réplique au lieu d'écouter.\n\nL'écoute active change tout. En reformulant ce que l'autre dit, tu désamores les conflits et gagnes le respect.\n\nCoupes-tu souvent la parole en réunion sans t'en rendre compte ?",
-        "question": "Coupes-tu souvent la parole en réunion sans t'en rendre compte ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Personne ne m'a jamais expliqué ça, et ça a totalement changé mes réunions au bureau.",
-            "ecran": "Personne ne m'a *jamais* expliqué ça",
-            "emoji": "🔥",
-            "recherche": "man stressed office meeting",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu penses écouter alors que ton cerveau prépare déjà ta réplique.",
-            "ecran": "Et le pire c'est la *troisième*",
-            "emoji": "🧠",
-            "recherche": "frustrated worker office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En réunion, on écoute rarement pour comprendre. On écoute juste pour placer son avis.",
-            "ecran": "On écoute pour *gagner* le débat",
-            "emoji": "💬",
-            "recherche": "business meeting argument",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ça s'appelle l'écoute active. C'est chercher à comprendre l'autre avant de parler.",
-            "ecran": "Le vrai nom : *écoute active*",
-            "emoji": "🎯",
-            "recherche": "colleagues talking desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu vois ce collègue qui critique ton dossier devant le chef et tu veux tout de suite couper.",
-            "ecran": "Le piège au *bureau*",
-            "emoji": "🏢",
-            "recherche": "office argument stressed",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ou encore ce collègue qui se plaint de la surcharge de travail et attend juste ton accord.",
-            "ecran": "La pause café *tendue*",
-            "emoji": "☕",
-            "recherche": "coworkers break room",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau panique, il veut défendre son territoire ou donner une solution trop vite.",
-            "ecran": "Ton cerveau veut *répondre*",
-            "emoji": "⚡",
-            "recherche": "thinking hard office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici la technique en trois étapes simples pour désamorcer toutes les tensions.",
-            "ecran": "la *reformulon*",
-            "emoji": "✅",
-            "recherche": "handshake business agreement",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Tu laisses l'autre parler jusqu'au bout sans jamais l'interrompre.",
-            "ecran": "Étape un : *se taire*",
-            "emoji": "1️⃣",
-            "recherche": "listening carefully meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Tu reformules ses propos avec tes propres mots pour montrer que tu as saisi.",
-            "ecran": "Étape deux : *reformuler*",
-            "emoji": "2️⃣",
-            "recherche": "explaining whiteboard office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Tu utilises cette phrase exacte pour valider son message avant ton tour.",
-            "ecran": "Étape trois : *la phrase magique*",
-            "emoji": "3️⃣",
-            "recherche": "smiling colleague office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Dis simplement : Si je comprends bien, tu penses que nous devrions faire ainsi.",
-            "ecran": "La phrase magique : *si je comprends bien*",
-            "emoji": "💡",
-            "recherche": "happy worker desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand tu fais ça, l'autre se sent enfin écouté et la tension retombe instantanément.",
-            "ecran": "Se protéger des *conflits*",
-            "emoji": "🛡️",
-            "recherche": "peaceful office environment",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Écouter vraiment, c'est chercher à comprendre l'autre avant de préparer sa réponse.",
-            "ecran": "Comprendre *avant* de répondre",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'écoute active au travail"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "ecoute_active",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhVvonHRucr/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-18/20261224-1830.mp4"
     },
     {
@@ -8466,6 +8288,13 @@
       "media_id": "18041666069902763",
       "sujet": "reciprocite",
       "url": "https://www.instagram.com/reel/DhVGbqbNwwF/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-24",
+      "media_id": "18000667343843255",
+      "sujet": "ecoute_active",
+      "url": "https://www.instagram.com/reel/DhVvonHRucr/"
     }
   ]
 }
