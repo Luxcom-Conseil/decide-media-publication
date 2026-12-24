@@ -3258,214 +3258,13 @@
       "formule": "Enjeu",
       "id": "20261224-2100",
       "legende": "Proposer trop d'options à ton chef peut détruire ta carrière.\n\nQuand tu veux trop bien faire, tu offres trop d'options. Résultat : tes collègues ou ton manager mettent un temps fou à choisir, et finissent souvent par abandonner le dossier.\n\nPour faire bouger les choses au travail, simplifie au maximum. Propose une solution recommandée et demande juste une validation claire.\n\nTu donnes souvent trop de choix dans tes mails ?\n\n#productivite #travail #psychologie #management #efficacité",
+      "media_id": "18516336382109869",
+      "publie_le": "2026-12-24T20:01:49+00:00",
       "quand": "2026-12-24T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Enjeu",
-            "texte": "Proposer trop d'options à ton chef peut détruire ta carrière."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de donner le choix dans tes mails professionnels immédiatement."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce reflexe poliment formulé te fait perdre tous tes dossiers."
-          }
-        ],
-        "hashtags": [
-          "productivite",
-          "travail",
-          "psychologie",
-          "management",
-          "efficacité"
-        ],
-        "legende": "Proposer trop d'options à ton chef peut détruire ta carrière.\n\nQuand tu veux trop bien faire, tu offres trop d'options. Résultat : tes collègues ou ton manager mettent un temps fou à choisir, et finissent souvent par abandonner le dossier.\n\nPour faire bouger les choses au travail, simplifie au maximum. Propose une solution recommandée et demande juste une validation claire.\n\nTu donnes souvent trop de choix dans tes mails ?",
-        "question": "Tu donnes souvent trop de choix dans tes mails ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Proposer trop d'options à ton chef peut clairement détruire ta propre carrière.",
-            "ecran": "Trop d'options *détruit* ta carrière",
-            "emoji": "😱",
-            "recherche": "stressed man office laptop",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu penses bien faire en restant poli, mais le pire c'est qu'il ne choisira jamais.",
-            "ecran": "Et le *pire* arrive vite",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce blocage psychologique s'explique très bien. On l'appelle la loi de Hick.",
-            "ecran": "La *loi* de Hick",
-            "emoji": "🧠",
-            "recherche": "brain mechanism thinking icon",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au bureau, tu envoies un mail avec cinq propositions différentes pour faire plaisir.",
-            "ecran": "Le mail avec *5 pièces* jointes",
-            "emoji": "📱",
-            "recherche": "person typing laptop office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Résultat ? Ton manager repousse sa décision et ton dossier reste au fond du bureau.",
-            "ecran": "Aucune *réponse* avant vendredi",
-            "emoji": "⏳",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En réunion, tu demandes au groupe ce qu'on devrait faire pour la suite du projet.",
-            "ecran": "La *réunion* interminable",
-            "emoji": "💬",
-            "recherche": "business meeting discussion",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Personne ne répond, le temps passe et l'énergie de l'équipe s'effondre.",
-            "ecran": "Le *silence* dans la pièce",
-            "emoji": "🥱",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourquoi ce blocage ? Plus il y a d'options complexes, plus le cerveau met du temps.",
-            "ecran": "Trop de *choix* tue l'action",
-            "emoji": "🤷‍♂️",
-            "recherche": "confused employee thinking",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "1 Option",
-            "b": "3 Options",
-            "dit": "Face à trois options, le temps pour décider explose par rapport à une option claire.",
-            "ecran": "Temps de *décision* explosion",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Face au surplus d'informations, le cerveau préfère tout simplement tout abandonner.",
-            "ecran": "L'analyse *paralyse* ton travail",
-            "emoji": "🚫",
-            "recherche": "frustrated worker close laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici exactement comment tu dois présenter tes idées pour être enfin écouté.",
-            "ecran": "La *méthode* pour réussir",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Propose une seule solution recommandée. Deux. Demande une simple validation.",
-            "ecran": "Pour décider : 1 recommandation | 1 validation | 2 choix max",
-            "emoji": "📝",
-            "recherche": "writing list checklist notebook",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Si tu dois vraiment donner le choix, limite à deux options maximum.",
-            "ecran": "Deux *options* grand maximum",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Dans tes mails professionnels, un seul bouton ou un seul choix vaut mieux que trois.",
-            "ecran": "Un seul *bouton* clair",
-            "emoji": "📧",
-            "recherche": "sending email clicking button",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En prémâchant le travail de décision, tu deviens tout de suite la personne efficace.",
-            "ecran": "Deviens le *décideur* écouté",
-            "emoji": "👑",
-            "recherche": "confident worker smiling desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour faire valider tes idées au bureau, simplifie et fais une seule demande claire à la fois.",
-            "ecran": "Simplifie ta *demande* aujourd'hui",
-            "emoji": "🔑",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La loi de Hick"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "hick",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhWAzySoYZ-/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-18/20261224-2100.mp4"
     },
     {
@@ -8295,6 +8094,13 @@
       "media_id": "18000667343843255",
       "sujet": "ecoute_active",
       "url": "https://www.instagram.com/reel/DhVvonHRucr/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-24",
+      "media_id": "18516336382109869",
+      "sujet": "hick",
+      "url": "https://www.instagram.com/reel/DhWAzySoYZ-/"
     }
   ]
 }
