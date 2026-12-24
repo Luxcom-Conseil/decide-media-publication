@@ -1,0 +1,231 @@
+{
+  "accroches": [
+    "Le fisc camerounais veut un fichier de tous les comptes bancaires.",
+    "Le fisc camerounais veut un fichier de tous les comptes bancaires.",
+    "Le fisc camerounais veut un fichier de tous les comptes bancaires."
+  ],
+  "titre": "Comptes bancaires : le fisc fait l'inventaire",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le fisc camerounais veut un fichier de tous les comptes bancaires.",
+      "dit": "Le fisc camerounais veut un fichier de tous les comptes bancaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "19 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*2027*",
+      "dit": "C'est le FICOBA, prévu par le projet de loi de finances 2027, texte transmis le 19 novembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "15 du mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les banques doivent *déclarer* chaque ouverture.",
+      "dit": "Le projet prévoit d'obliger les banques à déclarer chaque ouverture et clôture de compte, au plus tard le 15 du mois suivant."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La fiche contient l'*identité* et le numéro.",
+      "dit": "La fiche contient l'identité, l'adresse, l'identifiant unique s'il existe, la nature et le numéro du compte."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "",
+      "dit": "Il ne contient ni les soldes ni les opérations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "",
+      "dit": "Mais le droit de communication permet au fisc d'aller chercher les opérations, « en temps réel en tant que de besoin »."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "",
+      "dit": "Ce droit vise les banques, les assurances, la téléphonie mobile, l'eau, l'électricité et la CNPS."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "500 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*500 000 FCFA*",
+      "dit": "Une banque qui oublie un compte paie 500 000 FCFA d'amende, et 100 000 FCFA par information erronée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Refuser expose à 5 millions de *FCFA* d'amende.",
+      "dit": "Refuser de transmettre expose à 5 millions de FCFA, plus 100 000 FCFA par jour, dans la limite de 10 millions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "30 juin 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*1*",
+      "dit": "Pour les comptes déjà ouverts au 1er janvier 2027, la déclaration initiale serait due au plus tard le 30 juin 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "",
+      "dit": "Un fichier de comptes se défend, mais « pas de soldes » dans un article et les opérations dans un autre affaiblit la garantie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Quels agents du fisc *consultent* le fichier ?",
+      "dit": "Ce que le texte ne dit pas : quels agents du fisc consultent le fichier. Le texte devrait aussi dire avec quelle trace."
+    }
+  ]
+}

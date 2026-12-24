@@ -1,0 +1,230 @@
+{
+  "accroches": [
+    "Une banque camerounaise lève 42,6 milliards FCFA pour les PME.",
+    "Une banque camerounaise lève 42,6 milliards FCFA pour les PME.",
+    "Une banque camerounaise lève 42,6 milliards FCFA pour les PME."
+  ],
+  "titre": "PME : un prêt qui fait crédit",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Douala",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Une banque camerounaise lève 42,6 milliards FCFA pour les PME.",
+      "dit": "Une banque camerounaise lève 42,6 milliards FCFA pour les PME."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*18*",
+      "dit": "AFG Bank Cameroun a conclu le 18 décembre un prêt syndiqué de 65 millions d'euros."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Trois bailleurs européens *prêtent* selon EcoMatin.",
+      "dit": "Trois bailleurs européens prêtent : FMO, Swedfund et BIO, selon EcoMatin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "5 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le prêt court sur cinq *ans*.",
+      "dit": "Le prêt court sur cinq ans, mais la part de chacun reste inconnue."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "19 700 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*30 millions*",
+      "dit": "La FMO décrit de son côté un prêt de 30 millions d'euros, soit environ 19,7 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Au moins 30 % des *ressources*.",
+      "dit": "Le point saillant : au moins 30 % des ressources, soit 12,8 milliards FCFA, selon la banque."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*30 %*",
+      "dit": "Cet argent va aux PME détenues majoritairement par des femmes, ou dirigées par au moins 30 % de femmes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le prêt est réservé aux PME *camerounaises*.",
+      "dit": "Pour toi, patron de PME : le prêt est destiné exclusivement aux PME camerounaises."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "1550",
+        "apres": "3",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le prêt pèse moins de 3 *%*.",
+      "dit": "À l'échelle, la banque affichait 1 550 milliards FCFA d'actifs fin 2025, et le prêt pèse moins de 3 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "26 200 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La BAD a approuvé 26,2 milliards *FCFA*.",
+      "dit": "Autre enveloppe : la BAD a approuvé 40 millions d'euros, soit 26,2 milliards FCFA, pour le commerce extérieur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "5 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Cinq ans, c'est un financement *long*.",
+      "dit": "C'est une bonne nouvelle : cinq ans, c'est un financement long."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Annoncé n'est pas *obtenu*.",
+      "dit": "Mais annoncé n'est pas obtenu : le taux, les délais et le nombre de PME servies restent à prouver."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "EcoMatin ne donne pas le *taux*.",
+      "dit": "Pour l'instant, EcoMatin ne donne ni le taux, ni le nombre d'entreprises visées, ni la part de Swedfund et de BIO."
+    }
+  ]
+}

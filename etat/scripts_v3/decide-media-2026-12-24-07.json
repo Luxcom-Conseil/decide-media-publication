@@ -1,0 +1,223 @@
+{
+  "accroches": [
+    "Mira SA projette une cimenterie à Mbankomo, dans le Centre. C'est annoncé.",
+    "Mira SA projette une cimenterie à Mbankomo, dans le Centre. C'est annoncé.",
+    "Mira SA projette une cimenterie à Mbankomo, dans le Centre. C'est annoncé."
+  ],
+  "titre": "Cimenterie : Mbankomo prend la parole",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Mbankomo",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Mira SA projette une cimenterie à Mbankomo, dans le Centre. C'est annoncé.",
+      "dit": "Mira SA projette une cimenterie à Mbankomo, dans le Centre. C'est annoncé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 au 9 janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Audiences publiques du 4 au 9 janvier *2027*.",
+      "dit": "Les audiences publiques sont fixées du 4 au 9 janvier 2027, à la chefferie d'Okoa Maria."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "10h à 16h",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "De 10 heures à *16 heures*.",
+      "dit": "Elles se tiennent de 10 heures à 16 heures, à l'initiative du ministère de l'Environnement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Première étape *administrative* ouverte par le ministère.",
+      "dit": "Le projet n'en est qu'à une première étape administrative : l'évaluation environnementale et sociale, ouverte par le ministère."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Examen des effets sur les *habitants*.",
+      "dit": "Autrement dit, on examine ses effets sur les habitants et le milieu."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Ni capacité, ni *investissement*, ni calendrier.",
+      "dit": "Et côté chiffres, le communiqué ne donne ni capacité, ni investissement, ni calendrier. Rien de fixé pour Mbankomo."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Douala",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "*2 millions*",
+      "dit": "Mira a pourtant une unité à Douala, à Essengue, de 2 millions de tonnes de ciment par an, selon ses propres données."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*700 000 tonnes*",
+      "dit": "À Figuil, dans le Nord, son complexe comprend une unité de clinker de 700 000 tonnes par an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le clinker donne le *ciment* une fois broyée.",
+      "dit": "Le clinker, c'est la matière cuite qui donne le ciment une fois broyée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Sans calendrier",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les habitants iront aux audiences sans *chiffres*.",
+      "dit": "Pour Mbankomo, ni capacité, ni investissement, ni calendrier : les habitants iront aux audiences sans ces chiffres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 janvier",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réclamer ces chiffres avant le 4 *janvier*.",
+      "dit": "Ils ont de quoi réclamer ces chiffres avant le 4 janvier, c'est la logique des faits."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*4*",
+      "dit": "Pour toi, habitant de Mbankomo, il faut des chiffres fixes avant le 4 janvier. C'est la logique des faits."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "",
+      "dit": "Emplois et prix du sac : Ecomatin n'en dit rien. Là aussi, il reste tout à prouver."
+    }
+  ]
+}
