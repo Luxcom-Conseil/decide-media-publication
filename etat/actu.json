@@ -209,7 +209,15 @@
   "https://www.bfmtv.com/economie/entreprises/assurance-banque/elle-empochait-100-euros-de-primes-pour-5-4-euros-de-remboursement-la-banque-postale-sanctionnee-d-une-amende-de-6-5-millions-d-euros-pour-des-manquements-sur-des-contrats-d-assurance_AD-202612230573.html",
   "https://www.franceinfo.fr/economie/repas-de-noel-c-est-vraiment-le-dernier-moment-pour-faire-les-courses-conseille-marie-amandine-stevenin-presidente-de-que-choisir-ensemble_8341181.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.bfmtv.com/economie/economie-social/elle-contenait-46-000-flacons-de-contrefacons-les-services-des-douanes-ont-decouvert-une-usine-clandestine-de-parfums-en-seine-saint-denis_AD-202612230557.html",
-  "https://www.franceinfo.fr/economie/votre-argent/livret-a/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-a-cause-de-son-taux-juge-moins-attractif-que-d-autres-placements_8341241.html#xtor=RSS-3-%5Beconomie%5D"
+  "https://www.franceinfo.fr/economie/votre-argent/livret-a/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-a-cause-de-son-taux-juge-moins-attractif-que-d-autres-placements_8341241.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/votre-argent/les-virements-bancaires-classiques-interrompus-pendant-les-fetes_8341376.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.20minutes.fr/economie/4271997-20261224-tabac-pourquoi-marque-gauloises-fait-autant-envieux?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/societe/4271670-20261222-face-risques-cyberattaques-allez-garder-argent-liquide-chez-fetes?at_medium=display&at_campaign=149",
+  "https://www.20minutes.fr/economie/4271816-20261223-francais-continuent-tranquillement-vider-livret-profit-autres-placements?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/economie/transports/sncf/greve-a-la-sncf/une-greve-a-la-sncf-perturbe-les-trains-de-la-ligne-marseille-nice-les-24-et-25-decembre_8342495.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/avec-noel-les-casiers-automatiques-debordent-de-colis_8342951.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/replay-jt/france-2/20-heures/soumission-chimique-le-mari-de-la-britannique-joanne-young-condamne-a-la-prison-a-vie_8339096.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D",
+  "https://www.franceinfo.fr/economie/commerce/indre-et-loire-a-esvres-sur-indre-ce-bistrot-sert-le-cafe-a-un-euro-depuis-17-ans_8343038.html#xtor=RSS-3-%5Beconomie%5D"
  ],
  "journal": [
   {
@@ -1681,6 +1689,62 @@
    "code": "2b",
    "nom": "actu-2026-12-24-7-2b",
    "url": "https://www.franceinfo.fr/economie/votre-argent/livret-a/la-fuite-des-depots-sur-le-livret-a-s-est-poursuivie-en-novembre-a-cause-de-son-taux-juge-moins-attractif-que-d-autres-placements_8341241.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-25",
+   "creneau": 0,
+   "code": "1a",
+   "nom": "actu-2026-12-25-0-1a",
+   "url": "https://www.franceinfo.fr/economie/votre-argent/les-virements-bancaires-classiques-interrompus-pendant-les-fetes_8341376.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-25",
+   "creneau": 1,
+   "code": "1b",
+   "nom": "actu-2026-12-25-1-1b",
+   "url": "https://www.20minutes.fr/economie/4271997-20261224-tabac-pourquoi-marque-gauloises-fait-autant-envieux?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-25",
+   "creneau": 2,
+   "code": "4a",
+   "nom": "actu-2026-12-25-2-4a",
+   "url": "https://www.20minutes.fr/societe/4271670-20261222-face-risques-cyberattaques-allez-garder-argent-liquide-chez-fetes?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-25",
+   "creneau": 3,
+   "code": "2a",
+   "nom": "actu-2026-12-25-3-2a",
+   "url": "https://www.20minutes.fr/economie/4271816-20261223-francais-continuent-tranquillement-vider-livret-profit-autres-placements?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-25",
+   "creneau": 4,
+   "code": "6a",
+   "nom": "actu-2026-12-25-4-6a",
+   "url": "https://www.franceinfo.fr/economie/transports/sncf/greve-a-la-sncf/une-greve-a-la-sncf-perturbe-les-trains-de-la-ligne-marseille-nice-les-24-et-25-decembre_8342495.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-25",
+   "creneau": 5,
+   "code": "5b",
+   "nom": "actu-2026-12-25-5-5b",
+   "url": "https://www.franceinfo.fr/economie/avec-noel-les-casiers-automatiques-debordent-de-colis_8342951.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-25",
+   "creneau": 6,
+   "code": "7b",
+   "nom": "actu-2026-12-25-6-7b",
+   "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/soumission-chimique-le-mari-de-la-britannique-joanne-young-condamne-a-la-prison-a-vie_8339096.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D"
+  },
+  {
+   "jour": "2026-12-25",
+   "creneau": 7,
+   "code": "2b",
+   "nom": "actu-2026-12-25-7-2b",
+   "url": "https://www.franceinfo.fr/economie/commerce/indre-et-loire-a-esvres-sur-indre-ce-bistrot-sert-le-cafe-a-un-euro-depuis-17-ans_8343038.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ],
  "programmes": [
@@ -2973,6 +3037,27 @@
    "reseau": "youtube",
    "youtube": "XWpnUhPC6gs",
    "heure": "2026-12-24T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-25",
+   "nom": "actu-2026-12-25-1-1b",
+   "reseau": "youtube",
+   "youtube": "kWAS-goR6-Q",
+   "heure": "2026-12-25T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-25",
+   "nom": "actu-2026-12-25-4-6a",
+   "reseau": "youtube",
+   "youtube": "itBpD_lkFTw",
+   "heure": "2026-12-25T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-25",
+   "nom": "actu-2026-12-25-6-7b",
+   "reseau": "youtube",
+   "youtube": "1TeMDRhlR50",
+   "heure": "2026-12-25T19:30:00+01:00"
   }
  ]
 }
