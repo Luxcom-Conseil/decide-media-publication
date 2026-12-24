@@ -1,0 +1,223 @@
+{
+  "accroches": [
+    "Tanzanie : l'inflation monte à 4,3 % en novembre.",
+    "Tanzanie : l'inflation monte à 4,3 % en novembre.",
+    "Tanzanie : l'inflation monte à 4,3 % en novembre."
+  ],
+  "titre": "Tanzanie : les prix montent doucement",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "National Bureau of Statistics (Tanzania)",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Tanzanie : l'inflation monte à 4,3 % en novembre.",
+      "dit": "Tanzanie : l'inflation monte à 4,3 % en novembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "4,2",
+        "apres": "4,3",
+        "montant": null,
+        "a": "octobre",
+        "b": "novembre",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "De *4,2 %* à *4,3 %*",
+      "dit": "En octobre, elle était à 4,2 %. Le Bureau national des statistiques a publié le chiffre le 8 décembre 2026, sur son site."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un mouvement dans le *mauvais sens*",
+      "dit": "Un dixième de point de plus : le mouvement est petit, mais il va dans le mauvais sens."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "3,6",
+        "apres": "4,0",
+        "montant": null,
+        "a": "octobre",
+        "b": "novembre",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Alimentation : *+4,0 %* sur un an",
+      "dit": "Selon TanzaniaInvest, l'alimentation monte de 4,0 % sur un an, contre 3,6 % en octobre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Lentilles, taro et *charbon*",
+      "dit": "Côté produits alimentaires, les lentilles sèches et le taro montent. Le charbon de bois aussi, dans le logement et l'énergie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Transport : *13,5 %* sur un an",
+      "dit": "Mais le vrai sommet, c'est le transport : 13,5 % sur un an, le taux le plus élevé de tous les grands groupes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Énergie et carburants : *10,9 %*",
+      "dit": "L'énergie, les carburants et les services publics suivent, à 10,9 % sur un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*+1,8 %* d'énergie en un mois",
+      "dit": "Sur le seul mois de novembre, l'énergie, les carburants et les services publics ont augmenté de 1,8 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "4,0",
+        "apres": "3,6",
+        "montant": null,
+        "a": "octobre",
+        "b": "novembre",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Inflation sous-jacente : *3,6 %*",
+      "dit": "L'inflation sous-jacente, elle, recule à 3,6 %, contre 4,0 % en octobre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des produits *volatils*",
+      "dit": "Donc la hausse vient surtout de produits volatils, pas d'une montée générale des prix."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 13,5 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Nourriture *+4,0 %*, trajet *+13,5 %*",
+      "dit": "Pour un ménage, le panier alimentaire coûte 4,0 % de plus qu'il y a un an, et le déplacement 13,5 % de plus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Qui *paie* le plus ?",
+      "dit": "Le chiffre de 4,3 % rassure. Celui du transport rappelle qui paie le plus : celui qui se déplace."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réponse en *décembre*",
+      "dit": "Reste à voir si décembre confirme la hausse du transport. Les taux d'octobre de ce groupe ne sont pas donnés."
+    }
+  ]
+}
