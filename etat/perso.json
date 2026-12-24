@@ -6673,6 +6673,601 @@
       "sujet": "disponibilite",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-23/20261230-1230.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-24/20261230-1830.jpg",
+      "format": "long",
+      "formule": "Démasquer",
+      "id": "20261230-1830",
+      "legende": "Ce collègue sait exactement comment faire exploser ta colère au bureau.\n\nQuand une provocation arrive au travail, la colère nous pousse à réagir immédiatement. Le problème, c'est qu'on regrette presque toujours la réponse donnée à chaud.\n\nPour garder le contrôle, ne réponds pas tout de suite. Éloigne-toi quelques minutes, respire un grand coup et traite la situation une fois apaisé.\n\nQuelle est ta meilleure astuce pour ne pas exploser au bureau ?\n\n#psychologie #travail #gestiondustress #entreprise #conseil",
+      "quand": "2026-12-30T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Démasquer",
+            "texte": "Ce collègue sait exactement comment faire exploser ta colère au bureau."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce réflexe sous colère au bureau peut détruire ta carrière."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête d'envoyer un mail en colère tant que tu n'as pas vu ça."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "gestiondustress",
+          "entreprise",
+          "conseil"
+        ],
+        "legende": "Ce collègue sait exactement comment faire exploser ta colère au bureau.\n\nQuand une provocation arrive au travail, la colère nous pousse à réagir immédiatement. Le problème, c'est qu'on regrette presque toujours la réponse donnée à chaud.\n\nPour garder le contrôle, ne réponds pas tout de suite. Éloigne-toi quelques minutes, respire un grand coup et traite la situation une fois apaisé.\n\nQuelle est ta meilleure astuce pour ne pas exploser au bureau ?",
+        "question": "Quelle est ta meilleure astuce pour ne pas exploser au bureau ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce collègue sait exactement comment faire exploser ta colère au bureau.",
+            "ecran": "Un collègue *fait* *exploser* ta colère",
+            "emoji": "😤",
+            "recherche": "angry man office phone",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce que ton cerveau te pousse à faire dans la minute qui suit.",
+            "ecran": "Et le *pire* arrive après",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce mécanisme, c'est tout simplement la colère qui monte.",
+            "ecran": "La *colère* qui monte",
+            "emoji": "🧠",
+            "recherche": "brain burning mental stress",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu reçois une remarque injuste sur un dossier. Ton cœur s'accélère.",
+            "ecran": "Le mail *brûlant* envoyé",
+            "emoji": "📧",
+            "recherche": "typing laptop aggressive office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En réunion, on te coupe la parole. Tu veux répliquer fort et tout de suite.",
+            "ecran": "La *réponse* cash en réunion",
+            "emoji": "🗣️",
+            "recherche": "people arguing meeting room",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Impulsion",
+            "b": "Réfléchir",
+            "dit": "La colère te pousse à agir immédiatement, souvent d'une façon qu'on regrette.",
+            "ecran": "Ton *mode* d'action",
+            "emoji": "⚖️",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourquoi ? Parce qu'elle fait croire à ton cerveau qu'il y a une urgence vitale.",
+            "ecran": "L'urgence *factice* créée",
+            "emoji": "⚡",
+            "recherche": "stressed worker desk computer",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Alors tu envoies ce fameux mail agressif. Et la tension devient incontrôlable.",
+            "ecran": "Le piège de la *réaction*",
+            "emoji": "🚀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, tu peux désamorcer ce piège au travail en trois étapes très simples.",
+            "ecran": "Désamorcer en *3* étapes",
+            "emoji": "💡",
+            "recherche": "man thinking whiteboard office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Ne réponds pas tout de suite. Écris ton mail en brouillon sans destinataire.",
+            "ecran": "Méthode : 1. Stopper | 2. S'éloigner | 3. Revenir calme",
+            "emoji": "✅",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Éloigne-toi physiquement. Va chercher de l'eau ou marche trois minutes.",
+            "ecran": "Étape *deux* : pause",
+            "emoji": "🚶",
+            "recherche": "walking in office hallway",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Respire profondément et reviens vers le problème uniquement quand tu es calme.",
+            "ecran": "Étape *trois* : retour",
+            "emoji": "🧘",
+            "recherche": "person deep breath calm",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En faisant ça, tu gardes le contrôle et tu évites de donner ce pouvoir aux autres.",
+            "ecran": "Garde le *contrôle*",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ne réponds jamais à chaud au bureau : prends une pause, respire et réagis au calme.",
+            "ecran": "Ne réponds jamais à chaud au bureau : prends une pause, respire et réagis au calme.",
+            "emoji": "📌",
+            "recherche": "confident professional smiling",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La colère qui monte"
+      },
+      "statut": "programme",
+      "sujet": "colere",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-24/20261230-1830.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-24/20261230-2100.jpg",
+      "format": "long",
+      "formule": "Contre-pied",
+      "id": "20261230-2100",
+      "legende": "Tu crois que ton collègue est sympa ? C'est le piège.\n\nAu travail comme dans la vie, nous avons tendance à dire oui plus facilement aux personnes que nous aimons bien ou qui nous ressemblent. Les vendeurs et tes collègues l'utilisent parfois sans même s'en rendre compte.\n\nPour créer de vraies relations au bureau, cherche sincèrement des points communs avec les autres. Mais quand on te demande un service ou qu'on essaie de te vendre quelque chose, sépare toujours l'affection que tu as pour la personne de la décision que tu dois prendre.\n\nTu as déjà dit oui à un collègue juste parce qu'il était sympa ?\n\n#psychologie #travail #relations #persuasion",
+      "quand": "2026-12-30T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que ton collègue est sympa ? C'est le piège."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe avec tes collègues te coûte ta liberté."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de dire oui au bureau tant que tu n'as pas vu ça."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "relations",
+          "persuasion"
+        ],
+        "legende": "Tu crois que ton collègue est sympa ? C'est le piège.\n\nAu travail comme dans la vie, nous avons tendance à dire oui plus facilement aux personnes que nous aimons bien ou qui nous ressemblent. Les vendeurs et tes collègues l'utilisent parfois sans même s'en rendre compte.\n\nPour créer de vraies relations au bureau, cherche sincèrement des points communs avec les autres. Mais quand on te demande un service ou qu'on essaie de te vendre quelque chose, sépare toujours l'affection que tu as pour la personne de la décision que tu dois prendre.\n\nTu as déjà dit oui à un collègue juste parce qu'il était sympa ?",
+        "question": "Tu as déjà dit oui à un collègue juste parce qu'il était sympa ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu crois que ton collègue est juste sympa ? C'est l'inverse.",
+            "ecran": "Ton collègue sympa te *piège*.",
+            "emoji": "😱",
+            "recherche": "office worker smiling desk",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu acceptes tout sans te rendre compte de rien.",
+            "ecran": "Et le *pire* arrive...",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En psychologie, on appelle ça le biais de sympathie et de ressemblance.",
+            "ecran": "Le principe de *sympathie*",
+            "emoji": "🧠",
+            "recherche": "brain animation glowing",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu es à la pause café. Un collègue découvre que tu aimes la même série.",
+            "ecran": "Mêmes *goûts* au bureau",
+            "emoji": "☕",
+            "recherche": "office coffee break friends",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Il a le même âge que toi, vient de la même ville et rit à tes blagues.",
+            "ecran": "Soudain, vous êtes *pareils*",
+            "emoji": "🤝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dix minutes plus tard, il te demande de finir son dossier pour vendredi.",
+            "ecran": "La *faveur* piège",
+            "emoji": "📁",
+            "recherche": "busy office paperwork",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu n'as pas le temps, mais tu dis oui par réflexe social.",
+            "ecran": "Impossible de *refuser*",
+            "emoji": "😬",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau dit oui plus facilement aux gens qu'il apprécie et qui lui ressemblent.",
+            "ecran": "Pourquoi le cerveau *cède*",
+            "emoji": "💡",
+            "recherche": "man thinking office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Inconnu",
+            "b": "Semblable",
+            "dit": "Une personne qui te ressemble a deux fois plus d'influence sur tes choix.",
+            "ecran": "Influence sur tes *décisions*",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 2
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Les vendeurs formés appliquent exactement cette méthode avec toi tous les jours.",
+            "ecran": "Utilisé aussi en *magasin*",
+            "emoji": "🛍️",
+            "recherche": "salesman talking customer",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, tu peux utiliser ce mécanisme à ton avantage sans manipuler.",
+            "ecran": "Comment se *protéger*",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici deux réflexes simples à adopter dès aujourd'hui.",
+            "ecran": "Astuce : 1. Points communs | 2. Séparer l'humain | 3. Garder la tête froide",
+            "emoji": "✅",
+            "recherche": "writing checklist notebook",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Cherche sincèrement ce que tu as en commun avec ton interlocuteur pour créer le lien.",
+            "ecran": "Un : Cherche le *commun*",
+            "emoji": "1️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Quand quelqu'un te ressemble trop, sépare la personne de la demande avant de dire oui.",
+            "ecran": "Deux : *Sépare* la personne",
+            "emoji": "2️⃣",
+            "recherche": "focused worker desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Apprécier la personne n'oblige pas à accepter l'offre.",
+            "ecran": "*Apprécier* la personne n'oblige pas à accepter l'offre.",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La sympathie et la ressemblance"
+      },
+      "statut": "programme",
+      "sujet": "sympathie",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-24/20261230-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-24/20261231-1230.jpg",
+      "format": "long",
+      "formule": "Révélation",
+      "id": "20261231-1230",
+      "legende": "Demander un service au bureau va te faire adorer de tes collègues.\n\nOn pense souvent qu'il faut toujours rendre service pour se faire apprécier au travail. La psychologie montre pourtant que c'est l'inverse : solliciter une personne crée un attachement chez elle.\n\nQuand quelqu'un t'aide, son cerveau justifie cet effort en se disant qu'il t'apprécie. Pour l'utiliser, demande simplement un micro service de deux minutes, comme un avis ou un conseil rapide, puis remercie chaleureusement.\n\nAs-tu déjà remarqué qu'on s'attache plus à quelqu'un qu'on a aidé ?\n\n#psychologie #travail #relations #entreprise #conseil",
+      "quand": "2026-12-31T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Révélation",
+            "texte": "Demander un service au bureau va te faire adorer de tes collègues."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que rendre service te fait apprécier ? C'est l'inverse."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de tout faire seul au travail tant que tu n'as pas vu ça."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "relations",
+          "entreprise",
+          "conseil"
+        ],
+        "legende": "Demander un service au bureau va te faire adorer de tes collègues.\n\nOn pense souvent qu'il faut toujours rendre service pour se faire apprécier au travail. La psychologie montre pourtant que c'est l'inverse : solliciter une personne crée un attachement chez elle.\n\nQuand quelqu'un t'aide, son cerveau justifie cet effort en se disant qu'il t'apprécie. Pour l'utiliser, demande simplement un micro service de deux minutes, comme un avis ou un conseil rapide, puis remercie chaleureusement.\n\nAs-tu déjà remarqué qu'on s'attache plus à quelqu'un qu'on a aidé ?",
+        "question": "As-tu déjà remarqué qu'on s'attache plus à quelqu'un qu'on a aidé ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Demander un service au bureau va te faire adorer de tes collègues.",
+            "ecran": "Demander un *service* te fait *adorer*",
+            "emoji": "💼",
+            "recherche": "office worker asking colleague",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses sans doute qu'il faut toujours rendre service pour être aimé. Et le pire, c'est ce qui se passe après.",
+            "ecran": "Tu penses l'*inverse* ?",
+            "emoji": "😲",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce phénomène psychologique s'appelle l'effet Benjamin Franklin.",
+            "ecran": "L'*effet* Benjamin Franklin",
+            "emoji": "🧠",
+            "recherche": "man thinking office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, tu n'oses pas demander un stylo ou un avis sur un dossier par peur de déranger.",
+            "ecran": "Tu n'oses *rien* demander",
+            "emoji": "☕",
+            "recherche": "stressed worker desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourtant, quand une personne te rend un petit service, son cerveau cherche une explication logique.",
+            "ecran": "On aime *aider*",
+            "emoji": "🙋‍♂️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Si tu aides",
+            "b": "Si on t'aide",
+            "dit": "Son cerveau se dit : si je l'aide, c'est forcément parce que je l'apprécie.",
+            "ecran": "Qui t'*apprécie* le plus ?",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 2
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est l'outil parfait pour briser la glace avec un nouveau collègue ou un manager distant.",
+            "ecran": "Créer un *lien* rapide",
+            "emoji": "🤝",
+            "recherche": "colleagues talking smiling",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici les trois étapes pour l'appliquer dès demain sans abuser.",
+            "ecran": "La méthode : 1. Petit service | 2. Merci | 3. Écoute",
+            "emoji": "📋",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Demande un micro service qui prend moins de deux minutes, comme un conseil rapide.",
+            "ecran": "Demande un *effort* minime",
+            "emoji": "1️⃣",
+            "recherche": "person holding coffee notebook",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Remercie sincèrement en montrant que son aide t'a vraiment été utile au travail.",
+            "ecran": "Remercie avec *sincérité*",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Laisse l'autre venir vers toi la prochaine fois sans forcer les choses.",
+            "ecran": "Laisse la *porte* ouverte",
+            "emoji": "3️⃣",
+            "recherche": "business people shaking hands",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour te protéger, ne transforme pas cette astuce en habitude lourde ou tu obtiendras l'effet inverse.",
+            "ecran": "Attention à l'*excès*",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Demander de l'aide crée plus de liens que d'en donner sans cesse.",
+            "ecran": "Demander de l'aide crée plus de *liens* que d'en donner sans cesse.",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Essaie cette semaine au bureau avec une personne avec qui tu veux mieux t'entendre.",
+            "ecran": "Applique ça *demain*",
+            "emoji": "🎯",
+            "recherche": "person smiling desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'effet Benjamin Franklin"
+      },
+      "statut": "programme",
+      "sujet": "benjamin_franklin",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-24/20261231-1230.mp4"
     }
   ],
   "publications": [
