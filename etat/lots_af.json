@@ -3494,9 +3494,9 @@
     "tiktok_buffer": {
       "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
       "lot": "2026-12-24",
-      "maj": "2026-12-24T12:56:22+00:00",
+      "maj": "2026-12-24T21:01:01+00:00",
       "statut": "echec",
-      "tentatives": 1,
+      "tentatives": 2,
       "titre": "Yoho : le GNL flottant démarre"
     },
     "youtube_af": {
@@ -3515,9 +3515,9 @@
     "tiktok_buffer": {
       "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
       "lot": "2026-12-24",
-      "maj": "2026-12-24T13:03:27+00:00",
+      "maj": "2026-12-24T21:04:07+00:00",
       "statut": "echec",
-      "tentatives": 1,
+      "tentatives": 2,
       "titre": "KCB entre au capital de Pesapal"
     },
     "youtube_af": {
@@ -3536,9 +3536,9 @@
     "tiktok_buffer": {
       "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
       "lot": "2026-12-24",
-      "maj": "2026-12-24T13:11:29+00:00",
+      "maj": "2026-12-24T21:07:17+00:00",
       "statut": "echec",
-      "tentatives": 1,
+      "tentatives": 2,
       "titre": "Tanzanie : les prix montent doucement"
     }
   }
