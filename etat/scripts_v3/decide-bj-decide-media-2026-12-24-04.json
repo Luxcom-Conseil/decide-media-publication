@@ -1,0 +1,233 @@
+{
+  "accroches": [
+    "Ouidah accueillera 150 entreprises du 2 au 9 janvier.",
+    "Ouidah accueillera 150 entreprises du 2 au 9 janvier.",
+    "Ouidah accueillera 150 entreprises du 2 au 9 janvier."
+  ],
+  "titre": "Ouidah mise sur 150 entreprises",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouidah",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Ouidah accueillera 150 entreprises du 2 au 9 janvier.",
+      "dit": "Ouidah accueillera 150 entreprises du 2 au 9 janvier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 au 9 janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Initiative *Tous à Ouidah*",
+      "dit": "L'initiative s'appelle « Tous à Ouidah », en marge des Vodun Days, selon un compte rendu publié sur gouv.bj."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Présentation le *22 décembre 2026*",
+      "dit": "Elle a été présentée à la presse le mardi 22 décembre 2026, à Cotonou, lors d'une conférence de presse."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Conçue par *FUND.lab* et l'ADPME",
+      "dit": "Derrière, FUND.lab, qui l'a conçue, et l'ADPME, qui la porte, selon 24 Heures au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "commercante",
+        "expression": "contente",
+        "geste": "montre"
+      },
+      "fond": null,
+      "ecran": "Des entreprises à *potentiel*",
+      "dit": "Selon l'ADPME, les entreprises retenues ont un potentiel de croissance, créent des emplois et ont des produits de qualité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Évaluation",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *date* de publication",
+      "dit": "Une évaluation des performances est prévue à la fin de l'événement. Aucune date de publication n'est annoncée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Ouidah",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un site de *1,5 hectare*",
+      "dit": "Le site occupe 1,5 hectare, sur le site Diaspora, face à l'Arène de Ouidah."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un espace divisé en *5 pôles*",
+      "dit": "Cinq pôles : Eat, Shop, Work, Meet et Move, d'après 24 Heures au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *supermarché géant* prévu",
+      "dit": "La CCI Bénin annonce aussi un supermarché géant pour les produits certifiés qu'elle accompagne."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *millions* de participants attendus",
+      "dit": "Le gouvernement parle de millions de participants, sans donner de chiffre précis."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Prix du stand *inconnu*",
+      "dit": "Ce que les sources ne disent pas : comment s'inscrire, ce que coûte un stand, combien il y en a."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "artisan",
+        "expression": "inquiete",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Les *150* déjà choisies",
+      "dit": "Les 150 sont déjà choisies. Pour les autres entreprises, rien n'indique une autre porte d'entrée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Imeldus N'Vekounou *commissaire général*",
+      "dit": "Son commissaire général, Imeldus Turibis N'Vekounou, dirige aussi FUND.lab."
+    }
+  ]
+}
