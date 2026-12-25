@@ -3609,9 +3609,9 @@
     "tiktok_buffer": {
       "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
       "lot": "2026-12-25",
-      "maj": "2026-12-25T12:58:19+00:00",
+      "maj": "2026-12-25T21:01:21+00:00",
       "statut": "echec",
-      "tentatives": 1,
+      "tentatives": 2,
       "titre": "Air Algérie prépare 56 avions"
     },
     "youtube_af": {
@@ -3630,9 +3630,9 @@
     "tiktok_buffer": {
       "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
       "lot": "2026-12-25",
-      "maj": "2026-12-25T13:05:40+00:00",
+      "maj": "2026-12-25T21:04:50+00:00",
       "statut": "echec",
-      "tentatives": 1,
+      "tentatives": 2,
       "titre": "NNPC et Indorama visent le méthanol"
     },
     "youtube_af": {
@@ -3651,9 +3651,9 @@
     "tiktok_buffer": {
       "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
       "lot": "2026-12-25",
-      "maj": "2026-12-25T13:13:50+00:00",
+      "maj": "2026-12-25T21:08:32+00:00",
       "statut": "echec",
-      "tentatives": 1,
+      "tentatives": 2,
       "titre": "Cacao ivoirien : prix divisé par 2,3"
     }
   }
