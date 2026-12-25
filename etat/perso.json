@@ -3290,214 +3290,13 @@
       "formule": "Ordre",
       "id": "20261225-1830",
       "legende": "Arrête de copier tes collègues tant que tu n'as pas vu ça.\n\nAu travail, nous avons tendance à reproduire les méthodes des autres sans jamais les remettre en question. C'est plus facile pour le cerveau, mais cela nous fait perdre un temps précieux.\n\nPour être plus efficace, décompose chaque problème jusqu'à ses vérités fondamentales. Avant de chercher une solution, pose-toi la question pourquoi cinq fois de suite. Tu trouveras la vraie cause du problème et tu pourras créer une meilleure méthode.\n\nAs-tu déjà remis en cause une habitude inutile au travail ?\n\n#productivite #travail #psychologie #entrepreneuriat #efficacité",
+      "media_id": "18123271577609627",
+      "publie_le": "2026-12-25T17:32:31+00:00",
       "quand": "2026-12-25T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de copier tes collègues tant que tu n'as pas vu ça."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce réflexe au bureau te fait perdre un temps précieux."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Imiter tes collègues peut détruire ton efficacité au travail."
-          }
-        ],
-        "hashtags": [
-          "productivite",
-          "travail",
-          "psychologie",
-          "entrepreneuriat",
-          "efficacité"
-        ],
-        "legende": "Arrête de copier tes collègues tant que tu n'as pas vu ça.\n\nAu travail, nous avons tendance à reproduire les méthodes des autres sans jamais les remettre en question. C'est plus facile pour le cerveau, mais cela nous fait perdre un temps précieux.\n\nPour être plus efficace, décompose chaque problème jusqu'à ses vérités fondamentales. Avant de chercher une solution, pose-toi la question pourquoi cinq fois de suite. Tu trouveras la vraie cause du problème et tu pourras créer une meilleure méthode.\n\nAs-tu déjà remis en cause une habitude inutile au travail ?",
-        "question": "As-tu déjà remis en cause une habitude inutile au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Arrête de copier tes collègues tant que tu n'as pas vu ça.",
-            "ecran": "Arrête de *copier* tes collègues",
-            "emoji": "🛑",
-            "recherche": "office worker looking stressed",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu refais la même chose qu'eux, et la suite va te surprendre.",
-            "ecran": "Tu perds du *temps*",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La méthode s'appelle penser par premiers principes.",
-            "ecran": "Penser par *premiers principes*",
-            "emoji": "🧠",
-            "recherche": "thinking man office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au bureau, on applique des processus sans savoir pourquoi ils existent.",
-            "ecran": "On fait *comme d'habitude*",
-            "emoji": "💻",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu perds deux heures en réunion parce que l'équipe a toujours fait ainsi.",
-            "ecran": "Des réunions *inutiles*",
-            "emoji": "⏰",
-            "recherche": "boring office meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu rédiges un long rapport que personne ne prend la peine de lire.",
-            "ecran": "Des emails à *rallonge*",
-            "emoji": "📧",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau préfère imiter par paresse plutôt que de réfléchir.",
-            "ecran": "Ton cerveau choisit la *facilité*",
-            "emoji": "🤖",
-            "recherche": "lazy worker desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Copier",
-            "b": "Reconstruire",
-            "dit": "Mais copier une mauvaise habitude ne donne jamais un bon résultat.",
-            "ecran": "Copier ou *Reconstruire*",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Il faut décomposer le problème jusqu'aux vérités de base.",
-            "ecran": "Reviens aux *vérités de base*",
-            "emoji": "🛠️",
-            "recherche": "man writing whiteboard",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ensuite, tu reconstruis ta propre solution à partir de là.",
-            "ecran": "Reconstruis *à zéro*",
-            "emoji": "🧱",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici l'astuce simple à utiliser dès aujourd'hui.",
-            "ecran": "La méthode : Demander Pourquoi | Répéter 5 fois | Trouver la cause",
-            "emoji": "💡",
-            "recherche": "lightbulb idea office",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Devant un problème, demande une première fois pourquoi il existe.",
-            "ecran": "Pose un premier *Pourquoi*",
-            "emoji": "1️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Demande pourquoi cinq fois de suite avant de chercher une solution.",
-            "ecran": "Demande *cinq fois*",
-            "emoji": "5️⃣",
-            "recherche": "counting fingers man",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Tu atteindras la cause réelle au lieu de traiter un symptôme.",
-            "ecran": "Trouve la *vraie cause*",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand un collègue dit c'est comme ça, pose-lui la question.",
-            "ecran": "Défends tes *idées*",
-            "emoji": "🛡️",
-            "recherche": "colleagues talking business",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ne copie pas la solution des autres, remonte à la source du problème.",
-            "ecran": "Ne copie pas la *solution* des autres, remonte à la *source* du problème.",
-            "emoji": "💬",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Les premiers principes"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "premiers_principes",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhYUgjlBRQs/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-19/20261225-1830.mp4"
     },
     {
@@ -8570,6 +8369,13 @@
       "media_id": "17997295203120926",
       "sujet": "imposteur",
       "url": "https://www.instagram.com/reel/DhXrPGDRTca/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-25",
+      "media_id": "18123271577609627",
+      "sujet": "premiers_principes",
+      "url": "https://www.instagram.com/reel/DhYUgjlBRQs/"
     }
   ]
 }
