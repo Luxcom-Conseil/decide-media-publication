@@ -8,7 +8,8 @@ from agent.gabarit_v3 import duree_scene
 def test_moteur_par_antenne():
     assert hf.moteur("burkina") == "hyperframes"
     assert hf.moteur("afrique") == "remotion"
-    assert hf.moteur("") == "remotion"  # Cameroun
+    assert hf.moteur("benin") == "remotion"
+    assert hf.moteur("") == "hyperframes"  # Cameroun, depuis le 25/12/2026
 
 
 def test_minutage_identique_a_remotion():
@@ -30,6 +31,19 @@ def test_montants():
     assert hf.montant("2 500 000 000 FCFA") == (2.5, 1, "milliards FCFA")
     assert hf.montant("beaucoup")[0] is None
     assert hf.taille_nombre(1407, 0) == 190 and hf.taille_nombre(15000000, 0) < 190
+
+
+def test_unite_jamais_inventee():
+    assert hf.unite_sure("milliards", "un prêt de 137 milliards de francs CFA") == "milliards FCFA"
+    assert hf.unite_sure("", "30 000 nouveaux branchements sont prévus") == ""  # pas « 30 000 FCFA »
+    assert hf.unite_sure("milliards", "2,5 milliards de dollars, soit 1 470 milliards de francs") == "milliards"
+    assert hf.pourcentage("40", "de 40 % à 61 % des habitants") == "40 %"
+    assert hf.pourcentage("2 500 FCFA", "le prix monte de 10 %") == "2 500 FCFA"
+
+
+def test_liste():
+    assert hf.elements_liste("Dossier : Contrat | Reçus | Réclamations") == ("Dossier", ["Contrat", "Reçus", "Réclamations"])
+    assert hf.elements_liste("Montant | Conditions") == ("", ["Montant", "Conditions"])
 
 
 def test_cartes_trouvees():
@@ -69,3 +83,19 @@ def test_page_ecrite(tmp_path, monkeypatch):
     argent = (tmp_path / "projet" / "compositions" / "sc1.html").read_text(encoding="utf-8")
     assert "v: 15.0" in argent and "millions FCFA" in argent  # la somme défile, plus de pile de billets dessinée
     assert (tmp_path / "projet" / "assets" / "Anton-Regular.ttf").exists()
+
+
+def test_echelle_reprise_de_la_phrase():
+    assert hf.echelle(732.0, 0, "", "environ 732 milliards de FCFA") == "milliards"
+    assert hf.echelle(1089.0, 0, "", "près de 1 089 milliards de FCFA") == "milliards"
+    assert hf.echelle(4.92, 2, "", "un prêt de 4,92 milliards de FCFA") == "milliards"
+    assert hf.echelle(92.0, 0, "", "un prêt de 4,92 milliards de FCFA") == ""
+    assert hf.echelle(137.0, 0, "milliards", "137 milliards") == "milliards"
+
+
+def test_texte_sur_une_carte():
+    m = hf.Montage.__new__(hf.Montage)
+    for nom in ("cameroun", "yaounde"):  # 25/12/2026 : plantait dès qu'une carte satellite était présente
+        bloc, js = m.texte("s1", {"type": "explication", "ecran": "64,9 % dans la *Cemac*", "soustitre": "x"}, "carte",
+                           {"type": "carte", "texte": nom}, [], .2, 5.0, hf.CARTES / f"{nom}.mp4")
+        assert bloc

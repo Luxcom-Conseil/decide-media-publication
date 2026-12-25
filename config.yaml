@@ -45,6 +45,9 @@ youtube:
 # l'écran, carte animée ; si le script V3 échoue, le Short sort en v2.
 video:
   gabarit: v3                 # validé par Stéphane le 27/10/2026 (prototypes Yaoundé I et BEAC du lot du 27/10)
+  # Montage du Cameroun : HyperFrames, comme le Burkina (demande de Stéphane, 25/12/2026) : vraies photos, carte satellite,
+  # grands chiffres, sous-titres mot à mot. Repli Remotion automatique. Afrique et Bénin gardent Remotion (réglage à part).
+  moteur: hyperframes
   ia: gemini
   # dans l'ordre : le suivant sert si le précédent est surchargé (fréquent sur l'offre gratuite) ou trop lent.
   # Mesuré le 26/10 avec réflexion réduite : 3.6 et 3.5 en 6-10 s, 3.5-lite en 5 s, flash-latest en 55 s ; 3.8 souvent
@@ -275,7 +278,7 @@ antennes:
       creneaux_par_reseau:
         tiktok_buffer: ["08:15", "11:15", "14:15", "17:15", "20:15", "12:45", "15:45", "18:45", "09:45", "21:30"]
     # montage HyperFrames (agent/gabarit_hf.py) à la place de Remotion : « Oui, branche-le » (Stéphane, 01/12/2026,
-    # après le pilote du 30/11). Repli Remotion automatique en cas d'échec. Les autres antennes et le Cameroun : Remotion.
+    # après le pilote du 30/11). Repli Remotion automatique en cas d'échec. Cameroun : video.moteur, plus haut. Afrique et Bénin : Remotion.
     video:
       moteur: hyperframes
   afrique:                          # DECIDE MEDIA Afrique, préparé le 23/11/2026 : tout le continent, YouTube et TikTok seulement

@@ -52,3 +52,7 @@ cache/
 
 # extraits vérifiés des capsules vidéo (agent/capsules.py) : lus par le rendu sur GitHub Actions
 !banque_videos/**/*.mp4
+
+# vues satellite des Shorts HyperFrames (agent/gabarit_hf.py) : absentes du dépôt jusqu'au 25/12/2026, donc jamais
+# affichées par GitHub Actions
+!motion/public/hyperframes/cartes/*.mp4

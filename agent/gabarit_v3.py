@@ -622,6 +622,39 @@ def portraits_cites(article: dict) -> list[dict]:
     return [e for _, e in sorted(trouves, key=lambda x: x[0])]  # instant de la couverture : texte du hook complet, secousse finie (Buffer → TikTok : thumbnailOffset)
 
 
+def fond_trop_vague(fond: dict) -> bool:
+    """Une recherche d'image réduite au nom du pays rend n'importe quoi : un panneau de réserve forestière ouvrait un sujet
+    sur la SFI (essai du 25/12/2026). La scène prend alors une photo du sujet, dans la banque vérifiée."""
+    if antenne_afrique():
+        return False
+    return (fond.get("recherche") or "").strip().lower() in {"cameroun", "cameroon", "burkina faso", "burkina"}
+
+
+VILLES_VUES = ("Yaoundé", "Douala")
+
+
+def complement_cameroun(sienne: dict, choisies: list[dict], index: list[dict], pris: set[str], recentes: dict) -> list[dict]:
+    """Cameroun (25/12/2026, « comme le Burkina ») : ses Shorts tournaient sur une seule photo, ceux du Burkina sur quatre.
+    Thème générique : les photos du thème déjà vues cette semaine, la plus ancienne d'abord. Bâtiment ou lieu nommé
+    (institution, banque, hôpital…) : jamais un autre bâtiment à sa place, mais des vues générales de la même ville."""
+    from .lots import cle_photo
+    if sienne["theme"] in THEMES_GENERIQUES:
+        def convient(e):
+            return e["theme"] == sienne["theme"] and "panneau de" not in e["montre"]
+    else:
+        ville = next((v for v in VILLES_VUES if v in sienne["credit"].split("·")[0]), None)
+        if not ville:
+            return []
+
+        def convient(e):
+            return (e["theme"] == "ville_habitat" and ville in e["credit"].split("·")[0]
+                    and not any(x in e["montre"] for x in ("stade", "palais des sports", "drain")))
+    libres = [e for e in index if not any(e is c for c in choisies) and convient(e) and e["fichier"] not in pris
+              and e["personnes"] in ("aucune", "loin") and not e["marque"]]
+    libres.sort(key=lambda e: recentes.get(cle_photo(e.get("page")), ""))
+    return libres[:max(0, PHOTOS_PAR_SHORT - len(choisies))]
+
+
 def photos_du_sujet(article: dict, dossier: Path, pris: set[str], recentes: dict | None = None) -> list[dict]:
     """La photo vérifiée de l'article (banque_photos), puis jusqu'à 3 autres du même thème générique, sans visage
     reconnaissable ni marque, et pas déjà sorties ces 7 derniers jours. Liste vide si la photo de l'article n'est pas
@@ -665,6 +698,8 @@ def photos_du_sujet(article: dict, dossier: Path, pris: set[str], recentes: dict
         choisies += [e for e in index if e is not sienne and e["theme"] == sienne["theme"] and e["fichier"] not in pris
                      and e["personnes"] in ("aucune", "loin") and not e["marque"] and not recente(e)
                      and "panneau de" not in e["montre"]][:PHOTOS_PAR_SHORT - 1]
+    if not os.environ.get("DECIDE_ANTENNE"):
+        choisies += complement_cameroun(sienne, choisies, index, pris, recentes)
     sortie = []
     for k, e in enumerate(choisies):
         cible = dossier / f"theme{k}.jpg"
@@ -783,7 +818,7 @@ def rendre_v3(article: dict, image: Path, sortie: Path, journal=print, ecrit: di
         elif sc["type"] == "explication":
             s["illustration"] = {c: v for c, v in (sc.get("illustration") or {}).items() if v is not None} or {"type": "photo"}
         elif sc.get("fond"):
-            media = _fond(sc["fond"], dossier, f"fond{k}", pris, journal)
+            media = None if fond_trop_vague(sc["fond"]) else _fond(sc["fond"], dossier, f"fond{k}", pris, journal)
             if media:
                 s["media"] = media
             elif sc["type"] == "media":  # pas d'image libre : la scène passe sur le visuel du lot

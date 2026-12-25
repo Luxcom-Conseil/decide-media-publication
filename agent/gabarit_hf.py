@@ -1,5 +1,6 @@
 """Montage HyperFrames des Shorts V3 (HTML rendu en vidéo), à la place de Remotion pour les antennes qui le demandent
-(config.yaml antennes.<nom>.video.moteur: hyperframes ; le Burkina depuis le 01/12/2026, demande de Stéphane).
+(config.yaml antennes.<nom>.video.moteur: hyperframes ; le Burkina depuis le 01/12/2026, le Cameroun depuis le
+25/12/2026 par video.moteur, demandes de Stéphane).
 
 Pilote du 30/11/2026 (Projets/decide-burkina/pilote-hyperframes) : Stéphane trouvait « enfantins » la pile de billets,
 les calendriers et la carte dessinés. Ici, rien de dessiné : de vraies photos (banque vérifiée), une vraie vue
@@ -29,17 +30,16 @@ GAUCHE, DROITE = 120, 192  # zone sûre 9:16 (TikTok : colonne de boutons à dro
 
 
 def moteur(antenne: str | None = None) -> str:
-    """« hyperframes » si l'antenne du passage le demande (config.yaml antennes.<nom>.video.moteur), sinon « remotion »."""
+    """« hyperframes » si l'antenne du passage le demande (config.yaml antennes.<nom>.video.moteur ; Cameroun, sans
+    antenne : video.moteur), sinon « remotion ». Le réglage du Cameroun ne vaut pas pour les autres antennes."""
     from .scenario import MOTION
     nom = antenne if antenne is not None else os.environ.get("DECIDE_ANTENNE", "")
-    if not nom:
-        return "remotion"
     try:
         import yaml
         cfg = yaml.safe_load((MOTION.parent / "config.yaml").read_text(encoding="utf-8")) or {}
     except (OSError, ValueError):
         return "remotion"
-    a = ((cfg.get("antennes") or {}).get(nom) or {})
+    a = ((cfg.get("antennes") or {}).get(nom) or {}) if nom else cfg
     return str(((a.get("video") or {}).get("moteur")) or "remotion")
 
 
@@ -149,6 +149,43 @@ def montant(m) -> tuple[float | None, int, str]:
     return v, n_dec, " ".join(x for x in (mot, reste) if x)
 
 
+def echelle(valeur: float, dec: int, unite: str, phrase: str) -> str:
+    """Le script note parfois « 732 » pour « 732 milliards de FCFA » (06/12/2026) : l'écran dirait « 732 FCFA ».
+    L'ordre de grandeur est repris de la phrase, seulement s'il y suit ce nombre-là."""
+    if re.search(r"milli(ard|on)|\bmille\b", unite, re.I):
+        return unite
+    entier, _, d = f"{valeur:.{dec}f}".partition(".")
+    nombre = r"\s?".join(reversed([entier[max(0, i - 3):i] for i in range(len(entier), 0, -3)])) + (rf"[.,]{d}" if d else "")
+    m = re.search(rf"(?<![\d.,]){nombre}\s+(milliards?|millions?)\b", phrase, re.I)
+    return f"{m.group(1).lower()} {unite}".strip() if m else unite
+
+
+def unite_sure(unite: str, phrase: str) -> str:
+    """« FCFA » n'est ajouté à un nombre sans unité que si la phrase parle de francs, et d'aucune autre monnaie :
+    « 30 000 nouveaux branchements » (24/12/2026) serait devenu « 30 000 FCFA »."""
+    if re.search(r"FCFA|francs?|%|€|dollars?|euros?", unite, re.I):
+        return unite
+    francs = re.search(r"\bF\s?CFA\b|\bfrancs?\b", phrase, re.I)
+    autre = re.search(r"\b(dollars?|euros?|yuans?|livres?|nairas?|dirhams?)\b|[€$]", phrase, re.I)
+    return f"{unite} FCFA".strip() if francs and not autre else unite
+
+
+def pourcentage(v, phrase: str) -> str:
+    """« 40 » → « 40 % » quand la phrase parle de pourcentage ; une valeur qui a déjà son unité ne change pas."""
+    t = str(v).strip()
+    nu = re.fullmatch(r"[+\-]?\d+(?:[.,]\d+)?", t)
+    return f"{t} %" if nu and re.search(r"%|pour cent", phrase, re.I) else t
+
+
+def elements_liste(t: str | None) -> tuple[str, list[str]]:
+    """« Dossier : Contrat | Reçus » → (« Dossier », [« Contrat », « Reçus »]) ; sans titre : (« », [...])."""
+    parts = [x.strip() for x in (t or "").split("|") if x.strip()]
+    titre = ""
+    if len(parts) > 1 and " : " in parts[0].replace("\xa0", " "):
+        titre, parts[0] = (x.strip() for x in parts[0].replace("\xa0", " ").split(" : ", 1))
+    return titre, parts[:4]
+
+
 def taille_nombre(valeur: float, dec: int, signe: str = "") -> int:
     """Corps (px) qui fait tenir le nombre dans les 768 px de la zone sûre (Anton : environ 0,47 em par signe)."""
     n = len(f"{valeur:,.{dec}f}") + len(signe)
@@ -169,7 +206,7 @@ def date_courte(d: str | None) -> str:
 CARTES = Path(__file__).resolve().parent.parent / "motion" / "public" / "hyperframes" / "cartes"
 
 
-CARTES_PAYS = {"burkina-faso"}  # vues d'un pays entier : pas de repère au centre
+CARTES_PAYS = {"burkina-faso", "cameroun"}  # vues d'un pays entier : pas de repère au centre
 
 
 def carte_de(lieu: str) -> Path | None:
@@ -303,7 +340,7 @@ class Montage:
             c, j, credit = self.fond(cid, sc, duree, k)
             corps.append(c)
             js.append(j)
-        bloc, jb = self.texte(cid, sc, dessin, il, mots, t_voix, duree, carte is not None)
+        bloc, jb = self.texte(cid, sc, dessin, il, mots, t_voix, duree, carte)
         corps.append(bloc)
         js.append(jb)
         if credit:
@@ -322,8 +359,9 @@ class Montage:
             self.copies[cle] = f"assets/{nom}"
         return self.copies[cle]
 
-    def texte(self, cid, sc, dessin, il, mots, t_voix, duree, carte) -> tuple[str, str]:
+    def texte(self, cid, sc, dessin, il, mots, t_voix, duree, carte: Path | None) -> tuple[str, str]:
         ecran = sc.get("ecran") or ""
+        phrase = f"{sc.get('soustitre') or ''} {ecran}".replace("\u202f", " ").replace("\xa0", " ").replace("*", "")
         t_chiffre = next((w["d"] for w in mots if re.search(r"\d", w["t"])), t_voix + .2)
         entree = f'  tl.fromTo("#{cid}-t", {{ opacity: 0, y: 40 }}, {{ opacity: 1, y: 0, duration: .45, ease: "power3.out" }}, .12);'
         if sc["type"] == "accroche":
@@ -335,8 +373,7 @@ class Montage:
         valeur, dec, unite = montant(il.get("montant")) if dessin in ("pile", "frais", "calendrier") else (None, 0, "")
         if valeur is not None:
             signe = "+ " if dessin == "frais" else ""
-            if not re.search(r"FCFA|francs?|%|€|dollars?|euros?", unite, re.I):
-                unite = f"{unite} FCFA".strip()
+            unite = unite_sure(echelle(valeur, dec, unite, phrase), phrase)
             if dessin == "calendrier" and "mois" not in unite.lower():
                 unite = f"{unite} par mois"
             return (f'  <div class="bloc"><div id="{cid}-s" class="surtitre">{_txt(ecran)}</div>'
@@ -360,13 +397,26 @@ class Montage:
             fleche = "▼" if str(il.get("sens") or "").startswith("b") else "▲"
             return (f'  <div class="bloc"><div id="{cid}-s" class="surtitre">{_txt(ecran)}</div>'
                     f'<div style="display:flex; align-items:baseline; gap:28px; margin-top:20px">'
-                    f'<div id="{cid}-a" class="anton" style="font-size:96px; color:rgba(255,255,255,.7)">{_txt(str(il["avant"]))}</div>'
+                    f'<div id="{cid}-a" class="anton" style="font-size:96px; color:rgba(255,255,255,.7)">{_txt(pourcentage(il["avant"], phrase))}</div>'
                     f'<div id="{cid}-fl" class="anton o" style="font-size:80px">{fleche}</div></div>'
-                    f'<div id="{cid}-b" class="anton o" style="font-size:170px; margin-top:6px">{_txt(str(il["apres"]))}</div></div>',
+                    f'<div id="{cid}-b" class="anton o" style="font-size:170px; margin-top:6px">{_txt(pourcentage(il["apres"], phrase))}</div></div>',
                     f'  tl.fromTo("#{cid}-s", {{ opacity: 0, y: 20 }}, {{ opacity: 1, y: 0, duration: .4, ease: "power3.out" }}, .1);\n'
                     f'  tl.fromTo("#{cid}-a", {{ opacity: 0, x: -40 }}, {{ opacity: 1, x: 0, duration: .4, ease: "power3.out" }}, .3);\n'
                     f'  tl.fromTo("#{cid}-fl", {{ opacity: 0, y: 30 }}, {{ opacity: 1, y: 0, duration: .35, ease: "power3.out" }}, .7);\n'
                     f'  tl.fromTo("#{cid}-b", {{ opacity: 0, scale: 1.1 }}, {{ opacity: 1, scale: 1, duration: .45, ease: "power3.out", transformOrigin: "left center" }}, {round(max(1.0, t_chiffre), 2)});')
+        if dessin == "liste":
+            titre, points = elements_liste(il.get("texte"))
+            if len(points) > 1:  # les points arrivent un par un, pendant la phrase
+                pas = max(.35, min(1.1, (duree - .8) / len(points)))
+                taille = min(84, *(int(720 / (0.47 * max(1, len(x)))) for x in points))
+                lignes = "".join(f'<div id="{cid}-p{i}" style="display:flex; align-items:center; gap:22px; margin-top:22px">'
+                                 f'<span style="width:14px; height:{taille}px; background:{ORANGE}; flex:none"></span>'
+                                 f'<span class="anton" style="font-size:{taille}px; line-height:1.1; white-space:nowrap">{_txt(x)}</span></div>'
+                                 for i, x in enumerate(points))
+                return (f'  <div class="bloc"><div id="{cid}-s" class="surtitre">{_txt(titre or ecran)}</div>{lignes}</div>',
+                        f'  tl.fromTo("#{cid}-s", {{ opacity: 0, y: 20 }}, {{ opacity: 1, y: 0, duration: .4, ease: "power3.out" }}, .1);\n'
+                        + "\n".join(f'  tl.fromTo("#{cid}-p{i}", {{ opacity: 0, x: -40 }}, {{ opacity: 1, x: 0, duration: .35, ease: "power3.out" }}, '
+                                    f'{round(.3 + i * pas, 2)});' for i in range(len(points))))
         if dessin == "carte":
             lieux = [x.strip() for x in str(il.get("texte") or "").split("|") if x.strip()]
             if lieux:
@@ -404,17 +454,19 @@ class Montage:
 
     def habillage(self, fin: float) -> None:
         logo = self.copier_absolu(LOGO)
-        kicker = " · ".join(x for x in [self.p.get("lieu"), date_courte(self.p.get("date"))] if x).upper()
+        # « VOUS AVEZ DEMANDÉ » prend la place du pays : le bandeau s'arrête avant le logo
+        lieu = self.p.get("lieu") if len(self.p.get("rubrique") or "") <= 8 else None
+        kicker = " · ".join(x for x in [lieu, date_courte(self.p.get("date"))] if x).upper()
         titre = (self.p.get("titre") or "").replace("*", "")
         self.composition("habillage", f"""
   <div style="position:absolute; left:0; right:0; top:0; height:8px; background:rgba(255,255,255,.18)">
     <div id="hab-avance" style="height:8px; width:1080px; background:{ORANGE}; transform-origin:left center"></div></div>
-  <div style="position:absolute; left:{GAUCHE}px; right:220px; top:300px">
+  <div style="position:absolute; left:{GAUCHE}px; right:300px; top:300px">
     <div style="display:flex; align-items:center; gap:14px">
       <span style="background:{ORANGE}; color:{NOIR}; font-weight:800; font-size:28px; padding:5px 12px; letter-spacing:.08em; white-space:nowrap">{html.escape(self.p.get("rubrique") or "INFO")}</span>
       <span id="hab-kicker" style="font-weight:700; font-size:28px; letter-spacing:.02em; white-space:nowrap; overflow:hidden; color:rgba(255,255,255,.88)">{html.escape(kicker)}</span>
     </div>
-    <div style="font-weight:800; font-size:{34 if len(titre) <= 48 else 30}px; margin-top:12px; line-height:1.15; text-shadow:0 3px 12px rgba(0,0,0,.9)">{html.escape(titre)}</div>
+    <div style="font-weight:800; font-size:{34 if len(titre) <= 48 else 30}px; margin-top:12px; line-height:1.15; text-wrap:balance; text-shadow:0 3px 12px rgba(0,0,0,.9)">{html.escape(titre)}</div>
   </div>
   <img src="{logo}" style="position:absolute; left:792px; top:296px; width:96px; height:96px; border-radius:50%" />""",
                          f'  tl.fromTo("#hab-avance", {{ scaleX: 0 }}, {{ scaleX: {round(fin / s(self.total), 4)}, duration: {fin}, ease: "none" }}, 0);',

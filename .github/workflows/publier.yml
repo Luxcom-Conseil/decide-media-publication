@@ -69,6 +69,15 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python -m agent.controle_lot ${{ inputs.commande == 'controle-lot' && '--forcer' || '' }}
 
+      # Shorts Cameroun montés avec HyperFrames depuis le 25/12/2026 (config.yaml video.moteur), comme le Burkina ;
+      # si cette étape échoue, l'agent rend les Shorts avec Remotion comme avant
+      - name: HyperFrames (montage des Shorts Cameroun)
+        if: inputs.commande != 'controle-lot'
+        continue-on-error: true
+        run: |
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          npm install -g --no-audit --no-fund hyperframes@0.10.2
+
       - name: Lancer l'agent
         if: inputs.commande != 'controle-lot'
         env:
