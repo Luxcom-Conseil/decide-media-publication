@@ -6722,6 +6722,635 @@
       "sujet": "benjamin_franklin",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-24/20261231-1230.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-25/20261231-1830.jpg",
+      "format": "long",
+      "formule": "Défi",
+      "id": "20261231-1830",
+      "legende": "Personne ne m'a expliqué ça, et ma productivité a tout changé.\n\nQuand tu n'arrives pas à avancer au bureau, le problème vient rarement d'un manque de discipline. Pour qu'une action se produise, ton cerveau a besoin d'un alignement parfait entre ton envie, la facilité de la tâche et un rappel évident.\n\nLa prochaine fois qu'un dossier bloque, ne cherche pas à te forcer. Rends l'action minuscule et place un signal impossible à rater dès que tu t'assieds à ton poste.\n\nQuelle est la tâche que tu repousses le plus souvent au travail ?\n\n#productivite #travail #organisation #conseilbureau #habitudes",
+      "quand": "2026-12-31T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Défi",
+            "texte": "Personne ne m'a expliqué ça, et ma productivité a tout changé."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de te forcer au travail tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe au bureau te coûte plus d'énergie que tu ne crois."
+          }
+        ],
+        "hashtags": [
+          "productivite",
+          "travail",
+          "organisation",
+          "conseilbureau",
+          "habitudes"
+        ],
+        "legende": "Personne ne m'a expliqué ça, et ma productivité a tout changé.\n\nQuand tu n'arrives pas à avancer au bureau, le problème vient rarement d'un manque de discipline. Pour qu'une action se produise, ton cerveau a besoin d'un alignement parfait entre ton envie, la facilité de la tâche et un rappel évident.\n\nLa prochaine fois qu'un dossier bloque, ne cherche pas à te forcer. Rends l'action minuscule et place un signal impossible à rater dès que tu t'assieds à ton poste.\n\nQuelle est la tâche que tu repousses le plus souvent au travail ?",
+        "question": "Quelle est la tâche que tu repousses le plus souvent au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Personne ne m'a expliqué ça au bureau, et ma productivité a tout changé !",
+            "ecran": "Personne ne m'a *expliqué* ça",
+            "emoji": "🚀",
+            "recherche": "man working desk office",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qu'on fait tous quand un projet bloque.",
+            "ecran": "Et le *pire* arrive",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour réussir à agir, il existe un principe simple : le modèle de Fogg.",
+            "ecran": "Le Modèle de *Fogg*",
+            "emoji": "🧠",
+            "recherche": "brain mind icon concept",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu dois envoyer un compte-rendu ou répondre à un collègue, mais tu repousses sans arrêt.",
+            "ecran": "Tu *reportes* toujours ?",
+            "emoji": "📂",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses que c'est un manque de volonté. Mais en réalité, ton cerveau attend juste trois éléments précis !",
+            "ecran": "Tu te penses *fainéant* ?",
+            "emoji": "😩",
+            "recherche": "stressed tired worker desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Attente",
+            "b": "Réalité",
+            "dit": "Un comportement se produit seulement si la motivation, la capacité et un déclencheur sont alignés.",
+            "ecran": "Pourquoi tu *bloques* ?",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Premier élément : la motivation. Est-ce que tu as vraiment envie de faire cette tâche lourde ?",
+            "ecran": "1. La *Motivation*",
+            "emoji": "🔥",
+            "recherche": "business meeting motivation",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deuxième élément : la capacité. Est-ce que la tâche est facile et rapide à exécuter ?",
+            "ecran": "2. La *Capacité*",
+            "emoji": "⚙️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Troisième élément : le déclencheur. As-tu un signal clair qui te dit d'agir immédiatement ?",
+            "ecran": "3. Le *Déclencheur*",
+            "emoji": "🔔",
+            "recherche": "alarm notification phone desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Par exemple, tu veux prendre l'habitude de classer tes mails en revenant de la pause café.",
+            "ecran": "Le cas de la *pause*",
+            "emoji": "☕",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si tu n'y arrives pas, ce n'est pas la motivation qui manque. Il te manque souvent juste le bon signal.",
+            "ecran": "Le *piège* habituel",
+            "emoji": "❌",
+            "recherche": "confused employee office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici les trois étapes simples pour débloquer n'importe quelle habitude de travail.",
+            "ecran": "Méthode : Facilité | Signal clair | Ancrage",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Rends la tâche ridiculement simple. Ne dis pas traiter tous les dossiers, dis traiter un seul document.",
+            "ecran": "Étape 1 : *Simplifie*",
+            "emoji": "✂️",
+            "recherche": "checklist typing computer",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Raccroche l'action à un réflexe déjà existant, comme poser sa tasse sur le bureau.",
+            "ecran": "Étape 2 : *Ancre*",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Ajoute un rappel visuel ou un réveil fort pour que ton cerveau n'ait pas à y penser.",
+            "ecran": "Étape 3 : *Déclenche*",
+            "emoji": "⏰",
+            "recherche": "setting alarm phone",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ne cherche pas plus de volonté, crée un meilleur déclencheur.",
+            "ecran": "Ne cherche pas plus de *volonté*, crée un meilleur *déclencheur*.",
+            "emoji": "🏆",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le modèle de Fogg"
+      },
+      "statut": "programme",
+      "sujet": "fogg",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-25/20261231-1830.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-25/20261231-2100.jpg",
+      "format": "long",
+      "formule": "Enjeu",
+      "id": "20261231-2100",
+      "legende": "Te comparer à tes collègues détruit secrètement ton assurance au travail.\n\nNous tombons tous dans ce piège : évaluer notre propre valeur en regardant la réussite des autres. Au bureau ou sur Internet, nous comparons nos doutes intérieurs avec la façade parfaite qu'affichent nos collègues.\n\nPour préserver ton énergie et développer une vraie confiance, change de point de repère. Mesure ton évolution personnelle par rapport à la personne que tu étais il y a un an.\n\nTu as plutôt tendance à te comparer en réunion ou sur les réseaux ?\n\n#psychologie #confianceensoi #travail #vieprofessionnelle #developpementpersonnel",
+      "quand": "2026-12-31T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Enjeu",
+            "texte": "Te comparer à tes collègues détruit secrètement ton assurance au travail."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que regarder la réussite des autres te motive ? C'est l'inverse."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce reflexe quotidien au bureau te fait douter de tes vraies compétences."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "confianceensoi",
+          "travail",
+          "vieprofessionnelle",
+          "developpementpersonnel"
+        ],
+        "legende": "Te comparer à tes collègues détruit secrètement ton assurance au travail.\n\nNous tombons tous dans ce piège : évaluer notre propre valeur en regardant la réussite des autres. Au bureau ou sur Internet, nous comparons nos doutes intérieurs avec la façade parfaite qu'affichent nos collègues.\n\nPour préserver ton énergie et développer une vraie confiance, change de point de repère. Mesure ton évolution personnelle par rapport à la personne que tu étais il y a un an.\n\nTu as plutôt tendance à te comparer en réunion ou sur les réseaux ?",
+        "question": "Tu as plutôt tendance à te comparer en réunion ou sur les réseaux ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Te comparer à tes collègues détruit secrètement ton assurance au travail.",
+            "ecran": "Te comparer *détruit* ton assurance",
+            "emoji": "😱",
+            "recherche": "office worker stressed desk",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu le fais sûrement plusieurs fois par jour sans t'en rendre compte.",
+            "ecran": "Regarder *les autres*",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce piège psychologique s'appelle la comparaison sociale.",
+            "ecran": "La *comparaison sociale*",
+            "emoji": "🧠",
+            "recherche": "brain animation concept",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau cherche constamment à évaluer ta propre valeur par rapport aux personnes autour de toi.",
+            "ecran": "Mesurer ta *valeur*",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton collègue prend la parole en réunion avec une aisance incroyable, et tu te sens tout petit.",
+            "ecran": "La réunion *parfaite*",
+            "emoji": "💼",
+            "recherche": "business meeting presentation",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu vois la promotion d'un ancien camarade sur LinkedIn et tu as l'impression de stagner.",
+            "ecran": "La réussite *affichée*",
+            "emoji": "📱",
+            "recherche": "scrolling smartphone office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais attention, tu compares ton quotidien difficile avec ce que les autres montrent de meilleur.",
+            "ecran": "Une *illusion* totale",
+            "emoji": "🎭",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Tes doutes",
+            "b": "Leur succès",
+            "dit": "Tu mets tes doutes en face de leurs victoires. Le match est truqué d'avance.",
+            "ecran": "Le *piège* du cerveau",
+            "emoji": "⚖️",
+            "recherche": "thinking man window",
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Résultat, tu perds ton énergie à envier le parcours du voisin au lieu d'avancer.",
+            "ecran": "Perte d'*énergie*",
+            "emoji": "❌",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour sortir de ce cercle vicieux, tu dois changer de point de référence dès aujourd'hui.",
+            "ecran": "La vraie *solution*",
+            "emoji": "💡",
+            "recherche": "light bulb moment",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici trois étapes simples pour reprendre confiance en toi au travail.",
+            "ecran": "Méthode : 1. Recule | 2. Analyse | 3. Valide",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Quand tu te surprends à observer un collègue, ramène immédiatement ton attention sur tes tâches.",
+            "ecran": "Un : *Stoppe* le regard",
+            "emoji": "1️⃣",
+            "recherche": "person writing notebook",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Compare tes compétences actuelles à celles que tu avais il y a exactement un an.",
+            "ecran": "Deux : Regarde *derrière*",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Note deux choses que tu réussis facilement aujourd'hui et qui te faisaient peur avant.",
+            "ecran": "Trois : *Mesure* tes progrès",
+            "emoji": "3️⃣",
+            "recherche": "successful worker smiling",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La seule personne avec qui tu dois être en compétition, c'est celle que tu étais hier.",
+            "ecran": "Ton seul *adversaire*, c'est ton passé",
+            "emoji": "✨",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La comparaison sociale"
+      },
+      "statut": "programme",
+      "sujet": "comparaison_sociale",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-25/20261231-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-25/20270101-1230.jpg",
+      "format": "long",
+      "formule": "Liste",
+      "id": "20270101-1230",
+      "legende": "3 erreurs que tu fais en proposant des projets au bureau.\n\nQuand tu veux convaincre un collègue ou ton manager, tu as tendance à détailler la méthode et les fonctionnalités de ton idée. C'est une erreur classique.\n\nEn réalité, ton interlocuteur cherche une solution à son problème. Il ne veut pas la perceuse, il veut le trou dans le mur. Décris ce que son quotidien va gagner en adoptant ton idée.\n\nFocus sur le résultat final, pas sur les caractéristiques de ton travail.\n\nTu parles plus souvent du résultat ou des détails de ton projet ?\n\n#psychologie #travail #entreprise #persuasion #conseil",
+      "quand": "2027-01-01T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Liste",
+            "texte": "3 erreurs que tu fais en proposant des projets au bureau."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Vendre tes idées comme ça peut ruiner ta progression professionnelle."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu penses qu'expliquer tes outils convainc tes collègues ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "entreprise",
+          "persuasion",
+          "conseil"
+        ],
+        "legende": "3 erreurs que tu fais en proposant des projets au bureau.\n\nQuand tu veux convaincre un collègue ou ton manager, tu as tendance à détailler la méthode et les fonctionnalités de ton idée. C'est une erreur classique.\n\nEn réalité, ton interlocuteur cherche une solution à son problème. Il ne veut pas la perceuse, il veut le trou dans le mur. Décris ce que son quotidien va gagner en adoptant ton idée.\n\nFocus sur le résultat final, pas sur les caractéristiques de ton travail.\n\nTu parles plus souvent du résultat ou des détails de ton projet ?",
+        "question": "Tu parles plus souvent du résultat ou des détails de ton projet ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici trois erreurs que tu fais sans le savoir en proposant des projets au bureau.",
+            "ecran": "3 *erreurs* au bureau",
+            "emoji": "😱",
+            "recherche": "office worker meeting room presentation",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et la troisième bloque presque toutes tes idées auprès de ton manager.",
+            "ecran": "La *troisième* tout change",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En psychologie, on s'appuie sur le principe du travail à accomplir.",
+            "ecran": "Le travail à *accomplir*",
+            "emoji": "🧠",
+            "recherche": "brain thought process office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand quelqu'un achète une perceuse, il ne veut pas la perceuse. Il veut un trou.",
+            "ecran": "L'exemple de la *perceuse*",
+            "emoji": "🛠️",
+            "recherche": "drill hole wall DIY",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au travail, c'est pareil. Tu décris souvent l'outil au lieu de montrer le trou.",
+            "ecran": "Tu *vends* la perceuse",
+            "emoji": "💼",
+            "recherche": "frustrated boss presentation",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Tu détailles les fonctionnalités techniques d'un nouvel outil en réunion.",
+            "ecran": "Un. Tes *caractéristiques*",
+            "emoji": "❌",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton collègue s'en fiche. Il veut juste savoir si son travail devient plus simple.",
+            "ecran": "Ton patron s'en *fiche*",
+            "emoji": "📊",
+            "recherche": "bored colleague computer",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Tu expliques tout le temps que tu as passé sur ce dossier.",
+            "ecran": "Deux. Ton *effort*",
+            "emoji": "❌",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais ton équipe cherche un résultat précis, pas le détail de tes heures.",
+            "ecran": "Seul le *résultat* compte",
+            "emoji": "⏳",
+            "recherche": "clock ticking desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Tu présentes ton projet selon tes besoins et pas selon ceux des autres.",
+            "ecran": "Trois. Parler de *soi*",
+            "emoji": "❌",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Leur cerveau refuse l'idée parce qu'il ne voit pas la valeur directe pour lui.",
+            "ecran": "Le cerveau *bloque*",
+            "emoji": "🤯",
+            "recherche": "thoughtful business man",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour convaincre tes collègues, applique ces consignes très simples au quotidien.",
+            "ecran": "Méthode : Identifier le trou | Parler du résultat | Embaucher la solution",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ne vends pas ton outil. Montre exactement le résultat que ton interlocuteur souhaite.",
+            "ecran": "Vend le *résultat* final",
+            "emoji": "🎯",
+            "recherche": "happy team handshake",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Méthode",
+            "b": "Résultat",
+            "dit": "Fais passer la valeur du résultat loin devant les détails de la méthode.",
+            "ecran": "Ce que tu *vends* au bureau",
+            "emoji": "⚖️",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "On n'achète pas un outil, on l'embauche pour réussir une tâche.",
+            "ecran": "On n'achète pas un outil, on l'embauche pour réussir une tâche.",
+            "emoji": "💬",
+            "recherche": "desk notepad quote",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le travail à accomplir"
+      },
+      "statut": "programme",
+      "sujet": "jtbd",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-25/20270101-1230.mp4"
     }
   ],
   "publications": [
