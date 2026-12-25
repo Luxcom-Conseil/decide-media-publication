@@ -3306,202 +3306,13 @@
       "formule": "Démasquer",
       "id": "20261225-2100",
       "legende": "Ton cerveau efface tes réunions et formations dès le lendemain.\n\nQuand tu sors d'une formation ou d'un rendez-vous client, ton cerveau élimine naturellement les informations qu'il ne revoit pas rapidement. Ce n'est pas un manque d'attention, c'est un mécanisme biologique d'économie d'énergie.\n\nPour fixer une information importante au travail, utilise la répétition espacée. Relis tes notes le lendemain, puis quelques jours plus tard, et enfin la semaine suivante. Quelques minutes suffisent pour tout retenir sur le long terme.\n\nTu révises tes dossiers juste après une réunion ou tu fais tout au dernier moment ?\n\n#productivite #travail #organisation #apprentissage",
+      "media_id": "17936732280163413",
+      "publie_le": "2026-12-25T20:02:21+00:00",
       "quand": "2026-12-25T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Démasquer",
-            "texte": "Ton cerveau efface tes réunions et formations dès le lendemain."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Oublier cette règle simple au travail peut détruire ta carrière."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois avoir une mauvaise mémoire ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "productivite",
-          "travail",
-          "organisation",
-          "apprentissage"
-        ],
-        "legende": "Ton cerveau efface tes réunions et formations dès le lendemain.\n\nQuand tu sors d'une formation ou d'un rendez-vous client, ton cerveau élimine naturellement les informations qu'il ne revoit pas rapidement. Ce n'est pas un manque d'attention, c'est un mécanisme biologique d'économie d'énergie.\n\nPour fixer une information importante au travail, utilise la répétition espacée. Relis tes notes le lendemain, puis quelques jours plus tard, et enfin la semaine suivante. Quelques minutes suffisent pour tout retenir sur le long terme.\n\nTu révises tes dossiers juste après une réunion ou tu fais tout au dernier moment ?",
-        "question": "Tu révises tes dossiers juste après une réunion ou tu fais tout au dernier moment ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau efface tes réunions et formations dès le lendemain.",
-            "ecran": "Ton cerveau *efface* tes réunions.",
-            "emoji": "😱",
-            "recherche": "man stressed office meeting",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est ce qui se passe juste à la fin de ta semaine.",
-            "ecran": "Et le *pire* arrive après...",
-            "emoji": "🔥",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce phénomène naturel a un nom. On l'appelle la courbe de l'oubli.",
-            "ecran": "La *courbe* de l'oubli",
-            "emoji": "🧠",
-            "recherche": "brain animation glowing",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu sors d'une formation super intéressante au bureau. Tu as tout compris sur le moment.",
-            "ecran": "Sortir de *formation*",
-            "emoji": "💼",
-            "recherche": "corporate training room",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais quarante-huit heures plus tard, un collègue te demande les détails. Et là, c'est le trou noir.",
-            "ecran": "Consignes *oubliées*",
-            "emoji": "📝",
-            "recherche": "confused employee desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "C'est normal. Sans révision rapide, l'information s'évapore très vite de ta mémoire.",
-            "ecran": "La *chute* de mémoire",
-            "emoji": "📉",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Sans révision",
-            "b": "Avec révision",
-            "dit": "Ton cerveau trie les informations brutes pour économiser son énergie au quotidien.",
-            "ecran": "Rétention *d'information*",
-            "emoji": "📊",
-            "recherche": "chart stock market down",
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pareil après une réunion client. Tu penses retenir les points clés sans rien noter de précis.",
-            "ecran": "Appel *client* important",
-            "emoji": "📞",
-            "recherche": "man talking on phone office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Le lundi suivant, tu as oublié la moitié des consignes urgentes qu'on t'a données.",
-            "ecran": "Le *piège* du lundi",
-            "emoji": "❌",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Heureusement, tu peux contrer ce réflexe grâce à une méthode très simple en trois temps.",
-            "ecran": "La *solution* simple",
-            "emoji": "💡",
-            "recherche": "light bulb idea business",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici les trois rappels stratégiques à fixer dans ton agenda professionnel.",
-            "ecran": "Plan : Lendemain | 3 jours | Semaine suivante",
-            "emoji": "✅",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Revois tes notes dès le lendemain matin pendant cinq petites minutes seulement.",
-            "ecran": "Un : Le *lendemain*",
-            "emoji": "1️⃣",
-            "recherche": "writing notebook morning coffee",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Relis-les à nouveau trois ou quatre jours plus tard pour ancrer l'information.",
-            "ecran": "Deux : Quelques *jours* après",
-            "emoji": "2️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Fais une dernière vérification rapide la semaine suivante. C'est définitivement gravé.",
-            "ecran": "Trois : La *semaine* suivante",
-            "emoji": "3️⃣",
-            "recherche": "calendar planning office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Répéter au bon moment vaut mieux que tout réapprendre.",
-            "ecran": "Répéter au *bon moment* vaut mieux que tout réapprendre.",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La courbe de l'oubli"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "oubli",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhYlnxqhS1H/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-19/20261225-2100.mp4"
     },
     {
@@ -8376,6 +8187,13 @@
       "media_id": "18123271577609627",
       "sujet": "premiers_principes",
       "url": "https://www.instagram.com/reel/DhYUgjlBRQs/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-25",
+      "media_id": "17936732280163413",
+      "sujet": "oubli",
+      "url": "https://www.instagram.com/reel/DhYlnxqhS1H/"
     }
   ]
 }
