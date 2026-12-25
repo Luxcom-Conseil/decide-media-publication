@@ -1,0 +1,220 @@
+{
+  "accroches": [
+    "Le Bénin pourrait passer de trois opérateurs mobiles à deux.",
+    "Le Bénin pourrait passer de trois opérateurs mobiles à deux.",
+    "Le Bénin pourrait passer de trois opérateurs mobiles à deux."
+  ],
+  "titre": "Mobile : trois opérateurs, bientôt deux ?",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Le Bénin pourrait passer de trois opérateurs mobiles à deux.",
+      "dit": "Le Bénin pourrait passer de trois opérateurs mobiles à deux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "22 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Accord signé le *22 décembre 2026*",
+      "dit": "Le 22 décembre 2026, Maroc Telecom a annoncé un accord avec l'État béninois pour racheter la SBIN."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Moov Africa veut *absorber* Celtiis",
+      "dit": "Sa filiale Moov Africa Bénin doit racheter la SBIN, qui exploite Celtiis, puis l'absorber."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "39",
+        "apres": "61",
+        "montant": null,
+        "a": "État",
+        "b": "Maroc Telecom",
+        "texte": "%",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Maroc Telecom aura *61 %*",
+      "dit": "Maroc Telecom détiendrait 61 % du nouvel ensemble, l'État béninois 39 %, selon Togobusiness et Le360."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Bénin",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Il ne resterait que *deux acteurs*",
+      "dit": "Si l'opération aboutit, à une date inconnue, il ne resterait que MTN et ce nouvel ensemble."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "MTN : *6,96 millions* d'abonnés",
+      "dit": "Au 31 décembre 2025, MTN comptait 6,96 millions d'abonnements, soit 38,29 % du marché."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Celtiis et Moov *au coude à coude*",
+      "dit": "Celtiis en comptait 5,92 millions, et Moov Africa Bénin 5,30 millions, d'après l'ARCEP Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "6,96",
+        "apres": "11,2",
+        "montant": null,
+        "a": "MTN",
+        "b": "Fusion",
+        "texte": "millions abonnés",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Un géant de *11,2 millions*",
+      "dit": "À cette date, Celtiis et Moov additionnés atteignent 11,2 millions d'abonnements, contre 6,96 millions pour MTN."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "ARCEP Bénin",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Des *autorisations* encore requises",
+      "dit": "Mais l'opération n'est pas bouclée : elle attend des autorisations réglementaires."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prix et calendrier *inconnus*",
+      "dit": "Le prix de l'opération, sa date de finalisation et l'avenir de la marque Celtiis ne sont pas publiés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "inquiete",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Moins d'opérateurs, *moins de choix*",
+      "dit": "Moins de concurrents, c'est moins de choix pour l'abonné."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2015 | 2018",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Rappel de *l'historique*",
+      "dit": "Moov Africa Bénin appartient à 100 % à Maroc Telecom depuis 2015, rappelle Banouto, et la SBIN a été créée en 2018."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Attente sur les *tarifs*",
+      "dit": "Aucun tarif, aucune offre, aucun numéro n'est annoncé pour les clients. C'est là-dessus que l'accord sera jugé."
+    }
+  ]
+}

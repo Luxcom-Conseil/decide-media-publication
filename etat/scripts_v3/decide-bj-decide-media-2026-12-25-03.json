@@ -1,0 +1,218 @@
+{
+  "accroches": [
+    "32 367 aspirants enseignants sont éligibles au recrutement.",
+    "32 367 aspirants enseignants sont éligibles au recrutement.",
+    "32 367 aspirants enseignants sont éligibles au recrutement."
+  ],
+  "titre": "La liste des AME est en ligne",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "32 367 aspirants enseignants sont éligibles au recrutement.",
+      "dit": "32 367 aspirants enseignants sont éligibles au recrutement."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Annonce du *ministère*",
+      "dit": "Le 22 décembre 2026, le ministère du Budget et de la Fonction publique l'a annoncé par communiqué."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*94,5 %* de l'effectif",
+      "dit": "C'est 94,5 % de l'effectif stabilisé des aspirants au métier d'enseignant, selon Banouto."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Résultat sur *sewar.gouv.bj*",
+      "dit": "Pour consulter son résultat : le site sewar.gouv.bj, avec son Numéro personnel d'identification."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Éligible n'est pas *recruté*",
+      "dit": "Mais attention : être éligible n'est pas être recruté. La liste ouvre la porte, rien de plus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2026-2033",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Recrutement de *2026 à 2033*",
+      "dit": "Le recrutement se fera par vagues et par promotion, entre 2026 et 2033."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Priorité aux *plus âgés*",
+      "dit": "Priorité aux agents les plus âgés de la promotion 2019, selon le communiqué rapporté par Banouto."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*18 274* de 2019",
+      "dit": "La liste compte 18 274 aspirants de la promotion 2019 et 14 093 des promotions 2020 à 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Publication par le *ministère*",
+      "dit": "Le communiqué est publié par le ministère délégué chargé du Budget et de la Fonction publique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Recrutement *sans concours*",
+      "dit": "Le Conseil des ministres du 2 décembre 2026 a adopté un décret : recrutement sans nouveau test."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Quid des *5,5 %* ?",
+      "dit": "Et les 5,5 % restants de l'effectif ? Banouto n'en dit rien."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun recourt *précisé*",
+      "dit": "Banouto ne dit rien des 5,5 % restants de l'effectif, ni comment contester la liste."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Calendrier non *publié*",
+      "dit": "Ni date limite de consultation, ni procédure en cas d'erreur. Et le calendrier par vague n'est pas publié."
+    }
+  ]
+}
