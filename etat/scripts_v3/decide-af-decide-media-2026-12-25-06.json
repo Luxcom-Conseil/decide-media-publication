@@ -1,0 +1,218 @@
+{
+  "accroches": [
+    "Cacao ivoirien : 1 200 FCFA le kilo aux planteurs.",
+    "Cacao ivoirien : 1 200 FCFA le kilo aux planteurs.",
+    "Cacao ivoirien : 1 200 FCFA le kilo aux planteurs."
+  ],
+  "titre": "Cacao ivoirien : prix divisé par 2,3",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Cacao ivoirien : 1 200 FCFA le kilo aux planteurs.",
+      "dit": "Cacao ivoirien : 1 200 FCFA le kilo aux planteurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 200",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *prix* minimum garanti fixé",
+      "dit": "C'est le prix minimum garanti de la campagne principale 2026-2027, selon allAfrica et Financial Afrik."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abidjan",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Annonce officielle le *1er septembre*",
+      "dit": "Le ministre de l'Agriculture, Bruno Nabagné Koné, l'a annoncé le 1er septembre 2026, à Abidjan."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 300",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *café* fixé à 1 300 FCFA",
+      "dit": "Le café, lui, est à 1 300 FCFA le kilogramme, selon la même annonce du ministre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2 800",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Octobre 2025 : *2 800 FCFA*",
+      "dit": "En octobre 2025, le même kilo de cacao était payé 2 800 FCFA, un niveau record mais bref, selon Le360."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Revenu *divisé par 2,3*",
+      "dit": "Le revenu unitaire des planteurs a donc été divisé par 2,3, soit une baisse de 57 % du revenu bord champ."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "mars 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un prix *déjà appliqué* en mars",
+      "dit": "Rien de neuf en septembre pourtant : 1 200 FCFA s'appliquait déjà depuis mars, pour la campagne intermédiaire, selon Le360."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *chute* des cours mondiaux",
+      "dit": "Pourquoi cette chute ? Les cours mondiaux du cacao ont reculé depuis leur sommet."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5 381",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*5 381 dollars* à New York",
+      "dit": "Fin juillet, le cacao valait environ 5 381 dollars à New York, selon Le360."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un sommet à *11 000 dollars*",
+      "dit": "En 2024, il avait atteint un sommet d'environ 11 000 dollars la tonne, selon le même article."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2 800",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Rachat de *100 000 tonnes* de fèves",
+      "dit": "L'État a aussi racheté 100 000 tonnes de fèves, des stocks, à 2 800 FCFA le kilogramme, jusqu'à début août."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un plancher, pas *un revenu*",
+      "dit": "Un prix garanti fixe un plancher, pas un revenu : il ne dit pas ce que gagne un planteur sur l'année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'*écart* à la charge du planteur",
+      "dit": "Entre 2 800 et 1 200 FCFA, c'est l'écart que le planteur doit absorber."
+    }
+  ]
+}
