@@ -3541,5 +3541,94 @@
       "tentatives": 2,
       "titre": "Tanzanie : les prix montent doucement"
     }
+  },
+  "decide-af-decide-media-2026-12-25-01": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T08:08:11+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Nigeria : l'aide en trois tranches"
+    },
+    "youtube_af": {
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T07:49:19+00:00",
+      "piste": "principale",
+      "post_id": "Cb4F3Jnn0Mw",
+      "programme_pour": "2026-12-25T11:00:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Nigeria : l'aide en trois tranches",
+      "url": "https://youtu.be/Cb4F3Jnn0Mw"
+    }
+  },
+  "decide-af-decide-media-2026-12-25-02": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T08:11:39+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Transnet roule plus, perd plus"
+    },
+    "youtube_af": {
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T07:53:04+00:00",
+      "piste": "principale",
+      "post_id": "LjVcTwxB_Xk",
+      "programme_pour": "2026-12-25T14:00:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Transnet roule plus, perd plus",
+      "url": "https://youtu.be/LjVcTwxB_Xk"
+    }
+  },
+  "decide-af-decide-media-2026-12-25-03": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T08:16:08+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Kenya : le tourisme change de caisse"
+    },
+    "youtube_af": {
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T07:56:18+00:00",
+      "piste": "principale",
+      "post_id": "zve9bt1LThM",
+      "programme_pour": "2026-12-25T17:00:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Kenya : le tourisme change de caisse",
+      "url": "https://youtu.be/zve9bt1LThM"
+    }
+  },
+  "decide-af-decide-media-2026-12-25-04": {
+    "youtube_af": {
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T07:59:58+00:00",
+      "piste": "principale",
+      "post_id": "q2vD_WYRPrs",
+      "programme_pour": "2026-12-25T20:00:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Air Algérie prépare 56 avions",
+      "url": "https://youtu.be/q2vD_WYRPrs"
+    }
+  },
+  "decide-af-decide-media-2026-12-25-05": {
+    "youtube_af": {
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T08:03:40+00:00",
+      "piste": "principale",
+      "post_id": "AeV3LksCGZc",
+      "programme_pour": "2026-12-25T12:30:00+01:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "NNPC et Indorama visent le méthanol",
+      "url": "https://youtu.be/AeV3LksCGZc"
+    }
   }
 }

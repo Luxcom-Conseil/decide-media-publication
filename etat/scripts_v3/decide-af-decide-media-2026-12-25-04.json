@@ -1,0 +1,251 @@
+{
+  "accroches": [
+    "Air Algérie prépare sa plus grosse commande : 56 avions.",
+    "Air Algérie prépare sa plus grosse commande : 56 avions.",
+    "Air Algérie prépare sa plus grosse commande : 56 avions."
+  ],
+  "titre": "Air Algérie prépare 56 avions",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Algeria",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Air Algérie prépare sa plus grosse commande : 56 avions.",
+      "dit": "Air Algérie prépare sa plus grosse commande : 56 avions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Annonce de la *commande*",
+      "dit": "Le PDG, Hamza Benhamouda, l'a annoncé dans un entretien à Asharq Bloomberg, rapporte TSA le 23 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Appel d'offres en *janvier*",
+      "dit": "L'appel d'offres doit être lancé durant la première semaine de janvier 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "jusqu'en 2035",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Livraison jusqu'en *2035*",
+      "dit": "Les avions seraient livrés progressivement, jusqu'en 2035, selon les propos du PDG rapportés par TSA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "83",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une flotte de *83* avions",
+      "dit": "À fin 2026, le groupe public compte 83 avions, dont 68 appartiennent à Air Algérie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "13 nouveaux *appareils*",
+      "dit": "Le reste appartient à sa filiale Domestic Airlines, et 13 nouveaux avions ont été réceptionnés, selon TSA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "9,2",
+        "apres": "4,5",
+        "montant": null,
+        "a": "2025",
+        "b": "2026",
+        "texte": "millions",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "9,2 millions de *passagers*",
+      "dit": "La compagnie a transporté 9,2 millions de passagers à fin 2026, soit 4,5 % de plus qu'en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Objectif 10 *millions*",
+      "dit": "Elle vise 10 millions de passagers transportés en 2027, selon son PDG."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun *détail* sur les prix",
+      "dit": "Le PDG annonce « différents types d'appareils », sans détail : ni constructeur, ni montant, ni prix des billets."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2023",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Commandes de *2023*",
+      "dit": "En 2023, dix Airbus A330-900neo et huit Boeing 737 MAX 9 avaient déjà été commandés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Acquisitions en *2026*",
+      "dit": "En 2026, la compagnie a lancé l'acquisition de 16 ATR 72-600 et de dix Boeing 737 MAX 8."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Rien n'est *signé*",
+      "dit": "Un appel d'offres n'est pas encore une commande : rien n'est signé, et le constructeur n'est pas choisi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "9 ans",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un projet sur le *long* terme",
+      "dit": "Ces 56 avions restent donc un projet de long terme, qui s'étalerait sur neuf ans."
+    }
+  ]
+}
