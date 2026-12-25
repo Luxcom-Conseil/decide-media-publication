@@ -4027,5 +4027,139 @@
       "tentatives": 3,
       "titre": "Prix : le Burkina à 4,7 %"
     }
+  },
+  "decide-bf-decide-media-2026-12-25-01": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T06:54:19+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "BCID-AES : un capital sans montant"
+    },
+    "youtube_bf": {
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T06:34:38+00:00",
+      "piste": "principale",
+      "post_id": "oWa84gOKNoI",
+      "programme_pour": "2026-12-25T08:00:00+00:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "BCID-AES : un capital sans montant",
+      "url": "https://youtu.be/oWa84gOKNoI"
+    }
+  },
+  "decide-bf-decide-media-2026-12-25-02": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T06:58:10+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Pouni : 10 500 acteurs à organiser"
+    },
+    "youtube_bf": {
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T06:40:05+00:00",
+      "piste": "principale",
+      "post_id": "rdz3-0q-Hws",
+      "programme_pour": "2026-12-25T11:00:00+00:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Pouni : 10 500 acteurs à organiser",
+      "url": "https://youtu.be/rdz3-0q-Hws"
+    }
+  },
+  "decide-bf-decide-media-2026-12-25-03": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T07:01:00+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Pas de monnaie, pas de médicament ?"
+    },
+    "youtube_bf": {
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T06:45:14+00:00",
+      "piste": "principale",
+      "post_id": "15IJz5OlaZg",
+      "programme_pour": "2026-12-25T14:00:00+00:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Pas de monnaie, pas de médicament ?",
+      "url": "https://youtu.be/15IJz5OlaZg"
+    }
+  },
+  "decide-bf-decide-media-2026-12-25-04": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T07:04:38+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Mines : six démarches en ligne"
+    },
+    "youtube_bf": {
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T06:49:41+00:00",
+      "piste": "principale",
+      "post_id": "_LjcN_bjn8c",
+      "programme_pour": "2026-12-25T17:00:00+00:00",
+      "statut": "programme",
+      "tentatives": 0,
+      "titre": "Mines : six démarches en ligne",
+      "url": "https://youtu.be/_LjcN_bjn8c"
+    }
+  },
+  "decide-bf-decide-media-2026-12-25-05": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T07:12:21+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Bobo : 96 heures avant les enchères"
+    }
+  },
+  "decide-bf-decide-media-2026-12-25-06": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T07:20:35+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Mobile money : 8 000 F gratuits"
+    }
+  },
+  "decide-bf-decide-media-2026-12-25-07": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T07:28:20+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Orange Money : un geste, trois conditions"
+    }
+  },
+  "decide-bf-decide-media-2026-12-25-08": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T07:36:44+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Nando : 14 commerces scellés"
+    }
+  },
+  "decide-bf-decide-media-2026-12-25-09": {
+    "tiktok_buffer": {
+      "erreur": "buffer : accès refusé (HTTP 401) — jeton expiré ou permission manquante. Détail : {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+      "lot": "2026-12-25",
+      "maj": "2026-12-25T07:44:47+00:00",
+      "statut": "echec",
+      "tentatives": 1,
+      "titre": "Burkina-Ghana : 246 bornes retrouvées"
+    }
   }
 }

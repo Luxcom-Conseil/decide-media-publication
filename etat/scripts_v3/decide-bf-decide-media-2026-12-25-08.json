@@ -1,0 +1,240 @@
+{
+  "accroches": [
+    "Dans le Nando, 14 commerces ont été scellés.",
+    "Dans le Nando, 14 commerces ont été scellés.",
+    "Dans le Nando, 14 commerces ont été scellés."
+  ],
+  "titre": "Nando : 14 commerces scellés",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Burkina Faso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Dans le Nando, 14 commerces ont été scellés.",
+      "dit": "Dans le Nando, 14 commerces ont été scellés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "175 *établissements* contrôlés",
+      "dit": "La direction régionale du Commerce a contrôlé 175 établissements, selon Wakat Séra le 24 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "19 au 23 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Mission du *19 au 23*",
+      "dit": "La mission a duré du 19 au 23 décembre, à l'approche des fêtes de fin d'année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Provinces du *Sanguié* et du Ziro",
+      "dit": "Elle a parcouru les provinces du Sanguié et du Ziro, de Zawara à Kation, en passant par Sapouy et Gao."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "6000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "6000 sachets d'*alcool*",
+      "dit": "Les agents ont saisi plus de 6 000 sachets de 50 ml d'alcool frelaté."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "120",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "120 cartouches de *cigarettes*",
+      "dit": "Et 120 cartouches de cigarettes issues de circuits frauduleux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Manquements à la *transparence*",
+      "dit": "Infractions : manquements à la transparence du marché, pratiques restrictives de concurrence, cas de stockage clandestin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Protéger les *consommateurs*",
+      "dit": "La DRICA-Nando dit contrôler pour « protéger les consommateurs et assainir le marché »."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Contrôles qui se *poursuivent*",
+      "dit": "Les opérateurs sont invités à respecter la réglementation, et les contrôles se poursuivent dans la région."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Numéros *verts* 80 00",
+      "dit": "La population est invitée à dénoncer les pratiques illicites, aux numéros verts 80 00 11 84 ou 80 00 11 85."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun établissement *nommé*",
+      "dit": "Le communiqué ne nomme aucun établissement scellé, et ne dit pas lesquels sont concernés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ni amende ni *valeur*",
+      "dit": "Il ne cite ni amende, ni valeur des produits saisis, ni texte précis de la réglementation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "175",
+        "apres": "14",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Grande majorité *non scellée*",
+      "dit": "14 scellés sur 175 contrôlés : la grande majorité des commerces n'a pas été scellée."
+    }
+  ]
+}

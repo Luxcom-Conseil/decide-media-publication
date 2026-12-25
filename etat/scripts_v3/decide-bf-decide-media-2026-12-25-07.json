@@ -1,0 +1,231 @@
+{
+  "accroches": [
+    "Orange Money rembourse des clients victimes de fraude le 18 décembre.",
+    "Des clients volés par des logiciels malveillants obtiennent un geste commercial.",
+    "Trois conditions sont exigées pour obtenir le remboursement d'Orange Money."
+  ],
+  "titre": "Orange Money : un geste, trois conditions",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Orange Money *rembourse* des clients",
+      "dit": "Orange Money annonce un geste commercial pour des clients victimes de transactions frauduleuses."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "18 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'opération *lancée* le 18 décembre",
+      "dit": "Selon LeFaso.net le 22 décembre, l'opération a été lancée le 18 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "inquiete",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Des pertes causées par des *logiciels*",
+      "dit": "Ces pertes sont causées par des logiciels malveillants installés sur les téléphones."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un programme *sans* le vouloir",
+      "dit": "Un logiciel malveillant est un programme installé sur un téléphone sans que son propriétaire le veuille."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Trois conditions pour en *bénéficier*",
+      "dit": "L'opération concerne les clients qui remplissent trois conditions strictes pour être éligibles."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Signaler la *fraude*",
+      "dit": "Il faut d'abord avoir signalé la fraude directement auprès d'Orange Money."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Déposer une *plainte*",
+      "dit": "La deuxième démarche exige de déposer une plainte auprès de la Brigade centrale de lutte contre la cybercriminalité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La troisième condition reste *inconnue*",
+      "dit": "Sauf que LeFaso.net ne cite que deux de ces conditions. La troisième n'est pas donnée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le nombre de clients *inconnu*",
+      "dit": "Le site ne précise pas non plus le délai pour déposer sa demande ni le nombre de personnes concernées."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le montant total non *précisé*",
+      "dit": "Le montant total de l'opération reste lui aussi totalement inconnu pour le moment."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une bonne nouvelle avec une *réserve*",
+      "dit": "Pour un client volé, l'annonce est une bonne nouvelle, avec une grande réserve."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Impossible de savoir si on y *a droit*",
+      "dit": "Tant que la troisième condition reste cachée, personne ne peut savoir s'il y a vraiment droit."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "accroches": [
+    "Sidwaya ne donne aucun montant pour la banque de l'AES.",
+    "Sidwaya ne donne aucun montant pour la banque de l'AES.",
+    "Sidwaya ne donne aucun montant pour la banque de l'AES."
+  ],
+  "titre": "BCID-AES : un capital sans montant",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Sidwaya ne donne aucun montant pour la banque de l'AES.",
+      "dit": "Sidwaya ne donne aucun montant pour la banque de l'AES."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "23 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La BCID-AES installe son *conseil*.",
+      "dit": "La BCID-AES vient d'installer son 1er conseil d'administration, selon Sidwaya le 23 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Réunir le *capital* des États.",
+      "dit": "Elle dit travailler à réunir le capital apporté par les États membres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Aucun *chiffre* ni financement.",
+      "dit": "Combien ? Sidwaya ne donne ni le capital, ni les financements prévus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une doctrine en cours de *finalisation*.",
+      "dit": "Il ne donne pas non plus la date des premiers prêts, de création, ni le siège. Sa doctrine est « en cours de finalisation »."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un modèle basé sur l'*épargne*.",
+      "dit": "Son modèle devrait s'appuyer sur les contributions des États, l'épargne régionale, les emprunts et, à terme, les marchés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'énergie et les *transports* ciblés.",
+      "dit": "Elle cible notamment les infrastructures, l'énergie, les transports, l'agriculture, l'eau et le numérique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Passer de l'*institution* à l'action.",
+      "dit": "Son président, le Pr Balibié Serge Auguste Bayala, veut passer « méthodiquement de l'institution à l'action »."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Garder une solidité *financière*.",
+      "dit": "Il dit vouloir le faire sans sacrifier la qualité de la gouvernance, ni la solidité financière de la banque."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La question des *garanties*.",
+      "dit": "Jean-Paul Ouattara, entrepreneur du bâtiment : « la première question reste souvent celle des garanties »."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une banque reste une *banque*.",
+      "dit": "Pour l'expert financier Boubacar Siddick Diallo, « une banque de développement reste une banque »."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'entreprise ne sait pas *combien*.",
+      "dit": "Une entreprise qui cherche un financement ne sait donc ni combien la banque peut prêter, ni quand, ni contre quelles garanties."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La promesse reste une *promesse*.",
+      "dit": "Tant que ces chiffres ne sont pas publiés, la promesse reste une promesse."
+    }
+  ]
+}

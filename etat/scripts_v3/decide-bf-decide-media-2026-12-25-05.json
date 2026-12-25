@@ -1,0 +1,230 @@
+{
+  "accroches": [
+    "À Bobo, 96 heures pour récupérer ses animaux saisis.",
+    "À Bobo, 96 heures pour récupérer ses animaux saisis.",
+    "À Bobo, 96 heures pour récupérer ses animaux saisis."
+  ],
+  "titre": "Bobo : 96 heures avant les enchères",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bobo-Dioulasso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "À Bobo, 96 heures pour récupérer ses animaux saisis.",
+      "dit": "À Bobo, 96 heures pour récupérer ses animaux saisis."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un délai donné par *la mairie*.",
+      "dit": "C'est le délai donné par la mairie de Bobo-Dioulasso, dans un communiqué du 24 décembre 2026, relayé par Wakat Séra."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des bêtes en *divagation* en fourrière.",
+      "dit": "Les animaux en divagation ont été saisis par le service régional de la police judiciaire, puis mis en fourrière."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "96 heures",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Il faut payer *très vite*.",
+      "dit": "Pour les récupérer, il faut payer, et le délai court dès la première diffusion du communiqué."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Déjà commencé",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le compte à *rebours* est lancé.",
+      "dit": "Cela veut dire que le compte à rebours a déjà commencé pour tous les propriétaires concernés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vente aux *enchères* publiques.",
+      "dit": "Passé les 96 heures, les animaux seront vendus aux enchères publiques, sans autre délai annoncé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Pour le *budget* de la commune.",
+      "dit": "L'argent de la vente ira au budget de la commune de Bobo-Dioulasso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune information sur les *espèces*.",
+      "dit": "Le communiqué ne dit pas de quelles espèces il s'agit, ni combien d'animaux ont été saisis."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le *montant* n'est pas donné.",
+      "dit": "Il ne donne pas le montant à payer pour reprendre une bête, ni la façon de le régler."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *lieu* reste inconnu.",
+      "dit": "Il ne donne pas non plus le lieu de la fourrière, ni les pièces à présenter pour prouver qu'on est propriétaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun texte de *loi* cité.",
+      "dit": "Il ne cite aucun texte, ni loi, ni arrêté, sur lequel s'appuie la saisie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Se *renseigner* d'urgence.",
+      "dit": "Un éleveur doit donc d'abord se renseigner auprès de la mairie, sans attendre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "96h",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ne pas laisser le délai *s'écouler*.",
+      "dit": "Avec 96 heures, mieux vaut ne pas laisser le délai s'écouler avant d'agir."
+    }
+  ]
+}

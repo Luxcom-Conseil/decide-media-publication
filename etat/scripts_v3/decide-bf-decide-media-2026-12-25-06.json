@@ -1,0 +1,240 @@
+{
+  "accroches": [
+    "Jusqu'à 8 000 F par jour, envoyer de l'argent mobile est gratuit.",
+    "Jusqu'à 8 000 F par jour, envoyer de l'argent mobile est gratuit.",
+    "Jusqu'à 8 000 F par jour, envoyer de l'argent mobile est gratuit."
+  ],
+  "titre": "Mobile money : 8 000 F gratuits",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Jusqu'à 8 000 F par jour, envoyer de l'argent mobile est gratuit.",
+      "dit": "Jusqu'à 8 000 F par jour, envoyer de l'argent mobile est gratuit."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Depuis le *2 novembre*, dans toute l'UEMOA",
+      "dit": "Cela vaut depuis le 2 novembre, dans toute l'UEMOA, Burkina compris."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La règle vient de la *BCEAO*",
+      "dit": "La règle vient de la BCEAO, par son Avis n° 19 du 2 octobre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Banques et *opérateurs* de monnaie électronique",
+      "dit": "Elle vise les banques, les opérateurs de monnaie électronique, les établissements de paiement et la microfinance."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La plateforme *PI-SPI* de l'UEMOA",
+      "dit": "Les transferts passent obligatoirement par la plateforme PI-SPI de l'UEMOA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "0,8 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Au-delà de *8 000 F*, des frais",
+      "dit": "À l'envoi, au-delà de 8 000 F, des frais sont possibles, jusqu'à 0,8 % du montant hors taxes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "À la *réception*, c'est gratuit",
+      "dit": "À la réception, c'est gratuit, sans limite de montant ni de nombre d'opérations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "La gratuité couvre *75 %* des transactions",
+      "dit": "À ce seuil, la gratuité couvre 75 % des transactions de monnaie électronique de l'Union, selon la BCEAO."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *Trésor public* du Burkina",
+      "dit": "Le 4 décembre, la BCEAO a dit que le Trésor public du Burkina remplit les exigences techniques de la plateforme."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er juin 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Entre deux pays dès le *1er juin 2027*",
+      "dit": "Entre deux pays de l'UEMOA, les mêmes conditions ne valent qu'à partir du 1er juin 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le communiqué ne dit rien des *retraits*",
+      "dit": "Le communiqué du 2 octobre ne dit rien des retraits : il ne parle que de transferts entre personnes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun chiffre d'avant le *2 novembre*",
+      "dit": "Elle parle d'une progression continue, mais ne donne aucun chiffre d'avant le 2 novembre pour la mesurer."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ton *opérateur* fixe ses frais",
+      "dit": "Au-delà du seuil, ton opérateur fixe ses frais, dans la limite de la BCEAO."
+    }
+  ]
+}

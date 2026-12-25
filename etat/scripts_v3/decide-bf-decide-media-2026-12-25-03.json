@@ -1,0 +1,230 @@
+{
+  "accroches": [
+    "Pas de refus de vente faute de monnaie, rappelle le Commerce.",
+    "Pas de refus de vente faute de monnaie, rappelle le Commerce.",
+    "Pas de refus de vente faute de monnaie, rappelle le Commerce."
+  ],
+  "titre": "Pas de monnaie, pas de médicament ?",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bankui",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Pas de refus de vente faute de monnaie, rappelle le Commerce.",
+      "dit": "Pas de refus de vente faute de monnaie, rappelle le Commerce."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "23 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Appel du directeur régional du *Commerce*.",
+      "dit": "C'est l'appel du directeur régional du Commerce de Bankui, relayé le 23 décembre par LeFaso.net."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les officines de *Bankui* et du *Sourou*.",
+      "dit": "Il s'adresse aux responsables des pharmacies des régions de Bankui et du Sourou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "salarie",
+        "expression": "inquiete",
+        "geste": "tient_billet"
+      },
+      "fond": null,
+      "ecran": "La délivrance conditionnée à la *monnaie* exacte.",
+      "dit": "Dans certains cas, selon les informations rapportées, la délivrance serait même conditionnée à la monnaie exacte."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "27 avril 2017",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La règle de la *loi* de 2017.",
+      "dit": "La règle n'est pas nouvelle : il invoque la loi n° 016-2017/AN du 27 avril 2017, sur le refus de vente sans motif légitime."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Prévoir assez de *monnaie* dans les caisses.",
+      "dit": "Il demande de la monnaie suffisante dans les caisses, et, en cas de difficultés, des moyens de paiement alternatifs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "commercante",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Sensibiliser le *personnel* et privilégier le dialogue.",
+      "dit": "Il demande aussi de sensibiliser le personnel d'accueil, de caisse et de délivrance, et de privilégier le dialogue."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "artisan",
+        "expression": "inquiete",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Une prise en charge *rapide* sans reporter.",
+      "dit": "Quand la santé du patient demande une prise en charge rapide, il faut une solution immédiate, sans la reporter sur le client."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": "repos"
+      },
+      "fond": null,
+      "ecran": "Les services régionaux vont *vérifier* les cas.",
+      "dit": "Les services régionaux pourront vérifier les cas de refus qui leur seront signalés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": "montre"
+      },
+      "fond": null,
+      "ecran": "Engager les suites des *textes* en vigueur.",
+      "dit": "Si besoin, ils engageront les suites prévues par les textes en vigueur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": "surprise",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Pas de montant ni de *date* donnés.",
+      "dit": "Mais LeFaso.net ne donne ni montant d'amende, ni nombre de cas, ni date du communiqué."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "etudiante",
+        "expression": "inquiete",
+        "geste": "tient_billet"
+      },
+      "fond": null,
+      "ecran": "Où le client peut-il le *dire* ?",
+      "dit": "Pas de numéro non plus pour signaler un refus : le client à qui l'on refuse un médicament ne sait pas où le dire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": "repos"
+      },
+      "fond": null,
+      "ecran": "Un malade ne doit pas attendre la *monnaie*.",
+      "dit": "Un malade ne devrait pas attendre la monnaie pour recevoir son médicament."
+    }
+  ]
+}
