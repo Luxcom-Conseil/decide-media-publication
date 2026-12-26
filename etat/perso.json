@@ -3322,181 +3322,13 @@
       "formule": "Contre-pied",
       "id": "20261226-1230",
       "legende": "Tu crois faire des affaires au bureau ? C'est l'inverse.\n\nLe piège des prix qui finissent par neuf est partout, surtout lors des petites pauses ou des achats rapides au travail. Notre cerveau se fait avoir par le premier chiffre.\n\nLa solution est simple : arrondis toujours au montant supérieur.\n\nTu arrondis les prix ou tu te laisses surprendre par les centimes ?\n\n#psychologie #argent #travail #astuce #budget",
+      "media_id": "18132747319661971",
+      "publie_le": "2026-12-26T11:32:31+00:00",
       "quand": "2026-12-26T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois faire des affaires au bureau ? C'est l'inverse."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Ton budget de collègue fond plus vite que tu penses."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce piège des prix ronds te vide les poches."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "argent",
-          "travail",
-          "astuce",
-          "budget"
-        ],
-        "legende": "Tu crois faire des affaires au bureau ? C'est l'inverse.\n\nLe piège des prix qui finissent par neuf est partout, surtout lors des petites pauses ou des achats rapides au travail. Notre cerveau se fait avoir par le premier chiffre.\n\nLa solution est simple : arrondis toujours au montant supérieur.\n\nTu arrondis les prix ou tu te laisses surprendre par les centimes ?",
-        "question": "Tu arrondis les prix ou tu te laisses surprendre par les centimes ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu crois faire des affaires au bureau ? C'est l'inverse.",
-            "ecran": "Tu crois faire des *affaires* ?",
-            "emoji": "💸",
-            "recherche": "office worker confused money",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que ça arrive tous les jours à la machine à café.",
-            "ecran": "Et le pire, c'est la *distraction*.",
-            "emoji": "🚨",
-            "recherche": "office break room coffee",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Notre cerveau regarde le premier chiffre et oublie le reste.",
-            "ecran": "Le cerveau *bloque*.",
-            "emoji": "🧠",
-            "recherche": "person thinking hard",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un produit à neuf euros quatre-vingt-dix-neuf semble bien plus bas que dix euros.",
-            "ecran": "Le piège du *neuf*",
-            "emoji": "🏷️",
-            "recherche": "price tag shopping",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au travail, tu achètes des collations sans compter parce que le montant finit par neuf.",
-            "ecran": "La pause *café*",
-            "emoji": "☕",
-            "recherche": "office vending machine",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "C'est une illusion classique qui pousse ton esprit à sous-estimer la dépense réelle.",
-            "ecran": "Une illusion *parfaite*",
-            "emoji": "📊",
-            "recherche": "financial charts stress",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Même pour acheter du matériel de bureau, tu te fais avoir par cette petite astuce.",
-            "ecran": "Même pour le *matériel*",
-            "emoji": "💼",
-            "recherche": "buying office supplies",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et à la fin du mois, les petits montants se multiplient et pèsent lourd sur le compte.",
-            "ecran": "Ça s'accumule *vite*",
-            "emoji": "📉",
-            "recherche": "empty wallet money",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici comment reprendre le contrôle de ton argent avec une méthode simple.",
-            "ecran": "Solution en *deux* étapes",
-            "emoji": "✅",
-            "recherche": "person planning budget",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Arrondis toujours les prix au chiffre supérieur dans ta tête avant de décider.",
-            "ecran": "Étape *un*",
-            "emoji": "1️⃣",
-            "recherche": "writing notebook",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Demande-toi si tu aurais fait l'achat avec le prix rond en face des yeux.",
-            "ecran": "Étape *deux*",
-            "emoji": "2️⃣",
-            "recherche": "thinking in office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Cette habitude bloque instantanément le piège marketing et protège ton budget.",
-            "ecran": "Garde le *contrôle*",
-            "emoji": "🛡️",
-            "recherche": "confident businessman",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Arrondis toujours les prix au chiffre supérieur dans ta tête avant de décider.",
-            "ecran": "Arrondis au *supérieur*",
-            "emoji": "💡",
-            "recherche": "light bulb idea",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Le piège des prix en 9"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "prix_9",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhaQFyui4MI/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-19/20261226-1230.mp4"
     },
     {
@@ -8194,6 +8026,13 @@
       "media_id": "17936732280163413",
       "sujet": "oubli",
       "url": "https://www.instagram.com/reel/DhYlnxqhS1H/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-26",
+      "media_id": "18132747319661971",
+      "sujet": "prix_9",
+      "url": "https://www.instagram.com/reel/DhaQFyui4MI/"
     }
   ]
 }
