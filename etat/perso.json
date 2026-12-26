@@ -3338,170 +3338,14 @@
       "formule": "Révélation",
       "id": "20261226-1830",
       "legende": "Ce petit réflexe te coûte ta promotion sans que tu le saches. 📈\n\nDans le monde du travail, on a souvent tendance à vouloir gravir les échelons le plus vite possible. Pourtant, être très bon à un poste ne garantit pas le succès à l'étage supérieur.\n\nAvant d'accepter une offre, prends le temps de vérifier si elle utilise réellement tes points forts actuels.\n\nAs-tu déjà eu le sentiment d'occuper un poste qui ne te correspondait pas ?\n\n#psychologie #travail #carriere #management",
+      "media_id": "18119899046464696",
+      "publie_le": "2026-12-26T17:32:07+00:00",
       "quand": "2026-12-26T18:30:00+01:00",
       "refait_le": "2026-12-22T17:52:20+00:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe te coûte ta promotion sans que tu le saches."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Être très bon dans ton travail peut détruire ta carrière."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que gravir les échelons est toujours une bonne idée ?"
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "carriere",
-          "management"
-        ],
-        "legende": "Ce petit réflexe te coûte ta promotion sans que tu le saches. 📈\n\nDans le monde du travail, on a souvent tendance à vouloir gravir les échelons le plus vite possible. Pourtant, être très bon à un poste ne garantit pas le succès à l'étage supérieur.\n\nAvant d'accepter une offre, prends le temps de vérifier si elle utilise réellement tes points forts actuels.\n\nAs-tu déjà eu le sentiment d'occuper un poste qui ne te correspondait pas ?",
-        "question": "As-tu déjà eu le sentiment d'occuper un poste qui ne te correspondait pas ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce petit réflexe te coûte ta promotion sans que tu le saches.",
-            "ecran": "Ce *réflexe* te coûte ta carrière",
-            "emoji": "🔥",
-            "recherche": "stressed office worker",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire dans tout ça, c'est que tu risques de le regretter amèrement.",
-            "ecran": "Et le pire, c'est la *suite*.",
-            "emoji": "😱",
-            "recherche": "office meeting tension",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Dans une entreprise, on a tendance à promouvoir les gens jusqu'à un poste où ils ne sont plus à l'aise.",
-            "ecran": "Le piège de la *promotion*",
-            "emoji": "🧠",
-            "recherche": "corporate ladder frustration",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu es excellent technicien, alors on te nomme chef d'équipe du jour au lendemain.",
-            "ecran": "Tu es bon, donc on te *monte*",
-            "emoji": "💼",
-            "recherche": "happy developer office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Sauf que ce nouveau rôle demande du management, pas de la technique pure.",
-            "ecran": "Le mur de *l'incompétence*",
-            "emoji": "📉",
-            "recherche": "confused worker desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu te retrouves bloqué dans un poste qui te pèse et te fait perdre confiance en toi.",
-            "ecran": "Le *stress* monte chaque jour",
-            "emoji": "⏳",
-            "recherche": "tired man office desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et comme tu donnes l'impression d'être dépassé, ton évolution professionnelle s'arrête net.",
-            "ecran": "La *sanction* invisible",
-            "emoji": "❌",
-            "recherche": "frustrated employee meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Heureusement, il existe une astuce simple pour vérifier si tu dois accepter ce nouveau poste.",
-            "ecran": "Comment *éviter* le piège",
-            "emoji": "💡",
-            "recherche": "thinking in office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Avant d'accepter une promotion, analyse bien ce qu'on attend réellement de toi.",
-            "ecran": "Vérifie tes *forces* actuelles",
-            "emoji": "🎯",
-            "recherche": "planning board strategy",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Vérifie si ce nouveau rôle demande exactement les mêmes forces que celui que tu maîtrises déjà.",
-            "ecran": "Comparer le poste et le *futur*",
-            "emoji": "🔍",
-            "recherche": "comparing documents desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Parfois, refuser une promotion inadaptée est la meilleure décision pour ta carrière.",
-            "ecran": "Dire *non* pour mieux grandir",
-            "emoji": "✅",
-            "recherche": "confident handshake office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Sois bon là où tu brilles vraiment au lieu de chercher à gravir tous les échelons.",
-            "ecran": "Sois bon là où tu *brilles*",
-            "emoji": "⭐",
-            "recherche": "successful presentation office",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Le principe de Peter"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "peter",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dha5Qn1v24q/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-22/20261226-1830-r.mp4"
     },
     {
@@ -8640,6 +8484,13 @@
       "media_id": "18132747319661971",
       "sujet": "prix_9",
       "url": "https://www.instagram.com/reel/DhaQFyui4MI/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-26",
+      "media_id": "18119899046464696",
+      "sujet": "peter",
+      "url": "https://www.instagram.com/reel/Dha5Qn1v24q/"
     }
   ]
 }
