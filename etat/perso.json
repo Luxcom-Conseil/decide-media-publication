@@ -3405,181 +3405,14 @@
       "formule": "Ordre",
       "id": "20261227-2100",
       "legende": "Arrête de dire oui immédiatement au travail, attends ça.\n\nAu bureau, on se fait souvent piéger par le mécanisme de l'engagement. On accepte une petite faveur, et notre cerveau nous pousse à accepter la suite pour rester cohérent avec notre image de personne serviable.\n\nApprends à refuser les petites demandes qui ne sont pas prioritaires pour protéger ton temps. Et pour atteindre tes objectifs, fais l'inverse : annonce-les à quelqu'un, ton besoin de cohérence t'aidera à les réaliser.\n\nQuelle est la dernière fois où tu as dit oui, alors que tu voulais dire non ?\n\n#psychologie #travail #productivite #developpementpersonnel",
+      "media_id": "18041789087909422",
+      "publie_le": "2026-12-27T20:02:15+00:00",
       "quand": "2026-12-27T21:00:00+01:00",
       "refait_le": "2026-12-23T17:25:42+00:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Enjeu",
-            "texte": "Sois très prudent avant de dire oui à ce projet au travail."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de dire oui immédiatement au travail, attends ça."
-          },
-          {
-            "formule": "Démasquer",
-            "texte": "Tes collègues utilisent ton besoin de cohérence contre toi."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "productivite",
-          "developpementpersonnel"
-        ],
-        "legende": "Arrête de dire oui immédiatement au travail, attends ça.\n\nAu bureau, on se fait souvent piéger par le mécanisme de l'engagement. On accepte une petite faveur, et notre cerveau nous pousse à accepter la suite pour rester cohérent avec notre image de personne serviable.\n\nApprends à refuser les petites demandes qui ne sont pas prioritaires pour protéger ton temps. Et pour atteindre tes objectifs, fais l'inverse : annonce-les à quelqu'un, ton besoin de cohérence t'aidera à les réaliser.\n\nQuelle est la dernière fois où tu as dit oui, alors que tu voulais dire non ?",
-        "question": "Quelle est la dernière fois où tu as dit oui, alors que tu voulais dire non ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Arrête de dire oui immédiatement au travail, attends ça.",
-            "ecran": "Arrête de dire oui *immédiatement* au travail",
-            "emoji": "🛑",
-            "recherche": "office worker distracted",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Parce que ce petit réflexe quotidien peut te coûter cher au bureau. Et le pire, c'est la suite.",
-            "ecran": "Le piège te *coûte* cher",
-            "emoji": "⚠️",
-            "recherche": "stressed employee desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "C'est le mécanisme de l'engagement et de la cohérence. Une fois engagé, tu veux rester droit.",
-            "ecran": "L'engagement et la *cohérence*",
-            "emoji": "🧠",
-            "recherche": "brain diagram simple",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un collègue te demande un service minuscule, comme imprimer un document. Tu dis oui.",
-            "ecran": "Le petit *oui* insidieux",
-            "emoji": "☕",
-            "recherche": "office printer paper",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "C'est facile, c'est rapide. Mais là, sans t'en rendre compte, ton cerveau a posé un premier pion.",
-            "ecran": "Tu as *posé* un pion",
-            "emoji": "🧩",
-            "recherche": "chess pieces game",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Une fois que tu as dit oui, tu veux paraître cohérent. Tu veux rester la personne serviable.",
-            "ecran": "Rester *cohérent* avec soi",
-            "emoji": "👔",
-            "recherche": "colleague handshake",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Alors quand il te demande un dossier complexe deux jours après, tu te sens obligé de dire oui.",
-            "ecran": "La *porte* est ouverte",
-            "emoji": "📉",
-            "recherche": "office meeting documents",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu penses que tu aides, mais en réalité, tu es prisonnier de ton premier petit engagement.",
-            "ecran": "Tu es *prisonnier* de l'accord",
-            "emoji": "⛓️",
-            "recherche": "man locked in office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Apprends à dire non aux petites demandes imprévues. Deux. Sépare ton aide de ton image.",
-            "ecran": "Protège-toi : Étape 1 | Étape 2",
-            "emoji": "🛡️",
-            "recherche": "protection shield icon",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais tu peux aussi utiliser cette force pour avancer sur tes propres objectifs personnels.",
-            "ecran": "Utilise-le pour *toi*",
-            "emoji": "🚀",
-            "recherche": "rocket launch success",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Annonce ton projet à un collègue ou un ami proche. Ça t'engagera à rester cohérent.",
-            "ecran": "Annonce ton *objectif*",
-            "emoji": "📣",
-            "recherche": "talking to colleague",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Parce que ton cerveau déteste l'incohérence, tu vas tout faire pour tenir ta parole publique.",
-            "ecran": "Tu *tiendras* ta parole",
-            "emoji": "🎯",
-            "recherche": "target goal success",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "L'engagement transforme une petite intention en une action concrète.",
-            "ecran": "L'engagement transforme une petite intention en une action concrète.",
-            "emoji": "✅",
-            "recherche": "writing in notebook",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'engagement et la cohérence"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "engagement",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhdvM-thK3M/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-23/20261227-2100-r.mp4"
     },
     {
@@ -8615,6 +8448,13 @@
       "media_id": "18119524181125189",
       "sujet": "rumination",
       "url": "https://www.instagram.com/reel/Dhdd2hKBNis/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-27",
+      "media_id": "18041789087909422",
+      "sujet": "engagement",
+      "url": "https://www.instagram.com/reel/DhdvM-thK3M/"
     }
   ]
 }
