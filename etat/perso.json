@@ -3371,204 +3371,14 @@
       "formule": "Enjeu",
       "id": "20261227-1230",
       "legende": "Juger tes collègues trop vite peut détruire ta réputation au bureau.\n\nOn a tous tendance à accuser le caractère des autres dès qu'un problème survient, en oubliant complètement leur situation réelle.\n\nAvant de t'emporter, prends une seconde pour analyser le contexte. Le problème vient rarement de la personne.\n\nQuelle est la dernière fois où tu as mal jugé un collègue trop vite ?\n\n#psychologie #travail #carriere #management #astuce",
+      "media_id": "18227571316351428",
+      "publie_le": "2026-12-27T11:32:03+00:00",
       "quand": "2026-12-27T12:30:00+01:00",
       "refait_le": "2026-12-21T20:11:05+00:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Enjeu",
-            "texte": "Juger tes collègues trop vite peut détruire ta réputation au bureau."
-          },
-          {
-            "formule": "Liste",
-            "texte": "3 erreurs que tu fais avec tes collègues sans t'en rendre compte."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que ton collègue est incompétent ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "carriere",
-          "management",
-          "astuce"
-        ],
-        "legende": "Juger tes collègues trop vite peut détruire ta réputation au bureau.\n\nOn a tous tendance à accuser le caractère des autres dès qu'un problème survient, en oubliant complètement leur situation réelle.\n\nAvant de t'emporter, prends une seconde pour analyser le contexte. Le problème vient rarement de la personne.\n\nQuelle est la dernière fois où tu as mal jugé un collègue trop vite ?",
-        "question": "Quelle est la dernière fois où tu as mal jugé un collègue trop vite ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Juger tes collègues trop vite peut détruire ta réputation au bureau.",
-            "ecran": "Juger tes collègues peut *détruire* ta carrière",
-            "emoji": "⚠️",
-            "recherche": "stressed office worker",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu fais ça tous les jours sans t'en rendre compte.",
-            "ecran": "Et le pire, c'est la *suite*.",
-            "emoji": "🔥",
-            "recherche": "office meeting tension",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "On appelle ça l'erreur fondamentale d'attribution dans ton cerveau.",
-            "ecran": "Erreur fondamentale *d'attribution*",
-            "emoji": "🧠",
-            "recherche": "human brain thinking",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand ton collègue arrive en retard à la réunion de dix heures ce matin.",
-            "ecran": "Il est en *retard*",
-            "emoji": "🏃‍♂️",
-            "recherche": "late employee running",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu te dis immédiatement qu'il est désorganisé et qu'il manque de sérieux.",
-            "ecran": "Tu penses qu'il est *désorganisé*",
-            "emoji": "❌",
-            "recherche": "angry boss pointing",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Alors qu'il était simplement bloqué dans les gros bouchons sur le périphérique.",
-            "ecran": "Bloqué dans les *bouchons*",
-            "emoji": "🚗",
-            "recherche": "traffic jam morning",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ou quand un autre collègue ne répond pas à ton e mail urgent de la journée.",
-            "ecran": "Il ne répond pas au *mail*",
-            "emoji": "✉️",
-            "recherche": "frustrated looking at computer",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu penses qu'il te ignore exprès et qu'il est arrogant avec son équipe.",
-            "ecran": "Tu penses qu'il te *ignore*",
-            "emoji": "🧊",
-            "recherche": "cold office environment",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Alors qu'il est totalement submergé par trois dossiers urgents en même temps.",
-            "ecran": "Submergé par le *travail*",
-            "emoji": "💻",
-            "recherche": "stressed worker overloaded",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau explique toujours le comportement des autres par leur fichu caractère.",
-            "ecran": "Le cerveau va au *plus simple*",
-            "emoji": "🎯",
-            "recherche": "person thinking hard",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici comment corriger ça en trois étapes simples dès aujourd'hui.",
-            "ecran": "Cherche la *situation*",
-            "emoji": "💡",
-            "recherche": "bright idea lightbulb",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Premièrement, fais une pause avant de tirer des conclusions hâtives sur quelqu'un.",
-            "ecran": "Un. Fais une *pause*",
-            "emoji": "1️⃣",
-            "recherche": "pause button symbol",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxièmement, cherche d'abord ce qui dans sa situation a pu le pousser à agir.",
-            "ecran": "Deux. Analyse le *contexte*",
-            "emoji": "2️⃣",
-            "recherche": "analyzing data charts",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Troisièmement, pose la question calmement au lieu de supposer le pire des scénarios.",
-            "ecran": "Trois. Pose la *question*",
-            "emoji": "3️⃣",
-            "recherche": "friendly conversation office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Le problème est souvent dans le contexte, pas dans la personne.",
-            "ecran": "Le problème est dans le *contexte*",
-            "emoji": "✅",
-            "recherche": "positive agreement handshake",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'erreur fondamentale d'attribution"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "attribution",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dhc01kmtPrH/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-21/20261227-1230-r.mp4"
     },
     {
@@ -8330,6 +8140,13 @@
       "media_id": "18044828972908695",
       "sujet": "bible_paul_tentes",
       "url": "https://www.instagram.com/reel/DhbKaYcBgzF/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-27",
+      "media_id": "18227571316351428",
+      "sujet": "attribution",
+      "url": "https://www.instagram.com/reel/Dhc01kmtPrH/"
     }
   ]
 }
