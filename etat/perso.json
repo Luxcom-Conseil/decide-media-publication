@@ -3388,182 +3388,14 @@
       "formule": "Liste",
       "id": "20261227-1830",
       "legende": "3 choses que tu fais au bureau quand ton cerveau rumine.\n\nOn a tous tendance à rejouer nos réunions et nos échanges professionnels en boucle dans notre tête le soir venu.\n\nLa solution simple consiste à poser les choses par écrit sur un carnet à heure fixe, puis à occuper ses mains pour stopper la machine à penser.\n\nQuelle est la situation pro qui te fait le plus ressasser le soir ?\n\n#psychologie #travail #stress #productivite #bienetre",
+      "media_id": "18119524181125189",
+      "publie_le": "2026-12-27T17:30:37+00:00",
       "quand": "2026-12-27T18:30:00+01:00",
       "refait_le": "2026-12-22T17:52:20+00:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Liste",
-            "texte": "3 choses que tu fais au bureau quand ton cerveau rumine."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Repenser sans cesse à ton dernier échange pro peut détruire tes soirées."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de ressasser tes réunions ratées tant que tu n'as pas vu ça."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "stress",
-          "productivite",
-          "bienetre"
-        ],
-        "legende": "3 choses que tu fais au bureau quand ton cerveau rumine.\n\nOn a tous tendance à rejouer nos réunions et nos échanges professionnels en boucle dans notre tête le soir venu.\n\nLa solution simple consiste à poser les choses par écrit sur un carnet à heure fixe, puis à occuper ses mains pour stopper la machine à penser.\n\nQuelle est la situation pro qui te fait le plus ressasser le soir ?",
-        "question": "Quelle est la situation pro qui te fait le plus ressasser le soir ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "3 choses que tu fais au bureau quand ton cerveau rumine en boucle sans t'arrêter.",
-            "ecran": "3 choses que tu *fais* au bureau",
-            "emoji": "🧠",
-            "recherche": "stressed office worker computer",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu penses trouver une solution alors que tu fais juste monter ton stress.",
-            "ecran": "Et le pire, *c'est* la troisième.",
-            "emoji": "🔥",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Tu rejoues la même réunion dans ta tête en modifiant tes réponses dix fois de suite.",
-            "ecran": "Le piège de *la* phrase",
-            "emoji": "💬",
-            "recherche": "frustrated worker office desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Tu imagines la pire réaction de ton manager pour la suite des événements.",
-            "ecran": "Minuit au *lit*",
-            "emoji": "⏰",
-            "recherche": "man sleepless in bed",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Tu bloques sur un détail insignifiant dit par un collègue à la machine à café.",
-            "ecran": "Le tourbillon *mental*",
-            "emoji": "🌪️",
-            "recherche": "person thinking hard office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce piège mental s'appelle la rumination. Ton esprit croit qu'il résout le problème.",
-            "ecran": "La rumination *te* bloque",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En réalité, tu restes coincé dans l'anxiété sans avancer d'un seul pouce sur tes dossiers.",
-            "ecran": "En plein *open space*",
-            "emoji": "🏢",
-            "recherche": "busy open space office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici comment t'en sortir concrètement en deux étapes simples dès aujourd'hui.",
-            "ecran": "La méthode *pour* couper",
-            "emoji": "✍️",
-            "recherche": "writing notebook close up",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Première étape. Donne toi un moment bien précis dans ta journée pour penser au problème.",
-            "ecran": "Un temps *fixe*",
-            "emoji": "⏱️",
-            "recherche": "looking at watch office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Écris toutes tes pensées sur papier pour vider ton sac et poser les faits clairement.",
-            "ecran": "Écris tout *par* écrit",
-            "emoji": "📝",
-            "recherche": "writing on paper pen",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxième étape. Passe immédiatement à une activité manuelle qui demande ton attention.",
-            "ecran": "Occupe tes *mains*",
-            "emoji": "🛠️",
-            "recherche": "typing keyboard focused",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Range ton bureau, classe des dossiers ou va te faire un thé pour couper net.",
-            "ecran": "Change de *tâche*",
-            "emoji": "☕",
-            "recherche": "making coffee office break",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ressasser donne l'impression d'agir, mais cela entretient juste ton anxiété au travail.",
-            "ecran": "Agis au *lieu* de ressasser",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La rumination au travail"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "rumination",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dhdd2hKBNis/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-22/20261227-1830-r.mp4"
     },
     {
@@ -8776,6 +8608,13 @@
       "media_id": "18227571316351428",
       "sujet": "attribution",
       "url": "https://www.instagram.com/reel/Dhc01kmtPrH/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-27",
+      "media_id": "18119524181125189",
+      "sujet": "rumination",
+      "url": "https://www.instagram.com/reel/Dhdd2hKBNis/"
     }
   ]
 }
