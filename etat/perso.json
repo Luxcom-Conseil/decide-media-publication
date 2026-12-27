@@ -6886,6 +6886,635 @@
       "sujet": "pygmalion",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-26/20270102-1230.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-27/20270102-1830.jpg",
+      "format": "long",
+      "formule": "Révélation",
+      "id": "20270102-1830",
+      "legende": "Ce compliment à ton collègue lui coûte plus cher que tu ne crois.\n\nDire à quelqu'un « tu es tellement intelligent » semble être une gentillesse. Mais en réalité, cela crée une pression invisible : la peur de ne plus paraître à la hauteur la fois suivante.\n\nPour encourager l'autonomie et la résilience en entreprise, concentre tes retours sur le travail accompli. Félicite la rigueur, l'organisation ou la persévérance face à un problème.\n\nTu as plutôt tendance à féliciter le résultat ou le travail fourni ?\n\n#management #psychologiedutravail #leadership #vieautravail #developpementpersonnel",
+      "quand": "2027-01-02T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Révélation",
+            "texte": "Ce compliment à ton collègue lui coûte plus cher que tu ne crois."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de dire « tu es trop intelligent » à tes équipes."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que féliciter le talent motive tes collègues ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "management",
+          "psychologiedutravail",
+          "leadership",
+          "vieautravail",
+          "developpementpersonnel"
+        ],
+        "legende": "Ce compliment à ton collègue lui coûte plus cher que tu ne crois.\n\nDire à quelqu'un « tu es tellement intelligent » semble être une gentillesse. Mais en réalité, cela crée une pression invisible : la peur de ne plus paraître à la hauteur la fois suivante.\n\nPour encourager l'autonomie et la résilience en entreprise, concentre tes retours sur le travail accompli. Félicite la rigueur, l'organisation ou la persévérance face à un problème.\n\nTu as plutôt tendance à féliciter le résultat ou le travail fourni ?",
+        "question": "Tu as plutôt tendance à féliciter le résultat ou le travail fourni ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce compliment à ton collègue lui coûte plus cher que tu ne crois.",
+            "ecran": "Ce compliment *détruit* tes collègues",
+            "emoji": "⚠️",
+            "recherche": "office colleagues conversation",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu penses sincèrement lui faire plaisir en disant ça.",
+            "ecran": "Le piège des *compliments*",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En psychologie, on sait qu'il faut féliciter l'effort et non le talent.",
+            "ecran": "Féliciter *l'effort*",
+            "emoji": "🧠",
+            "recherche": "man thinking desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, quand un collègue réussit un dossier, tu lui dis souvent : tu es trop intelligent.",
+            "ecran": "« Tu es un *génie* ! »",
+            "emoji": "💬",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En entendant ça, son cerveau enregistre qu'il doit toujours paraître doué.",
+            "ecran": "La *peur* de l'échec",
+            "emoji": "😰",
+            "recherche": "stressed businessman computer",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Résultat ? La prochaine fois, il va éviter les projets complexes par peur d'échouer.",
+            "ecran": "Refus des *défis*",
+            "emoji": "🚫",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Féliciter le talent",
+            "b": "Féliciter l'effort",
+            "dit": "Louer le talent bloque la progression, alors que valoriser le travail pousse à persévérer.",
+            "ecran": "Impact de la *remarque*",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton objectif au travail, c'est de donner envie d'essayer encore plus fort.",
+            "ecran": "Changer de *posture*",
+            "emoji": "🎯",
+            "recherche": "team meeting success",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour ça, transforme tes félicitations dès aujourd'hui avec cette méthode simple.",
+            "ecran": "La bonne *méthode*",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Remarque les heures passées. Deux. Félicite sa stratégie. Trois. Valide sa persévérance.",
+            "ecran": "Astuce : 1. Remarque le travail | 2. Félicite la méthode | 3. Valide le temps",
+            "emoji": "📋",
+            "recherche": "person typing laptop",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dis-lui : tu as vraiment bien travaillé pour réussir ce projet difficile.",
+            "ecran": "Ce qu'il faut *dire*",
+            "emoji": "🗣️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Il comprendra que son succès vient de ses actes, pas d'une magie innée.",
+            "ecran": "Un mental de *croissance*",
+            "emoji": "📈",
+            "recherche": "happy worker presentation",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et si on te dit que tu es un génie, rappelle-toi que ce sont tes efforts qui ont payé.",
+            "ecran": "Se *protéger* soi-même",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Félicite l'effort, tu obtiendras la persévérance.",
+            "ecran": "Félicite *l'effort*, tu obtiendras la *persévérance*.",
+            "emoji": "💎",
+            "recherche": "professional shaking hands",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Féliciter l'effort plutôt que le talent"
+      },
+      "statut": "programme",
+      "sujet": "feliciter_effort",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-27/20270102-1830.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-27/20270102-2100.jpg",
+      "format": "long",
+      "formule": "Défi",
+      "id": "20270102-2100",
+      "legende": "Personne ne m'a expliqué ça sur le sommeil, et ça a tout changé au travail.\n\nQuand tu manques de repos, tu deviens plus impulsif, irritable et beaucoup moins concentré avec tes collègues. Une simple remarque peut vite gâcher ta journée professionnelle.\n\nPour garder ton calme et ton efficacité, fixe des horaires de coucher réguliers et sors le téléphone de ta chambre avant d'aller dormir.\n\nTu réagis comment au bureau quand tu as trop peu dormi ?\n\n#psychologie #sommeil #travail #productivite #bienetre",
+      "quand": "2027-01-02T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Défi",
+            "texte": "Personne ne m'a expliqué ça sur le sommeil, et ça a tout changé au travail."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Dormir cinq heures par nuit peut ruiner tes relations au bureau."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe du soir détruit ta patience avec tes collègues."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "sommeil",
+          "travail",
+          "productivite",
+          "bienetre"
+        ],
+        "legende": "Personne ne m'a expliqué ça sur le sommeil, et ça a tout changé au travail.\n\nQuand tu manques de repos, tu deviens plus impulsif, irritable et beaucoup moins concentré avec tes collègues. Une simple remarque peut vite gâcher ta journée professionnelle.\n\nPour garder ton calme et ton efficacité, fixe des horaires de coucher réguliers et sors le téléphone de ta chambre avant d'aller dormir.\n\nTu réagis comment au bureau quand tu as trop peu dormi ?",
+        "question": "Tu réagis comment au bureau quand tu as trop peu dormi ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Personne ne m'a expliqué ça sur le sommeil, et ça a absolument tout changé à mon travail.",
+            "ecran": "Personne ne m'a *expliqué* ça...",
+            "emoji": "😱",
+            "recherche": "tired businessman office desk",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qui se passe durant ta réunion de quatorze heures sans que tu comprennes pourquoi.",
+            "ecran": "Et le *pire* arrive vite...",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand tu manques de sommeil, ton cerveau devient hyperréactif et ta patience s'effondre.",
+            "ecran": "L'impact du *manque* de sommeil",
+            "emoji": "🧠",
+            "recherche": "brain animation stress",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses juste regarder des vidéos cinq minutes au lit à minuit, mais le piège est déjà tendu.",
+            "ecran": "Minuit sur ton *téléphone*",
+            "emoji": "📱",
+            "recherche": "man in bed scrolling phone",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le lendemain matin à sept heures, tu te réveilles déjà épuisé avant même d'avoir commencé ta journée.",
+            "ecran": "Le réveil est un *choc*",
+            "emoji": "⏰",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, un simple e-mail un peu sec d'un collègue te donne envie de tout faire exploser.",
+            "ecran": "Tu deviens très *irritable*",
+            "emoji": "😡",
+            "recherche": "angry employee laptop office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu réponds trop vite, tu hausses le ton sans le vouloir et tu regrettes aussitôt tes mots.",
+            "ecran": "Des réactions *impulsives*",
+            "emoji": "💥",
+            "recherche": "office colleagues arguing conflict",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu relis la même phrase trois fois sur ton écran sans réussir à comprendre ce qu'elle veut dire.",
+            "ecran": "La *concentration* chute",
+            "emoji": "🤯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Alors tu enchaînes trois cafés pour compenser, ce qui te rend encore plus nerveux et tendu.",
+            "ecran": "Le piège du *café*",
+            "emoji": "☕",
+            "recherche": "drinking coffee office mug",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Nuit courte",
+            "b": "Bonne nuit",
+            "dit": "Ton contrôle émotionnel après huit heures de sommeil est doublement plus fort qu'après cinq heures.",
+            "ecran": "Ton *humeur* selon ta nuit",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 2
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce n'est pas ton travail qui est devenu insupportable, c'est ton cerveau qui manque juste d'énergie.",
+            "ecran": "Reprends le *contrôle*",
+            "emoji": "💡",
+            "recherche": "thoughtful worker desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici le plan en trois étapes très simples pour retrouver ton calme et ton efficacité au bureau.",
+            "ecran": "Méthode : Horaires réguliers | Téléphone dehors | Rituel calme",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Garde des horaires de coucher et de réveil stricts et réguliers, même durant le week-end.",
+            "ecran": "Un : des horaires *fixes*",
+            "emoji": "1️⃣",
+            "recherche": "alarm clock bedside table",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Laisse ton téléphone hors de la chambre et achète un vrai réveil pour ton table de chevet.",
+            "ecran": "Deux : zéro *téléphone*",
+            "emoji": "2️⃣",
+            "recherche": "leaving phone in kitchen",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Prends quinze minutes pour lire ou t'étirer avant de dormir sans regarder aucun écran.",
+            "ecran": "Trois : un rituel *calme*",
+            "emoji": "3️⃣",
+            "recherche": "reading book bedroom night",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Protège ton sommeil, tu protégeras ta carrière.",
+            "ecran": "Protège ton *sommeil*, tu protégeras ta carrière.",
+            "emoji": "✨",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le sommeil et l'humeur au travail"
+      },
+      "statut": "programme",
+      "sujet": "sommeil",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-27/20270102-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-27/20270103-1230.jpg",
+      "format": "long",
+      "formule": "Enjeu",
+      "id": "20270103-1230",
+      "legende": "Répondre trop vite à tes collègues peut gâcher ton avenir pro.\n\nQuand tu travailles, chaque notification improvise une surprise. Parfois un vrai besoin, parfois une simple distraction. Ton cerveau adore ce suspense et te pousse à couper ta tâche pour vérifier instantanément.\n\nPour reprendre le dessus, désactive les notifications non essentielles et fixe des créneaux précis dans ta journée pour consulter tes messages.\n\nTu réponds à tes messages de bureau immédiatement ou par paquets ?\n\n#psychologie #productivite #travail #concentration #conseils",
+      "quand": "2027-01-03T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Enjeu",
+            "texte": "Répondre trop vite à tes collègues peut gâcher ton avenir pro."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe sur ton téléphone au bureau te coûte ta concentration."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois être efficace en répondant vite ? C'est tout l'inverse."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "productivite",
+          "travail",
+          "concentration",
+          "conseils"
+        ],
+        "legende": "Répondre trop vite à tes collègues peut gâcher ton avenir pro.\n\nQuand tu travailles, chaque notification improvise une surprise. Parfois un vrai besoin, parfois une simple distraction. Ton cerveau adore ce suspense et te pousse à couper ta tâche pour vérifier instantanément.\n\nPour reprendre le dessus, désactive les notifications non essentielles et fixe des créneaux précis dans ta journée pour consulter tes messages.\n\nTu réponds à tes messages de bureau immédiatement ou par paquets ?",
+        "question": "Tu réponds à tes messages de bureau immédiatement ou par paquets ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Répondre trop vite à tes collègues peut gâcher ton avenir pro.",
+            "ecran": "Répondre trop vite *gâche* ta carrière",
+            "emoji": "🚨",
+            "recherche": "man stressed office laptop",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce que tu fais toutes les dix minutes sans t'en rendre compte.",
+            "ecran": "Et le pire *arrive* juste après",
+            "emoji": "📲",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, ton cerveau succombe à la récompense imprévisible.",
+            "ecran": "La *récompense* imprévisible",
+            "emoji": "🧠",
+            "recherche": "brain neon light",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu es en plein travail sur un dossier super important et ton téléphone vibre.",
+            "ecran": "Tu travailles sur un *dossier* importants",
+            "emoji": "💼",
+            "recherche": "office worker typing keyboard",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un collègue t'envoie un message sur la messagerie d'entreprise ou par mail.",
+            "ecran": "Un *message* d'un collègue",
+            "emoji": "💬",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Parfois c'est une urgence, parfois juste un mème ou une question bête.",
+            "ecran": "Une *urgence* ou une pause ?",
+            "emoji": "❓",
+            "recherche": "confused employee desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Comme tu ne sais jamais ce que c'est à l'avance, ton cerveau adore ce suspense.",
+            "ecran": "Ton cerveau adore le *suspense*",
+            "emoji": "🎰",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Résultat, tu coupes tes tâches pour vérifier tes messages toutes les cinq minutes.",
+            "ecran": "Tu *vérifies* sans arrêt",
+            "emoji": "🔄",
+            "recherche": "person checking phone notification",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses être réactif, mais tu haches ta journée et tu perds ton énergie.",
+            "ecran": "Ta concentration *effondrée*",
+            "emoji": "📉",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Réactivité",
+            "b": "Focus",
+            "dit": "L'illusion de l'efficacité te coûte ta véritable productivité sur le long terme.",
+            "ecran": "Réactivité *vs* Concentration",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, tu peux casser cette habitude avec deux règles simples au travail.",
+            "ecran": "Reprends le *contrôle* au bureau",
+            "emoji": "🛡️",
+            "recherche": "confident worker smiles",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici les deux étapes indispensables pour garder ta concentration.",
+            "ecran": "Plan : Coupe notifications | Fixe tes heures",
+            "emoji": "📋",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Désactive toutes les notifications non essentielles de tes messageries.",
+            "ecran": "Un. *Coupe* les notifications non essentielles",
+            "emoji": "1️⃣",
+            "recherche": "turning off phone alerts",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Consulte tes messages et tes emails uniquement à des moments précis.",
+            "ecran": "Deux. *Fixe* des moments choisis",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Explique à ton équipe que tu réponds par blocs pour mieux avancer sur tes projets.",
+            "ecran": "Préviens tes *collègues*",
+            "emoji": "🤝",
+            "recherche": "colleagues talking office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Choisis tes moments au lieu de subir les notifications.",
+            "ecran": "Choisis *tes* moments au lieu de subir les notifications.",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La récompense imprévisible au bureau"
+      },
+      "statut": "programme",
+      "sujet": "recompense_variable",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-27/20270103-1230.mp4"
     }
   ],
   "publications": [
