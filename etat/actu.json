@@ -233,7 +233,15 @@
   "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.lefigaro.fr/conjoncture/brie-camembert-gorgonzola-parmesan-la-france-et-l-italie-sous-la-menace-du-farm-bill-de-trump-20261226",
   "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-%5Bfaits-divers%5D",
-  "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html#xtor=RSS-3-%5Beconomie%5D"
+  "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/les-parents-d-un-enfant-handicape-vont-pouvoir-debloquer-leur-plan-d-epargne-retraite_8345867.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.bfmtv.com/economie/video-la-bulgarie-championne-de-la-bourse-en-2026_VN-202612270072.html",
+  "https://www.bfmtv.com/economie/international/un-milei-2-0-en-amerique-latine-le-president-colombien-veut-reduire-de-40-le-cout-de-la-bureaucratie-et-la-transformer-grace-a-l-ia_AV-202612270140.html",
+  "https://www.bfmtv.com/economie/entreprises/des-touche-a-tout-maitres-de-rien-un-grand-patron-japonais-doute-de-l-interet-des-robots-humanoides-la-chine-et-tesla-veulent-accelerer-leur-production-dans-les-prochaines-annees_AV-202612270115.html",
+  "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.20minutes.fr/economie/4272192-20261227-paris-clap-fin-dimanche-mythique-grand-magasin-bhv?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/touche-par-une-cyberattaque-le-site-de-paiement-des-contraventions-est-a-l-arret_8344352.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
+  "https://www.20minutes.fr/economie/4272097-20261225-peine-deballes-cadeaux-noel-revendent-deja-ligne?at_medium=display&at_campaign=149"
  ],
  "journal": [
   {
@@ -1873,6 +1881,62 @@
    "code": "2a",
    "nom": "actu-2026-12-27-7-2a",
    "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-28",
+   "creneau": 0,
+   "code": "1a",
+   "nom": "actu-2026-12-28-0-1a",
+   "url": "https://www.franceinfo.fr/economie/les-parents-d-un-enfant-handicape-vont-pouvoir-debloquer-leur-plan-d-epargne-retraite_8345867.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-28",
+   "creneau": 1,
+   "code": "1b",
+   "nom": "actu-2026-12-28-1-1b",
+   "url": "https://www.bfmtv.com/economie/video-la-bulgarie-championne-de-la-bourse-en-2026_VN-202612270072.html"
+  },
+  {
+   "jour": "2026-12-28",
+   "creneau": 2,
+   "code": "5b",
+   "nom": "actu-2026-12-28-2-5b",
+   "url": "https://www.bfmtv.com/economie/international/un-milei-2-0-en-amerique-latine-le-president-colombien-veut-reduire-de-40-le-cout-de-la-bureaucratie-et-la-transformer-grace-a-l-ia_AV-202612270140.html"
+  },
+  {
+   "jour": "2026-12-28",
+   "creneau": 3,
+   "code": "6a",
+   "nom": "actu-2026-12-28-3-6a",
+   "url": "https://www.bfmtv.com/economie/entreprises/des-touche-a-tout-maitres-de-rien-un-grand-patron-japonais-doute-de-l-interet-des-robots-humanoides-la-chine-et-tesla-veulent-accelerer-leur-production-dans-les-prochaines-annees_AV-202612270115.html"
+  },
+  {
+   "jour": "2026-12-28",
+   "creneau": 4,
+   "code": "1a",
+   "nom": "actu-2026-12-28-4-1a",
+   "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-28",
+   "creneau": 5,
+   "code": "3b",
+   "nom": "actu-2026-12-28-5-3b",
+   "url": "https://www.20minutes.fr/economie/4272192-20261227-paris-clap-fin-dimanche-mythique-grand-magasin-bhv?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-28",
+   "creneau": 6,
+   "code": "4a",
+   "nom": "actu-2026-12-28-6-4a",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/touche-par-une-cyberattaque-le-site-de-paiement-des-contraventions-est-a-l-arret_8344352.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D"
+  },
+  {
+   "jour": "2026-12-28",
+   "creneau": 7,
+   "code": "2b",
+   "nom": "actu-2026-12-28-7-2b",
+   "url": "https://www.20minutes.fr/economie/4272097-20261225-peine-deballes-cadeaux-noel-revendent-deja-ligne?at_medium=display&at_campaign=149"
   }
  ],
  "programmes": [
@@ -3228,6 +3292,27 @@
    "reseau": "youtube",
    "youtube": "49Dc61N-NFo",
    "heure": "2026-12-27T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-28",
+   "nom": "actu-2026-12-28-1-1b",
+   "reseau": "youtube",
+   "youtube": "YrQPeweGRtU",
+   "heure": "2026-12-28T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-28",
+   "nom": "actu-2026-12-28-4-1a",
+   "reseau": "youtube",
+   "youtube": "P4XRvts_Qpo",
+   "heure": "2026-12-28T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-28",
+   "nom": "actu-2026-12-28-6-4a",
+   "reseau": "youtube",
+   "youtube": "c5LngXQUeoE",
+   "heure": "2026-12-28T19:30:00+01:00"
   }
  ]
 }
