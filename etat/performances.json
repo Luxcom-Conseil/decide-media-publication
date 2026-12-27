@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-26T08:11+00:00",
- "jour": "2026-12-26",
+ "maj": "2026-12-27T08:14+00:00",
+ "jour": "2026-12-27",
  "lecture": "Classement des 14 derniers jours. sujets_forts / sujets_faibles : vues cumulées de tous les réseaux par titre. top[].commentaires_du_public : ce que demande le public sous les vidéos TikTok les plus commentées ; facebook_commentees[].commentaires_du_public : la même chose sous les vidéos de la Page Facebook qui ont au moins 2 commentaires (texte brut des internautes : des questions à traiter avec des sources, jamais des faits).",
  "reseaux": {
   "x": {
@@ -23,10 +23,10 @@
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 7,
-    "vues": 163,
-    "moyenne": 23,
-    "mediane": 15,
+    "publies": 0,
+    "vues": 0,
+    "moyenne": 0,
+    "mediane": 0,
     "reactions": 0,
     "commentaires": 0,
     "partages": 0
@@ -35,26 +35,26 @@
   "linkedin": {
    "depuis_le_debut": {
     "publies": 511,
-    "vues": 3442,
+    "vues": 3484,
     "moyenne": 7,
     "mediane": 2,
-    "reactions": 61,
-    "commentaires": 44,
+    "reactions": 62,
+    "commentaires": 45,
     "partages": 1
    },
    "7_derniers_jours": {
-    "publies": 50,
-    "vues": 515,
-    "moyenne": 10,
-    "mediane": 4,
-    "reactions": 10,
-    "commentaires": 7,
+    "publies": 40,
+    "vues": 526,
+    "moyenne": 13,
+    "mediane": 6,
+    "reactions": 11,
+    "commentaires": 8,
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 62,
-    "vues": 871,
-    "moyenne": 14,
+    "publies": 65,
+    "vues": 767,
+    "moyenne": 12,
     "mediane": 2,
     "reactions": 10,
     "commentaires": 30,
@@ -64,57 +64,57 @@
   "tiktok": {
    "depuis_le_debut": {
     "publies": 513,
-    "vues": 399696,
-    "moyenne": 779,
+    "vues": 402547,
+    "moyenne": 785,
     "mediane": 308,
-    "reactions": 16384,
-    "commentaires": 619,
-    "partages": 1794
+    "reactions": 16461,
+    "commentaires": 620,
+    "partages": 1817
    },
    "7_derniers_jours": {
-    "publies": 51,
-    "vues": 33172,
-    "moyenne": 650,
-    "mediane": 315,
-    "reactions": 1118,
-    "commentaires": 20,
-    "partages": 179
+    "publies": 40,
+    "vues": 28100,
+    "moyenne": 702,
+    "mediane": 309,
+    "reactions": 925,
+    "commentaires": 12,
+    "partages": 151
    },
    "7_jours_avant": {
-    "publies": 62,
-    "vues": 31947,
-    "moyenne": 515,
-    "mediane": 339,
-    "reactions": 1140,
-    "commentaires": 20,
-    "partages": 59
+    "publies": 66,
+    "vues": 37111,
+    "moyenne": 562,
+    "mediane": 342,
+    "reactions": 1295,
+    "commentaires": 23,
+    "partages": 101
    }
   },
   "youtube": {
    "depuis_le_debut": {
     "publies": 515,
-    "vues": 21486,
+    "vues": 21664,
     "moyenne": 42,
     "mediane": 19,
-    "reactions": 104,
+    "reactions": 106,
     "commentaires": 12,
     "partages": 0
    },
    "7_derniers_jours": {
-    "publies": 42,
-    "vues": 1308,
-    "moyenne": 31,
-    "mediane": 10,
-    "reactions": 5,
+    "publies": 32,
+    "vues": 1314,
+    "moyenne": 41,
+    "mediane": 12,
+    "reactions": 6,
     "commentaires": 0,
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 63,
-    "vues": 1957,
-    "moyenne": 31,
-    "mediane": 24,
-    "reactions": 29,
+    "publies": 66,
+    "vues": 1747,
+    "moyenne": 26,
+    "mediane": 19,
+    "reactions": 28,
     "commentaires": 0,
     "partages": 0
    }
@@ -122,7 +122,7 @@
   "facebook": {
    "depuis_le_debut": {
     "publies": 374,
-    "vues": 2028,
+    "vues": 2029,
     "moyenne": 5,
     "mediane": 0,
     "reactions": 73,
@@ -139,10 +139,10 @@
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 12,
-    "vues": 1559,
-    "moyenne": 130,
-    "mediane": 108,
+    "publies": 5,
+    "vues": 1214,
+    "moyenne": 243,
+    "mediane": 241,
     "reactions": 5,
     "commentaires": 0,
     "partages": 0
@@ -154,110 +154,110 @@
    "titre": "Banque : 23 services restent gratuits",
    "date": "2026-12-20",
    "lien": "https://www.tiktok.com/@decide_media/video/7721281242607537416?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 8612,
-   "reactions": 303,
+   "vues": 8837,
+   "reactions": 310,
    "commentaires": 1,
-   "partages": 72,
-   "visionnage_s": 22.52,
+   "partages": 73,
+   "visionnage_s": 22.4,
    "reseau": "tiktok"
   },
   {
    "titre": "Courant vers le Tchad : avril 2030",
    "date": "2026-12-16",
    "lien": "https://www.tiktok.com/@decide_media/video/7719866592623938834?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 5480,
-   "reactions": 196,
+   "vues": 5555,
+   "reactions": 198,
    "commentaires": 3,
    "partages": 23,
-   "visionnage_s": 9.35,
-   "reseau": "tiktok"
-  },
-  {
-   "titre": "Municipales : 2 recours gagnés sur 14",
-   "date": "2026-12-15",
-   "lien": "https://www.tiktok.com/@decide_media/video/7719495491691875592?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 4338,
-   "reactions": 62,
-   "commentaires": 0,
-   "partages": 3,
-   "visionnage_s": 10.64,
+   "visionnage_s": 9.3,
    "reseau": "tiktok"
   },
   {
    "titre": "Comptes bancaires : le fisc fait l'inventaire",
    "date": "2026-12-24",
    "lien": "https://tiktok.com/@decide_media/video/7722812122282855732",
-   "vues": 3514,
-   "reactions": 66,
-   "commentaires": 1,
-   "partages": 36,
-   "visionnage_s": 23.86,
+   "vues": 5029,
+   "reactions": 95,
+   "commentaires": 2,
+   "partages": 50,
+   "visionnage_s": 24,
+   "reseau": "tiktok"
+  },
+  {
+   "titre": "Municipales : 2 recours gagnés sur 14",
+   "date": "2026-12-15",
+   "lien": "https://www.tiktok.com/@decide_media/video/7719495491691875592?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "vues": 4345,
+   "reactions": 62,
+   "commentaires": 0,
+   "partages": 3,
+   "visionnage_s": 10.59,
    "reseau": "tiktok"
   },
   {
    "titre": "Douane : des satellites contre la contrebande",
    "date": "2026-12-19",
    "lien": "https://www.tiktok.com/@decide_media/video/7721095811831975189?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 2199,
-   "reactions": 72,
+   "vues": 2223,
+   "reactions": 74,
    "commentaires": 4,
-   "partages": 23,
-   "visionnage_s": 21.99,
+   "partages": 29,
+   "visionnage_s": 22.05,
    "reseau": "tiktok"
   },
   {
    "titre": "VTC : de nouveaux rivaux pour Yango Deux plateformes camerounaises de VTC prévoient de démarrer en…",
    "date": "2026-12-13",
    "lien": "https://www.tiktok.com/@decide_media/video/7718753349666901268?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1574,
-   "reactions": 56,
+   "vues": 1630,
+   "reactions": 59,
    "commentaires": 1,
    "partages": 9,
-   "visionnage_s": 15.13,
+   "visionnage_s": 14.98,
    "reseau": "tiktok"
   },
   {
    "titre": "Gaz : 500 F de trop",
    "date": "2026-12-20",
    "lien": "https://www.tiktok.com/@decide_media/video/7721327760806776070?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1551,
+   "vues": 1567,
    "reactions": 60,
    "commentaires": 2,
    "partages": 1,
-   "visionnage_s": 16.59,
+   "visionnage_s": 16.57,
    "reseau": "tiktok"
   },
   {
    "titre": "Nord : 437 265 hectares en moins Dans la région du Nord, la superficie consacrée aux cultures…",
    "date": "2026-12-20",
    "lien": "https://www.tiktok.com/@decide_media/video/7721420574710304021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1220,
+   "vues": 1240,
    "reactions": 40,
    "commentaires": 1,
    "partages": 10,
-   "visionnage_s": 20.69,
+   "visionnage_s": 21.11,
    "reseau": "tiktok"
   },
   {
    "titre": "Maroua, Garoua : plus de vols internationaux",
    "date": "2026-12-19",
    "lien": "https://www.tiktok.com/@decide_media/video/7721049491029232948?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1216,
+   "vues": 1224,
    "reactions": 30,
    "commentaires": 0,
    "partages": 11,
-   "visionnage_s": 24.36,
+   "visionnage_s": 24.43,
    "reseau": "tiktok"
   },
   {
    "titre": "Communes : les marchés 2027 attendent",
    "date": "2026-12-20",
    "lien": "https://www.tiktok.com/@decide_media/video/7721443746495155457?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1165,
-   "reactions": 30,
+   "vues": 1213,
+   "reactions": 34,
    "commentaires": 1,
-   "partages": 4,
-   "visionnage_s": 19.91,
+   "partages": 6,
+   "visionnage_s": 19.93,
    "reseau": "tiktok"
   }
  ],
@@ -265,87 +265,87 @@
  "sujets_forts": [
   {
    "titre": "Banque : 23 services restent gratuits",
-   "vues": 8625,
+   "vues": 8851,
    "reseaux": {
     "linkedin": 4,
-    "tiktok": 8612,
-    "youtube": 9
+    "tiktok": 8837,
+    "youtube": 10
    }
   },
   {
    "titre": "Courant vers le Tchad : avril 2030",
-   "vues": 5503,
+   "vues": 5578,
    "reseaux": {
     "linkedin": 3,
-    "tiktok": 5480,
+    "tiktok": 5555,
     "youtube": 20
    }
   },
   {
-   "titre": "Municipales : 2 recours gagnés sur 14",
-   "vues": 4457,
-   "reseaux": {
-    "linkedin": 3,
-    "tiktok": 4338,
-    "youtube": 116
-   }
-  },
-  {
    "titre": "Comptes bancaires : le fisc fait l'inventaire",
-   "vues": 3556,
+   "vues": 5071,
    "reseaux": {
     "linkedin": 2,
-    "tiktok": 3514,
+    "tiktok": 5029,
     "youtube": 40
    }
   },
   {
+   "titre": "Municipales : 2 recours gagnés sur 14",
+   "vues": 4467,
+   "reseaux": {
+    "linkedin": 3,
+    "tiktok": 4345,
+    "youtube": 119
+   }
+  },
+  {
    "titre": "Douane : des satellites contre la contrebande",
-   "vues": 2203,
+   "vues": 2227,
    "reseaux": {
     "linkedin": 2,
-    "tiktok": 2199,
+    "tiktok": 2223,
     "youtube": 2
    }
   },
   {
    "titre": "VTC : de nouveaux rivaux pour Yango Deux plateformes camerounaises de VTC prévoient de démarrer en…",
-   "vues": 1574,
+   "vues": 1630,
    "reseaux": {
-    "tiktok": 1574
+    "tiktok": 1630
    }
   },
   {
    "titre": "Gaz : 500 F de trop",
-   "vues": 1557,
+   "vues": 1575,
    "reseaux": {
     "linkedin": 2,
-    "tiktok": 1551,
-    "youtube": 4
-   }
-  },
-  {
-   "titre": "Maroua, Garoua : plus de vols internationaux",
-   "vues": 1228,
-   "reseaux": {
-    "linkedin": 2,
-    "tiktok": 1216,
-    "youtube": 10
+    "tiktok": 1567,
+    "youtube": 6
    }
   },
   {
    "titre": "Nord : 437 265 hectares en moins Dans la région du Nord, la superficie consacrée aux cultures…",
-   "vues": 1220,
+   "vues": 1240,
    "reseaux": {
-    "tiktok": 1220
+    "tiktok": 1240
+   }
+  },
+  {
+   "titre": "Maroua, Garoua : plus de vols internationaux",
+   "vues": 1236,
+   "reseaux": {
+    "linkedin": 2,
+    "tiktok": 1224,
+    "youtube": 10
    }
   },
   {
    "titre": "Communes : les marchés 2027 attendent",
-   "vues": 1184,
+   "vues": 1235,
    "reseaux": {
-    "linkedin": 3,
-    "tiktok": 1165,
+    "linkedin": 6,
+    "tiktok": 1213,
     "youtube": 16
    }
   }
@@ -360,41 +360,41 @@
   },
   {
    "titre": "Ordures : Hysacam renouvelle ses camions",
-   "vues": 7,
+   "vues": 8,
    "reseaux": {
-    "linkedin": 3,
+    "linkedin": 4,
     "youtube": 4
    }
   },
   {
    "titre": "Yaoundé : le projet ajoute 96 MVA",
-   "vues": 7,
+   "vues": 8,
    "reseaux": {
     "linkedin": 6,
-    "youtube": 1
+    "youtube": 2
    }
   },
   {
    "titre": "Nachtigal : l'audit du prix du courant",
-   "vues": 8,
+   "vues": 9,
    "reseaux": {
     "linkedin": 2,
-    "youtube": 6
+    "youtube": 7
    }
   },
   {
    "titre": "Nord : 437 265 hectares en moins",
-   "vues": 10,
+   "vues": 11,
    "reseaux": {
     "linkedin": 6,
-    "youtube": 4
+    "youtube": 5
    }
   },
   {
    "titre": "Eau à Douala : Japoma presque prête",
-   "vues": 14,
+   "vues": 15,
    "reseaux": {
-    "linkedin": 6,
+    "linkedin": 7,
     "youtube": 8
    }
   },
@@ -423,11 +423,11 @@
    }
   },
   {
-   "titre": "Sosucam : le contrôle change de mains",
-   "vues": 17,
+   "titre": "Gré à gré : comment ça marche",
+   "vues": 18,
    "reseaux": {
-    "linkedin": 5,
-    "youtube": 12
+    "linkedin": 2,
+    "youtube": 16
    }
   }
  ]
