@@ -6656,6 +6656,1024 @@
       "sujet": "recompense_variable",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-27/20270103-1230.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-28/20270103-1830.jpg",
+      "format": "long",
+      "formule": "Liste",
+      "id": "20270103-1830",
+      "legende": "3 signes que ton quotidien au travail se détruit en silence.\n\nAu travail, le résultat d'une action devient souvent le point de départ de la suivante. C'est ce qu'on appelle une boucle de rétroaction. Si une boucle positive t'propulse, une boucle négative fait tout décliner sans que tu ne t'en rendes compte.\n\nPour reprendre la main, repère ce qui s'auto-entretient au bureau, coupe les cercles vicieux et nourris uniquement les bonnes boucles.\n\nQuelle boucle négative as-tu remarquée au bureau ce mois-ci ?\n\n#psychologie #travail #productivite #bienetreautravail",
+      "quand": "2027-01-03T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Liste",
+            "texte": "3 signes que ton quotidien au travail se détruit en silence."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Cette habitude invisible au bureau ruine ton énergie chaque jour."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de tout accepter au travail sans comprendre ce piège."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "productivite",
+          "bienetreautravail"
+        ],
+        "legende": "3 signes que ton quotidien au travail se détruit en silence.\n\nAu travail, le résultat d'une action devient souvent le point de départ de la suivante. C'est ce qu'on appelle une boucle de rétroaction. Si une boucle positive t'propulse, une boucle négative fait tout décliner sans que tu ne t'en rendes compte.\n\nPour reprendre la main, repère ce qui s'auto-entretient au bureau, coupe les cercles vicieux et nourris uniquement les bonnes boucles.\n\nQuelle boucle négative as-tu remarquée au bureau ce mois-ci ?",
+        "question": "Quelle boucle négative as-tu remarquée au bureau ce mois-ci ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici trois signes que ton quotidien au bureau se détruit en silence tout seul.",
+            "ecran": "3 signes que ton *travail* empire",
+            "emoji": "😱",
+            "recherche": "stressed office worker",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et la dernière situation est de loin la plus dangereuse pour toi.",
+            "ecran": "Et le *pire* arrive vite",
+            "emoji": "⏳",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce phénomène s'appelle les boucles de rétroaction.",
+            "ecran": "Le mécanisme : *boucle* de rétroaction",
+            "emoji": "🧠",
+            "recherche": "brain network motion",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le résultat d'une action devient directement le point de départ de la suivante.",
+            "ecran": "Le résultat *relance* l'action",
+            "emoji": "🔄",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Tu accumules du retard, tu stresses, tu travailles mal et tu re-retardes tout.",
+            "ecran": "Un. Le *retard* permanent",
+            "emoji": "1️⃣",
+            "recherche": "frustrated worker desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Tu n'oses pas donner ton avis, on t'ignore, et tu t'isoles encore plus.",
+            "ecran": "Deux. Le *silence* des collègues",
+            "emoji": "2️⃣",
+            "recherche": "business meeting silent",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Tu sautes ta pause par surcharge, tu fatigues et tu deviens deux fois plus lent.",
+            "ecran": "Trois. La *fatigue* du soir",
+            "emoji": "3️⃣",
+            "recherche": "exhausted corporate worker",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Une boucle positive accélère tes résultats, mais une boucle négative fait tout décliner.",
+            "ecran": "Deux types de *boucles*",
+            "emoji": "📉",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Positive",
+            "b": "Négative",
+            "dit": "Ton cerveau répète simplement le schéma qui s'alimente lui-même.",
+            "ecran": "Boucle positive vs *négative*",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La bonne nouvelle, c'est que tu peux casser ces cycles avec une méthode claire.",
+            "ecran": "Comment *inverser* la tendance",
+            "emoji": "💡",
+            "recherche": "man lightbulb idea",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "D'abord, repère ce qui s'auto-entretient dans tes journées de travail.",
+            "ecran": "Astuce : 1. Repérer | 2. Casser | 3. Nourrir",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ensuite, stoppe net le premier maillon du cercle vicieux dès qu'il démarre.",
+            "ecran": "Coupe le *mauvais* engrenage",
+            "emoji": "🛑",
+            "recherche": "hand pushing stop button",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Enfin, prends une petite habitude valorisante pour lancer un cercle vertueux.",
+            "ecran": "Nourris les *bonnes* boucles",
+            "emoji": "🚀",
+            "recherche": "smiling employee office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En refusant l'engrenage négatif, tu reprendre le contrôle direct de tes journées.",
+            "ecran": "Protège ton *énergie*",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Nourris les bonnes boucles de ta vie.",
+            "ecran": "Nourris les *bonnes* boucles de ta vie.",
+            "emoji": "📌",
+            "recherche": "notebook writing",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Les boucles de rétroaction"
+      },
+      "statut": "programme",
+      "sujet": "boucles",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-28/20270103-1830.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-28/20270103-2100.jpg",
+      "format": "long",
+      "formule": "Ordre",
+      "id": "20270103-2100",
+      "legende": "Arrête de débattre avec tes collègues tant que tu n'as pas vu ça.\n\nAu travail, notre cerveau nous joue des tours. Quand on tient à un projet, on a tendance à ne chercher que les informations qui nous donnent raison et à ignorer le reste. C'est le biais de confirmation.\n\nPour éviter de foncer dans le mur, prends l'habitude de chercher 3 arguments contre ton propre projet avant de le lancer. Et face à un collègue désaccord, commence par valider sa perspective plutôt que de lui balancer des preuves qui vont le braquer.\n\nTu as déjà remarqué ce blocage chez un collègue en réunion ?\n\n#psychologie #travail #entrepreneuriat #negociation #vieprofessionnelle",
+      "quand": "2027-01-03T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de débattre avec tes collègues tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois convaincre tes collègues avec des preuves ? C'est l'inverse."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce réflexe en réunion te fait perdre toutes tes négociations."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "entrepreneuriat",
+          "negociation",
+          "vieprofessionnelle"
+        ],
+        "legende": "Arrête de débattre avec tes collègues tant que tu n'as pas vu ça.\n\nAu travail, notre cerveau nous joue des tours. Quand on tient à un projet, on a tendance à ne chercher que les informations qui nous donnent raison et à ignorer le reste. C'est le biais de confirmation.\n\nPour éviter de foncer dans le mur, prends l'habitude de chercher 3 arguments contre ton propre projet avant de le lancer. Et face à un collègue désaccord, commence par valider sa perspective plutôt que de lui balancer des preuves qui vont le braquer.\n\nTu as déjà remarqué ce blocage chez un collègue en réunion ?",
+        "question": "Tu as déjà remarqué ce blocage chez un collègue en réunion ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Arrête de débattre avec tes collègues tant que tu n'as pas vu ça.",
+            "ecran": "Arrête de *débattre* au travail",
+            "emoji": "🛑",
+            "recherche": "colleagues arguing office",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu penses avoir raison, mais tu commets une erreur sans le savoir. Et la suite va te surprendre.",
+            "ecran": "La *pire* erreur",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce réflexe du cerveau s'appelle tout simplement le biais de confirmation.",
+            "ecran": "Le *biais* de confirmation",
+            "emoji": "🧠",
+            "recherche": "brain animation concept",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand tu as une idée pour un projet, tu cherches uniquement les données qui te donnent raison.",
+            "ecran": "Tu cherches à *valider*",
+            "emoji": "💻",
+            "recherche": "man looking at laptop screen",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Les mails ou les chiffres qui prouvent que ton idée a un problème ? Tu les ignores complètement.",
+            "ecran": "Tu *ignores* le reste",
+            "emoji": "🙈",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et en réunion, c'est exactment pareil avec ton collègue d'en face.",
+            "ecran": "Idem en *réunion*",
+            "emoji": "🗣️",
+            "recherche": "business meeting discussion",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Plus tu lui donnes des arguments contraires, plus son cerveau se ferme et s'accroche à son idée.",
+            "ecran": "Il *bloque* tes preuves",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau fait ça pour économiser son énergie et protéger ce qu'il croit déjà.",
+            "ecran": "Pourquoi ce *piège* ?",
+            "emoji": "⚡",
+            "recherche": "thinking slow motion head",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Preuves pour",
+            "b": "Preuves contre",
+            "dit": "Il retient massivement ce qui l'arrange et élimine tout ce qui le dérange.",
+            "ecran": "Ce que ton *cerveau* retient",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, tu peux déjouer ce piège facilement au bureau dès aujourd'hui.",
+            "ecran": "La *solution* concrète",
+            "emoji": "💡",
+            "recherche": "light bulb office worker",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Avant chaque décision importante, trouve volontairement trois arguments contre ton idée.",
+            "ecran": "Un. *Cherche* contre toi",
+            "emoji": "1️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Pour convaincre un collègue, pars de ce qu'il croit déjà au lieu de l'attaquer de front.",
+            "ecran": "Deux. *Valide* sa vision",
+            "emoji": "2️⃣",
+            "recherche": "two colleagues agreement shaking hands",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trouve 3 failles dans ton projet, puis valide la vision de ton interlocuteur pour mieux échanger.",
+            "ecran": "Méthode : 3 contre-arguments | Partir de son point de vue",
+            "emoji": "📋",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En faisant ça, tu évites des erreurs coûteuses et tes négociations deviennent fluides.",
+            "ecran": "Moins de *bloquages*",
+            "emoji": "🚀",
+            "recherche": "confident professional smile",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour convaincre, ne heurte pas la croyance de l'autre, utilise-la.",
+            "ecran": "Pour *convaincre*, ne heurte pas la croyance de l'autre, utilise-la.",
+            "emoji": "💬",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le biais de confirmation au travail"
+      },
+      "statut": "programme",
+      "sujet": "confirmation",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-28/20270103-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-28/20270104-1230.jpg",
+      "format": "long",
+      "formule": "Démasquer",
+      "id": "20270104-1230",
+      "legende": "Ton cerveau utilise ceci pour te gâcher tes dimanches soir.\n\nAvant une réunion importante ou après un message flou de ton manager, ton esprit part en vrille. Tu t'imagines le pire scénario et tu épuises ton énergie avant même que la journée ne commence.\n\nPour calmer cette anxiété d'anticipation, utilise cette méthode : écris le pire scénario possible sur un papier, puis note précisément l'action que tu prendrais s'il se réalisait. Avoir un plan clair permet à ton cerveau d'abaisser son niveau de stress.\n\nQuelle est la dernière chose que tu as imaginée en pire au bureau ?\n\n#psychologie #travail #stressautravail #développementpersonnel #conseils",
+      "quand": "2027-01-04T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Démasquer",
+            "texte": "Ton cerveau utilise ceci pour te gâcher tes dimanches soir."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Cette habitude mentale ruine tes nuits avant chaque réunion importante."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce réflexe discret au travail te fatigue plus que ton boulot."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "stress au travail",
+          "développement personnel",
+          "conseils"
+        ],
+        "legende": "Ton cerveau utilise ceci pour te gâcher tes dimanches soir.\n\nAvant une réunion importante ou après un message flou de ton manager, ton esprit part en vrille. Tu t'imagines le pire scénario et tu épuises ton énergie avant même que la journée ne commence.\n\nPour calmer cette anxiété d'anticipation, utilise cette méthode : écris le pire scénario possible sur un papier, puis note précisément l'action que tu prendrais s'il se réalisait. Avoir un plan clair permet à ton cerveau d'abaisser son niveau de stress.\n\nQuelle est la dernière chose que tu as imaginée en pire au bureau ?",
+        "question": "Quelle est la dernière chose que tu as imaginée en pire au bureau ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau utilise ceci pour te gâcher totalement tes dimanches soir.",
+            "ecran": "Ton cerveau te *gâche* tes dimanches",
+            "emoji": "😱",
+            "recherche": "stressed person sunday evening",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu penses juste te préparer à la semaine.",
+            "ecran": "Et le pire arrive *demain*...",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce mécanisme mental s'appelle l'anxiété d'anticipation.",
+            "ecran": "L'*anxiété* d'anticipation",
+            "emoji": "🧠",
+            "recherche": "brain thinking animation",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu reçois un simple message de ton manager qui dit : on se parle demain.",
+            "ecran": "Un message de ton *boss*",
+            "emoji": "📲",
+            "recherche": "person looking at phone anxious",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Immédiatement, tu te fais tout un film. Tu penses au licenciement ou à une grosse erreur.",
+            "ecran": "Tu *imagines* le pire",
+            "emoji": "💥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pareil avant une présentation ou une explication tendue avec un collègue.",
+            "ecran": "Devant la *machine* à café",
+            "emoji": "☕️",
+            "recherche": "office coffee machine discussion",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "En pensée",
+            "b": "En vrai",
+            "dit": "Pourtant, on souffre souvent plus en imaginant l'événement qu'en le vivant réellement.",
+            "ecran": "La *souffrance* réelle vs imaginée",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau cherche juste à prévoir le danger, mais il dramatise tout.",
+            "ecran": "Ton cerveau veut te *protéger*",
+            "emoji": "🔍",
+            "recherche": "stressed corporate man laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, il existe une astuce simple pour reprendre le contrôle immédiatement.",
+            "ecran": "La solution en *2 étapes*",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Écris noir sur blanc le pire scénario possible sur une feuille.",
+            "ecran": "*Écris* le pire scénario",
+            "emoji": "📝",
+            "recherche": "writing notebook pen desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Écris exactement ce que tu ferais si ce pire scénario arrivait.",
+            "ecran": "Crée ton *plan* d'action",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Avoir un plan concret dans les mains réduit tout de suite ta peur.",
+            "ecran": "Le calme *revient*",
+            "emoji": "😌",
+            "recherche": "relaxed man desk office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu ne subis plus l'incertitude, tu sais comment réagir pas à pas.",
+            "ecran": "Reprends le *contrôle*",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "On souffre souvent plus en imaginant un événement difficile qu'en le vivant réellement.",
+            "ecran": "On souffre plus en *imaginant* le problème qu'en le *vivant*.",
+            "emoji": "💬",
+            "recherche": "inspirational thoughtful person",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'anxiété d'anticipation au travail"
+      },
+      "statut": "programme",
+      "sujet": "anxiete_anticipation",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-28/20270104-1230.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-28/20270104-1830.jpg",
+      "format": "long",
+      "formule": "Contre-pied",
+      "id": "20270104-1830",
+      "legende": "Tu crois que ta compétence suffit pour réussir au travail ? C'est l'inverse.\n\nLe principe d'unité montre que nous accordons naturellement plus d'écoute et de confiance aux personnes qui font partie de notre « groupe ».\n\nPour progresser au travail, il ne suffit pas de maîtriser ses dossiers. Il faut savoir créer du lien authentique, partager des valeurs communes et s'intégrer sincèrement.\n\nAttention : jouer un rôle se repère très vite. Reste toi-même et trouve de vrais points communs avec ton équipe.\n\nTu es plutôt pause café avec les collègues ou pause solo à ton bureau ?\n\n#psychologie #travail #carriere #relationspro #conseilsvie",
+      "quand": "2027-01-04T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que ta compétence suffit pour réussir au travail ? C'est l'inverse."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Rester isolé à ton bureau va détruire tes chances de promotion."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit détail dans ton langage te coûte des opportunités pro."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "carriere",
+          "relationspro",
+          "conseilsvie"
+        ],
+        "legende": "Tu crois que ta compétence suffit pour réussir au travail ? C'est l'inverse.\n\nLe principe d'unité montre que nous accordons naturellement plus d'écoute et de confiance aux personnes qui font partie de notre « groupe ».\n\nPour progresser au travail, il ne suffit pas de maîtriser ses dossiers. Il faut savoir créer du lien authentique, partager des valeurs communes et s'intégrer sincèrement.\n\nAttention : jouer un rôle se repère très vite. Reste toi-même et trouve de vrais points communs avec ton équipe.\n\nTu es plutôt pause café avec les collègues ou pause solo à ton bureau ?",
+        "question": "Tu es plutôt pause café avec les collègues ou pause solo à ton bureau ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu crois que ta compétence suffit pour réussir au travail ? C'est l'inverse.",
+            "ecran": "La *compétence* ne suffit pas",
+            "emoji": "😱",
+            "recherche": "stressed office employee desk",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qui se passe quand tu restes dans ton coin.",
+            "ecran": "Et le *pire* arrive...",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En psychologie, on appelle ça le principe d'unité.",
+            "ecran": "Le principe *d'unité*",
+            "emoji": "🧠",
+            "recherche": "brain network connection",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Notre cerveau fait tout de suite plus confiance à ceux qu'il considère du même groupe.",
+            "ecran": "« Il est des *nôtres* »",
+            "emoji": "🤝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Regarde au bureau. Tu maîtrises tes dossiers, mais tu ne vas jamais prendre ce café avec l'équipe.",
+            "ecran": "Pause *café* ignorée ?",
+            "emoji": "☕",
+            "recherche": "office coffee break colleagues",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourtant, c'est souvent celui qui partage les mêmes codes et activités qui obtient les meilleurs projets.",
+            "ecran": "Projets accordés *aux autres*",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dans les transports ou en réunion, quand quelqu'un utilise ton vocabulaire, la porte s'ouvre.",
+            "ecran": "Mêmes *mots*, mêmes codes",
+            "emoji": "🗣️",
+            "recherche": "business meeting discussion",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Compétence seule",
+            "b": "Lien de tribu",
+            "dit": "L'esprit humain préfère soutenir un membre de sa tribu plutôt qu'un expert distant.",
+            "ecran": "Impact sur ton *évolution*",
+            "emoji": "⚖️",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais attention. Si tu feins d'aimer ce qu'ils aiment, ça va se sentir tout de suite.",
+            "ecran": "Ne *joue* pas un rôle",
+            "emoji": "🚫",
+            "recherche": "man pretending smile fake",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici trois étapes concrètes pour appliquer ce principe en restant authentique.",
+            "ecran": "3 étapes *simples*",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Écoute le langage et les priorités de tes collègues.",
+            "ecran": "Activer l'unité : Écoute | Partage | Rejoins",
+            "emoji": "📌",
+            "recherche": "person listening carefully",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Partage tes vraies valeurs communes avec eux sans forcer.",
+            "ecran": "Partage tes *valeurs*",
+            "emoji": "✌️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Participe aux moments informels pour créer un vrai terrain d'entente.",
+            "ecran": "Rejoins le *groupe*",
+            "emoji": "🤟",
+            "recherche": "colleagues laughing together",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et si quelqu'un cherche à t'influencer en disant « on est pareil », vérifie ses actes.",
+            "ecran": "Attention à la *manipulation*",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "L'appartenance crée la confiance.",
+            "ecran": "L'appartenance crée la *confiance*.",
+            "emoji": "🎯",
+            "recherche": "team success portrait",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le principe d'unité au travail"
+      },
+      "statut": "programme",
+      "sujet": "unite",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-28/20270104-1830.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-28/20270104-2100.jpg",
+      "format": "long",
+      "formule": "Révélation",
+      "id": "20270104-2100",
+      "legende": "Ce petit réflexe au bureau te coûte tes plus belles opportunités.\n\nOn pense souvent que seules les compétences comptent. Mais notre cerveau privilégie naturellement les personnes qu'il croise régulièrement. C'est l'effet de proximité.\n\nEn te fermant aux moments informels, tu te prives de liens solides et de nombreuses opportunités. Il suffit de fréquenter les espaces communs aux mêmes heures pour changer la donne.\n\nTu manges plutôt seul à ton bureau ou avec tes collègues ?\n\n#psychologie #vieautravail #conseilscarriere #relationspro #reseautage",
+      "quand": "2027-01-04T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe au bureau te coûte tes plus belles opportunités."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Rester assis à ton bureau peut totalement détruire ton réseau professionnel."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de chercher des mentors tant que tu n'as pas vu ça."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "vieautravail",
+          "conseilscarriere",
+          "relationspro",
+          "reseautage"
+        ],
+        "legende": "Ce petit réflexe au bureau te coûte tes plus belles opportunités.\n\nOn pense souvent que seules les compétences comptent. Mais notre cerveau privilégie naturellement les personnes qu'il croise régulièrement. C'est l'effet de proximité.\n\nEn te fermant aux moments informels, tu te prives de liens solides et de nombreuses opportunités. Il suffit de fréquenter les espaces communs aux mêmes heures pour changer la donne.\n\nTu manges plutôt seul à ton bureau ou avec tes collègues ?",
+        "question": "Tu manges plutôt seul à ton bureau ou avec tes collègues ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce petit réflexe au bureau te coûte tes plus belles opportunités.",
+            "ecran": "Ce *réflexe* te coûte tes opportunités",
+            "emoji": "🚨",
+            "recherche": "man stressed office computer",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu le fais chaque jour sans t'en rendre compte.",
+            "ecran": "Et le *pire* arrive après",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En psychologie, ce phénomène s'appelle tout simplement l'effet de proximité.",
+            "ecran": "L'effet de *proximité*",
+            "emoji": "🧠",
+            "recherche": "brain network connection animation",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu restes manger ton sandwich devant ton écran au lieu d'aller en pause café.",
+            "ecran": "Manger *seul* à ta table",
+            "emoji": "☕",
+            "recherche": "person eating lunch alone desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu prends les escaliers en vitesse pour éviter de croiser du monde.",
+            "ecran": "Prendre l'*ascenseur* en silence",
+            "emoji": "🚶",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu quittes l'open space dès la fin du travail sans dire un seul mot.",
+            "ecran": "Rester dans ton *bureau*",
+            "emoji": "🚪",
+            "recherche": "employee leaving office fast",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le cerveau humain s'attache à ce qu'il voit souvent, de manière répétée.",
+            "ecran": "Le cerveau aime le *répété*",
+            "emoji": "⚡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Les amitiés et la confiance au travail naissent de la fréquence des rencontres.",
+            "ecran": "La *répétition* crée l'amitié",
+            "emoji": "🤝",
+            "recherche": "colleagues laughing coffee break",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Collègue présent",
+            "b": "Collègue isolé",
+            "dit": "À compétences égales, la personne qu'on croise souvent aura toujours plus d'opportunités.",
+            "ecran": "Qui décroche les *projets* ?",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, tu peux utiliser ce mécanisme à ton avantage dès demain.",
+            "ecran": "Comment changer la *donne* ?",
+            "emoji": "💡",
+            "recherche": "person smiling light bulb idea",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici trois étapes ultra simples à appliquer au quotidien.",
+            "ecran": "La méthode : Lieux fixes | Pauses régulières | Salutations",
+            "emoji": "📋",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Fais ta pause déjeuner dans l'espace commun aux mêmes heures.",
+            "ecran": "Un. Mange au *même* endroit",
+            "emoji": "1️⃣",
+            "recherche": "cafeteria lunch table people",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Fréquente régulièrement les petits événements ou projets d'équipe.",
+            "ecran": "Deux. Rejoins les *groupes*",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Salue les mêmes collègues chaque matin en arrivant au travail.",
+            "ecran": "Trois. Dis *bonjour* à tous",
+            "emoji": "3️⃣",
+            "recherche": "man saying hello hallway office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "La fréquence crée la confiance.",
+            "ecran": "La *fréquence* crée la confiance.",
+            "emoji": "💬",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'effet de proximité au travail"
+      },
+      "statut": "programme",
+      "sujet": "proximite",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-28/20270104-2100.mp4"
     }
   ],
   "publications": [
