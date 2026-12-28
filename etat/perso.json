@@ -3454,203 +3454,13 @@
       "formule": "Révélation",
       "id": "20261228-2100",
       "legende": "Ce petit réflexe dissimulé détruit tes opportunités au travail.\n\nOn croit souvent que seul le travail acharné compte pour évoluer. Pourtant, notre cerveau a un biais simple : la familiarité crée la préférence. Plus on voit quelqu'un, plus on lui fait confiance inconsciemment.\n\nPour réussir, la régularité et la présence comptent plus qu'un coup d'éclat isolé. Montre-toi régulièrement et fais connaître tes avancées pas à pas.\n\nTu as déjà vu quelqu'un réussir juste parce qu'il était très présent ?\n\n#psychologie #travail #carriere #entrepreneuriat #conseil",
+      "media_id": "18153370423574876",
+      "publie_le": "2026-12-28T20:02:15+00:00",
       "quand": "2026-12-28T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe dissimulé détruit tes opportunités au travail."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Être discret au travail peut détruire ta carrière sans avertissement."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que le talent suffit ? C'est tout l'inverse."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "carriere",
-          "entrepreneuriat",
-          "conseil"
-        ],
-        "legende": "Ce petit réflexe dissimulé détruit tes opportunités au travail.\n\nOn croit souvent que seul le travail acharné compte pour évoluer. Pourtant, notre cerveau a un biais simple : la familiarité crée la préférence. Plus on voit quelqu'un, plus on lui fait confiance inconsciemment.\n\nPour réussir, la régularité et la présence comptent plus qu'un coup d'éclat isolé. Montre-toi régulièrement et fais connaître tes avancées pas à pas.\n\nTu as déjà vu quelqu'un réussir juste parce qu'il était très présent ?",
-        "question": "Tu as déjà vu quelqu'un réussir juste parce qu'il était très présent ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce petit réflexe dissimulé détruit tes opportunités au travail.",
-            "ecran": "Ce *réflexe* détruit tes opportunités",
-            "emoji": "😱",
-            "recherche": "man stressed office worker",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu penses juste bien faire tes tâches.",
-            "ecran": "La *vérité* qu'on te cache",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En psychologie, on appelle ça l'effet de simple exposition.",
-            "ecran": "L'effet de *simple exposition*",
-            "emoji": "🧠",
-            "recherche": "human brain animation concept",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau préfère automatiquement ce qu'il a déjà vu souvent.",
-            "ecran": "La *familiarité* crée la préférence",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Regarde au bureau. Ce collègue qu'on croise tous les matins à la machine ?",
-            "ecran": "À la *pause café*",
-            "emoji": "☕",
-            "recherche": "people drinking coffee office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "On lui fait confiance plus vite, même sans connaître ses vraies compétences.",
-            "ecran": "Confiance *inconsciente*",
-            "emoji": "🤝",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "À compétences égales, le manager choisira toujours le visage le plus familier.",
-            "ecran": "Le piège de la *promotion*",
-            "emoji": "📈",
-            "recherche": "manager promotion meeting decision",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Visibilité",
-            "b": "Discrétion",
-            "dit": "La présence répétée l'emporte souvent sur le simple talent invisible.",
-            "ecran": "Ce qui *compte* vraiment",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 3,
-            "valeur_b": 1
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En ligne c'est pareil. Tu aimes cette marque juste parce qu'elle apparaît partout.",
-            "ecran": "Sur les *réseaux*",
-            "emoji": "📱",
-            "recherche": "scrolling phone social media",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Attendre le projet parfait pour te montrer est une grave erreur.",
-            "ecran": "Pas besoin d'un *coup d'éclat*",
-            "emoji": "❌",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici 3 étapes simples pour inverser la tendance dès aujourd'hui.",
-            "ecran": "Méthode : 1. Salue | 2. Participe | 3. Publie",
-            "emoji": "🎯",
-            "recherche": "business strategy planning whiteboard",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Dis bonjour et montre-toi aux moments d'échange informels.",
-            "ecran": "Un : Sois *présent*",
-            "emoji": "1️⃣",
-            "recherche": "office greeting handshake smile",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Donne de petites nouvelles de ton travail très régulièrement.",
-            "ecran": "Deux : Sois *régulier*",
-            "emoji": "2️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Demande-toi si un candidat est vraiment bon ou juste très vu.",
-            "ecran": "Trois : *Questionne* tes choix",
-            "emoji": "3️⃣",
-            "recherche": "thinking decision maker office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La régularité bat le génie invisible.",
-            "ecran": "La *régularité* bat le génie invisible",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'effet de simple exposition"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "exposition",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhgUADUhwNd/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-22/20261228-2100.mp4"
     },
     {
@@ -8135,6 +7945,13 @@
       "media_id": "17921653479590929",
       "sujet": "bible_salaire",
       "url": "https://www.instagram.com/reel/DhgC0TjIj6I/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-28",
+      "media_id": "18153370423574876",
+      "sujet": "exposition",
+      "url": "https://www.instagram.com/reel/DhgUADUhwNd/"
     }
   ]
 }
