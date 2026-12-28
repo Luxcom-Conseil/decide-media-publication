@@ -3422,169 +3422,13 @@
       "formule": "Démasquer",
       "id": "20261228-1230",
       "legende": "Les collÃ¨gues toxiques utilisent Ã§a pour te piÃ©ger au bureau.\n\nDire tu dÃ©clenche immÃ©diatement la dÃense chez l'autre en rÃ©union ou par message.\n\nEn remplaÃ§ant par je, tu exprimes ton ressenti sans accuser personne.\n\nUtilises-tu plus souvent tu ou je quand tu es agacÃ© au travail ?\n\n#psychologie #travail #communication #carriere",
+      "media_id": "18085058138740834",
+      "publie_le": "2026-12-28T11:32:19+00:00",
       "quand": "2026-12-28T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "DÃ©masquer",
-            "texte": "Les collÃ¨gues toxiques utilisent Ã§a pour te piÃ©ger au bureau."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Une seule mauvaise phrase peut ruiner ta rÃ©putation au travail."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "arrÃªte de dire tu en rÃ©union tant que tu n'as pas vu Ã§a."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "communication",
-          "carriere"
-        ],
-        "legende": "Les collÃ¨gues toxiques utilisent Ã§a pour te piÃ©ger au bureau.\n\nDire tu dÃ©clenche immÃ©diatement la dÃense chez l'autre en rÃ©union ou par message.\n\nEn remplaÃ§ant par je, tu exprimes ton ressenti sans accuser personne.\n\nUtilises-tu plus souvent tu ou je quand tu es agacÃ© au travail ?",
-        "question": "Utilises-tu plus souvent tu ou je quand tu es agacÃ© au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Les collÃ¨gues toxiques utilisent Ã§a pour te piÃ©ger au bureau. Et le pire, c'est la troisiÃ¨me.",
-            "ecran": "Tu *provoques* tes collÃ¨gues sans le savoir",
-            "emoji": "ðŸ˜¡",
-            "recherche": "stressed office worker",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand tu dis tu ne fais jamais tes rapports, ton collÃ¨gue se ferme direct.",
-            "ecran": "Il faut *changer* ta fÃ§on de parler",
-            "emoji": "ðŸ¤",
-            "recherche": "angry coworker meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau interprÃ¨te immÃ©diatement le tu comme une attaque frontale. C'est automatique.",
-            "ecran": "Le *piÃ¨ge* du mot tu",
-            "emoji": "ðŸ’¬",
-            "recherche": "office argument",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En rÃ©union devant ton manager, dire tu m'as volÃ© mon idÃ©e braque toute l'Ã©quipe.",
-            "ecran": "En *rÃ©union*, Ã§a fait des dÃ©gÃ¢ts",
-            "emoji": "ðŸ“Š",
-            "recherche": "business meeting tension",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Par message pro sur Slack, tu arrives vite au clash sans comprendre pourquoi.",
-            "ecran": "Par *message*, c'est pire",
-            "emoji": "ðŸ“ž",
-            "recherche": "typing on phone stressed",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourquoi on rÃ©agit ainsi. Parce que la critique active le mode survie dans l'esprit.",
-            "ecran": "Ton *cerveau* se protÃ¨ge",
-            "emoji": "ðŸ§",
-            "recherche": "human brain psychology",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La solution consiste simplement Ã  remplacer ce pronom par le mot je.",
-            "ecran": "La *solution* magique",
-            "emoji": "ðŸ”„",
-            "recherche": "smart solution office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un, exprime ton ressenti. Deux, cite les faits. Trois, formule ton besoin.",
-            "ecran": "Trois *Ã©tapes* pour tout changer",
-            "emoji": "âœ…",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Dis je me sens dÃ©bordÃ© quand les dossiers arrivent en retard au bureau.",
-            "ecran": "Exemple *concret*",
-            "emoji": "ðŸ“",
-            "recherche": "office desk working",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au lieu de dire tu es en retard, tu dis j'ai besoin de visibilitÃ©.",
-            "ecran": "Ouvre la *discussion*",
-            "emoji": "ðŸ¤",
-            "recherche": "colleagues shaking hands",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu dÃ©samorces les conflits et tu gagnes immÃ©diatement le respect de tes collÃ¨gues.",
-            "ecran": "Gagne le *respect*",
-            "emoji": "ðŸ’¼",
-            "recherche": "professional person smiling",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Je me sens ignorÃ© quand ouvre la discussion. Tu m'accuses la ferme.",
-            "ecran": "Parle de *toi*",
-            "emoji": "âœ¨",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La technique du message en je"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "je_tu",
       "timbre": "habituelle",
+      "url": "https://www.instagram.com/reel/DhfZpNhzWt5/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-21/20261228-1230.mp4"
     },
     {
@@ -8455,6 +8299,13 @@
       "media_id": "18041789087909422",
       "sujet": "engagement",
       "url": "https://www.instagram.com/reel/DhdvM-thK3M/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-28",
+      "media_id": "18085058138740834",
+      "sujet": "je_tu",
+      "url": "https://www.instagram.com/reel/DhfZpNhzWt5/"
     }
   ]
 }
