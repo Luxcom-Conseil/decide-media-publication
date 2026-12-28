@@ -3438,191 +3438,13 @@
       "formule": "Contre-pied",
       "id": "20261228-1830",
       "legende": "Tu crois que demander ton argent est un manque de foi ?\n\nÊtre payé justement pour son travail n'a rien de honteux, et payer à temps les autres est un devoir essentiel.\n\nOse demander ce qui t'est dû et montre l'exemple autour de toi.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #carriere #argent",
+      "media_id": "17921653479590929",
+      "publie_le": "2026-12-28T17:32:07+00:00",
       "quand": "2026-12-28T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que demander ton argent est un manque de foi ?"
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit blocage au travail te coûte de l'argent chaque mois."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Travailler dur sans être payé à ta juste valeur détruit ton avenir."
-          }
-        ],
-        "hashtags": [
-          "travail",
-          "foi",
-          "carriere",
-          "argent"
-        ],
-        "legende": "Tu crois que demander ton argent est un manque de foi ?\n\nÊtre payé justement pour son travail n'a rien de honteux, et payer à temps les autres est un devoir essentiel.\n\nOse demander ce qui t'est dû et montre l'exemple autour de toi.\n\nEt toi, comment vis-tu ta foi au travail ?",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu crois que demander ton argent est un manque de foi ?",
-            "ecran": "Tu *crois* tout accepter ?",
-            "emoji": "❌",
-            "recherche": "man stressed office",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu culpabilises alors que tu as juste fourni un travail honnête.",
-            "ecran": "Et le pire, c'est la suite.",
-            "emoji": "💡",
-            "recherche": "frustrated worker desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "C'est un vrai sujet pour nous tous au bureau, sur les chantiers ou dans nos commerces chaque jour.",
-            "ecran": "Un *principe* fort",
-            "emoji": "📖",
-            "recherche": "people working laptop",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Car l'ouvrier mérite son salaire, comme le dit si bien le texte de Luc 10.7.",
-            "ecran": "Luc 10.7",
-            "emoji": "📜",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Être payé justement pour ce que tu fais n'a absolument rien de honteux ni de déplacé.",
-            "ecran": "Un *salaire* juste",
-            "emoji": "💼",
-            "recherche": "business meeting professional",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et dans l'autre sens, payer correctement et à temps ceux qui travaillent avec toi est un devoir.",
-            "ecran": "Un *devoir* pour tous",
-            "emoji": "🤝",
-            "recherche": "handshake office deal",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Combien de fois acceptes tu des heures supplémentaires sans jamais oser parler de rémunération ?",
-            "ecran": "Trop *silencieux*",
-            "emoji": "⚠️",
-            "recherche": "tired worker late night",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Parfois par peur de mal paraître ou par fausse modestie, tu laisses passer des mois sans rien dire.",
-            "ecran": "La *peur* de demander",
-            "emoji": "📉",
-            "recherche": "worried man looking screen",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et quand c'est à ton tour de régler un prestataire, retarde t on le paiement sans raison valable ?",
-            "ecran": "Payer à *temps*",
-            "emoji": "🕒",
-            "recherche": "clock ticking office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici deux choses simples à appliquer dès cette semaine pour changer ta posture professionnelle.",
-            "ecran": "L'*astuce* en deux points",
-            "emoji": "✅",
-            "recherche": "smiling professional worker",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Premièrement, ose demander un prix juste et clair pour ton travail sans baisser les yeux.",
-            "ecran": "Ose un prix *juste*",
-            "emoji": "🎯",
-            "recherche": "confident person talking",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxièmement, fais l'effort de payer toujours à temps ceux qui fournissent un service pour toi.",
-            "ecran": "Règle sans *retard*",
-            "emoji": "💳",
-            "recherche": "paying online phone",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "C'est une question de justice, de respect mutuel et de cohérence dans ce que nous faisons au quotidien.",
-            "ecran": "Équilibre et *respect*",
-            "emoji": "⚖️",
-            "recherche": "balance scales justice",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "L'ouvrier mérite son salaire, gardons bien cela en tête pour notre travail de tous les jours.",
-            "ecran": "L'ouvrier mérite son salaire",
-            "emoji": "✨",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'ouvrier mérite son salaire"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "bible_salaire",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhgC0TjIj6I/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-21/20261228-1830.mp4"
     },
     {
@@ -8306,6 +8128,13 @@
       "media_id": "18085058138740834",
       "sujet": "je_tu",
       "url": "https://www.instagram.com/reel/DhfZpNhzWt5/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-28",
+      "media_id": "17921653479590929",
+      "sujet": "bible_salaire",
+      "url": "https://www.instagram.com/reel/DhgC0TjIj6I/"
     }
   ]
 }
