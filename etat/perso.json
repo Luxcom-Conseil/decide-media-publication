@@ -3470,202 +3470,13 @@
       "formule": "Défi",
       "id": "20261229-1230",
       "legende": "Personne ne m'a jamais expliqué ce geste, et il a tout changé au bureau.\n\nFace à une remarque désagréable ou un email stressant, notre corps se met immédiatement en état d'alerte. Le rythme cardiaque augmente et la colère peut prendre le dessus.\n\nPour reprendre le contrôle avant de répondre, prends une pause. Inspire calmement, puis prends le temps d'expirer beaucoup plus lentement. Répète ce mouvement quelques fois pour sortir du mode d'urgence.\n\nTu fais quoi toi quand la tension monte avec un collègue ?\n\n#gestiondustress #vieautravail #bienetreautravail #conseilscarriere",
+      "media_id": "18145625575726042",
+      "publie_le": "2026-12-29T11:32:07+00:00",
       "quand": "2026-12-29T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Défi",
-            "texte": "Personne ne m'a expliqué ce geste, et il a sauvé ma carrière."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce réflexe de deux secondes évite d'exploser face à ton patron."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de répondre sous le coup du stress en réunion."
-          }
-        ],
-        "hashtags": [
-          "gestiondustress",
-          "vieautravail",
-          "bienetreautravail",
-          "conseilscarriere"
-        ],
-        "legende": "Personne ne m'a jamais expliqué ce geste, et il a tout changé au bureau.\n\nFace à une remarque désagréable ou un email stressant, notre corps se met immédiatement en état d'alerte. Le rythme cardiaque augmente et la colère peut prendre le dessus.\n\nPour reprendre le contrôle avant de répondre, prends une pause. Inspire calmement, puis prends le temps d'expirer beaucoup plus lentement. Répète ce mouvement quelques fois pour sortir du mode d'urgence.\n\nTu fais quoi toi quand la tension monte avec un collègue ?",
-        "question": "Tu fais quoi toi quand la tension monte avec un collègue ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Personne ne m'a jamais expliqué ce geste tout simple, et pourtant il a tout changé au bureau.",
-            "ecran": "Ce *geste* a sauvé ma carrière",
-            "emoji": "🔥",
-            "recherche": "stressed man office meeting",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est ce qui se passe dans ta tête juste avant de répondre.",
-            "ecran": "Et le *pire* arrive vite",
-            "emoji": " 👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour calmer ton corps immédiatement, il faut faire baisser la tension nerveuse.",
-            "ecran": "Sortir du mode *alerte*",
-            "emoji": "🧠",
-            "recherche": "brain network illustration",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton collègue te fait une critique injuste en pleine réunion devant tout le monde.",
-            "ecran": "Un *remarque* qui énerve",
-            "emoji": " 💣",
-            "recherche": "office confrontation people talking",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cœur s'emballe, tes mains deviennent moites et tu sens la colère monter très vite.",
-            "ecran": "Le *coeur* s'accélère",
-            "emoji": "⚡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ou alors tu reçois un email urgent et sec de ton manager à dix minutes de partir.",
-            "ecran": "L'email qui *provoque*",
-            "emoji": "📧",
-            "recherche": "frustrated worker computer desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Dans ces moments-là, ton cerveau pense que tu es en danger immédiat et se prépare à l'attaque.",
-            "ecran": "Ton corps en *alerte*",
-            "emoji": "🚨",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Inspirer",
-            "b": "Expirer",
-            "dit": "L'expiration lente force ton organisme à se relâcher beaucoup plus vite que l'inspiration.",
-            "ecran": "Impact sur le *stress*",
-            "emoji": " ⚖️",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 2
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Le piège ultime, c'est de réagir immédiatement sans reprendre le contrôle de son corps.",
-            "ecran": "Ne *réponds* pas tout de suite",
-            "emoji": "🛑",
-            "recherche": "man holding back emotions office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici exactement ce que tu dois faire avant d'ouvrir la bouche ou de taper ta réponse.",
-            "ecran": "La méthode : 1. Inspirer | 2. Expirer longuement | 3. Répéter",
-            "emoji": " 💡",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Tu inspires très calmement par le nez sans forcer pendant deux secondes.",
-            "ecran": "Un. *Inspirer* calmement",
-            "emoji": "1️⃣",
-            "recherche": "person deep breath calm",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Tu expires très lentement par la bouche, plus longtemps que l'inspiration.",
-            "ecran": "Deux. *Expirer* lentement",
-            "emoji": "2️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Tu recommences ce cycle trois ou quatre fois juste avant de reprendre la parole.",
-            "ecran": "Trois. *Répéter* l'exercice",
-            "emoji": "3️⃣",
-            "recherche": "confident worker speaking meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En faisant ça, tu envoies un signal direct à ton corps pour désactiver l'alerte.",
-            "ecran": "Reprendre le *contrôle*",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Expire plus longuement que tu n'inspires.",
-            "ecran": "*Expire* plus longuement que tu n'inspires",
-            "emoji": "✨",
-            "recherche": "peaceful office environment",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La respiration contre le stress au travail"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "respiration",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dhh-aqMB_oV/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-22/20261229-1230.mp4"
     },
     {
@@ -8970,6 +8781,13 @@
       "media_id": "18153370423574876",
       "sujet": "exposition",
       "url": "https://www.instagram.com/reel/DhgUADUhwNd/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-29",
+      "media_id": "18145625575726042",
+      "sujet": "respiration",
+      "url": "https://www.instagram.com/reel/Dhh-aqMB_oV/"
     }
   ]
 }
