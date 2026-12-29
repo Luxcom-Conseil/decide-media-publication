@@ -7339,6 +7339,395 @@
       "sujet": "proximite",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-28/20270104-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-29/20270105-1230.jpg",
+      "format": "long",
+      "formule": "Défi",
+      "id": "20270105-1230",
+      "legende": "Personne ne m'a expliqué ça, et ça a tout changé dans ma carrière.\n\nPour faire adopter un projet ou une bonne habitude au bureau, pousser ne sert à rien. Il faut structurer ton approche avec les quatre piliers de la méthode EAST.\n\nRends l'effort minimal pour les autres, donne-leur une bonne raison d'agir, montres que l'équipe s'y met aussi et sollicite-les au moment où ils sont les plus disponibles.\n\nQuelle étape de la méthode EAST devrais-tu le plus améliorer avec tes collègues ?\n\n#psychologie #travail #productivite #management #entreprise",
+      "quand": "2027-01-05T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Défi",
+            "texte": "Personne ne m'a expliqué ça, et ça a changé ma carrière."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Cette méthode simple va débloquer tes projets au travail."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête d'essayer de motiver tes collègues sans avoir vu ça."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "productivite",
+          "management",
+          "entreprise"
+        ],
+        "legende": "Personne ne m'a expliqué ça, et ça a tout changé dans ma carrière.\n\nPour faire adopter un projet ou une bonne habitude au bureau, pousser ne sert à rien. Il faut structurer ton approche avec les quatre piliers de la méthode EAST.\n\nRends l'effort minimal pour les autres, donne-leur une bonne raison d'agir, montres que l'équipe s'y met aussi et sollicite-les au moment où ils sont les plus disponibles.\n\nQuelle étape de la méthode EAST devrais-tu le plus améliorer avec tes collègues ?",
+        "question": "Quelle étape de la méthode EAST devrais-tu le plus améliorer avec tes collègues ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Personne ne m'a jamais expliqué ça, et ça a absolument tout changé au travail.",
+            "ecran": "Ça a *changé* ma carrière.",
+            "emoji": "🚀",
+            "recherche": "office worker happy success",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu essaies de faire avancer un projet et tes collègues traînent les pieds ? Écoute bien la suite.",
+            "ecran": "Et le *pire* arrive...",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour faire bouger les autres au bureau, on utilise la méthode EAST.",
+            "ecran": "La méthode *EAST*",
+            "emoji": "🧠",
+            "recherche": "business meeting discussion",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le cerveau humain évite l'effort inutile. Il cherche ce qui est simple et rapide.",
+            "ecran": "Ce n'est *pas* la motivation",
+            "emoji": "🤯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu envoies un document de vingt pages à relire ? Personne ne va l'ouvrir.",
+            "ecran": "Trop *d'étapes* à valider",
+            "emoji": "📁",
+            "recherche": "stressed man reading paperwork",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu demandes un retour général par email ? Tu n'auras aucune réponse claire.",
+            "ecran": "L'email *ignoré*",
+            "emoji": "📧",
+            "recherche": "frustrated worker laptop email",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici les quatre leviers concrets pour que ton équipe passe enfin à l'action.",
+            "ecran": "Applique *EAST*",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Rends l'action ultra facile. Réduis les clics, prépare les documents, prémâche le travail.",
+            "ecran": "Rends l'action *Facile*",
+            "emoji": "1️⃣",
+            "recherche": "typing on laptop fast",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Rends l'action attirante. Montre le gain immédiat ou l'impact direct pour ton collègue.",
+            "ecran": "Rends l'action *Attirante*",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Rends l'action sociale. Montre que les autres membres de l'équipe le font déjà.",
+            "ecran": "Rends l'action *Sociale*",
+            "emoji": "3️⃣",
+            "recherche": "colleagues talking coffee machine",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quatre. Choisis le bon moment. Ne relance pas un vendredi à dix-sept heures, mais après le café du matin.",
+            "ecran": "Le *Bon Moment*",
+            "emoji": "4️⃣",
+            "recherche": "clock ticking office morning",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour tes projets : simplifie le choix, valorise le résultat, crée un groupe, et synchronise ton timing.",
+            "ecran": "Plan d'action : Facile | Attirant | Social | Bon moment",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand on te demande un service au travail, vérifie si on n'utilise pas ces leviers sur toi.",
+            "ecran": "Ne te fais *pas* avoir",
+            "emoji": "🛡️",
+            "recherche": "thoughtful professional office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un comportement doit être facile, attirant, social et au bon moment.",
+            "ecran": "Un comportement doit être *facile*, *attirant*, *social* et au *bon moment*.",
+            "emoji": "📌",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La méthode EAST au travail"
+      },
+      "statut": "programme",
+      "sujet": "east",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-29/20270105-1230.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-29/20270105-1830.jpg",
+      "format": "long",
+      "formule": "Enjeu",
+      "id": "20270105-1830",
+      "legende": "Ta façon de te parler au bureau détruit ta confiance.\n\nAu travail, nous sommes souvent nos pires juges. Une hésitation en réunion ou un petit retard, et notre dialogue intérieur devient impitoyable. Cette sévérité ruine la confiance en soi et augmente le stress.\n\nPour changer ça, utilise la technique de l'ami : dès qu'une pensée négative arrive, demande-toi ce que tu dirais à un collègue apprécié dans la même situation. Tu verras que ton niveau d'exigence deviendra beaucoup plus juste et constructif.\n\nQuelle est la phrase négative que tu te répètes le plus souvent au travail ?\n\n#psychologie #confianceensoi #travail #bienetre",
+      "quand": "2027-01-05T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Enjeu",
+            "texte": "Ta façon de te parler au bureau détruit ta confiance."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu penses être exigeant avec toi ? Tu te détruis."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce réflexe après une erreur au travail te coûte cher."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "confianceensoi",
+          "travail",
+          "bienetre"
+        ],
+        "legende": "Ta façon de te parler au bureau détruit ta confiance.\n\nAu travail, nous sommes souvent nos pires juges. Une hésitation en réunion ou un petit retard, et notre dialogue intérieur devient impitoyable. Cette sévérité ruine la confiance en soi et augmente le stress.\n\nPour changer ça, utilise la technique de l'ami : dès qu'une pensée négative arrive, demande-toi ce que tu dirais à un collègue apprécié dans la même situation. Tu verras que ton niveau d'exigence deviendra beaucoup plus juste et constructif.\n\nQuelle est la phrase négative que tu te répètes le plus souvent au travail ?",
+        "question": "Quelle est la phrase négative que tu te répètes le plus souvent au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ta façon de te parler au bureau détruit ta confiance en toi au quotidien.",
+            "ecran": "Ta façon de te parler *détruit* ta confiance",
+            "emoji": "😱",
+            "recherche": "stressed man office phone",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est qu'on le fait tous sans s'en rendre compte en réunion.",
+            "ecran": "Tu te *pièges* tout seul",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce phénomène mental porte un nom simple : c'est le discours intérieur.",
+            "ecran": "Le *discours* intérieur",
+            "emoji": "🧠",
+            "recherche": "thoughtful person desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Imagine la scène. Tu bafouilles pendant une présentation importante devant tes collègues.",
+            "ecran": "Une *erreur* en réunion ?",
+            "emoji": "🏢",
+            "recherche": "business meeting mistake",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Aussitôt, une petite voix dans ta tête te dit : tu es nul, ils vont te juger.",
+            "ecran": "La *voix* critique",
+            "emoji": "🤬",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ou alors tu oublies de relancer un client et tu te répètes que tu fais tout de travers.",
+            "ecran": "Un *email* en retard ?",
+            "emoji": "💻",
+            "recherche": "typing laptop stressed",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Autocritique",
+            "b": "Bienveillance",
+            "dit": "Cette sévérité constante bloque tes actions et sabote ton assurance au travail.",
+            "ecran": "L'impact de la *voix* interne",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau prend ce dialogue pour une vérité absolue et valide tes doutes.",
+            "ecran": "Ton cerveau te *croit*",
+            "emoji": "💡",
+            "recherche": "brain perception icon",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, il existe une méthode très simple pour transformer ce réflexe.",
+            "ecran": "La *méthode* de l'ami",
+            "emoji": "🤝",
+            "recherche": "friends talking coffee",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Bloque l'autocritique. Deux. Imagine un collègue. Trois. Parle-toi comme à lui.",
+            "ecran": "3 étapes : Pause | Question | Discours d'ami",
+            "emoji": "✅",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si ton collègue faisait cette erreur, tu lui dirais : ce n'est rien, ça arrive.",
+            "ecran": "Un *ami* au bureau",
+            "emoji": "☕",
+            "recherche": "office worker coffee break",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Alors applique exactement cette même bienveillance avec toi-même dès aujourd'hui.",
+            "ecran": "Change d'*angle*",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En modifiant ce discours, tu retrouves du calme et de la sérénité au travail.",
+            "ecran": "Reprends la *main*",
+            "emoji": "📈",
+            "recherche": "confident businessman smiling",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Sois ton meilleur allié au travail.",
+            "ecran": "Sois ton *meilleur* allié au travail",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le discours intérieur"
+      },
+      "statut": "programme",
+      "sujet": "discours_interieur",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-29/20270105-1830.mp4"
     }
   ],
   "publications": [
