@@ -3486,159 +3486,13 @@
       "formule": "Enjeu",
       "id": "20261229-1830",
       "legende": "Faire confiance aveuglément à ton chef peut détruire ta carrière. On pense souvent qu'un titre est un gage de vérité absolue.\n\nMais ton cerveau te joue des tours : il préfère suivre l'autorité pour économiser son énergie. Résultat ? Tu valides des erreurs sans poser de questions.\n\nLa solution est simple : sépare la personne de son argument, et ose demander des preuves concrètes. Et toi, valorise tes propres résultats sans attendre qu'on te donne la permission.\n\nQuelle est la fois où tu as suivi quelqu'un les yeux fermés et que tu l'as regretté ?\n\n#psychologie #developpementprofessionnel #carriere #travail #mindset",
+      "media_id": "17934883791432950",
+      "publie_le": "2026-12-29T17:32:13+00:00",
       "quand": "2026-12-29T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Enjeu",
-            "texte": "Faire confiance aveuglément à ton chef peut détruire ta carrière."
-          },
-          {
-            "formule": "Démasquer",
-            "texte": "Certains collègues utilisent un simple titre pour manipuler tes décisions."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que l'expert a toujours raison ? C'est souvent l'inverse."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "developpementprofessionnel",
-          "carriere",
-          "travail",
-          "mindset"
-        ],
-        "legende": "Faire confiance aveuglément à ton chef peut détruire ta carrière. On pense souvent qu'un titre est un gage de vérité absolue.\n\nMais ton cerveau te joue des tours : il préfère suivre l'autorité pour économiser son énergie. Résultat ? Tu valides des erreurs sans poser de questions.\n\nLa solution est simple : sépare la personne de son argument, et ose demander des preuves concrètes. Et toi, valorise tes propres résultats sans attendre qu'on te donne la permission.\n\nQuelle est la fois où tu as suivi quelqu'un les yeux fermés et que tu l'as regretté ?",
-        "question": "Quelle est la fois où tu as suivi quelqu'un les yeux fermés et que tu l'as regretté ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Faire confiance aveuglément à ton chef peut détruire ta carrière. Et le pire, c'est que tu ne vois rien venir.",
-            "ecran": "Faire confiance aveuglément peut *détruire* ta carrière.",
-            "emoji": "⚠️",
-            "recherche": "stressed office worker phone",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ça s'appelle le biais d'autorité. C'est quand ton cerveau valide automatiquement ce qu'une personne en position de force affirme.",
-            "ecran": "C'est le *biais d'autorité*.",
-            "emoji": "🧠",
-            "recherche": "serious businessman speaking",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu l'as déjà vécu. Un collègue avec un titre important ou une blouse blanche parle, et soudain, tu éteins ton sens critique.",
-            "ecran": "Le titre fait *tout* le travail.",
-            "emoji": "👔",
-            "recherche": "colleague in office meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu te dis qu'il sait mieux que toi. Alors tu acceptes ses chiffres, sa stratégie, même si un détail te semble louche.",
-            "ecran": "Tu valides sans *vérifier*.",
-            "emoji": "📉",
-            "recherche": "office worker looking at computer",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau préfère économiser son énergie en suivant la voie du plus gradé plutôt que de tout vérifier par lui-même.",
-            "ecran": "Pourquoi ton cerveau fait *ça* ?",
-            "emoji": "🤔",
-            "recherche": "thinking face silhouette",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Le souci, c'est qu'un titre, une ancienneté ou un diplôme ne garantissent pas que la personne a raison aujourd'hui.",
-            "ecran": "L'autorité n'est pas la *vérité*.",
-            "emoji": "🚫",
-            "recherche": "bad news at work",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici comment reprendre le contrôle en deux étapes simples dès demain.",
-            "ecran": "Comment ne plus *subir* ce biais",
-            "emoji": "💡",
-            "recherche": "professional person thinking",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Sépare la personne de son titre. Demande-toi : quel est son argument concret ici ? Pas qui parle, mais quoi.",
-            "ecran": "Étape 1 : Sépare le *titre*.",
-            "emoji": "1️⃣",
-            "recherche": "writing on notebook",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Si c'est important, pose une question de clarification. Quelque chose comme : comment arrives-tu à ce résultat ?",
-            "ecran": "Étape 2 : Vérifie les *faits*.",
-            "emoji": "2️⃣",
-            "recherche": "asking question meeting",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et pour toi, c'est pareil. Arrête la fausse modestie. Montre tes résultats, tes compétences, et impose-toi sans attendre une permission.",
-            "ecran": "Valorise *tes* compétences.",
-            "emoji": "🚀",
-            "recherche": "confident woman professional",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "L'expertise se prouve, le titre se porte.",
-            "ecran": "L'expertise se prouve, *le titre* se porte.",
-            "emoji": "🎯",
-            "recherche": "handshake professional",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Le piège de l'autorité au travail"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "autorite",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhinnuSsAHl/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-23/20261229-1830.mp4"
     },
     {
@@ -8788,6 +8642,13 @@
       "media_id": "18145625575726042",
       "sujet": "respiration",
       "url": "https://www.instagram.com/reel/Dhh-aqMB_oV/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-29",
+      "media_id": "17934883791432950",
+      "sujet": "autorite",
+      "url": "https://www.instagram.com/reel/DhinnuSsAHl/"
     }
   ]
 }
