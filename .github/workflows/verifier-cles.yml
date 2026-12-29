@@ -1,0 +1,26 @@
+name: Vérifier les clés Buffer
+
+# Lancement manuel seulement, après le remplacement d'une clé. Lit le nom des chaînes TikTok, ne publie rien.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Tester les clés
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_API_KEY_BURKINA: ${{ secrets.BUFFER_API_KEY_BURKINA }}
+          BUFFER_API_KEY_HISTOIRES: ${{ secrets.BUFFER_API_KEY_HISTOIRES }}
+        run: python scripts/verifier_cles_buffer.py
