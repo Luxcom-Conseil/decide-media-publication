@@ -249,7 +249,15 @@
   "https://www.lefigaro.fr/secteur/high-tech/bercy-annonce-un-vol-de-donnees-apres-une-intrusion-sur-le-site-de-consultation-du-cadastre-20261228",
   "https://www.franceinfo.fr/societe/si-on-ne-peut-donner-que-5-euros-la-tradition-des-etrennes-est-elle-en-train-de-se-perdre_8346068.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/un-an-apres-le-drame-de-crans-montana-les-moretti-restent-dans-le-deni_8347607.html#xtor=RSS-3-%5Bfaits-divers%5D",
-  "https://www.bfmtv.com/economie/entreprises/industries/la-france-produit-moins-d-un-tiers-des-medicaments-qu-elle-consomme-la-relocalisation-est-un-chantier-a-plusieurs-milliards-d-euros-dont-les-resultats-ne-sont-visibles-qu-a-long-terme_AD-202612280246.html"
+  "https://www.bfmtv.com/economie/entreprises/industries/la-france-produit-moins-d-un-tiers-des-medicaments-qu-elle-consomme-la-relocalisation-est-un-chantier-a-plusieurs-milliards-d-euros-dont-les-resultats-ne-sont-visibles-qu-a-long-terme_AD-202612280246.html",
+  "https://www.bfmtv.com/economie/international/a-5-le-taux-de-chomage-du-bresil-est-au-plus-bas-depuis-2012-a-quelques-jours-de-l-investiture-de-lula_AD-202612290327.html",
+  "https://www.20minutes.fr/economie/retraite/4272522-20261229-pourquoi-allez-toucher-retraite-complementaire-vendredi?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/environnement/crise-climatique/des-maisons-completement-inhabitables-le-changement-climatique-fait-grimper-le-prix-des-assurances-habitations_8348672.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/les-prix-de-certains-paquets-de-cigarettes-vont-augmenter-au-1er-janvier-jusqu-a-1-40-euro-de-hausse-a-prevoir_8348585.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/sebastien-lecornu-souhaite-que-la-question-du-logement-soit-au-c-ur-de-la-campagne-presidentielle_8349005.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/entreprises/apres-la-fermeture-definitive-du-bhv-son-president-sera-juge-en-2027-pour-travail-dissimule_8348888.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-les-donnees-personnelles-des-abonnes-de-canal-compromises-apres-un-incident-de-securite-visant-un-prestataire-de-la-chaine-20261229",
+  "https://www.franceinfo.fr/economie/transports/sncf/les-prix-des-tgv-inoui-vont-augmenter-de-1-5-en-2027-aucune-augmentation-pour-les-ouigo_8348726.html#xtor=RSS-3-%5Beconomie%5D"
  ],
  "journal": [
   {
@@ -2001,6 +2009,62 @@
    "code": "2c",
    "nom": "actu-2026-12-29-7-2c",
    "url": "https://www.bfmtv.com/economie/entreprises/industries/la-france-produit-moins-d-un-tiers-des-medicaments-qu-elle-consomme-la-relocalisation-est-un-chantier-a-plusieurs-milliards-d-euros-dont-les-resultats-ne-sont-visibles-qu-a-long-terme_AD-202612280246.html"
+  },
+  {
+   "jour": "2026-12-30",
+   "creneau": 0,
+   "code": "1b",
+   "nom": "actu-2026-12-30-0-1b",
+   "url": "https://www.bfmtv.com/economie/international/a-5-le-taux-de-chomage-du-bresil-est-au-plus-bas-depuis-2012-a-quelques-jours-de-l-investiture-de-lula_AD-202612290327.html"
+  },
+  {
+   "jour": "2026-12-30",
+   "creneau": 1,
+   "code": "1c",
+   "nom": "actu-2026-12-30-1-1c",
+   "url": "https://www.20minutes.fr/economie/retraite/4272522-20261229-pourquoi-allez-toucher-retraite-complementaire-vendredi?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-30",
+   "creneau": 2,
+   "code": "6c",
+   "nom": "actu-2026-12-30-2-6c",
+   "url": "https://www.franceinfo.fr/environnement/crise-climatique/des-maisons-completement-inhabitables-le-changement-climatique-fait-grimper-le-prix-des-assurances-habitations_8348672.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-30",
+   "creneau": 3,
+   "code": "5a",
+   "nom": "actu-2026-12-30-3-5a",
+   "url": "https://www.franceinfo.fr/economie/les-prix-de-certains-paquets-de-cigarettes-vont-augmenter-au-1er-janvier-jusqu-a-1-40-euro-de-hausse-a-prevoir_8348585.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-30",
+   "creneau": 4,
+   "code": "2b",
+   "nom": "actu-2026-12-30-4-2b",
+   "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/sebastien-lecornu-souhaite-que-la-question-du-logement-soit-au-c-ur-de-la-campagne-presidentielle_8349005.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-30",
+   "creneau": 5,
+   "code": "3b",
+   "nom": "actu-2026-12-30-5-3b",
+   "url": "https://www.franceinfo.fr/economie/entreprises/apres-la-fermeture-definitive-du-bhv-son-president-sera-juge-en-2027-pour-travail-dissimule_8348888.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-30",
+   "creneau": 6,
+   "code": "4c",
+   "nom": "actu-2026-12-30-6-4c",
+   "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-les-donnees-personnelles-des-abonnes-de-canal-compromises-apres-un-incident-de-securite-visant-un-prestataire-de-la-chaine-20261229"
+  },
+  {
+   "jour": "2026-12-30",
+   "creneau": 7,
+   "code": "2a",
+   "nom": "actu-2026-12-30-7-2a",
+   "url": "https://www.franceinfo.fr/economie/transports/sncf/les-prix-des-tgv-inoui-vont-augmenter-de-1-5-en-2027-aucune-augmentation-pour-les-ouigo_8348726.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ],
  "programmes": [
@@ -3398,6 +3462,83 @@
    "reseau": "youtube",
    "youtube": "Y_Hl_OhnQO0",
    "heure": "2026-12-29T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-30",
+   "nom": "actu-2026-12-30-0-1b",
+   "reseau": "tiktok",
+   "buffer": "6b34347e83506ddaddf60ac5",
+   "heure": "2026-12-30T07:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-30",
+   "nom": "actu-2026-12-30-1-1c",
+   "reseau": "tiktok",
+   "buffer": "6b3434818c7ad6599ffb43d0",
+   "heure": "2026-12-30T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-30",
+   "nom": "actu-2026-12-30-1-1c",
+   "reseau": "youtube",
+   "youtube": "dVlymivO0cY",
+   "heure": "2026-12-30T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-30",
+   "nom": "actu-2026-12-30-2-6c",
+   "reseau": "tiktok",
+   "buffer": "6b34348783506ddaddf6126f",
+   "heure": "2026-12-30T10:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-30",
+   "nom": "actu-2026-12-30-3-5a",
+   "reseau": "tiktok",
+   "buffer": "6b34348a131484acae33fe29",
+   "heure": "2026-12-30T14:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-30",
+   "nom": "actu-2026-12-30-4-2b",
+   "reseau": "tiktok",
+   "buffer": "6b34348df825697b2277fa7b",
+   "heure": "2026-12-30T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-30",
+   "nom": "actu-2026-12-30-4-2b",
+   "reseau": "youtube",
+   "youtube": "eV5fQhi4OWU",
+   "heure": "2026-12-30T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-30",
+   "nom": "actu-2026-12-30-5-3b",
+   "reseau": "tiktok",
+   "buffer": "6b343493929979eff779ab83",
+   "heure": "2026-12-30T18:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-30",
+   "nom": "actu-2026-12-30-6-4c",
+   "reseau": "tiktok",
+   "buffer": "6b34349583506ddaddf61d66",
+   "heure": "2026-12-30T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-30",
+   "nom": "actu-2026-12-30-6-4c",
+   "reseau": "youtube",
+   "youtube": "aoYXT3Q1nNM",
+   "heure": "2026-12-30T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-30",
+   "nom": "actu-2026-12-30-7-2a",
+   "reseau": "tiktok",
+   "buffer": "6b34349b2a68e87cc68e619c",
+   "heure": "2026-12-30T22:00:00+01:00"
   }
  ]
 }
