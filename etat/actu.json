@@ -241,7 +241,15 @@
   "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.20minutes.fr/economie/4272192-20261227-paris-clap-fin-dimanche-mythique-grand-magasin-bhv?at_medium=display&at_campaign=149",
   "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/touche-par-une-cyberattaque-le-site-de-paiement-des-contraventions-est-a-l-arret_8344352.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
-  "https://www.20minutes.fr/economie/4272097-20261225-peine-deballes-cadeaux-noel-revendent-deja-ligne?at_medium=display&at_campaign=149"
+  "https://www.20minutes.fr/economie/4272097-20261225-peine-deballes-cadeaux-noel-revendent-deja-ligne?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/pouvoir-achat/logement/logement-social-le-gouvernement-allege-les-sanctions-contre-les-communes-hors-des-quotas_8347628.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/sante/alimentation/on-reconnait-nos-poissons-a-l-il-nu-le-saumon-fume-francais-un-gage-de-qualite_8347604.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/sante/medicament/paracetamol-made-in-france-il-en-va-de-notre-souverainete-et-de-notre-autonomie-en-termes-sanitaires_8347043.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.lefigaro.fr/secteur/high-tech/bercy-annonce-un-vol-de-donnees-apres-une-intrusion-sur-le-site-de-consultation-du-cadastre-20261228",
+  "https://www.franceinfo.fr/societe/si-on-ne-peut-donner-que-5-euros-la-tradition-des-etrennes-est-elle-en-train-de-se-perdre_8346068.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/un-an-apres-le-drame-de-crans-montana-les-moretti-restent-dans-le-deni_8347607.html#xtor=RSS-3-%5Bfaits-divers%5D",
+  "https://www.bfmtv.com/economie/entreprises/industries/la-france-produit-moins-d-un-tiers-des-medicaments-qu-elle-consomme-la-relocalisation-est-un-chantier-a-plusieurs-milliards-d-euros-dont-les-resultats-ne-sont-visibles-qu-a-long-terme_AD-202612280246.html"
  ],
  "journal": [
   {
@@ -1937,6 +1945,62 @@
    "code": "2b",
    "nom": "actu-2026-12-28-7-2b",
    "url": "https://www.20minutes.fr/economie/4272097-20261225-peine-deballes-cadeaux-noel-revendent-deja-ligne?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-29",
+   "creneau": 0,
+   "code": "1c",
+   "nom": "actu-2026-12-29-0-1c",
+   "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-29",
+   "creneau": 1,
+   "code": "1a",
+   "nom": "actu-2026-12-29-1-1a",
+   "url": "https://www.franceinfo.fr/economie/pouvoir-achat/logement/logement-social-le-gouvernement-allege-les-sanctions-contre-les-communes-hors-des-quotas_8347628.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-29",
+   "creneau": 2,
+   "code": "5b",
+   "nom": "actu-2026-12-29-2-5b",
+   "url": "https://www.franceinfo.fr/sante/alimentation/on-reconnait-nos-poissons-a-l-il-nu-le-saumon-fume-francais-un-gage-de-qualite_8347604.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-29",
+   "creneau": 3,
+   "code": "2a",
+   "nom": "actu-2026-12-29-3-2a",
+   "url": "https://www.franceinfo.fr/sante/medicament/paracetamol-made-in-france-il-en-va-de-notre-souverainete-et-de-notre-autonomie-en-termes-sanitaires_8347043.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-29",
+   "creneau": 4,
+   "code": "4b",
+   "nom": "actu-2026-12-29-4-4b",
+   "url": "https://www.lefigaro.fr/secteur/high-tech/bercy-annonce-un-vol-de-donnees-apres-une-intrusion-sur-le-site-de-consultation-du-cadastre-20261228"
+  },
+  {
+   "jour": "2026-12-29",
+   "creneau": 5,
+   "code": "6b",
+   "nom": "actu-2026-12-29-5-6b",
+   "url": "https://www.franceinfo.fr/societe/si-on-ne-peut-donner-que-5-euros-la-tradition-des-etrennes-est-elle-en-train-de-se-perdre_8346068.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-29",
+   "creneau": 6,
+   "code": "7a",
+   "nom": "actu-2026-12-29-6-7a",
+   "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/un-an-apres-le-drame-de-crans-montana-les-moretti-restent-dans-le-deni_8347607.html#xtor=RSS-3-%5Bfaits-divers%5D"
+  },
+  {
+   "jour": "2026-12-29",
+   "creneau": 7,
+   "code": "2c",
+   "nom": "actu-2026-12-29-7-2c",
+   "url": "https://www.bfmtv.com/economie/entreprises/industries/la-france-produit-moins-d-un-tiers-des-medicaments-qu-elle-consomme-la-relocalisation-est-un-chantier-a-plusieurs-milliards-d-euros-dont-les-resultats-ne-sont-visibles-qu-a-long-terme_AD-202612280246.html"
   }
  ],
  "programmes": [
@@ -3313,6 +3377,27 @@
    "reseau": "youtube",
    "youtube": "c5LngXQUeoE",
    "heure": "2026-12-28T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-29",
+   "nom": "actu-2026-12-29-1-1a",
+   "reseau": "youtube",
+   "youtube": "nWrP5nzNS9A",
+   "heure": "2026-12-29T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-29",
+   "nom": "actu-2026-12-29-4-4b",
+   "reseau": "youtube",
+   "youtube": "CXWyvxoh5w8",
+   "heure": "2026-12-29T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-29",
+   "nom": "actu-2026-12-29-6-7a",
+   "reseau": "youtube",
+   "youtube": "Y_Hl_OhnQO0",
+   "heure": "2026-12-29T19:30:00+01:00"
   }
  ]
 }
