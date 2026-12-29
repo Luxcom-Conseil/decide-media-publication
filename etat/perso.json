@@ -3502,203 +3502,13 @@
       "formule": "Liste",
       "id": "20261229-2100",
       "legende": "3 erreurs que tu fais au travail sans comprendre ta foi.\n\nLe travail est un moyen noble d'assumer sa vie et d'exprimer sa foi. Cependant, il faut distinguer celui qui refuse l'effort de celui qui traverse une période difficile sans emploi.\n\nFais ta part avec sérieux au quotidien. Tends la main à ceux qui cherchent un travail au lieu de les critiquer.\n\nEt toi, comment vis-tu ta foi au travail ?\n\n#travail #foi #motivation #viechretienne #entrepreneuriat",
+      "media_id": "18119061743162207",
+      "publie_le": "2026-12-29T20:02:30+00:00",
       "quand": "2026-12-29T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Liste",
-            "texte": "3 erreurs que tu fais au travail sans comprendre ta foi."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Tu risques de ruiner ton témoignage au travail sans le savoir."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que le travail est une punition ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "travail",
-          "foi",
-          "motivation",
-          "viechretienne",
-          "entrepreneuriat"
-        ],
-        "legende": "3 erreurs que tu fais au travail sans comprendre ta foi.\n\nLe travail est un moyen noble d'assumer sa vie et d'exprimer sa foi. Cependant, il faut distinguer celui qui refuse l'effort de celui qui traverse une période difficile sans emploi.\n\nFais ta part avec sérieux au quotidien. Tends la main à ceux qui cherchent un travail au lieu de les critiquer.\n\nEt toi, comment vis-tu ta foi au travail ?",
-        "question": "Et toi, comment vis-tu ta foi au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici 3 erreurs que tu fais au travail sans comprendre ta foi.",
-            "ecran": "3 *erreurs* au travail",
-            "emoji": "😱",
-            "recherche": "stressed man office worker",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et la troisième piège énormément de chrétiens au quotidien.",
-            "ecran": "La *troisième* change tout",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La foi ne nous dispense pas de travailler, elle donne de la valeur à nos efforts.",
-            "ecran": "Le travail est *digne*",
-            "emoji": "💼",
-            "recherche": "man working laptop office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Attendre que les autres fassent ton boulot à ta place.",
-            "ecran": "Erreur *un*",
-            "emoji": "⏰",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au bureau ou sur un chantier, refuser d'agir par paresse pose problème.",
-            "ecran": "Refuser d'*agir*",
-            "emoji": "🛑",
-            "recherche": "lazy worker looking phone",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Juger sévèrement ceux qui galèrent à trouver un emploi.",
-            "ecran": "Erreur *deux*",
-            "emoji": "🗣️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pointer du doigt au lieu de tendre la main détruit la solidarité.",
-            "ecran": "Manquer de *compassion*",
-            "emoji": "🤝",
-            "recherche": "people discussing meeting corporate",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Compter sur l'aide des collègues en croisant les bras.",
-            "ecran": "Erreur *trois*",
-            "emoji": "📉",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si quelqu'un ne veut pas travailler, qu'il ne mange pas non plus.",
-            "ecran": "2 Thessaloniciens 3.10",
-            "emoji": "📖",
-            "recherche": "open bible table",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce verset vise ceux qui refusent d'agir, pas ceux qui subissent le chômage.",
-            "ecran": "Une nuance *essentielle*",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Refus",
-            "b": "Recherche",
-            "dit": "Il y a une grande différence entre refuser l'effort et chercher sans trouver.",
-            "ecran": "Refuser vs Ne pas *pouvoir*",
-            "emoji": "⚖️",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Alors concrètement, comment bien appliquer ce principe ?",
-            "ecran": "Astuce : Fais ta part | Aide ceux qui cherchent | Ne juge pas",
-            "emoji": "✅",
-            "recherche": "teamwork helping hand office",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Donne ton maximum dans ton activité avec honnêteté et rigueur.",
-            "ecran": "Fais ta *part*",
-            "emoji": "🚀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et aide activement ceux qui cherchent du travail plutôt que de les juger.",
-            "ecran": "Soutiens la *recherche*",
-            "emoji": "🤍",
-            "recherche": "friends supporting each other",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Fais ta part et aide les autres.",
-            "ecran": "Fais ta part et *aide* les autres.",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Travailler pour vivre dignement"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "bible_travailler",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dhi402cqgOh/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-23/20261229-2100.mp4"
     },
     {
@@ -9038,6 +8848,13 @@
       "media_id": "17934883791432950",
       "sujet": "autorite",
       "url": "https://www.instagram.com/reel/DhinnuSsAHl/"
+    },
+    {
+      "angle": "",
+      "jour": "2026-12-29",
+      "media_id": "18119061743162207",
+      "sujet": "bible_travailler",
+      "url": "https://www.instagram.com/reel/Dhi402cqgOh/"
     }
   ]
 }
