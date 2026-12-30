@@ -257,7 +257,15 @@
   "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/sebastien-lecornu-souhaite-que-la-question-du-logement-soit-au-c-ur-de-la-campagne-presidentielle_8349005.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.franceinfo.fr/economie/entreprises/apres-la-fermeture-definitive-du-bhv-son-president-sera-juge-en-2027-pour-travail-dissimule_8348888.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-les-donnees-personnelles-des-abonnes-de-canal-compromises-apres-un-incident-de-securite-visant-un-prestataire-de-la-chaine-20261229",
-  "https://www.franceinfo.fr/economie/transports/sncf/les-prix-des-tgv-inoui-vont-augmenter-de-1-5-en-2027-aucune-augmentation-pour-les-ouigo_8348726.html#xtor=RSS-3-%5Beconomie%5D"
+  "https://www.franceinfo.fr/economie/transports/sncf/les-prix-des-tgv-inoui-vont-augmenter-de-1-5-en-2027-aucune-augmentation-pour-les-ouigo_8348726.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/environnement/energie/quand-on-est-un-particulier-on-n-est-jamais-engage-aupres-de-son-fournisseur-d-energie-des-solutions-face-aux-hausses-des-prix-du-gaz_8350001.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/replay-radio/histoire-du-jour/la-coree-du-nord-accusee-d-avoir-vole-sept-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_8319867.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/budget/budget-2027-11-recours-vont-etre-examines-par-le-conseil-constitutionnel-ce-30-decembre_8349665.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/apres-la-cyberattaque-du-cadastre-35-millions-de-proprietaires-potentiellement-pirates-selon-un-site-specialise_8349053.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D",
+  "https://www.20minutes.fr/economie/4272813-20261230-rte-payer-jusqu-140-fois-prix-megawatteure-decembre-assurer-approvisionnement-france?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/economie/entreprises/affaire-des-actions-hermes-lvmh-annonce-la-fin-des-procedures-judiciaires-avec-l-heritier-nicolas-puech_8350427.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/culture/mode/je-suis-alle-trop-loin-luca-de-meo-le-directeur-general-du-groupe-de-luxe-kering-presente-ses-excuses-dans-une-video_8350115.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/societe/education/ca-restera-complique-pour-certaines-personnes-qui-sont-juste-au-seuil-80-000-etudiants-pourraient-perdre-leur-apl_8349989.html#xtor=RSS-3-%5Beconomie%5D"
  ],
  "journal": [
   {
@@ -2065,6 +2073,62 @@
    "code": "2a",
    "nom": "actu-2026-12-30-7-2a",
    "url": "https://www.franceinfo.fr/economie/transports/sncf/les-prix-des-tgv-inoui-vont-augmenter-de-1-5-en-2027-aucune-augmentation-pour-les-ouigo_8348726.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-31",
+   "creneau": 0,
+   "code": "1a",
+   "nom": "actu-2026-12-31-0-1a",
+   "url": "https://www.franceinfo.fr/environnement/energie/quand-on-est-un-particulier-on-n-est-jamais-engage-aupres-de-son-fournisseur-d-energie-des-solutions-face-aux-hausses-des-prix-du-gaz_8350001.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-31",
+   "creneau": 1,
+   "code": "1b",
+   "nom": "actu-2026-12-31-1-1b",
+   "url": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/la-coree-du-nord-accusee-d-avoir-vole-sept-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_8319867.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-31",
+   "creneau": 2,
+   "code": "2c",
+   "nom": "actu-2026-12-31-2-2c",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-11-recours-vont-etre-examines-par-le-conseil-constitutionnel-ce-30-decembre_8349665.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-31",
+   "creneau": 3,
+   "code": "4a",
+   "nom": "actu-2026-12-31-3-4a",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/apres-la-cyberattaque-du-cadastre-35-millions-de-proprietaires-potentiellement-pirates-selon-un-site-specialise_8349053.html#xtor=RSS-3-%5Binternet%2Fsecurite-sur-internet%5D"
+  },
+  {
+   "jour": "2026-12-31",
+   "creneau": 4,
+   "code": "6a",
+   "nom": "actu-2026-12-31-4-6a",
+   "url": "https://www.20minutes.fr/economie/4272813-20261230-rte-payer-jusqu-140-fois-prix-megawatteure-decembre-assurer-approvisionnement-france?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2026-12-31",
+   "creneau": 5,
+   "code": "1a",
+   "nom": "actu-2026-12-31-5-1a",
+   "url": "https://www.franceinfo.fr/economie/entreprises/affaire-des-actions-hermes-lvmh-annonce-la-fin-des-procedures-judiciaires-avec-l-heritier-nicolas-puech_8350427.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-31",
+   "creneau": 6,
+   "code": "7b",
+   "nom": "actu-2026-12-31-6-7b",
+   "url": "https://www.franceinfo.fr/culture/mode/je-suis-alle-trop-loin-luca-de-meo-le-directeur-general-du-groupe-de-luxe-kering-presente-ses-excuses-dans-une-video_8350115.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2026-12-31",
+   "creneau": 7,
+   "code": "2b",
+   "nom": "actu-2026-12-31-7-2b",
+   "url": "https://www.franceinfo.fr/societe/education/ca-restera-complique-pour-certaines-personnes-qui-sont-juste-au-seuil-80-000-etudiants-pourraient-perdre-leur-apl_8349989.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ],
  "programmes": [
@@ -3468,14 +3532,16 @@
    "nom": "actu-2026-12-30-0-1b",
    "reseau": "tiktok",
    "buffer": "6b34347e83506ddaddf60ac5",
-   "heure": "2026-12-30T07:30:00+01:00"
+   "heure": "2026-12-30T07:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-30",
    "nom": "actu-2026-12-30-1-1c",
    "reseau": "tiktok",
    "buffer": "6b3434818c7ad6599ffb43d0",
-   "heure": "2026-12-30T09:00:00+01:00"
+   "heure": "2026-12-30T09:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-30",
@@ -3489,21 +3555,24 @@
    "nom": "actu-2026-12-30-2-6c",
    "reseau": "tiktok",
    "buffer": "6b34348783506ddaddf6126f",
-   "heure": "2026-12-30T10:30:00+01:00"
+   "heure": "2026-12-30T10:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-30",
    "nom": "actu-2026-12-30-3-5a",
    "reseau": "tiktok",
    "buffer": "6b34348a131484acae33fe29",
-   "heure": "2026-12-30T14:00:00+01:00"
+   "heure": "2026-12-30T14:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-30",
    "nom": "actu-2026-12-30-4-2b",
    "reseau": "tiktok",
    "buffer": "6b34348df825697b2277fa7b",
-   "heure": "2026-12-30T16:30:00+01:00"
+   "heure": "2026-12-30T16:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-30",
@@ -3517,14 +3586,16 @@
    "nom": "actu-2026-12-30-5-3b",
    "reseau": "tiktok",
    "buffer": "6b343493929979eff779ab83",
-   "heure": "2026-12-30T18:00:00+01:00"
+   "heure": "2026-12-30T18:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-30",
    "nom": "actu-2026-12-30-6-4c",
    "reseau": "tiktok",
    "buffer": "6b34349583506ddaddf61d66",
-   "heure": "2026-12-30T19:30:00+01:00"
+   "heure": "2026-12-30T19:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-30",
@@ -3538,7 +3609,85 @@
    "nom": "actu-2026-12-30-7-2a",
    "reseau": "tiktok",
    "buffer": "6b34349b2a68e87cc68e619c",
-   "heure": "2026-12-30T22:00:00+01:00"
+   "heure": "2026-12-30T22:00:00+01:00",
+   "envoye": true
+  },
+  {
+   "jour": "2026-12-31",
+   "nom": "actu-2026-12-31-0-1a",
+   "reseau": "tiktok",
+   "buffer": "6b358019efeef029ca490a32",
+   "heure": "2026-12-31T07:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-31",
+   "nom": "actu-2026-12-31-1-1b",
+   "reseau": "tiktok",
+   "buffer": "6b35801c1ce30ac4b723e010",
+   "heure": "2026-12-31T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-31",
+   "nom": "actu-2026-12-31-1-1b",
+   "reseau": "youtube",
+   "youtube": "CaJpWeOd69w",
+   "heure": "2026-12-31T09:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-31",
+   "nom": "actu-2026-12-31-2-2c",
+   "reseau": "tiktok",
+   "buffer": "6b358022066df54c82bcbed4",
+   "heure": "2026-12-31T10:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-31",
+   "nom": "actu-2026-12-31-3-4a",
+   "reseau": "tiktok",
+   "buffer": "6b3580252d966fc1e3d9fd04",
+   "heure": "2026-12-31T14:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-31",
+   "nom": "actu-2026-12-31-4-6a",
+   "reseau": "tiktok",
+   "buffer": "6b358028066df54c82bcc026",
+   "heure": "2026-12-31T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-31",
+   "nom": "actu-2026-12-31-4-6a",
+   "reseau": "youtube",
+   "youtube": "DgqVkc17XcA",
+   "heure": "2026-12-31T16:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-31",
+   "nom": "actu-2026-12-31-5-1a",
+   "reseau": "tiktok",
+   "buffer": "6b35802e2d966fc1e3d9ff98",
+   "heure": "2026-12-31T18:00:00+01:00"
+  },
+  {
+   "jour": "2026-12-31",
+   "nom": "actu-2026-12-31-6-7b",
+   "reseau": "tiktok",
+   "buffer": "6b358031efeef029ca491655",
+   "heure": "2026-12-31T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-31",
+   "nom": "actu-2026-12-31-6-7b",
+   "reseau": "youtube",
+   "youtube": "fKCyKAncI40",
+   "heure": "2026-12-31T19:30:00+01:00"
+  },
+  {
+   "jour": "2026-12-31",
+   "nom": "actu-2026-12-31-7-2b",
+   "reseau": "tiktok",
+   "buffer": "6b358038bb0f54f22d88ef38",
+   "heure": "2026-12-31T22:00:00+01:00"
   }
  ]
 }
