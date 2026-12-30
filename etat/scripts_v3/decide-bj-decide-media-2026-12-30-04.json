@@ -1,0 +1,233 @@
+{
+  "accroches": [
+    "Hadj 2027 : les inscriptions ouvrent le 4 janvier au Bénin.",
+    "Hadj 2027 : les inscriptions ouvrent le 4 janvier au Bénin.",
+    "Hadj 2027 : les inscriptions ouvrent le 4 janvier au Bénin."
+  ],
+  "titre": "Hadj 2027 : inscriptions le 4 janvier",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Hadj 2027 : les inscriptions ouvrent le 4 janvier au Bénin.",
+      "dit": "Hadj 2027 : les inscriptions ouvrent le 4 janvier au Bénin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "27 janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Fin des inscriptions le *27 janvier*",
+      "dit": "Elles se terminent le 27 janvier 2027, sur la plateforme ehadj.aglo.bj."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le quota fixé à *2 300* pèlerins",
+      "dit": "Le quota national reste fixé à 2 300 pèlerins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "3 600 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Tarif maintenu à *3 600 000* FCFA",
+      "dit": "Les frais de la catégorie standard restent à 3 600 000 FCFA, comme en 2025 et en 2026 : seule cette catégorie est citée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Frais maintenus malgré les *charges*",
+      "dit": "Le gouvernement dit les avoir maintenus malgré la hausse des charges d'organisation."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Annonce faite à *Cotonou*",
+      "dit": "Annonce faite le 28 décembre à Cotonou, sous la présidence de la ministre des Affaires étrangères, Corinne Amori Brunet."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Cautions jusqu'au *31 décembre*",
+      "dit": "Premier délai : le dépôt des cautions bancaires, jusqu'au 31 décembre 2026, selon gouv.bj."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ouverture des *inscriptions*",
+      "dit": "Ensuite, à partir du 4 janvier 2027 : inscriptions, paiements et visites médicales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "27 janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Saisie des *passeports*",
+      "dit": "Le 27 janvier 2027 : date limite pour insérer les passeports sur la plateforme saoudienne."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "mai 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vols prévus en *mai 2027*",
+      "dit": "Des vols spéciaux sont prévus du 1er au 8 mai 2027, retour programmé du 22 au 29 mai, selon Banouto."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Logement et *repas* inclus",
+      "dit": "Hébergement annoncé : quatre lits au plus par chambre, trois repas par jour, deux valises, un trolley et une pochette."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*2 745* candidats pour 2 300 places",
+      "dit": "Banouto cite 2 745 pèlerins potentiels, plus que les 2 300 places : aucun texte lu ne dit comment choisir."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 janvier",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Viser la date du *4 janvier*",
+      "dit": "Notre position : un prix gelé, c'est bien pour les familles, mais c'est la date du 4 janvier qu'il faut avoir en tête."
+    }
+  ]
+}

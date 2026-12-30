@@ -1,0 +1,199 @@
+{
+  "accroches": [
+    "Vendredi 1er janvier 2027 : férié, chômé et payé.",
+    "Vendredi 1er janvier 2027 : férié, chômé et payé.",
+    "Vendredi 1er janvier 2027 : férié, chômé et payé."
+  ],
+  "titre": "Nouvel An : le vendredi est férié",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Vendredi 1er janvier 2027 : férié, chômé et payé.",
+      "dit": "Vendredi 1er janvier 2027 : férié, chômé et payé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "29 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *communiqué* du gouvernement",
+      "dit": "Le gouvernement le rappelle dans un communiqué rendu public le mardi 29 décembre 2026, selon Banouto."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Férié, chômé et *payé*",
+      "dit": "Férié, c'est une fête légale. Chômé, on ne travaille pas. Payé, ton salaire de la journée est versé quand même."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'annonce du *ministre*",
+      "dit": "Banouto attribue l'annonce à Rodrigue Chaou, ministre chargé du budget et de la fonction publique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Loi 90-019",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *loi* de 1990",
+      "dit": "Il s'appuie sur la loi n° 90-019 du 27 juillet 1990 fixant les fêtes légales en République du Bénin."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Bénin",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Sur tout le *territoire*",
+      "dit": "Le texte vaut sur l'ensemble du territoire national, pas seulement à Cotonou : férié, chômé et payé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prendre leurs *dispositions*",
+      "dit": "Il invite aussi l'ensemble des citoyens et des employeurs à prendre leurs dispositions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Et dans le *privé* ?",
+      "dit": "Mais ni Banouto ni 24 Heures au Bénin ne précisent expressément si le secteur privé est tenu de payer ce jour."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "3 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *week-end* de trois jours",
+      "dit": "Le 1er janvier tombe un vendredi : trois jours de repos de suite pour ceux qui ne travaillent ni le samedi ni le dimanche."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une bonne *nouvelle*",
+      "dit": "Un jour payé, c'est de l'argent dans la poche : une bonne nouvelle pour le porte-monnaie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Qui *paie* le jour ?",
+      "dit": "Reste un point à clarifier : dans le privé, les textes lus ne disent pas qui paie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "S'accorder *avant* vendredi",
+      "dit": "Notre position : salariés et employeurs ont intérêt à se mettre d'accord noir sur blanc avant vendredi."
+    }
+  ]
+}

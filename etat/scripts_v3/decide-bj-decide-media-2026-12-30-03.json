@@ -1,0 +1,141 @@
+{
+  "accroches": [
+    "Budget 2027 : quatre chantiers ouverts pour l'État.",
+    "Budget 2027 : quatre chantiers ouverts pour l'État.",
+    "Budget 2027 : quatre chantiers ouverts pour l'État."
+  ],
+  "titre": "Budget 2027 : quatre chantiers ouverts",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Budget 2027 : quatre chantiers ouverts pour l'État.",
+      "dit": "Budget 2027 : quatre chantiers ouverts pour l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "23 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réunion le *23 décembre* à Cotonou.",
+      "dit": "Les ordonnateurs et responsables de programmes se sont réunis le 23 décembre à Cotonou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er janvier 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Application dès le *1er janvier 2027*.",
+      "dit": "Objectif : gérer le premier budget du septennat, qui s'applique dès le 1er janvier 2027, selon La Nation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Présidé par Rodrigue *Chaou*.",
+      "dit": "La rencontre était présidée par Rodrigue Chaou, ministre délégué chargé du Budget et de la Fonction publique."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*Quatre* axes de travail fixés.",
+      "dit": "Quatre axes de travail : exécution sécurisée, obligations fiscales, douanières et domaniales, numérisation, bilan des réformes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Plateformes *Semo* et Semo+.",
+      "dit": "Côté numérique : les plateformes Semo et Semo+, la signature électronique et les paiements numériques."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Transfert vers les *collectivités*.",
+      "dit": "Pour les agents publics, La Nation cite le transfert de certains corps de l'État, notamment santé et éducation, aux collectivités locales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Refonte de la *gestion* des carrières.",
+      "dit": "Elle cite aussi une refonte de la gestion des carrières, du recrutement à la retraite."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Changement pour le *carburant*.",
+      "dit": "La procédure d'approvisionnement en carburant des agents publics change aussi, toujours selon La Nation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Éviter toute *rupture* de service.",
+      "dit": "Rodrigue Chaou veut éviter « toute rupture de service ou tout désordre pour les agents concernés »."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Aucun *montant* ni calendrier.",
+      "dit": "Mais La Nation ne donne aucun montant du budget 2027, ni calendrier pour le transfert."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les dates restent à *publier*.",
+      "dit": "Notre position : un budget se juge à ce qu'il paie et à qui, et ici les montants et les dates restent à publier."
+    }
+  ]
+}

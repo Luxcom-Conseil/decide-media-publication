@@ -1,0 +1,196 @@
+{
+  "accroches": [
+    "Excédent de 199,2 milliards, mais un déficit courant qui grossit.",
+    "Excédent de 199,2 milliards, mais un déficit courant qui grossit.",
+    "Excédent de 199,2 milliards, mais un déficit courant qui grossit."
+  ],
+  "titre": "Excédent global, déficit courant creusé",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Excédent de 199,2 milliards, mais un déficit courant qui grossit.",
+      "dit": "Excédent de 199,2 milliards, mais un déficit courant qui grossit."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Solde global : *+199,2 milliards* CFA.",
+      "dit": "En 2025, le solde global des comptes extérieurs du Bénin est excédentaire de 199,2 milliards de francs CFA."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BCEAO",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "En 2024 : *-245,7 milliards*.",
+      "dit": "En 2024, il était déficitaire de 245,7 milliards, selon La Nation, à propos d'une journée de diffusion de la BCEAO."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Déficit courant : *721,2 milliards*.",
+      "dit": "Mais le déficit du compte courant s'est creusé : de 557 milliards en 2024 à 721,2 milliards en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "De 3,6 % à *4,3 %* du PIB.",
+      "dit": "Rapporté à la richesse produite, il passe de 3,6 % à 4,3 % du produit intérieur brut."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "157 800 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Migrants : *157,8 milliards* envoyés.",
+      "dit": "Les travailleurs migrants ont envoyé 157,8 milliards en valeur nette, contre 147,3 milliards en 2024."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "820 400 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ressources nettes : *820,4 milliards*.",
+      "dit": "En face, les entrées nettes de ressources financières atteignent 820,4 milliards, contre 220 milliards en 2024."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Investissements : *256,1 milliards*.",
+      "dit": "Les investissements directs étrangers passent de 232 à 256,1 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "7 223 400 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Passif net : *7 223,4 milliards*.",
+      "dit": "Dans le même temps, le passif financier net monte de 9,1 %, à 7 223,4 milliards."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ce que le pays *doit*.",
+      "dit": "Autrement dit : ce que le pays doit au reste du monde dépasse ce qu'il y détient."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 164 200 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*+164,2 milliards* de déficit.",
+      "dit": "Le déficit courant a grossi de 164,2 milliards en un an : c'est un calcul à partir des deux chiffres."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un excédent lié aux *entrées*.",
+      "dit": "Notre position : l'excédent est une bonne nouvelle, mais il repose sur des entrées d'argent."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cotonou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le déficit courant *reste*.",
+      "dit": "Si ces entrées ralentissent, c'est le déficit courant qui reste : voilà le point à surveiller."
+    }
+  ]
+}
