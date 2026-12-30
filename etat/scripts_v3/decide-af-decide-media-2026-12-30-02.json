@@ -1,0 +1,223 @@
+{
+  "accroches": [
+    "BRM : l'Assemblée sénégalaise refuse de vendre la part de l'État.",
+    "BRM : l'Assemblée sénégalaise refuse de vendre la part de l'État.",
+    "BRM : l'Assemblée sénégalaise refuse de vendre la part de l'État."
+  ],
+  "titre": "BRM : l'Assemblée refuse de vendre",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Assemblée nationale du Sénégal",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "BRM : l'Assemblée sénégalaise refuse de vendre la part de l'État.",
+      "dit": "BRM : l'Assemblée sénégalaise refuse de vendre la part de l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Projet de loi *rejeté*",
+      "dit": "Lundi 28 décembre, les députés rejettent le projet de loi qui autorisait la cession de la participation de l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "124 voix *pour* le rejet",
+      "dit": "La question préalable est adoptée par 124 voix pour, 4 contre, sur 128 votants."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Initiative du *Pastef*",
+      "dit": "C'est Amadou Ba, député du Pastef, le parti au pouvoir, qui l'avait présentée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *évaluation* indépendante",
+      "dit": "Son argument : l'absence d'évaluation indépendante de la valeur des actions de la banque, dit-il."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "12 octobre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plainte du *12 octobre*",
+      "dit": "Il rappelle aussi une plainte d'actionnaires du 12 octobre et demande une commission d'enquête."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ministère des Finances du Sénégal",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Le ministre *regrette* le vote",
+      "dit": "Le ministre des Finances, Cheikh Diba, regrette ce vote et dit avoir transmis les éléments demandés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "224 700 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Déficit de *224,7 milliards*",
+      "dit": "Selon lui, la BRM affiche un déficit de 224,7 milliards de FCFA, dont l'État pourrait supporter les conséquences."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Risque de *liquidation*",
+      "dit": "Et en cas de liquidation, l'État pourrait devoir supporter « des centaines de milliards de francs CFA »."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Rapport *en cours*",
+      "dit": "Le rapport d'évaluation, lui, était « en cours de finalisation », rappelle le ministre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun *document* selon le député",
+      "dit": "Défendant la question préalable, Amadou Ba affirme : « Nous n'avons aucun document qui accompagne cette délibération »."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prix de cession *inconnu*",
+      "dit": "Aucun prix de cession n'apparaît dans le compte rendu de l'APS."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Code des impôts *renvoyé*",
+      "dit": "Le même jour, le gouvernement avait déjà fait renvoyer le Code des impôts en commission."
+    }
+  ]
+}

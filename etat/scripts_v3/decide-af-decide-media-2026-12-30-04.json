@@ -1,0 +1,219 @@
+{
+  "accroches": [
+    "Égypte : le brut importé coûte 3,18 milliards de dollars.",
+    "Égypte : le brut importé coûte 3,18 milliards de dollars.",
+    "Égypte : le brut importé coûte 3,18 milliards de dollars."
+  ],
+  "titre": "Égypte : la facture du brut explose",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Égypte : le brut importé coûte 3,18 milliards de dollars.",
+      "dit": "Égypte : le brut importé coûte 3,18 milliards de dollars."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Central Bank of Egypt",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Une facture de *1 960 milliards* FCFA",
+      "dit": "C'est la facture de l'exercice clos en juin 2026, soit environ 1 960 milliards FCFA, d'après la banque centrale."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un an plus *tôt* : 1,29 milliard",
+      "dit": "Un an plus tôt, elle était de 1,29 milliard de dollars, soit environ 794 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "x 2,5",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Facture *multipliée* par 2,5",
+      "dit": "La facture a été multipliée par près de 2,5 en un an."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er semestre 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "95 *opérations* de fracturation prévues",
+      "dit": "Le ministère du Pétrole prévoit 95 opérations de fracturation au premier semestre 2027, dont 82 sur des puits de brut."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "14 *sociétés* productrices mobilisées",
+      "dit": "Elles se feront sur des champs exploités par 14 sociétés productrices."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "530 000 barils/jour",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Production : *530 000* barils par jour",
+      "dit": "La production actuelle : 530 000 barils par jour, de juillet à septembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "550000",
+        "apres": "700000",
+        "montant": null,
+        "a": "2027",
+        "b": "2030",
+        "texte": "barils/jour",
+        "personnage": null,
+        "expression": null,
+        "geste": null,
+        "echelle": true
+      },
+      "fond": null,
+      "ecran": "Viser *700 000* barils d'ici 2030",
+      "dit": "L'objectif de l'Égypte : 550 000 pendant l'exercice 2026-2027, puis 700 000 d'ici juin 2030."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 170 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Il faut *170 000* barils de plus",
+      "dit": "Soit 20 000 barils de plus pour 550 000, et 170 000 de plus pour 700 000."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Seul *résultat* cité : + 10 000 barils",
+      "dit": "Le seul résultat chiffré cité : chez Bapetco, 40 opérations ont ajouté plus de 10 000 barils par jour, dit son président."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un chiffre *non* vérifié",
+      "dit": "Mais c'est le chiffre d'une seule société, donné par son président, et que le texte rapporte sans le vérifier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Rendement *inconnu* pour 2027",
+      "dit": "Aucune source lue ne dit ce que les 95 opérations de 2027 doivent rapporter."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Chaque baril se *paie* en dollars",
+      "dit": "Chaque baril acheté à l'étranger se paie en dollars. La preuve viendra de la production."
+    }
+  ]
+}
