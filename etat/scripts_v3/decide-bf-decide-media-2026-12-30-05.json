@@ -1,0 +1,220 @@
+{
+  "accroches": [
+    "AES : la banque confédérale n'a pas de date.",
+    "AES : la banque confédérale n'a pas de date.",
+    "AES : la banque confédérale n'a pas de date."
+  ],
+  "titre": "AES : une banque confédérale, sans date",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "AES : la banque confédérale n'a pas de date.",
+      "dit": "AES : la banque confédérale n'a pas de date."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "23 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le 23 décembre à *Ouagadougou*.",
+      "dit": "Le 23 décembre, à Ouagadougou, s'est tenue la 3e session du Collège des chefs d'État de la Confédération AES."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Bilan et orientations selon la *Présidence*.",
+      "dit": "Selon la Présidence du Faso : bilan de la feuille de route de l'An II, et nouvelles orientations de l'An III."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Avancées vers la *Banque* confédérale.",
+      "dit": "Côté économie, le bilan de l'An II cite les avancées vers la Banque confédérale pour l'investissement et le développement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *opérationnalisation* sans plus de détail.",
+      "dit": "Il parle de son opérationnalisation, sans plus de détail sur ce que cela veut dire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Burkina Faso",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Libre circulation des *personnes* et biens.",
+      "dit": "Les orientations de l'An III comprennent la libre circulation des personnes et des biens."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des projets au *bénéfice* des peuples.",
+      "dit": "Le texte conclut sur des projets structurants, au bénéfice direct des Peuples sahéliens."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Ouaga 2000",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Séance au Palais des *sports*.",
+      "dit": "La séance s'est tenue au Palais des sports de Ouaga 2000."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une orientation n'est pas une *mesure*.",
+      "dit": "Mais une orientation n'est pas une mesure."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Pas de date ni de *capital*.",
+      "dit": "Le texte ne donne ni date de lancement pour la banque, ni montant de son capital."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "An III",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pas de calendrier pour la *circulation*.",
+      "dit": "Pour la libre circulation, pas de calendrier précis non plus : c'est une orientation de l'An III."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le *détail* qui compte vraiment.",
+      "dit": "Pour un commerçant ou un transporteur, c'est le détail qui compte : combien, à partir de quand, pour qui."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Personne ne sait ce qui *change*.",
+      "dit": "Tant que ces précisions manquent, personne ne sait ce que la banque ou la libre circulation changent au quotidien."
+    }
+  ]
+}

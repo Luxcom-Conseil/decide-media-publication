@@ -1,0 +1,243 @@
+{
+  "accroches": [
+    "Douanes : l'objectif annuel de recettes est atteint.",
+    "Douanes : l'objectif annuel de recettes est atteint.",
+    "Douanes : l'objectif annuel de recettes est atteint."
+  ],
+  "titre": "Douanes : objectif de recettes atteint",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Douanes : l'objectif annuel de recettes est atteint.",
+      "dit": "Douanes : l'objectif annuel de recettes est atteint."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "9 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Objectif *dépassé* avant fin 2026",
+      "dit": "L'administration des douanes l'a atteint dès le 9 décembre 2026, soit avant la fin de l'année, selon LeFaso.net."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 407,6 milliards",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un objectif révisé à *1 407,6 milliards*",
+      "dit": "L'objectif avait été révisé à 1 407,6 milliards de francs CFA."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Annonce à la *conférence* des cadres",
+      "dit": "L'information vient de la première Conférence annuelle des cadres de l'administration des douanes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Ouagadougou",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réunion du *28 au 29 décembre*",
+      "dit": "Elle se tient du 28 au 29 décembre 2026 à Ouagadougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Présidé par le *ministère* de l'économie",
+      "dit": "La cérémonie d'ouverture a été présidée par Vieux Abdoul Rachid Soulama, secrétaire général du ministère de l'économie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Direction *générale* des douanes",
+      "dit": "Le directeur général des douanes est le Dr Yves Kafando."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "artisan",
+        "expression": "pensive",
+        "geste": "tient_document"
+      },
+      "fond": null,
+      "ecran": "Contrôles sans *contraintes* injustifiées",
+      "dit": "Il a demandé des contrôles plus pertinents, sans contraintes injustifiées pour les opérateurs respectueux de la réglementation."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Montant réel *inconnu* à ce jour",
+      "dit": "Mais où sont les chiffres ? On ne connaît pas le montant réellement encaissé à ce jour."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Objectif *initial* non précisé",
+      "dit": "On ne connaît pas non plus l'objectif initial, celui d'avant sa révision, ni dans quel sens il a été revu."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun chiffre sur les *délais*",
+      "dit": "Et aucune mesure précise n'est donnée sur les délais de dédouanement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ce que *l'État* a encaissé",
+      "dit": "Notre lecture : un objectif atteint dit ce que l'État a encaissé, pas ce que les opérateurs ont vécu à la frontière."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": "commercante",
+        "expression": "inquiete",
+        "geste": "reflechit"
+      },
+      "fond": null,
+      "ecran": "Le *délai* de dédouanement compte",
+      "dit": "Pour un importateur ou un transporteur, c'est le délai de dédouanement qui compte, pas seulement le total."
+    }
+  ]
+}

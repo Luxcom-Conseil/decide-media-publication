@@ -1,0 +1,230 @@
+{
+  "accroches": [
+    "Récolte 2026 : 18,6 % de céréales en moins.",
+    "Récolte 2026 : 18,6 % de céréales en moins.",
+    "Récolte 2026 : 18,6 % de céréales en moins."
+  ],
+  "titre": "Récolte 2026 : recul de 18,6 %",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Burkina Faso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Récolte 2026 : 18,6 % de céréales en moins.",
+      "dit": "Récolte 2026 : 18,6 % de céréales en moins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5 815 127",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*17*",
+      "dit": "Le bilan du Conseil des ministres du 17 décembre estime la production totale à 5 815 127 tonnes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'an dernier, c'était *7 142 484* tonnes.",
+      "dit": "L'an dernier, 2025-2026, c'était 7 142 484 tonnes. Le calcul donne 18,6 % de moins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "21 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*21 jours*",
+      "dit": "Le bilan relève un déficit de pluie dû à El Niño, avec des poches de sécheresse de 21 jours dans certaines localités."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*3,1 %*",
+      "dit": "Mais regarde l'autre chiffre : la production reste en hausse de 3,1 % sur la moyenne des cinq dernières années."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Bas face à l'an *dernier*.",
+      "dit": "Donc bas face à l'an dernier, mais au-dessus de la moyenne sur cinq ans."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "2 215 899",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le maïs pèse *2 215 899* tonnes.",
+      "dit": "Le maïs pèse 2 215 899 tonnes, le sorgho blanc 1 459 829, le mil 920 562, le riz 798 222."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5 786 610",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les cinq céréales font *5 786 610* tonnes.",
+      "dit": "D'après notre addition, les cinq céréales font 5 786 610 tonnes, pas 5 815 127."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "28 517",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Il manque *28 517* tonnes sans explication.",
+      "dit": "Il manque 28 517 tonnes, et le compte rendu n'explique pas cet écart."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "31 000 ha",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*31 000 hectares*",
+      "dit": "Pour la campagne sèche : plus de 31 000 hectares supplémentaires et 50 000 hectares d'aménagement « commando »."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 400",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*1 400* tracteurs mis à disposition.",
+      "dit": "Le gouvernement cite aussi 1 400 tracteurs et 1 102 motoculteurs mis à la disposition des producteurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Pas de prix",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "",
+      "dit": "Calendrier, coût, effet sur le prix du mil et du maïs : le compte rendu ne donne rien de tout ça."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "C'est ce *prix* que tu verras au marché.",
+      "dit": "Et c'est ce prix-là que tu verras au marché, bien plus que les tonnes."
+    }
+  ]
+}

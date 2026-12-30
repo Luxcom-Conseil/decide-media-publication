@@ -1,0 +1,220 @@
+{
+  "accroches": [
+    "Donsin : une centrale solaire de 27 MWc mise en service.",
+    "Donsin : une centrale solaire de 27 MWc mise en service.",
+    "Donsin : une centrale solaire de 27 MWc mise en service."
+  ],
+  "titre": "Donsin : le solaire entre en service",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Burkina Faso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Donsin : une centrale solaire de 27 MWc mise en service.",
+      "dit": "Donsin : une centrale solaire de 27 MWc mise en service."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "28 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Mise en service le *28 décembre* 2026.",
+      "dit": "Mise en service officielle le lundi 28 décembre 2026, avec un système de stockage, annonce le ministère de l'Énergie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "29 933 697 500",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un coût de *29 933 697 500* FCFA.",
+      "dit": "La centrale compte 38 360 modules et a coûté 29 933 697 500 FCFA hors taxes, selon la même source."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une ligne de *32* pylônes et 8 km.",
+      "dit": "La ligne Kossodo – Donsin – Ziniaré compte 32 pylônes et environ 8 km, d'après le texte."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "13 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réalisée en *13* mois.",
+      "dit": "La centrale a été réalisée en 13 mois, pour un délai contractuel de 15 mois."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": "baisse",
+        "avant": "15",
+        "apres": "13",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 mois",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Soit *2* mois d'écart.",
+      "dit": "Soit deux mois d'écart avec le délai du contrat, selon notre calcul : c'est le chiffre qui compte côté chantier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Après Pabré, Bobo, Koudougou, Kaya et Zagtouli.",
+      "dit": "Elle vient après l'inauguration des centrales de Pabré, Bobo-Dioulasso, Koudougou, Kaya et de Zagtouli."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*170 MW* injectés sur le réseau.",
+      "dit": "Le texte cite aussi 170 MW injectés sur le réseau national interconnecté cette année 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La part de Donsin *pas* donnée.",
+      "dit": "Attention : c'est l'ensemble du réseau, et la part de Donsin n'est pas donnée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Il faut continuer les *investissements*.",
+      "dit": "Le ministre Yacouba Zabré Gouba a reconnu qu'il faut continuer les investissements pour l'industrialisation du pays."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'effet sur la *facture* non dit.",
+      "dit": "Mais une puissance n'est pas un prix : l'effet sur la facture du lecteur n'est pas dit."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Capacité et ménages *inconnus*.",
+      "dit": "La capacité du stockage n'est pas donnée non plus, ni le nombre de ménages desservis, ni le montage financier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les *chiffres* à aller chercher.",
+      "dit": "Ce sont ces chiffres-là qu'il faudra aller chercher."
+    }
+  ]
+}

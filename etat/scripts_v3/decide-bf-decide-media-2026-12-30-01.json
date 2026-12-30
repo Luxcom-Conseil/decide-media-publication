@@ -1,0 +1,171 @@
+{
+  "accroches": [
+    "Le budget 2027 atteint 4 752,5 milliards de dépenses.",
+    "Le déficit prévisionnel progresse de 27,2 % en 2027.",
+    "L'Assemblée a adopté le budget le 22 décembre."
+  ],
+  "titre": "Budget 2027 : le déficit se creuse",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le déficit progresse de *27,2 %*",
+      "dit": "Le déficit prévisionnel progresse de 27,2 % par rapport à 2026 selon le ministère de l'Économie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4133500000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "4 133,5 milliards de *recettes*",
+      "dit": "Le 22 décembre, l'Assemblée a adopté le budget de l'État 2027 avec 4 133,5 milliards de recettes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4752500000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "4 752,5 milliards de *dépenses*",
+      "dit": "Et pour les dépenses, le montant atteint 4 752,5 milliards de FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "619000000000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "619 milliards de *déficit*",
+      "dit": "Résultat, l'écart s'établit à 619 milliards de déficit pour cette nouvelle année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les dépenses en *hausse*",
+      "dit": "Par rapport à 2026, selon LeFaso.net, les dépenses sont projetées en hausse de 12,7 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les recettes en *hausse*",
+      "dit": "Et les recettes sont estimées en hausse de 10,9 % sur la même période."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027-2029",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "4 007,5 milliards de *recettes*",
+      "dit": "Sidwaya donne aussi les prévisions ordinaires à 4 007,5 milliards en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "2027",
+        "apres": "2029",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "9,2 % de *croissance*",
+      "dit": "Avec un taux d'accroissement annuel moyen de 9,2 % sur la période 2027-2029."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un taux *particulier*",
+      "dit": "Sauf que ce taux ne porte que sur les recettes ordinaires, pas sur les recettes totales."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Comment le *financer*",
+      "dit": "Les textes lus ne disent pas comment les 619 milliards de déficit seront financés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Des chiffres *différents*",
+      "dit": "Sidwaya et LeFaso.net ne donnent pas non plus le même chiffre pour l'épargne budgétaire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'écart *s'élargit*",
+      "dit": "Un budget qui dépense plus vite qu'il n'encaisse élargit l'écart d'une année sur l'autre."
+    }
+  ]
+}

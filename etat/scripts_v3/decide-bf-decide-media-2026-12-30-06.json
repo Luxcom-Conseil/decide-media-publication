@@ -1,0 +1,230 @@
+{
+  "accroches": [
+    "Mobile money : 8 000 FCFA par jour, gratuits à l'envoi.",
+    "Mobile money : 8 000 FCFA par jour, gratuits à l'envoi.",
+    "Mobile money : 8 000 FCFA par jour, gratuits à l'envoi."
+  ],
+  "titre": "Petits transferts : 8 000 FCFA gratuits",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Mobile money : 8 000 FCFA par jour, gratuits à l'envoi.",
+      "dit": "Mobile money : 8 000 FCFA par jour, gratuits à l'envoi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 novembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Transferts gratuits jusqu'à *8 000* FCFA.",
+      "dit": "À partir du 2 novembre 2026, les transferts nationaux de monnaie électronique sont gratuits à l'envoi jusqu'à 8 000 FCFA par jour."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Décision de la *BCEAO*.",
+      "dit": "C'est une décision de la BCEAO, la banque centrale de l'Afrique de l'Ouest, selon deux sources concordantes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Calcul par *jour* et par établissement.",
+      "dit": "Le seuil se calcule par jour, par utilisateur et par établissement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucune *limite* du nombre d'opérations.",
+      "dit": "Il n'y a aucune limite au nombre d'opérations, tant que le total du jour reste sous le seuil."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Passage obligatoire par *PI-SPI*.",
+      "dit": "Ces opérations doivent passer par PI-SPI, la plateforme de paiement instantané de l'UEMOA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réception *gratuite* sans plafond.",
+      "dit": "À la réception, en revanche, tous les transferts seront gratuits, sans plafond de montant ni limite du nombre d'opérations."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "frais",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "0,8 %",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Frais entre 0 et *0,8 %* au-delà.",
+      "dit": "Au-delà du seuil de cumul quotidien, les établissements peuvent appliquer des frais entre 0 et 0,8 % du montant, hors taxes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*75 %* des transactions de l'Union.",
+      "dit": "Cette gratuité couvre environ 75 % des transactions de monnaie électronique de l'Union, selon l'une des sources."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "1er juin 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Suivi inter-pays au *1er juin 2027*.",
+      "dit": "Les transferts entre pays de l'UEMOA suivront à partir du 1er juin 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pas de retraits d'*espèces* couverts.",
+      "dit": "Mais attention : ces règles visent les virements interopérables, les retraits d'espèces ne sont pas couverts (Daba Finance)."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun *opérateur* nommé.",
+      "dit": "Et les sources lues ne nomment aucun opérateur."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Frais et application non *précisés*.",
+      "dit": "Elles ne disent pas qui applique déjà la règle, ni quels frais au-delà du seuil."
+    }
+  ]
+}

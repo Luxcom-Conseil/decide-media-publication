@@ -1,0 +1,193 @@
+{
+  "accroches": [
+    "Universités : près de 90 milliards de FCFA inscrits.",
+    "Universités : près de 90 milliards de FCFA inscrits.",
+    "Universités : près de 90 milliards de FCFA inscrits."
+  ],
+  "titre": "Universités : 90 milliards inscrits",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Universités : près de 90 milliards de FCFA inscrits.",
+      "dit": "Universités : près de 90 milliards de FCFA inscrits."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Conseil des ministres Burkina Faso",
+        "logo": true,
+        "secours": "Réunion gouvernementale"
+      },
+      "ecran": "Un *rapport* adopté",
+      "dit": "Le Conseil des ministres du 17 décembre a adopté un rapport de la Présidence du Faso."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Bobo-Dioulasso | Ouagadougou",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Projets à *Bobo* et *Ouaga*",
+      "dit": "Il porte sur l'inscription de projets d'infrastructures universitaires à Bobo-Dioulasso et à Ouagadougou."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "89 842 799 084",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*90 milliards* de FCFA",
+      "dit": "Montant : 89 842 799 084 F CFA, soit près de 90 milliards, selon le compte rendu publié par Burkina24."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Budget *2027* de l'État",
+      "dit": "Le financement vient du budget de l'État, exercice 2027, et le projet s'inscrit dans l'initiative IPEQ."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": "montre"
+      },
+      "fond": null,
+      "ecran": "Amphithéâtres, *laboratoires* et bibliothèques",
+      "dit": "Le texte cite des amphithéâtres, des bibliothèques, des laboratoires et des blocs pédagogiques."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": "montre"
+      },
+      "fond": null,
+      "ecran": "Logements et *réfectoires*",
+      "dit": "Mais aussi des réfectoires, des logements pour étudiants et professeurs, des infrastructures sportives et des parkings."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4 752 500 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Budget total : *4 752,5 milliards*",
+      "dit": "Pour situer la somme : le budget 2027 prévoit 4 752,5 milliards de dépenses, selon LeFaso.net."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une part de *1,9 %*",
+      "dit": "Ces 90 milliards en représentent environ 1,9 %, d'après notre calcul. C'est une part modeste, mais c'est de l'argent public."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Les chiffres qui *manquent*",
+      "dit": "Et maintenant, les chiffres qui manquent : le compte rendu ne chiffre pas les places."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Durée et *capacité* inconnues",
+      "dit": "Il ne chiffre pas non plus les salles, ni la durée des travaux."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Aucune entreprise *nommée*",
+      "dit": "Et il ne nomme aucune entreprise."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Quelles *places* pour quelle rentrée ?",
+      "dit": "Pour un étudiant ou un parent, c'est ça qui compte : combien de places en plus, et pour quelle rentrée."
+    }
+  ]
+}
