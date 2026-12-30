@@ -3518,158 +3518,13 @@
       "formule": "Ordre",
       "id": "20261230-1230",
       "legende": "Arrête de paniquer sur ce dossier tant que tu n'as pas vu ça.\n\nTon cerveau joue contre toi. Parce qu'un événement est récent ou marquant, tu crois qu'il est fréquent. C'est l'heuristique de disponibilité. \n\nAu travail, cela te fait surestimer des risques ou mal juger les compétences de tes collègues. La solution ? Cherche les chiffres avant de tirer des conclusions.\n\nEt si tu veux convaincre quelqu'un ? Raconte une histoire, c'est bien plus puissant qu'une statistique.\n\nQuelle est la peur irrationnelle que tu as eue récemment au travail ?\n\n#psychologie #travail #productivite #developpementpersonnel",
+      "media_id": "18104502362089451",
+      "publie_le": "2026-12-30T11:32:08+00:00",
       "quand": "2026-12-30T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de paniquer sur ce dossier tant que tu n'as pas vu ça."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que ton collègue est incompétent ? C'est une illusion."
-          },
-          {
-            "formule": "Démasquer",
-            "texte": "Les médias utilisent ce mécanisme contre toi pour te faire peur."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "productivite",
-          "developpementpersonnel"
-        ],
-        "legende": "Arrête de paniquer sur ce dossier tant que tu n'as pas vu ça.\n\nTon cerveau joue contre toi. Parce qu'un événement est récent ou marquant, tu crois qu'il est fréquent. C'est l'heuristique de disponibilité. \n\nAu travail, cela te fait surestimer des risques ou mal juger les compétences de tes collègues. La solution ? Cherche les chiffres avant de tirer des conclusions.\n\nEt si tu veux convaincre quelqu'un ? Raconte une histoire, c'est bien plus puissant qu'une statistique.\n\nQuelle est la peur irrationnelle que tu as eue récemment au travail ?",
-        "question": "Quelle est la peur irrationnelle que tu as eue récemment au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Arrête de paniquer sur ce dossier tant que tu n'as pas vu ça.",
-            "ecran": "Arrête de *paniquer* sur ce dossier",
-            "emoji": "🛑",
-            "recherche": "stressed office worker",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu penses que ton projet va échouer parce qu'un collègue a raté le sien la semaine dernière. Et le pire, c'est la suite.",
-            "ecran": "Et le pire, c'est la suite",
-            "emoji": "📉",
-            "recherche": "colleague talking frustrated",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ça s'appelle l'heuristique de disponibilité. Ton cerveau croit qu'une chose est fréquente juste parce qu'elle te marque.",
-            "ecran": "L'illusion de fréquence",
-            "emoji": "🧠",
-            "recherche": "brain neon sign",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un collègue fait une erreur spectaculaire lors d'une réunion, tout le monde en parle pendant trois jours, et hop !",
-            "ecran": "Exemples frappants",
-            "emoji": "🏢",
-            "recherche": "office meeting room",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton esprit se dit immédiatement : tout le monde est incompétent ici. Alors que c'est juste un événement récent.",
-            "ecran": "Le piège mental",
-            "emoji": "🚨",
-            "recherche": "person thinking hard",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Parce que notre cerveau adore les raccourcis. Il préfère ce qui est facile à imaginer plutôt que les faits réels.",
-            "ecran": "Pourquoi ça arrive ?",
-            "emoji": "📰",
-            "recherche": "fast thinking concept",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Une seule erreur marquante ne définit pas une tendance globale, mais ton cerveau, lui, s'en souvient très fort.",
-            "ecran": "La réalité est froide",
-            "emoji": "📊",
-            "recherche": "data chart office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Alors, voici comment faire. Un : cherche les vrais chiffres. Deux : prends du recul. Trois : analyse avant de décider.",
-            "ecran": "Comment sortir de là : 1. Vrai chiffres | 2. Recul | 3. Analyse",
-            "emoji": "💡",
-            "recherche": "checklist man",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et si c'est toi qui veux convaincre tes collègues d'un danger ou d'une opportunité, utilise la même astuce inversée.",
-            "ecran": "Pour convaincre les autres",
-            "emoji": "🗣️",
-            "recherche": "man presenting ideas",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ne balance pas un tableau Excel illisible. Raconte une histoire concrète et marquante, ça pèse beaucoup plus lourd.",
-            "ecran": "Raconte une histoire",
-            "emoji": "✨",
-            "recherche": "storytelling presentation",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ne confonds jamais ce qui est spectaculaire avec ce qui est réel.",
-            "ecran": "Ne confonds jamais ce qui est spectaculaire avec ce qui est réel.",
-            "emoji": "🎯",
-            "recherche": "target arrow",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'illusion de fréquence"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "disponibilite",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhkjNiiufeu/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-23/20261230-1230.mp4"
     },
     {
@@ -8855,6 +8710,13 @@
       "media_id": "18119061743162207",
       "sujet": "bible_travailler",
       "url": "https://www.instagram.com/reel/Dhi402cqgOh/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-30",
+      "media_id": "18104502362089451",
+      "sujet": "disponibilite",
+      "url": "https://www.instagram.com/reel/DhkjNiiufeu/"
     }
   ]
 }
