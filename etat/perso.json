@@ -7214,6 +7214,591 @@
       "sujet": "discours_interieur",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-29/20270105-1830.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-30/20270105-2100.jpg",
+      "format": "long",
+      "formule": "Liste",
+      "id": "20270105-2100",
+      "legende": "3 signes que tu détruis ta carrière au travail.\n\nVouloir tout maîtriser au bureau est le meilleur moyen de faire des erreurs et d'épuiser ton énergie. C'est ce qu'on appelle le cercle de compétence.\n\nPour progresser sans t'épuiser, concentre-toi sur tes forces réelles. Pour le reste, collabore avec tes collègues ou prends le temps de te former avant d'agir.\n\nTu as déjà essayé de tout faire toi-même au travail ?\n\n#productivite #travail #carriereprofessionnelle #conseilbureau #psychologie",
+      "quand": "2027-01-05T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Liste",
+            "texte": "3 signes que tu détruis ta carrière au travail."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Vouloir tout faire au travail va ruiner ta carrière."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de tout accepter au bureau tant que tu n'as pas vu ça."
+          }
+        ],
+        "hashtags": [
+          "productivite",
+          "travail",
+          "carriereprofessionnelle",
+          "conseilbureau",
+          "psychologie"
+        ],
+        "legende": "3 signes que tu détruis ta carrière au travail.\n\nVouloir tout maîtriser au bureau est le meilleur moyen de faire des erreurs et d'épuiser ton énergie. C'est ce qu'on appelle le cercle de compétence.\n\nPour progresser sans t'épuiser, concentre-toi sur tes forces réelles. Pour le reste, collabore avec tes collègues ou prends le temps de te former avant d'agir.\n\nTu as déjà essayé de tout faire toi-même au travail ?",
+        "question": "Tu as déjà essayé de tout faire toi-même au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici 3 signes que tu détruis ta carrière au travail sans même le savoir.",
+            "ecran": "3 signes que tu *détruis* ta carrière",
+            "emoji": "😱",
+            "recherche": "stressed man office computer",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est le troisième piège qui ruine tous tes efforts quotidiens.",
+            "ecran": "Le *troisième* piège est mortel",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce phénomène a un nom direct. C'est le cercle de compétence.",
+            "ecran": "Le *cercle* de compétence",
+            "emoji": "🧠",
+            "recherche": "abstract brain intellect",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Tu acceptes un dossier complexe sur un sujet que tu ne maîtrises pas du tout.",
+            "ecran": "Premier *signe* d'erreur",
+            "emoji": "🏢",
+            "recherche": "office worker confused paper",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Tu passes trois heures sur un tableau sans demander d'aide à tes collègues.",
+            "ecran": "Deuxième *erreur* fréquente",
+            "emoji": "💻",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Tu donnes ton avis en réunion sur un sujet technique hors de ta zone.",
+            "ecran": "Troisième *piège* mortel",
+            "emoji": "🔥",
+            "recherche": "business meeting discussion",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Ton domaine",
+            "b": "Le reste",
+            "dit": "Ton cerveau veut tout contrôler alors que tes talents réels sont bien plus ciblés.",
+            "ecran": "Où passer ton *temps*",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Résultat direct : tu t'épuises, tu stresses et ton travail perd en qualité globale.",
+            "ecran": "Perte de *temps* totale",
+            "emoji": "⏳",
+            "recherche": "tired employee keyboard desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour corriger ça, tu dois suivre trois étapes très simples et ultra efficaces.",
+            "ecran": "La solution : Identifier | Déléguer | Apprendre",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Premièrement, identifie avec précision les 2 ou 3 domaines où tu excelles au bureau.",
+            "ecran": "Étape 1 : *Définir* tes forces",
+            "emoji": "🎯",
+            "recherche": "writing list notebook pen",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deuxièmement, fais équipe avec des collègues complémentaires pour les tâches annexes.",
+            "ecran": "Étape 2 : *Déléguer* le reste",
+            "emoji": "🤝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Troisièmement, si tu dois sortir de ta zone, forme-toi avant d'agir seul.",
+            "ecran": "Étape 3 : *Apprendre* vraiment",
+            "emoji": "📚",
+            "recherche": "person studying laptop desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dis simplement : ce n'est pas mon domaine d'expertise, mais je connais la personne idéale.",
+            "ecran": "Dire *non* sans culpabiliser",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Concentre ton énergie là où tu es vraiment fort, et entoure-toi pour le reste.",
+            "ecran": "Sois *excellent* là où tu es fort",
+            "emoji": "⭐",
+            "recherche": "confident professional smiling",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le cercle de compétence"
+      },
+      "statut": "programme",
+      "sujet": "competence",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-30/20270105-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-30/20270106-1230.jpg",
+      "format": "long",
+      "formule": "Ordre",
+      "id": "20270106-1230",
+      "legende": "Arrête de réviser tes dossiers tant que tu n'as pas vu ça.\n\nRelire ses fiches ou ses rapports dix fois donne l'illusion de connaître son sujet. Mais dès qu'il faut le présenter en réunion, les mots manquent.\n\nLa méthode la plus efficace consiste à tout réexpliquer avec des mots simples. Si tu n'y arrives pas sans jargon, c'est que la notion n'est pas encore maîtrisée.\n\nRepère exactement là où tu hésites, puis retourne étudier uniquement ce passage précis.\n\nAs-tu déjà bloqué en essayant d'expliquer un dossier à un collègue ?\n\n#travail #productivite #apprentissage #psychologie #carriereprofessionnelle",
+      "quand": "2027-01-06T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de réviser tes dossiers tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Cette erreur au bureau te fait passer pour quelqu'un d'incompétent."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce réflexe simple va te faire comprendre n'importe quel projet complexe."
+          }
+        ],
+        "hashtags": [
+          "travail",
+          "productivite",
+          "apprentissage",
+          "psychologie",
+          "carriereprofessionnelle"
+        ],
+        "legende": "Arrête de réviser tes dossiers tant que tu n'as pas vu ça.\n\nRelire ses fiches ou ses rapports dix fois donne l'illusion de connaître son sujet. Mais dès qu'il faut le présenter en réunion, les mots manquent.\n\nLa méthode la plus efficace consiste à tout réexpliquer avec des mots simples. Si tu n'y arrives pas sans jargon, c'est que la notion n'est pas encore maîtrisée.\n\nRepère exactement là où tu hésites, puis retourne étudier uniquement ce passage précis.\n\nAs-tu déjà bloqué en essayant d'expliquer un dossier à un collègue ?",
+        "question": "As-tu déjà bloqué en essayant d'expliquer un dossier à un collègue ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Arrête de réviser tes dossiers tant que tu n'as pas vu ça.",
+            "ecran": "*Arrête* de réviser tes dossiers",
+            "emoji": "🛑",
+            "recherche": "man stressed office desk",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Sinon tu vas continuer à perdre des heures sans rien retenir de plus.",
+            "ecran": "Tu perds un *temps* fou",
+            "emoji": "⚠️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "On croit souvent qu'en relisant dix fois un rapport, on le maîtrise enfin.",
+            "ecran": "L'illusion de la *maîtrise*",
+            "emoji": "🧠",
+            "recherche": "woman reading report document",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En réalité, ton cerveau se contente d'émettre un sentiment de familiarité.",
+            "ecran": "C'est une *erreur* classique",
+            "emoji": "❌",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais quand ton manager te demande d'expliquer le projet, c'est le trou noir.",
+            "ecran": "Devant tes *collègues*",
+            "emoji": "💼",
+            "recherche": "business meeting office discussion",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour vraiment comprendre une notion, il faut utiliser des mots très simples.",
+            "ecran": "L'astuce : *expliquer* simplement",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Essaie d'expliquer ton sujet complexe comme si tu parlais à un enfant.",
+            "ecran": "Comme à un *enfant*",
+            "emoji": "👶",
+            "recherche": "explaining to colleague office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dès que tu t'emmêles ou que tu utilises du jargon, tu as trouvé ta faille.",
+            "ecran": "Repère les *blocages*",
+            "emoji": "🔍",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Explique à voix haute. Deux. Repère où tu bloques. Trois. Retourne étudier ce point précis.",
+            "ecran": "Méthode : 1. Explique | 2. Repère | 3. Réévise",
+            "emoji": "🎯",
+            "recherche": "man taking notes desk",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En colmatant ces trous précis, ton dossier deviendra totalement limpide pour toi.",
+            "ecran": "Sois *imparable* en réunion",
+            "emoji": "🚀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu peux le faire seul dans ton bureau, face à ton écran ou à voix haute.",
+            "ecran": "Entraîne-toi *seul*",
+            "emoji": "🗣️",
+            "recherche": "man talking alone office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Plus personne ne pourra te coincer avec une question technique en réunion.",
+            "ecran": "Ne te laisse plus *piéger*",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Expliquer simplement, c'est la seule preuve que tu as vraiment compris.",
+            "ecran": "*Expliquer*, c'est vérifier ce qu'on sait",
+            "emoji": "📌",
+            "recherche": "confident businessman smile",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Expliquer pour comprendre"
+      },
+      "statut": "programme",
+      "sujet": "feynman",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-30/20270106-1230.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-30/20270106-1830.jpg",
+      "format": "long",
+      "formule": "Démasquer",
+      "id": "20270106-1830",
+      "legende": "Ton entreprise utilise ce piège sur tes primes chaque année.\n\nQuand tu négocies au travail, la façon dont un chiffre est présenté change toute ta perception. En dessous de 100, un pourcentage comme 20 % paraît impressionnant. Au-dessus de 100, un montant comme 50 de moins semble bien plus fort.\n\nPour ne plus te faire avoir, calcule toujours la valeur réelle derrière les chiffres d'un contrat ou d'une promotion.\n\nTu préfères qu'on te parle en pourcentage ou en montant ?\n\n#psychologie #negociation #travail #entreprise #conseil",
+      "quand": "2027-01-06T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Démasquer",
+            "texte": "Ton entreprise utilise ce piège sur tes primes chaque année."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Ignorer ce calcul te fait perdre de l'argent au travail."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois avoir une bonne prime ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "negociation",
+          "travail",
+          "entreprise",
+          "conseil"
+        ],
+        "legende": "Ton entreprise utilise ce piège sur tes primes chaque année.\n\nQuand tu négocies au travail, la façon dont un chiffre est présenté change toute ta perception. En dessous de 100, un pourcentage comme 20 % paraît impressionnant. Au-dessus de 100, un montant comme 50 de moins semble bien plus fort.\n\nPour ne plus te faire avoir, calcule toujours la valeur réelle derrière les chiffres d'un contrat ou d'une promotion.\n\nTu préfères qu'on te parle en pourcentage ou en montant ?",
+        "question": "Tu préfères qu'on te parle en pourcentage ou en montant ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton entreprise utilise ce piège sur tes primes chaque année.",
+            "ecran": "Ce *piège* sur tes primes",
+            "emoji": "😱",
+            "recherche": "office worker looking stressed",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est que tu signale ton accord sans même t'en rendre compte.",
+            "ecran": "Et le *pire* arrive après...",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce mécanisme psychologique, c'est la règle des 100.",
+            "ecran": "La *Règle* des 100",
+            "emoji": "🧠",
+            "recherche": "brain perception concept",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En dessous de 100, une réduction en pourcentage paraît toujours plus grande.",
+            "ecran": "Sous *100* euros",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais au-dessus de 100, une baisse ou un gain en montant paraît bien plus fort.",
+            "ecran": "Au-dessus de *100* euros",
+            "emoji": "💼",
+            "recherche": "corporate meeting handshake",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Pourcentage < 100",
+            "b": "Montant > 100",
+            "dit": "Par exemple, dire 20 % paraît énorme sous 100, alors que 50 de moins frappe plus au-dessus.",
+            "ecran": "Quelle *perception* est la plus forte ?",
+            "emoji": "⚖️",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 2,
+            "valeur_b": 2
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, ton boss t'annonce une hausse de 3 % au lieu d'un petit chiffre en montant.",
+            "ecran": "Dans ton *bureau*",
+            "emoji": "🏢",
+            "recherche": "man talking in office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ou un collègue te propose 50 de moins sur un projet pour te faire céder.",
+            "ecran": "Négocier avec un *collègue*",
+            "emoji": "🤝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau s'accroche au format qui brille le plus au lieu de faire le calcul.",
+            "ecran": "Ton cerveau se *trompe*",
+            "emoji": "📱",
+            "recherche": "thoughtful business man",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Résultat : tu acceptes un accord qui t'avantage beaucoup moins en réalité.",
+            "ecran": "Attention au *piège*",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici les étapes pour reprendre le contrôle au travail.",
+            "ecran": "La parade : 1. Calculer le réel | 2. Choisir son format | 3. Rester factuel",
+            "emoji": "💡",
+            "recherche": "checklist calculator work",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Quand on te donne un pourcentage, repasse toujours au montant exact immédiatement.",
+            "ecran": "Un. *Calcule* le montant réel",
+            "emoji": "1️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Quand tu vends une idée ou un budget, choisis le format qui paraît le plus grand.",
+            "ecran": "Deux. *Optimise* tes annonces",
+            "emoji": "2️⃣",
+            "recherche": "presentation boardroom worker",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Ne laisse plus les chiffres formulés t'impressionner lors d'une négociation.",
+            "ecran": "Se *protéger* au quotidien",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Calcule la valeur réelle, pas l'effet d'optique.",
+            "ecran": "Calcule la valeur réelle, pas l'effet d'optique.",
+            "emoji": "🎯",
+            "recherche": "man confident smile office",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La règle des 100"
+      },
+      "statut": "programme",
+      "sujet": "regle_100",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-30/20270106-1830.mp4"
     }
   ],
   "publications": [
