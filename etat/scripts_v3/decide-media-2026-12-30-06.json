@@ -1,0 +1,213 @@
+{
+  "accroches": [
+    "Solaire d'urgence : 154,5 milliards FCFA, mais pas tout de suite.",
+    "Solaire d'urgence : 154,5 milliards FCFA, mais pas tout de suite.",
+    "Solaire d'urgence : 154,5 milliards FCFA, mais pas tout de suite."
+  ],
+  "titre": "Le solaire d'urgence prend son temps",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Solaire d'urgence : 154,5 milliards FCFA, mais pas tout de suite.",
+      "dit": "Solaire d'urgence : 154,5 milliards FCFA, mais pas tout de suite."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "36200000000",
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Inscrit au *budget* d'investissement 2027.",
+      "dit": "Le programme est inscrit au budget d'investissement 2027, selon Investir au Cameroun, avec 36,2 milliards à mobiliser dès 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *nouvelle ligne* budgétaire.",
+      "dit": "C'est une nouvelle ligne : absente du budget 2026 sous ce nom."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *ministère* porte le projet.",
+      "dit": "Qui décide : le ministère de l'Eau et de l'Énergie, et son ministre Gaston Eloundou Essomba."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Abu Dhabi",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Échanges à *Abu Dhabi*.",
+      "dit": "Le 7 décembre, à Abu Dhabi, il a échangé avec le directeur des opérations de Global South Utilities."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Enveloppe et *crédits* de paiement.",
+      "dit": "Comment ça marche : le budget inscrit une enveloppe totale, puis des crédits de paiement pour la première année."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un étalement sur *plusieurs* exercices.",
+      "dit": "Pour 2027, ces crédits couvrent moins du quart de l'enveloppe, ce qui laisse présager un étalement sur plusieurs exercices."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une capacité de *480 MW*.",
+      "dit": "Il vise désormais une capacité de 480 MW, notamment à Minkouma, Bertoua, Garoua-Boulaï, Garoua et Lagdo."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "fin 2027",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Premiers mégawatts fin *2027*.",
+      "dit": "Les premiers mégawatts sont visés pour la fin de l'année 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Aucun *accord* de financement.",
+      "dit": "Où ça coince : à ce stade, aucun accord de financement n'a été annoncé avec le partenaire émirien."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des documents encore *partiels*.",
+      "dit": "Et les documents disponibles ne permettent pas encore de dire si l'enveloppe couvre tout le programme."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un déficit de *140 MW*.",
+      "dit": "Pendant ce temps, le ministère a présenté à la Banque mondiale un déficit qui pourrait atteindre 140 MW en 2027."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'important, c'est la *date*.",
+      "dit": "Une urgence sans financement bouclé reste une promesse : l'important, c'est la date du premier mégawatt."
+    }
+  ]
+}

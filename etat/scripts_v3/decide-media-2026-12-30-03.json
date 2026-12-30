@@ -1,0 +1,243 @@
+{
+  "accroches": [
+    "21 morts, 31 blessés avant un concert à Yaoundé.",
+    "21 morts, 31 blessés avant un concert à Yaoundé.",
+    "21 morts, 31 blessés avant un concert à Yaoundé."
+  ],
+  "titre": "Stade militaire : 21 morts, 31 blessés",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Stade militaire de Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "21 morts, 31 blessés avant un concert à Yaoundé.",
+      "dit": "21 morts, 31 blessés avant un concert à Yaoundé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "26 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Bousculade au *Stade militaire*",
+      "dit": "C'est le bilan provisoire de la bousculade du samedi 26 décembre, aux abords du Stade militaire."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Cameroon Tribune",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Un *communiqué* du Premier ministre",
+      "dit": "Il vient d'un communiqué des services du Premier ministre, repris par Cameroon Tribune."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les victimes sont *essentiellement des jeunes*",
+      "dit": "Les 31 blessés n'ont pas leur pronostic vital engagé, et les victimes sont essentiellement des jeunes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "27 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Réunion de *crise*",
+      "dit": "Le lendemain, le Premier ministre a présidé une réunion de crise, sur très hautes instructions du chef de l'État."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le contenu *reste inconnu*",
+      "dit": "Il a donné aux administrations les directives nécessaires, mais leur contenu n'est pas connu."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les organisateurs *appréhendés*",
+      "dit": "Les organisateurs du concert ont été appréhendés, a annoncé le ministre de la Communication."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Tensions avec la *sécurité*",
+      "dit": "Le gouvernement évoque des tensions entre la sécurité et des détenteurs de billets pressés d'entrer, selon la Tribune."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des entrées *étroites*",
+      "dit": "Des témoins cités par Reuters parlent d'entrées étroites ; l'un dit que les billets étaient contrôlés un à un."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *enquête* ouverte",
+      "dit": "Les autorités ont ouvert une enquête, et aucune responsabilité n'est établie à ce stade."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Qui a *contrôlé* les entrées ?",
+      "dit": "Qui a contrôlé la jauge avant l'ouverture des portes ? Les sources lues ne le disent pas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "De 5 000 à *15 000* personnes",
+      "dit": "La capacité n'est pas établie : environ 5 000 places selon certaines sources, plus de 15 000 personnes attendues selon Al Jazeera."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un bilan encore *provisoire*",
+      "dit": "Ce bilan est provisoire, et il peut encore bouger."
+    }
+  ]
+}

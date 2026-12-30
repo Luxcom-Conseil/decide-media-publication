@@ -1,0 +1,195 @@
+{
+  "accroches": [
+    "13 non-autochtones sur 14 candidats dans le Mfoundi.",
+    "Le Conseil constitutionnel a écarté la liste du MRC.",
+    "7 listes invalidées dans deux circonscriptions au Cameroun."
+  ],
+  "titre": "Listes invalidées au Cameroun",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "13 non-autochtones sur *14* candidats dans le Mfoundi.",
+      "dit": "13 non-autochtones sur 14 candidats dans le Mfoundi."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Conseil constitutionnel",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "La liste rejetée le *18* décembre 2026.",
+      "dit": "Le Conseil constitutionnel a écarté la liste du MRC le 18 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "14",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Seul *un* candidat est ressortissant du Mfoundi.",
+      "dit": "La liste compte 14 candidats dont 13 non autochtones. Seul Biloa Effa est du Mfoundi."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Priorité aux composantes *non* autochtones.",
+      "dit": "Le Conseil a retenu que la liste donnait priorité à ces composantes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'exigence oblige à *donner* la priorité.",
+      "dit": "Le rapporteur a défini l'obligation pour les autochtones et minorités."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les avocats ont *proposé* de rectifier.",
+      "dit": "Sauf que les avocats ont plaidé l'irrecevabilité et proposé de rectifier."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*7* listes invalidées dans deux circonscriptions.",
+      "dit": "Le Mfoundi n'est pas isolé avec 7 listes invalidées dans deux circonscriptions."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Décision en *premier* et dernier ressort.",
+      "dit": "Et pourtant, le Conseil statue sans appel possible."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sans les motivations, le *doute* subsiste.",
+      "dit": "Sans les motivations détaillées, difficile de savoir si les décisions reposent sur une même grille."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une règle claire doit se *lire* avant.",
+      "dit": "Une règle qui élimine sans appel doit se lire avant le dépôt, pas après."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Critère clair ou critère *flou* ?",
+      "dit": "D'un côté le ministre applique la lettre. De l'autre, la défense y voit un vide."
+    }
+  ]
+}

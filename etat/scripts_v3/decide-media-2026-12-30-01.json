@@ -1,0 +1,223 @@
+{
+  "accroches": [
+    "Le Cameroun noté BB, avec une perspective négative.",
+    "Le Cameroun noté BB, avec une perspective négative.",
+    "Le Cameroun noté BB, avec une perspective négative."
+  ],
+  "titre": "Une note BB sous surveillance",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Le Cameroun noté BB, avec une perspective négative.",
+      "dit": "Le Cameroun noté BB, avec une perspective négative."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Première note de GIC Rating le *23 décembre*.",
+      "dit": "C'est la première note de GIC Rating, présentée le 23 décembre à Yaoundé, selon Investir au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Fitch et S&P notent le pays *B-*.",
+      "dit": "Fitch et S&P notent pourtant le pays B-, et Moody's Caa1, avec une perspective stable."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Quatre à cinq *crans* d'écart.",
+      "dit": "Entre GIC et les trois grandes agences, il y a quatre à cinq crans d'écart."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Simulation d'une chute de *30 %*.",
+      "dit": "GIC part d'un A, puis retire des crans, notamment après une simulation de chute de 30 % des cours des hydrocarbures."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sans le plafond, la note serait *B+*.",
+      "dit": "Sans le plafond de sa méthode, la note en devises serait un B+, pas un BB."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une note dite *non sollicitée*.",
+      "dit": "Cette note est dite non sollicitée : l'État n'a pas participé à l'évaluation, précise Ecomatin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": "hausse",
+        "avant": "1 387",
+        "apres": "1 752",
+        "montant": "1 752 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Impayés à *1 752 milliards* FCFA.",
+      "dit": "Côté chiffres de l'État, les impayés intérieurs sont passés de 1 387 à 1 752 milliards FCFA en un an, soit +26,3 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "1,8 %",
+        "apres": "2,3 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Déficit à *2,3 %* du PIB.",
+      "dit": "Le déficit grimpe de 1,8 % à 2,3 % du PIB, et le service de la dette absorbe 32 % des recettes hors dons."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Dette publique à *40,3 %* du PIB.",
+      "dit": "Une bonne nouvelle quand même, selon GIC : la dette publique recule à 40,3 % du PIB, loin du plafond de 70 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une note plus douce ne dit *pas tout*.",
+      "dit": "Une note plus douce ne dit pas que tout va bien, surtout avec une perspective négative et une agence jeune."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "1 752 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "De l'argent non *réglé* par l'État.",
+      "dit": "Ces 1 752 milliards, c'est de l'argent que l'État n'a pas encore réglé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prochaine évaluation sur l'exercice *2026*.",
+      "dit": "La prochaine évaluation portera sur l'exercice 2026, d'après Investir au Cameroun."
+    }
+  ]
+}
