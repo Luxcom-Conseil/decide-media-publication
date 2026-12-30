@@ -3534,192 +3534,13 @@
       "formule": "Démasquer",
       "id": "20261230-1830",
       "legende": "Ce collègue sait exactement comment faire exploser ta colère au bureau.\n\nQuand une provocation arrive au travail, la colère nous pousse à réagir immédiatement. Le problème, c'est qu'on regrette presque toujours la réponse donnée à chaud.\n\nPour garder le contrôle, ne réponds pas tout de suite. Éloigne-toi quelques minutes, respire un grand coup et traite la situation une fois apaisé.\n\nQuelle est ta meilleure astuce pour ne pas exploser au bureau ?\n\n#psychologie #travail #gestiondustress #entreprise #conseil",
+      "media_id": "18623510488070281",
+      "publie_le": "2026-12-30T17:31:49+00:00",
       "quand": "2026-12-30T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Démasquer",
-            "texte": "Ce collègue sait exactement comment faire exploser ta colère au bureau."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce réflexe sous colère au bureau peut détruire ta carrière."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête d'envoyer un mail en colère tant que tu n'as pas vu ça."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "gestiondustress",
-          "entreprise",
-          "conseil"
-        ],
-        "legende": "Ce collègue sait exactement comment faire exploser ta colère au bureau.\n\nQuand une provocation arrive au travail, la colère nous pousse à réagir immédiatement. Le problème, c'est qu'on regrette presque toujours la réponse donnée à chaud.\n\nPour garder le contrôle, ne réponds pas tout de suite. Éloigne-toi quelques minutes, respire un grand coup et traite la situation une fois apaisé.\n\nQuelle est ta meilleure astuce pour ne pas exploser au bureau ?",
-        "question": "Quelle est ta meilleure astuce pour ne pas exploser au bureau ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce collègue sait exactement comment faire exploser ta colère au bureau.",
-            "ecran": "Un collègue *fait* *exploser* ta colère",
-            "emoji": "😤",
-            "recherche": "angry man office phone",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est ce que ton cerveau te pousse à faire dans la minute qui suit.",
-            "ecran": "Et le *pire* arrive après",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce mécanisme, c'est tout simplement la colère qui monte.",
-            "ecran": "La *colère* qui monte",
-            "emoji": "🧠",
-            "recherche": "brain burning mental stress",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu reçois une remarque injuste sur un dossier. Ton cœur s'accélère.",
-            "ecran": "Le mail *brûlant* envoyé",
-            "emoji": "📧",
-            "recherche": "typing laptop aggressive office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En réunion, on te coupe la parole. Tu veux répliquer fort et tout de suite.",
-            "ecran": "La *réponse* cash en réunion",
-            "emoji": "🗣️",
-            "recherche": "people arguing meeting room",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Impulsion",
-            "b": "Réfléchir",
-            "dit": "La colère te pousse à agir immédiatement, souvent d'une façon qu'on regrette.",
-            "ecran": "Ton *mode* d'action",
-            "emoji": "⚖️",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 3,
-            "valeur_b": 1
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourquoi ? Parce qu'elle fait croire à ton cerveau qu'il y a une urgence vitale.",
-            "ecran": "L'urgence *factice* créée",
-            "emoji": "⚡",
-            "recherche": "stressed worker desk computer",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Alors tu envoies ce fameux mail agressif. Et la tension devient incontrôlable.",
-            "ecran": "Le piège de la *réaction*",
-            "emoji": "🚀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Heureusement, tu peux désamorcer ce piège au travail en trois étapes très simples.",
-            "ecran": "Désamorcer en *3* étapes",
-            "emoji": "💡",
-            "recherche": "man thinking whiteboard office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Ne réponds pas tout de suite. Écris ton mail en brouillon sans destinataire.",
-            "ecran": "Méthode : 1. Stopper | 2. S'éloigner | 3. Revenir calme",
-            "emoji": "✅",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Éloigne-toi physiquement. Va chercher de l'eau ou marche trois minutes.",
-            "ecran": "Étape *deux* : pause",
-            "emoji": "🚶",
-            "recherche": "walking in office hallway",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Respire profondément et reviens vers le problème uniquement quand tu es calme.",
-            "ecran": "Étape *trois* : retour",
-            "emoji": "🧘",
-            "recherche": "person deep breath calm",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En faisant ça, tu gardes le contrôle et tu évites de donner ce pouvoir aux autres.",
-            "ecran": "Garde le *contrôle*",
-            "emoji": "🛡️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ne réponds jamais à chaud au bureau : prends une pause, respire et réagis au calme.",
-            "ecran": "Ne réponds jamais à chaud au bureau : prends une pause, respire et réagis au calme.",
-            "emoji": "📌",
-            "recherche": "confident professional smiling",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La colère qui monte"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "colere",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhlMaEzA9YY/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-24/20261230-1830.mp4"
     },
     {
@@ -8717,6 +8538,13 @@
       "media_id": "18104502362089451",
       "sujet": "disponibilite",
       "url": "https://www.instagram.com/reel/DhkjNiiufeu/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-30",
+      "media_id": "18623510488070281",
+      "sujet": "colere",
+      "url": "https://www.instagram.com/reel/DhlMaEzA9YY/"
     }
   ]
 }
