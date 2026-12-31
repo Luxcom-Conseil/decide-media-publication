@@ -1,0 +1,223 @@
+{
+  "accroches": [
+    "Coris Bank : l'offre en Bourse fermée en 77 minutes.",
+    "Coris Bank : l'offre en Bourse fermée en 77 minutes.",
+    "Coris Bank : l'offre en Bourse fermée en 77 minutes."
+  ],
+  "titre": "Vingt pour cent bouclés en 77 minutes",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Coris Bank",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Coris Bank : l'offre en Bourse fermée en 77 minutes.",
+      "dit": "Coris Bank : l'offre en Bourse fermée en 77 minutes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*20 %* du capital proposé",
+      "dit": "Le 7 décembre, Coris Holding proposait 4,1 millions d'actions de sa filiale béninoise, soit 20 % du capital."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "4 700 FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Prix : *4 700 FCFA* l'action",
+      "dit": "Prix pour le public : 4 700 FCFA l'action. Pour le personnel du groupe : 3 760 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "19 190 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Montant total : *19,19 milliards*",
+      "dit": "Selon Financial Afrik, le montant global de l'opération s'élevait à 19,19 milliards FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "56 350 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "*56,35 milliards* de demandes reçues",
+      "dit": "Face à cette offre, 56,35 milliards FCFA de demandes de titres, et 24 725 souscripteurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Taux de couverture : *293,62 %*",
+      "dit": "Taux de couverture : 293,62 %. Les demandes dépassent de plus de 37 milliards FCFA la valeur offerte."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "4 jours plus tôt",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Clôture *4 jours* plus tôt",
+      "dit": "Financial Afrik annonçait des souscriptions jusqu'au 11 décembre. Elles se sont fermées quatre jours plus tôt."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Demander *n'est pas* obtenir",
+      "dit": "Mais demander n'est pas obtenir. Chaque souscripteur doit d'abord recevoir un minimum d'actions, puis une part du solde."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Actionnaires pas encore *définitifs*",
+      "dit": "Ces 24 725 souscripteurs ne correspondent pas encore aux actionnaires définitifs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Règles de répartition *non publiées*",
+      "dit": "Ni le minimum de souscription ni les chiffres de la répartition ne figurent dans les textes relayés par la presse."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "BRVM",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Date de cotation *non fixée*",
+      "dit": "Et la première cotation ? La BRVM doit communiquer la date. Elle n'est pas fixée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'appétit *n'est pas* la rentabilité",
+      "dit": "Une demande presque triple de l'offre prouve l'appétit, pas la rentabilité de l'action."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Date inconnue",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le prix se jugera *en Bourse*",
+      "dit": "Le prix de 4 700 FCFA se jugera à la cotation, dont la date reste inconnue."
+    }
+  ]
+}

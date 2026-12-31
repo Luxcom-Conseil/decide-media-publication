@@ -1,0 +1,226 @@
+{
+  "accroches": [
+    "Ouidah : onze jours de foire d'artisanat, jusqu'au 9 janvier.",
+    "Ouidah : onze jours de foire d'artisanat, jusqu'au 9 janvier.",
+    "Ouidah : onze jours de foire d'artisanat, jusqu'au 9 janvier."
+  ],
+  "titre": "Ouidah : onze jours d'artisanat",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouidah",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Ouidah : onze jours de foire d'artisanat, jusqu'au 9 janvier.",
+      "dit": "Ouidah : onze jours de foire d'artisanat, jusqu'au 9 janvier."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouidah",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Ouverture du volet *Sud*",
+      "dit": "La 3e Foire régionale de l'artisanat du Bénin ouvre son volet Sud à Ouidah, depuis le mercredi 30 décembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "11 jours",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vendre Rue des *Carnavals*",
+      "dit": "Onze jours pour présenter et vendre leurs créations, dans la Rue des Carnavals, selon Bénin Web TV."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ministère des Petites et Moyennes Entreprises Bénin",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Organisé par le *FDA*",
+      "dit": "Le ministère des Petites et Moyennes Entreprises l'organise par le Fonds de développement de l'artisanat, le FDA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Présenter le *génie créateur*",
+      "dit": "La ministre Awaou Baco a présidé le lancement : « une belle opportunité de présenter leur génie créateur »."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Bénin | Ouidah",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Artisans de *7 départements*",
+      "dit": "Des créateurs de sept départements du Sud participent, rapporte Le Béninois Libéré, cité par Bénin Web TV."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "3 jours avant",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Avant les *Vodun Days*",
+      "dit": "Pourquoi cette date ? Le directeur général du FDA, Clétus Guezo, parle de « trois jours avant les festivités des Vodun Days »."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "À *quelques heures* du lancement",
+      "dit": "Le compte rendu du gouvernement parle ailleurs d'un lancement « à quelques heures des festivités »."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Date non précise",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Date exacte *non donnée*",
+      "dit": "La date exacte des Vodun Days n'y est pas donnée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2 au 9 janvier",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Accès *gratuit* au site",
+      "dit": "« Tous à Ouidah » ouvrira du 2 au 9 janvier sur le site Diaspora. Accès gratuit, selon le programme officiel."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Prix d'entrée *inconnu*",
+      "dit": "Pour la foire elle-même, rien n'est écrit sur l'entrée."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ni *horaires* ni *chiffres*",
+      "dit": "Pour Ouidah, ni les horaires ni le nombre d'exposants ne sont donnés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Nikki avait *75 exposants*",
+      "dit": "L'étape de Nikki avait réuni 75 exposants, selon les autorités."
+    }
+  ]
+}
