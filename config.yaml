@@ -184,6 +184,7 @@ histoires:
       programme: {sans: [accroche, suite], gain_db: -3}
   # Recentrage du 17/11/2026 (bilan des deux premières semaines, validé par Stéphane) : le « chiffre fou » de 18 h 30
   # faisait 4,5 vues en moyenne sur 11 vidéos ; restent la partie 2 à 12 h 30 et la partie 1 à 20 h 30.
+  # 31/12/2026 : série arrêtée (décision de Stéphane), passage automatique retiré de histoires.yml.
   formats: [serie2, serie]
 
 # Rubrique « Présidentielle 2027 » sur le même compte (agent/programme.py, workflow programme.yml) : programme de LFI

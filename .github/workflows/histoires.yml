@@ -3,9 +3,11 @@ name: Histoires vraies d'argent - production du jour
 # Chaque matin : fabrique les vidéos du jour (partie 2 de la série d'hier, un « chiffre fou », partie 1 d'une nouvelle
 # série), les met en ligne sur GitHub Pages et les programme dans le second compte Buffer (TikTok + YouTube),
 # à 12 h 30, 18 h 30 et 20 h 30 (heure de Paris). L'avancement du catalogue est gardé dans etat/histoires.json.
+#
+# ARRÊTÉ le 31/12/2026 (décision de Stéphane) : catalogue « serie » épuisé, le compte continue avec l'actu seule
+# (actu.yml). Plus de passage automatique ; pour reprendre : ajouter des sujets dans agent/histoires_sujets.py et
+# remettre `schedule: - cron: "7 0 * * *"` (0 h 07 UTC).
 on:
-  schedule:
-    - cron: "7 0 * * *"    # 0 h 07 UTC (1 h ou 2 h à Paris) : le 06/11, GitHub a démarré le passage avec 8 h de retard
   workflow_dispatch:
     inputs:
       immediat:
