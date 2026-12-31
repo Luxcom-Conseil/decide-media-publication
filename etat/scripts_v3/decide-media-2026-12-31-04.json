@@ -1,0 +1,180 @@
+{
+  "accroches": [
+    "Whisky en sachet : saisies ordonnées sur tout le territoire.",
+    "Whisky en sachet : saisies ordonnées sur tout le territoire.",
+    "Whisky en sachet : saisies ordonnées sur tout le territoire."
+  ],
+  "titre": "Sachets de whisky : délai terminé",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Whisky en sachet : saisies ordonnées sur tout le territoire.",
+      "dit": "Whisky en sachet : saisies ordonnées sur tout le territoire."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "28 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ministère du *Commerce*.",
+      "dit": "Le ministère du Commerce l'a ordonné lundi 28 décembre, selon Lebledparle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Note de la *Brigade*.",
+      "dit": "L'instruction figure dans une note circulaire de la Brigade nationale de contrôle et de répression des fraudes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "18 décembre 2022",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Quatre ans pour la *bouteille*.",
+      "dit": "Les producteurs avaient quatre ans pour passer à la bouteille, à compter du 18 décembre 2022."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "18 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Délai *expiré*.",
+      "dit": "Arrivé à expiration le 18 décembre 2026, ce délai n'a pas été reconduit, écrit Lebledparle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Vente *interdite*.",
+      "dit": "Koaci avait annoncé que la production et la vente en sachet plastique étaient interdites à compter du 18 décembre."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Lutter contre les *alcools* frelatés.",
+      "dit": "Le but affiché, selon Koaci : lutter contre les alcools frelatés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Saisies et *poursuites*.",
+      "dit": "Les sanctions évoquées : saisies de stocks, mise sous scellés des unités non conformes et poursuites."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "19 décembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un jour *d'écart*.",
+      "dit": "Selon la FOCACO, c'est illégal depuis le 19 décembre 2026. Un jour d'écart avec Koaci."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "septembre 2014",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Règle de *2014*.",
+      "dit": "La règle sur le conditionnement remonte à septembre 2014."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Douze ans *plus tard*.",
+      "dit": "Il aura fallu douze ans et plusieurs prolongations pour que les autorités ordonnent le retrait généralisé."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Nombre de saisies *inconnu*.",
+      "dit": "Combien de saisies ont déjà eu lieu ? Aucun des textes lus ne le dit."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Santé *publique*.",
+      "dit": "Pour une règle de santé publique, douze ans de délai, c'est long. Tout dépend maintenant de ce que les agents saisiront."
+    }
+  ]
+}

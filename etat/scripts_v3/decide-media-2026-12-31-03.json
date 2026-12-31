@@ -1,0 +1,165 @@
+{
+  "accroches": [
+    "Lignes supprimées, mais 30 milliards prévus.",
+    "Lignes supprimées, mais 30 milliards prévus.",
+    "Lignes supprimées, mais 30 milliards prévus."
+  ],
+  "titre": "Lignes supprimées, factures toujours là",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Lignes supprimées, mais 30 milliards prévus.",
+      "dit": "Lignes supprimées, mais 30 milliards prévus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les chapitres *65* et 94 supprimés.",
+      "dit": "Les chapitres budgétaires 65 et 94 sont supprimés depuis l'exercice 2026, selon Investir au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "30 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "30 milliards *prévus* en 2027.",
+      "dit": "Pourtant, 30 milliards de FCFA sont inscrits en 2027 pour d'anciens marchés publics."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "60 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "60 milliards en *deux* exercices.",
+      "dit": "Le budget 2026 en prévoyait déjà 30 : cela fait 60 milliards de FCFA en deux exercices."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Dépenses communes et *investissement*.",
+      "dit": "Le chapitre 65 couvrait les dépenses communes, le chapitre 94 les interventions en investissement."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "5 400 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Plus de *5 400* milliards.",
+      "dit": "Entre 2010 et 2021, ils ont dépassé 5 400 milliards de FCFA de dépenses, environ 12 % du total."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Obligations *contractuelles* maintenues.",
+      "dit": "La suppression n'emporte pas l'extinction des obligations contractuelles, précise Investir au Cameroun."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Combien a *déjà* été payé ?",
+      "dit": "Combien a déjà été payé sur les 30 milliards de 2026 ? Personne ne peut le dire avec ces pièces."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Niveau d'exécution *inconnu*.",
+      "dit": "Les documents consultés ne permettent pas de déterminer le niveau d'exécution de la première enveloppe."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Marchés *non* renseignés.",
+      "dit": "Le budget 2027 ne dit pas non plus quels marchés sont concernés."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Aucun constat *publié*.",
+      "dit": "Un audit de ces lignes, pour 2010-2021, a été ordonné ; Investir au Cameroun ne cite aucun constat publié."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Une ligne ne *disparaît* pas seule.",
+      "dit": "Supprimer une ligne ne supprime pas ce qu'elle a laissé derrière elle."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Un chiffre à *surveiller*.",
+      "dit": "Un chiffre qui revient deux années de suite sans bilan, c'est un chiffre à surveiller."
+    }
+  ]
+}

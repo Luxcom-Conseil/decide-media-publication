@@ -1,0 +1,185 @@
+{
+  "accroches": [
+    "Impôt des petits commerçants : jusqu'à 800 000 FCFA d'économie.",
+    "Impôt des petits commerçants : jusqu'à 800 000 FCFA d'économie.",
+    "Impôt des petits commerçants : jusqu'à 800 000 FCFA d'économie."
+  ],
+  "titre": "Petits commerçants : l'IGS baisse, parfois",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Impôt des petits commerçants : jusqu'à 800 000 FCFA d'économie.",
+      "dit": "Impôt des petits commerçants : jusqu'à 800 000 FCFA d'économie."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "24 décembre",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La loi de finances *2027* change l'impôt.",
+      "dit": "La loi de finances 2027, promulguée le 24 décembre, change l'impôt de plusieurs petits commerçants dès janvier, selon 237online."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'IGS calculé sur le *chiffre d'affaires*.",
+      "dit": "Il s'agit de l'IGS, l'impôt général synthétique, calculé sur le chiffre d'affaires, pas sur le bénéfice."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "*2,5*",
+      "dit": "De 2,5 à moins de 5 millions de chiffre d'affaires, l'impôt passe de 150 000 à 100 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Il baisse à *240 000 FCFA*.",
+      "dit": "De 5 à moins de 7,5 millions, il passe de 300 000 à 240 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "De *500 000* à *400 000 FCFA*.",
+      "dit": "De 10 à moins de 15 millions, de 500 000 à 400 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "De *1 000 000* à *800 000 FCFA*.",
+      "dit": "De 20 à moins de 30 millions, de 1 000 000 à 800 000 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "2 000 000",
+        "apres": "1 200 000",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Soit *40 %* de moins.",
+      "dit": "De 30 à moins de 50 millions, de 2 000 000 à 1 200 000 FCFA, soit 40 % de moins."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Ce n'est pas une *baisse* partout.",
+      "dit": "Mais ce n'est pas une baisse partout, et certains ne gagnent rien."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'impôt monte à *600 000 FCFA*.",
+      "dit": "Entre 15 et moins de 20 millions, l'impôt monte de 500 000 à 600 000 FCFA, soit 20 % de plus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sous *2,5 millions*, rien ne change.",
+      "dit": "Entre 7,5 et moins de 10 millions, il reste à 300 000 FCFA. Sous 2,5 millions, rien ne change."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "114 100",
+        "apres": "96 300",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'impôt moyen passe à *96 300 FCFA*.",
+      "dit": "Selon les simulations du gouvernement, l'impôt moyen passerait de 114 100 à 96 300 FCFA par contribuable, selon EcoMatin."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Vérifie ta tranche auprès de l'*administration*.",
+      "dit": "Une même loi baisse l'impôt des uns et augmente celui des autres. Vérifie ta tranche auprès de l'administration fiscale."
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "accroches": [
+    "BB+, perspective négative : la première note du Cameroun par GIC Rating.",
+    "BB+, perspective négative : la première note du Cameroun par GIC Rating.",
+    "BB+, perspective négative : la première note du Cameroun par GIC Rating."
+  ],
+  "titre": "BB+ : une note sous surveillance",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "BB+, perspective négative : la première note du Cameroun par GIC Rating.",
+      "dit": "BB+, perspective négative : la première note du Cameroun par GIC Rating."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Yaoundé",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "La note *2025* pour le Cameroun",
+      "dit": "Le 23 décembre à Yaoundé, l'agence a présenté sa notation de l'État pour 2025 : BB+ en monnaie locale, BB en devises."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "COSUMAF",
+        "logo": true,
+        "secours": null
+      },
+      "ecran": "Agence *agréée* par la Cosumaf",
+      "dit": "C'est sa première notation, après son agrément du 7 août 2026 par la Cosumaf."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "45,6 %",
+        "apres": "40,3 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La dette *recule* à 40,3 %",
+      "dit": "Bonne nouvelle d'abord : d'après les calculs de l'agence, la dette passe de 45,6 % du PIB à 40,3 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sous le *plafond* de 70 %",
+      "dit": "Le plafond communautaire est de 70 %. On en est loin : sur ce seul chiffre, la note devrait rassurer."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "1 387 milliards",
+        "apres": "1 752 milliards",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les *impayés* passent à 1 752 milliards",
+      "dit": "Mais regarde les impayés intérieurs de l'État : de 1 387 milliards de FCFA en 2024 à 1 752 milliards en 2025."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "+ 365 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "365 milliards *dus* aux fournisseurs",
+      "dit": "Cela fait 365 milliards de plus que l'État doit à ses fournisseurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "hausse",
+        "avant": "1,8 %",
+        "apres": "2,3 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *déficit* budgétaire se creuse",
+      "dit": "Selon Investir au Cameroun, le déficit budgétaire se creuse, de 1,8 % à 2,3 % du PIB."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "12,3 %",
+        "apres": "11,7 %",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Pression *fiscale* en baisse",
+      "dit": "La pression fiscale recule de 12,3 % à 11,7 % du PIB."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "32 % des *recettes* pour la dette",
+      "dit": "Et le service de la dette continue d'absorber près du tiers des recettes publiques hors dons : 32 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *faiblesses* institutionnelles relevées",
+      "dit": "Sikafinance ajoute que l'agence relève aussi des faiblesses institutionnelles."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "365 000 000 000",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Baisser la *dette* ne suffit pas",
+      "dit": "Une dette qui baisse ne suffit pas quand l'État doit 365 milliards de plus à ses fournisseurs."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Être *payé* à temps compte",
+      "dit": "Pour une entreprise qui travaille avec l'État, la deuxième ligne compte autant que la première."
+    }
+  ]
+}
