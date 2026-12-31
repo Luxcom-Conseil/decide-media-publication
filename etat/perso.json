@@ -3582,214 +3582,13 @@
       "formule": "Défi",
       "id": "20261231-1830",
       "legende": "Personne ne m'a expliqué ça, et ma productivité a tout changé.\n\nQuand tu n'arrives pas à avancer au bureau, le problème vient rarement d'un manque de discipline. Pour qu'une action se produise, ton cerveau a besoin d'un alignement parfait entre ton envie, la facilité de la tâche et un rappel évident.\n\nLa prochaine fois qu'un dossier bloque, ne cherche pas à te forcer. Rends l'action minuscule et place un signal impossible à rater dès que tu t'assieds à ton poste.\n\nQuelle est la tâche que tu repousses le plus souvent au travail ?\n\n#productivite #travail #organisation #conseilbureau #habitudes",
+      "media_id": "18188733835438614",
+      "publie_le": "2026-12-31T17:32:39+00:00",
       "quand": "2026-12-31T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Défi",
-            "texte": "Personne ne m'a expliqué ça, et ma productivité a tout changé."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de te forcer au travail tant que tu n'as pas vu ça."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce petit réflexe au bureau te coûte plus d'énergie que tu ne crois."
-          }
-        ],
-        "hashtags": [
-          "productivite",
-          "travail",
-          "organisation",
-          "conseilbureau",
-          "habitudes"
-        ],
-        "legende": "Personne ne m'a expliqué ça, et ma productivité a tout changé.\n\nQuand tu n'arrives pas à avancer au bureau, le problème vient rarement d'un manque de discipline. Pour qu'une action se produise, ton cerveau a besoin d'un alignement parfait entre ton envie, la facilité de la tâche et un rappel évident.\n\nLa prochaine fois qu'un dossier bloque, ne cherche pas à te forcer. Rends l'action minuscule et place un signal impossible à rater dès que tu t'assieds à ton poste.\n\nQuelle est la tâche que tu repousses le plus souvent au travail ?",
-        "question": "Quelle est la tâche que tu repousses le plus souvent au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Personne ne m'a expliqué ça au bureau, et ma productivité a tout changé !",
-            "ecran": "Personne ne m'a *expliqué* ça",
-            "emoji": "🚀",
-            "recherche": "man working desk office",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est ce qu'on fait tous quand un projet bloque.",
-            "ecran": "Et le *pire* arrive",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour réussir à agir, il existe un principe simple : le modèle de Fogg.",
-            "ecran": "Le Modèle de *Fogg*",
-            "emoji": "🧠",
-            "recherche": "brain mind icon concept",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu dois envoyer un compte-rendu ou répondre à un collègue, mais tu repousses sans arrêt.",
-            "ecran": "Tu *reportes* toujours ?",
-            "emoji": "📂",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu penses que c'est un manque de volonté. Mais en réalité, ton cerveau attend juste trois éléments précis !",
-            "ecran": "Tu te penses *fainéant* ?",
-            "emoji": "😩",
-            "recherche": "stressed tired worker desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Attente",
-            "b": "Réalité",
-            "dit": "Un comportement se produit seulement si la motivation, la capacité et un déclencheur sont alignés.",
-            "ecran": "Pourquoi tu *bloques* ?",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Premier élément : la motivation. Est-ce que tu as vraiment envie de faire cette tâche lourde ?",
-            "ecran": "1. La *Motivation*",
-            "emoji": "🔥",
-            "recherche": "business meeting motivation",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deuxième élément : la capacité. Est-ce que la tâche est facile et rapide à exécuter ?",
-            "ecran": "2. La *Capacité*",
-            "emoji": "⚙️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Troisième élément : le déclencheur. As-tu un signal clair qui te dit d'agir immédiatement ?",
-            "ecran": "3. Le *Déclencheur*",
-            "emoji": "🔔",
-            "recherche": "alarm notification phone desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Par exemple, tu veux prendre l'habitude de classer tes mails en revenant de la pause café.",
-            "ecran": "Le cas de la *pause*",
-            "emoji": "☕",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si tu n'y arrives pas, ce n'est pas la motivation qui manque. Il te manque souvent juste le bon signal.",
-            "ecran": "Le *piège* habituel",
-            "emoji": "❌",
-            "recherche": "confused employee office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici les trois étapes simples pour débloquer n'importe quelle habitude de travail.",
-            "ecran": "Méthode : Facilité | Signal clair | Ancrage",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Rends la tâche ridiculement simple. Ne dis pas traiter tous les dossiers, dis traiter un seul document.",
-            "ecran": "Étape 1 : *Simplifie*",
-            "emoji": "✂️",
-            "recherche": "checklist typing computer",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Raccroche l'action à un réflexe déjà existant, comme poser sa tasse sur le bureau.",
-            "ecran": "Étape 2 : *Ancre*",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Ajoute un rappel visuel ou un réveil fort pour que ton cerveau n'ait pas à y penser.",
-            "ecran": "Étape 3 : *Déclenche*",
-            "emoji": "⏰",
-            "recherche": "setting alarm phone",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ne cherche pas plus de volonté, crée un meilleur déclencheur.",
-            "ecran": "Ne cherche pas plus de *volonté*, crée un meilleur *déclencheur*.",
-            "emoji": "🏆",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Le modèle de Fogg"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "fogg",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhnxO4CoeP8/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-25/20261231-1830.mp4"
     },
     {
@@ -8776,6 +8575,13 @@
       "media_id": "18097507643214781",
       "sujet": "benjamin_franklin",
       "url": "https://www.instagram.com/reel/DhnIACgJqFM/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-31",
+      "media_id": "18188733835438614",
+      "sujet": "fogg",
+      "url": "https://www.instagram.com/reel/DhnxO4CoeP8/"
     }
   ]
 }
