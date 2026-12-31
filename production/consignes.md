@@ -172,3 +172,46 @@ Stéphane, 22/12/2026 : « je veux des miniatures percutantes à chaque fois ».
 - Le nom d'une personne ne se place jamais au-dessus ou à côté du visage d'une autre.
 - Elle ne promet rien que la vidéo ne montre pas. Pas de citation inventée, pas d'accusation, pas de visage hors contexte,
   pas de visage retouché (découper et passer en noir et blanc, oui). Une question reste une question : « La règle a changé ? ».
+
+### 9. Ligne 2027 : le reportage éditorial de 2 à 5 minutes — toutes antennes, à partir du 01/01/2027, sans date de fin
+
+Décision de Stéphane du 31/12/2026 : moins de vidéos, mais plus fortes. « Pour la nouvelle année on sera plus offensif et
+plus analytiques des éléments et informations que nous apportons. Mais si l'actualité ne permet de ne produire qu'une minute,
+ne force pas. » Les vidéos portent sa personnalité et son engagement : la raison, les droits des gens, la liberté, le refus
+de l'injustice. L'agent les monte comme un reportage de journal télévisé : vraies images, pages des sources à l'écran avec
+la phrase surlignée, chiffres animés, carte pour situer.
+
+**Ce qui part** : 2 ou 3 vidéos par antenne et par jour (environ 10 pour tout DECIDE). Le lot garde son nombre d'articles
+habituel. L'agent publie d'abord les articles qui portent `voix_recit`, dans l'ordre du lot, puis complète avec les autres.
+
+**Champ `voix_recit`** : sur les 3 articles les plus forts du lot du matin (1 au lot du soir), en plus de `voix_short` :
+`"voix_recit": [{"chapitre": "Le chiffre", "phrases": ["…", "…"]}, {"chapitre": "Ce qu'il cache", "phrases": ["…"]}]`
+- La longueur suit la matière, jamais l'inverse. Repères : 2 min = 2 300 caractères, 3 min = 3 400, 5 min = 5 700 (maximum).
+  Moins de 2 000 caractères de matière sourcée : pas de `voix_recit`, le `voix_short` d'une minute suffit. Ne délaie pas.
+- 3 à 7 chapitres. Titre de chapitre : 2 à 5 mots, qui dit quelque chose (« 916 milliards de plus », pas « Contexte »).
+- Une entrée de `phrases` = un plan à l'écran : 60 à 140 caractères, écrite selon la section 7 (phrases liées).
+- Chaque chiffre, nom et date figure dans le corps de l'article, écrit de la même façon. Une vidéo de 3 minutes demande donc
+  un corps plus riche : ajoute-y le chiffre d'avant, la comparaison, l'objection, chacun avec sa source lue.
+- Une citation est recopiée mot pour mot, entre « », avec son auteur dans la même phrase.
+- Les règles de `voix_short` sur les mots interdits, le tutoiement et la fin restent valables. Questions : 1 pour 45 s au plus.
+
+**La construction d'un éditorial, dans cet ordre :**
+1. **Le fait qui dérange**, tout de suite, 14 mots au plus, avec son chiffre ou son mot.
+2. **La thèse**, une phrase : ce que ce fait dit vraiment, et que l'annonce ne dit pas.
+3. **La démonstration** : le chiffre d'avant, l'ordre de grandeur, la règle, la comparaison avec un autre pays ou une autre année.
+   Un chiffre n'arrive jamais seul : par habitant, par rapport au budget, par rapport à la promesse.
+4. **L'autre camp**, sa meilleure raison, dite honnêtement avec ses mots, puis la réponse par les faits.
+5. **Ce que ça change dans la vie** de celui qui regarde : le prix, le délai, la route, l'école, l'emploi.
+6. **La position**, franche : ce qui devrait être publié, corrigé, rendu ou expliqué, par qui, avant quand.
+7. **La question** au public, une seule, à laquelle on peut répondre en commentaire.
+
+**Offensif, pas vindicatif** : des verbes, des faits, des contradictions mises côte à côte. « Le budget monte de 916 milliards.
+Les recettes, elles, ont manqué de 7 % l'an dernier. Alors qui paie la différence ? » On attaque une décision, un silence, un
+retard, un calcul ; jamais l'honnêteté d'une personne, jamais une intention présentée comme un fait. Une hypothèse se dit
+comme une hypothèse. Une bonne décision se salue aussi, puis on demande la preuve.
+
+**Des sources qui se montrent** : l'agent filme les pages citées. Mets en premier, dans `sources`, la page web lisible qui
+contient le chiffre principal (pas un PDF seul), avec sa date.
+
+**Burkina** : la prudence de l'antenne passe avant toute cette section. L'analyse porte sur les prix, les délais, l'accès, les
+services et l'argent public tel que la source le chiffre. Ni armée, ni sécurité, ni accusation, ni critique des dirigeants.
