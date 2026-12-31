@@ -1,0 +1,179 @@
+{
+  "accroches": [
+    "Le sorgho a bondi de 8,1 % en un seul mois.",
+    "L'indice global baisse mais le grain augmente sur les marchés.",
+    "Le sac de riz importé coûte 22 776,4 FCFA."
+  ],
+  "titre": "Prix des céréales : ce qui pèse en cuisine",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": null,
+      "ecran": "Le sorgho a *bondi* de 8,1 %",
+      "dit": "Le sorgho blanc a bondi de 8,1 % en un seul mois sur les marchés burkinabè, selon Burkina 24."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Burkina Faso",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "De *223* à 241 FCFA",
+      "dit": "En septembre 2026, son kilo est passé de 223 à 241 FCFA. Une hausse rapide pour la céréale de base."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le mil *augmente* aussi",
+      "dit": "Le mil local grimpe lui aussi. Il monte de 284 à 297 FCFA le kilo, soit 4,6 % de plus."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Le maïs suit la *tendance*",
+      "dit": "Le maïs blanc prend 3,3 % sur la même période. Son prix avance de 183 à 189 FCFA le kilogramme."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "L'indice général *recule*",
+      "dit": "Et pourtant, l'indice général des prix recule de 0,1 % en septembre, d'après la DGEP."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pourcent",
+        "sens": "baisse",
+        "avant": "septembre 2025",
+        "apres": "septembre 2026",
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Sur un an, des *baisse* fortes",
+      "dit": "Sur un an, la tendance est à la baisse. Le maïs blanc a perdu 22,2 % entre septembre 2025 et septembre 2026."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo"
+      },
+      "fond": null,
+      "ecran": "Sorgho et niébé *en recul*",
+      "dit": "Le mil local a chuté de 15,1 % et le sorgho de 11,4 %. Le niébé, lui, recule de 27 %."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "22 230 FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le riz local *diminue*",
+      "dit": "Le riz raconte une autre histoire. Le sac de 50 kilos de riz local passe de 23 056 à 22 230 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "pile",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": "22 776,4 FCFA",
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le riz importé *augmente*",
+      "dit": "Sauf que le riz importé augmente. Son sac de 50 kilos monte de 22 417,9 à 22 776,4 FCFA."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Les moyennes *masquent* la réalité",
+      "dit": "Un chiffre global qui baisse ne remplit pas la casserole si le grain de chaque jour coûte plus cher."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *pression* sur le budget",
+      "dit": "L'indice est calme mais la marmite chauffe. Ces écarts de prix pèsent direct sur le ménage."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "septembre 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "L'origine des prix *inconnue*",
+      "dit": "Burkina 24 relaie la note d'octobre 2026 de la DGEP, sans préciser l'origine exacte des prix du marché."
+    }
+  ]
+}

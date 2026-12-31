@@ -1,0 +1,243 @@
+{
+  "accroches": [
+    "Commerce de détail : des magasins scellés à Ouagadougou.",
+    "Commerce de détail : des magasins scellés à Ouagadougou.",
+    "Commerce de détail : des magasins scellés à Ouagadougou."
+  ],
+  "titre": "Commerce de détail : portes scellées",
+  "scenes": [
+    {
+      "type": "accroche",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Commerce de détail : des magasins scellés à Ouagadougou.",
+      "dit": "Commerce de détail : des magasins scellés à Ouagadougou."
+    },
+    {
+      "type": "media",
+      "illustration": null,
+      "fond": {
+        "source": "commons",
+        "recherche": "Ouagadougou",
+        "logo": false,
+        "secours": null
+      },
+      "ecran": "Plusieurs *grandes surfaces* fermées",
+      "dit": "Le 29 décembre 2026, la BMCRF a fermé et placé sous scellés plusieurs grandes surfaces et magasins récalcitrants."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "La *BMCRF* à l'action",
+      "dit": "La BMCRF, c'est la Brigade mobile de contrôle économique et de la répression des fraudes."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "calendrier",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "12 février 2026",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Un *décret* du 12 février 2026",
+      "dit": "Son appui : un décret adopté en Conseil des ministres le 12 février 2026, qui modifie le décret de 2018."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Burkina Faso",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Le *détail* réservé aux nationaux",
+      "dit": "Il réserve le détail aux nationaux, aux pays membres de l'AES et aux pays africains qui accordent la réciprocité."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Une *différence* entre les textes",
+      "dit": "Sidwaya cite aussi les ressortissants des pays membres de l'UEMOA, ce que le compte rendu officiel ne dit pas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Protéger les *acteurs* nationaux",
+      "dit": "Le décret vise à protéger les acteurs nationaux et à renforcer la souveraineté alimentaire, selon le compte rendu."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Fermés en *attendant* de régulariser",
+      "dit": "Kassom Pagabelem, de la BMCRF, parle de magasins fermés et mis sous scellés en attendant qu'ils se régularisent."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Se limiter au *commerce* de gros",
+      "dit": "Les opérateurs étrangers qui contournent la règle sont sommés de régulariser sans délai, en se limitant strictement au gros."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *fermetures* systématiques promises",
+      "dit": "Sinon, selon la BMCRF, leurs établissements feront systématiquement l'objet d'une fermeture."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "carte",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": "Burkina Faso",
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Contrôles sur *tout* le territoire",
+      "dit": "Les contrôles vont continuer sur tout le territoire, d'après la BMCRF."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *chiffres* encore inconnus",
+      "dit": "Combien de magasins, lesquels, pour combien de temps ? Sidwaya ne le dit pas."
+    },
+    {
+      "type": "explication",
+      "illustration": {
+        "type": "photo",
+        "sens": null,
+        "avant": null,
+        "apres": null,
+        "montant": null,
+        "a": null,
+        "b": null,
+        "texte": null,
+        "personnage": null,
+        "expression": null,
+        "geste": null
+      },
+      "fond": null,
+      "ecran": "Des *délais* à rendre publics",
+      "dit": "Une règle aussi lourde ne vaut que si les délais et les démarches sont publics."
+    }
+  ]
+}
