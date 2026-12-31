@@ -7230,6 +7230,635 @@
       "sujet": "regle_100",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-30/20270106-1830.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-31/20270106-2100.jpg",
+      "format": "long",
+      "formule": "Contre-pied",
+      "id": "20270106-2100",
+      "legende": "Tu crois que dire c'est bien aide tes collègues ? C'est tout l'inverse.\n\nDire « c'est top » ou « c'est moyen » ne donne aucun repère. Pour aider quelqu'un à progresser au travail, il faut sortir du jugement flou et apporter du concret.\n\nLa méthode efficace repose sur trois étapes : décris l'observation précise, montre l'effet que cela a eu, puis propose une piste pour la suite.\n\nTu reçois plutôt des retours précis ou vagues au travail ?\n\n#management #travail #entreprise #communication #psychologie",
+      "quand": "2027-01-06T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que dire c'est bien aide tes collègues ? C'est l'inverse."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Ta façon de donner des retours au travail détruit ton équipe."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe au bureau te coûte le respect de tes collègues."
+          }
+        ],
+        "hashtags": [
+          "management",
+          "travail",
+          "entreprise",
+          "communication",
+          "psychologie"
+        ],
+        "legende": "Tu crois que dire c'est bien aide tes collègues ? C'est tout l'inverse.\n\nDire « c'est top » ou « c'est moyen » ne donne aucun repère. Pour aider quelqu'un à progresser au travail, il faut sortir du jugement flou et apporter du concret.\n\nLa méthode efficace repose sur trois étapes : décris l'observation précise, montre l'effet que cela a eu, puis propose une piste pour la suite.\n\nTu reçois plutôt des retours précis ou vagues au travail ?",
+        "question": "Tu reçois plutôt des retours précis ou vagues au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu crois que dire c'est bien aide tes collègues ? C'est tout l'inverse.",
+            "ecran": "Dire *c'est bien* aide ton collègue ?",
+            "emoji": "❌",
+            "recherche": "office worker discussion",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qui se passe quand le projet suivant arrive.",
+            "ecran": "Et le pire arrive *après*",
+            "emoji": "🤐",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un retour vague comme c'est sympa ou c'est pas terrible n'aide personne.",
+            "ecran": "Les retours *flous*",
+            "emoji": "💼",
+            "recherche": "bored man laptop office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton collègue ressort de la réunion sans savoir quoi garder ni quoi corriger.",
+            "ecran": "Aucun moyen de *progresser*",
+            "emoji": "🤷‍♂️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Imagine. Tu rends un dossier important et on te répond juste : merci c'est propre.",
+            "ecran": "Au bureau le *lundi*",
+            "emoji": "🏢",
+            "recherche": "desk colleague talking",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu ne sais pas ce qui a vraiment plu. Donc tu improvises la fois d'après.",
+            "ecran": "Le grand *flou*",
+            "emoji": "❓",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau a besoin de concret pour ancrer les bons réflexes au travail.",
+            "ecran": "Le cerveau cherche des *faits*",
+            "emoji": "🧠",
+            "recherche": "man thinking office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Retour flou",
+            "b": "Retour précis",
+            "dit": "Un compliment vague donne zéro repère, alors qu'un retour précis fait tout décoller.",
+            "ecran": "Impact sur le *progrès*",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici la méthode simple pour faire un retour vraiment utile à ton équipe.",
+            "ecran": "La méthode en *3 étapes*",
+            "emoji": "💡",
+            "recherche": "writing notebook close up",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Décris exactement ce que tu as observé, sans jugement.",
+            "ecran": "Retour utile : L'observation | L'effet produit | La proposition",
+            "emoji": "1️⃣",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dis par exemple : tu as présenté les chiffres en premier durant la réunion.",
+            "ecran": "Exemple d'*observation*",
+            "emoji": "🗣️",
+            "recherche": "business meeting speech",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Explique l'effet direct que ça a eu sur la décision ou l'équipe.",
+            "ecran": "Explique l'*effet*",
+            "emoji": "2️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Par exemple : ça a capté l'attention du client dès la première minute.",
+            "ecran": "L'impact *réel*",
+            "emoji": "🎯",
+            "recherche": "smiling professional corporate",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Propose une piste concrète pour la prochaine fois.",
+            "ecran": "Propose pour la *suite*",
+            "emoji": "3️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu peux dire : garde cette structure et ajoute juste un résumé à la fin.",
+            "ecran": "Construire *ensemble*",
+            "emoji": "🤝",
+            "recherche": "handshake office success",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un bon retour décrit des faits, montre un effet et ouvre une piste.",
+            "ecran": "Un bon retour décrit des *faits*, montre un *effet* et ouvre une *piste*.",
+            "emoji": "📌",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Faire un retour utile"
+      },
+      "statut": "programme",
+      "sujet": "feedback_sandwich",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-31/20270106-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-31/20270107-1230.jpg",
+      "format": "long",
+      "formule": "Révélation",
+      "id": "20270107-1230",
+      "legende": "Ce petit réflexe d'autorité te coûte plus d'autorité que tu ne crois.\n\nQuand tu imposes une décision au bureau, le cerveau de ton interlocuteur a tendance à se braquer. Il cherche à protéger son autonomie.\n\nPour obtenir de la coopération sans conflit, utilise la technique du choix limité. Propose toujours deux options acceptables pour toi.\n\nAu lieu de dire de faire une tâche immédiatement, demande s'il préfère s'en occuper ce matin ou cet après-midi.\n\nTu utilises plutôt les ordres directs ou les options au travail ?\n\n#management #psychologie #travail #communication #leadership",
+      "quand": "2027-01-07T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe d'autorité te coûte plus d'autorité que tu ne crois."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de donner des ordres directs au bureau dès aujourd'hui."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois qu'imposer tes choix te rend puissant ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "management",
+          "psychologie",
+          "travail",
+          "communication",
+          "leadership"
+        ],
+        "legende": "Ce petit réflexe d'autorité te coûte plus d'autorité que tu ne crois.\n\nQuand tu imposes une décision au bureau, le cerveau de ton interlocuteur a tendance à se braquer. Il cherche à protéger son autonomie.\n\nPour obtenir de la coopération sans conflit, utilise la technique du choix limité. Propose toujours deux options acceptables pour toi.\n\nAu lieu de dire de faire une tâche immédiatement, demande s'il préfère s'en occuper ce matin ou cet après-midi.\n\nTu utilises plutôt les ordres directs ou les options au travail ?",
+        "question": "Tu utilises plutôt les ordres directs ou les options au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce petit réflexe d'autorité te coûte plus d'autorité que tu ne crois.",
+            "ecran": "Ce réflexe te *coûte* ton autorité",
+            "emoji": "😱",
+            "recherche": "boss giving order office",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qui se passe dans la tête de ton collègue.",
+            "ecran": "La suite va te *surprendre*",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En psychologie, on utilise une technique redoutable : le choix limité.",
+            "ecran": "La psychologie du *choix limité*",
+            "emoji": "🧠",
+            "recherche": "colleagues talking meeting room",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu demandes à un collègue d'envoyer un dossier rapidement.",
+            "ecran": "Au bureau le *blocage*",
+            "emoji": "💼",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si tu dis : Envoie-moi le rapport maintenant, son cerveau se braque.",
+            "ecran": "L'ordre direct *braque*",
+            "emoji": "❌",
+            "recherche": "frustrated employee desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Personne n'aime exécuter un ordre sans sentiment de contrôle.",
+            "ecran": "Pourquoi ce *refus* ?",
+            "emoji": "🤔",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "C'est pareil quand un vendeur te pousse vers un produit précis.",
+            "ecran": "Le même piège en *magasin*",
+            "emoji": "🛒",
+            "recherche": "supermarket retail decision",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Ordre",
+            "b": "Choix",
+            "dit": "Proposer deux options crée une coopération immédiate dans l'équipe.",
+            "ecran": "Coopération selon la *méthode*",
+            "emoji": "⚖️",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le cerveau coopère dès qu'il a l'impression de choisir son chemin.",
+            "ecran": "Offrir du *contrôle*",
+            "emoji": "💡",
+            "recherche": "business people shaking hands",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici comment transformer tes demandes au quotidien en trois étapes.",
+            "ecran": "L'astuce *concrète*",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Propose deux options qui te conviennent parfaitement à toi.",
+            "ecran": "Méthode : 2 options | Valides pour toi | Laisser choisir",
+            "emoji": "✅",
+            "recherche": "man writing whiteboard",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au lieu d'imposer une heure de réunion dans un message urgent.",
+            "ecran": "Exemple de *message*",
+            "emoji": "📱",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Demande plutôt : Tu préfères faire le point avant midi ou après le déjeuner ?",
+            "ecran": "Deux *options* valides",
+            "emoji": "⏳",
+            "recherche": "office worker clock wall",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dans les deux cas, le travail avance et ton collègue reste engagé.",
+            "ecran": "La *réponse* positive",
+            "emoji": "🤝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Donner le choix c'est obtenir l'accord.",
+            "ecran": "Donner le *choix* c'est obtenir l'accord.",
+            "emoji": "💬",
+            "recherche": "confident professional smiling",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le choix limité au travail"
+      },
+      "statut": "programme",
+      "sujet": "choix_limite",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-31/20270107-1230.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-31/20270107-1830.jpg",
+      "format": "long",
+      "formule": "Défi",
+      "id": "20270107-1830",
+      "legende": "Personne ne m'a expliqué ce réflexe au travail, et ça a tout changé.\n\nAprès une réunion stressante ou un déjeuner lourd, on a tendance à rester assis devant son ordinateur. Résultat : la fatigue s'installe et la frustration remonte.\n\nL'activité physique régulière aide à réduire le stress et améliore le moral. Pas besoin d'un marathon : commence petit avec une marche de dix minutes après le repas, tous les jours.\n\nTu vas marcher un peu aujourd'hui à la pause ?\n\n#travail #bienetreautravail #gestiondustress #astucepsychologie #vieprofessionnelle",
+      "quand": "2027-01-07T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Défi",
+            "texte": "Personne ne m'a expliqué ce réflexe au travail, et ça a tout changé."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Rester assis toute la journée au bureau détruit ton moral au travail."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que te reposer enlève le stress ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "travail",
+          "bienetreautravail",
+          "gestiondustress",
+          "astucepsychologie",
+          "vieprofessionnelle"
+        ],
+        "legende": "Personne ne m'a expliqué ce réflexe au travail, et ça a tout changé.\n\nAprès une réunion stressante ou un déjeuner lourd, on a tendance à rester assis devant son ordinateur. Résultat : la fatigue s'installe et la frustration remonte.\n\nL'activité physique régulière aide à réduire le stress et améliore le moral. Pas besoin d'un marathon : commence petit avec une marche de dix minutes après le repas, tous les jours.\n\nTu vas marcher un peu aujourd'hui à la pause ?",
+        "question": "Tu vas marcher un peu aujourd'hui à la pause ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Personne ne m'a expliqué ce réflexe au travail, et ça a tout changé dans ma journée.",
+            "ecran": "Ce *réflexe* au travail change tout",
+            "emoji": "🤯",
+            "recherche": "stressed man office desk",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qui se passe juste après ta pause déjeuner à quatorze heures.",
+            "ecran": "Et le pire arrive *après* midi",
+            "emoji": "👀",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce mécanisme est très simple : bouger régulièrement réduit ton stress et booste ton humeur.",
+            "ecran": "Mécanisme : *Bouger* pour le moral",
+            "emoji": "🧠",
+            "recherche": "man walking outside office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu sors d'une réunion tendue avec ton manager et tu restes figé sur ta chaise.",
+            "ecran": "Tension après une *réunion* pénible",
+            "emoji": "😫",
+            "recherche": "boring office meeting",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu accumules de la frustration et tu rumines tes réponses devant tes e-mails sans bouger.",
+            "ecran": "Ruminer devant ton *écran*",
+            "emoji": "💻",
+            "recherche": "stressed employee typing laptop",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "À la pause, tu restes assis en salle de pause à parler des problèmes du bureau.",
+            "ecran": "La pause café *statique*",
+            "emoji": "☕",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton corps garde toute la tension nerveuse et ton niveau d'énergie s'effondre.",
+            "ecran": "Ton corps *garde* le stress",
+            "emoji": "🔋",
+            "recherche": "exhausted worker chair",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Immobile",
+            "b": "Marche",
+            "dit": "L'activité physique quotidienne évacue la pression, alors que l'immobilité l'augmente.",
+            "ecran": "Impact sur ton *humeur*",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu n'as pas besoin d'une séance de sport intense au milieu de ta journée de travail.",
+            "ecran": "La *solution* est très simple",
+            "emoji": "💡",
+            "recherche": "happy man walking street",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici le plan d'action très simple à mettre en place avec tes collègues.",
+            "ecran": "Méthode : 10 min | Après repas | Tous les jours",
+            "emoji": "📝",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Bloque exactement dix minutes sur ton temps de pause après avoir mangé.",
+            "ecran": "Un : *Dix* minutes seulement",
+            "emoji": "1️⃣",
+            "recherche": "timer phone screen",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Sors marcher dehors, même juste autour du bâtiment ou dans la rue à côté.",
+            "ecran": "Deux : Sortir du *bureau*",
+            "emoji": "2️⃣",
+            "recherche": "people walking outside building",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Répète ce réflexe quotidiennement pour vider ton esprit après le repas.",
+            "ecran": "Trois : Faire ça *tous les jours*",
+            "emoji": "3️⃣",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Propose cette marche à un collègue pour parler d'autre chose que des dossiers urgents.",
+            "ecran": "Propose l'idée aux *collègues*",
+            "emoji": "👥",
+            "recherche": "coworkers walking talking outside",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Dix minutes de marche changent ton après-midi.",
+            "ecran": "Dix minutes de *marche* changent ton après-midi.",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Bouger pour le moral au travail"
+      },
+      "statut": "programme",
+      "sujet": "mouvement",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-31/20270107-1830.mp4"
     }
   ],
   "publications": [
