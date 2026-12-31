@@ -265,7 +265,15 @@
   "https://www.20minutes.fr/economie/4272813-20261230-rte-payer-jusqu-140-fois-prix-megawatteure-decembre-assurer-approvisionnement-france?at_medium=display&at_campaign=149",
   "https://www.franceinfo.fr/economie/entreprises/affaire-des-actions-hermes-lvmh-annonce-la-fin-des-procedures-judiciaires-avec-l-heritier-nicolas-puech_8350427.html#xtor=RSS-3-%5Beconomie%5D",
   "https://www.franceinfo.fr/culture/mode/je-suis-alle-trop-loin-luca-de-meo-le-directeur-general-du-groupe-de-luxe-kering-presente-ses-excuses-dans-une-video_8350115.html#xtor=RSS-3-%5Beconomie%5D",
-  "https://www.franceinfo.fr/societe/education/ca-restera-complique-pour-certaines-personnes-qui-sont-juste-au-seuil-80-000-etudiants-pourraient-perdre-leur-apl_8349989.html#xtor=RSS-3-%5Beconomie%5D"
+  "https://www.franceinfo.fr/societe/education/ca-restera-complique-pour-certaines-personnes-qui-sont-juste-au-seuil-80-000-etudiants-pourraient-perdre-leur-apl_8349989.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.20minutes.fr/economie/4272873-20261231-auto-entrepreneurs-va-changer-prelevement-source-plateformes-partir-1er-janvier?at_medium=display&at_campaign=149",
+  "https://www.franceinfo.fr/economie/budget/les-textes-budgetaires-pour-2027-promulgues-au-journal-officiel-la-france-sera-dotee-d-un-budget-au-1er-janvier-pour-la-premiere-fois-depuis-la-dissolution-de-2024_8350952.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-cyberattaques-le-site-des-impots-suspendu-a-titre-preventif-jusqu-au-4-janvier_8351087.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/budget/le-premier-ministre-demande-a-l-administration-fiscale-de-la-bienveillance-pour-les-contribuables-concernes-par-la-taxation-retroactive-des-indemnites-de-licenciement_8351564.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.20minutes.fr/economie/retraite/4272701-20261230-retraite-combien-allez-perdre-abattement-fiscal-plafonne-1-000-euros?at_medium=display&at_campaign=149",
+  "https://www.lefigaro.fr/conjoncture/marches-le-petrole-bondit-avec-le-risque-de-nouvelles-frappes-en-iran-20261231",
+  "https://www.franceinfo.fr/faits-divers/justice-proces/l-ex-maire-de-saint-etienne-gael-perdriau-condamne-a-quatre-ans-de-prison-ferme-pour-chantage-a-la-sextape-remis-en-liberte-sous-controle-judiciaire_8350040.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D",
+  "https://www.franceinfo.fr/economie/automobile/carburants-face-aux-dangers-du-gpl-les-pompistes-pretent-main-forte-aux-usagers-dans-certaines-stations_8351432.html#xtor=RSS-3-%5Beconomie%5D"
  ],
  "journal": [
   {
@@ -2129,6 +2137,62 @@
    "code": "2b",
    "nom": "actu-2026-12-31-7-2b",
    "url": "https://www.franceinfo.fr/societe/education/ca-restera-complique-pour-certaines-personnes-qui-sont-juste-au-seuil-80-000-etudiants-pourraient-perdre-leur-apl_8349989.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2027-01-01",
+   "creneau": 0,
+   "code": "1a",
+   "nom": "actu-2027-01-01-0-1a",
+   "url": "https://www.20minutes.fr/economie/4272873-20261231-auto-entrepreneurs-va-changer-prelevement-source-plateformes-partir-1er-janvier?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2027-01-01",
+   "creneau": 1,
+   "code": "1b",
+   "nom": "actu-2027-01-01-1-1b",
+   "url": "https://www.franceinfo.fr/economie/budget/les-textes-budgetaires-pour-2027-promulgues-au-journal-officiel-la-france-sera-dotee-d-un-budget-au-1er-janvier-pour-la-premiere-fois-depuis-la-dissolution-de-2024_8350952.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2027-01-01",
+   "creneau": 2,
+   "code": "4a",
+   "nom": "actu-2027-01-01-2-4a",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-cyberattaques-le-site-des-impots-suspendu-a-titre-preventif-jusqu-au-4-janvier_8351087.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2027-01-01",
+   "creneau": 3,
+   "code": "2a",
+   "nom": "actu-2027-01-01-3-2a",
+   "url": "https://www.franceinfo.fr/economie/budget/le-premier-ministre-demande-a-l-administration-fiscale-de-la-bienveillance-pour-les-contribuables-concernes-par-la-taxation-retroactive-des-indemnites-de-licenciement_8351564.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2027-01-01",
+   "creneau": 4,
+   "code": "6a",
+   "nom": "actu-2027-01-01-4-6a",
+   "url": "https://www.20minutes.fr/economie/retraite/4272701-20261230-retraite-combien-allez-perdre-abattement-fiscal-plafonne-1-000-euros?at_medium=display&at_campaign=149"
+  },
+  {
+   "jour": "2027-01-01",
+   "creneau": 5,
+   "code": "5b",
+   "nom": "actu-2027-01-01-5-5b",
+   "url": "https://www.lefigaro.fr/conjoncture/marches-le-petrole-bondit-avec-le-risque-de-nouvelles-frappes-en-iran-20261231"
+  },
+  {
+   "jour": "2027-01-01",
+   "creneau": 6,
+   "code": "7b",
+   "nom": "actu-2027-01-01-6-7b",
+   "url": "https://www.franceinfo.fr/faits-divers/justice-proces/l-ex-maire-de-saint-etienne-gael-perdriau-condamne-a-quatre-ans-de-prison-ferme-pour-chantage-a-la-sextape-remis-en-liberte-sous-controle-judiciaire_8350040.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D"
+  },
+  {
+   "jour": "2027-01-01",
+   "creneau": 7,
+   "code": "2b",
+   "nom": "actu-2027-01-01-7-2b",
+   "url": "https://www.franceinfo.fr/economie/automobile/carburants-face-aux-dangers-du-gpl-les-pompistes-pretent-main-forte-aux-usagers-dans-certaines-stations_8351432.html#xtor=RSS-3-%5Beconomie%5D"
   }
  ],
  "programmes": [
@@ -3617,14 +3681,16 @@
    "nom": "actu-2026-12-31-0-1a",
    "reseau": "tiktok",
    "buffer": "6b358019efeef029ca490a32",
-   "heure": "2026-12-31T07:30:00+01:00"
+   "heure": "2026-12-31T07:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-31",
    "nom": "actu-2026-12-31-1-1b",
    "reseau": "tiktok",
    "buffer": "6b35801c1ce30ac4b723e010",
-   "heure": "2026-12-31T09:00:00+01:00"
+   "heure": "2026-12-31T09:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-31",
@@ -3638,21 +3704,24 @@
    "nom": "actu-2026-12-31-2-2c",
    "reseau": "tiktok",
    "buffer": "6b358022066df54c82bcbed4",
-   "heure": "2026-12-31T10:30:00+01:00"
+   "heure": "2026-12-31T10:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-31",
    "nom": "actu-2026-12-31-3-4a",
    "reseau": "tiktok",
    "buffer": "6b3580252d966fc1e3d9fd04",
-   "heure": "2026-12-31T14:00:00+01:00"
+   "heure": "2026-12-31T14:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-31",
    "nom": "actu-2026-12-31-4-6a",
    "reseau": "tiktok",
    "buffer": "6b358028066df54c82bcc026",
-   "heure": "2026-12-31T16:30:00+01:00"
+   "heure": "2026-12-31T16:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-31",
@@ -3666,14 +3735,16 @@
    "nom": "actu-2026-12-31-5-1a",
    "reseau": "tiktok",
    "buffer": "6b35802e2d966fc1e3d9ff98",
-   "heure": "2026-12-31T18:00:00+01:00"
+   "heure": "2026-12-31T18:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-31",
    "nom": "actu-2026-12-31-6-7b",
    "reseau": "tiktok",
    "buffer": "6b358031efeef029ca491655",
-   "heure": "2026-12-31T19:30:00+01:00"
+   "heure": "2026-12-31T19:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2026-12-31",
@@ -3687,7 +3758,85 @@
    "nom": "actu-2026-12-31-7-2b",
    "reseau": "tiktok",
    "buffer": "6b358038bb0f54f22d88ef38",
-   "heure": "2026-12-31T22:00:00+01:00"
+   "heure": "2026-12-31T22:00:00+01:00",
+   "envoye": true
+  },
+  {
+   "jour": "2027-01-01",
+   "nom": "actu-2027-01-01-0-1a",
+   "reseau": "tiktok",
+   "buffer": "6b36cf4f57624d7ef76b5b83",
+   "heure": "2027-01-01T07:30:00+01:00"
+  },
+  {
+   "jour": "2027-01-01",
+   "nom": "actu-2027-01-01-1-1b",
+   "reseau": "tiktok",
+   "buffer": "6b36cf527dc5efb273e63af4",
+   "heure": "2027-01-01T09:00:00+01:00"
+  },
+  {
+   "jour": "2027-01-01",
+   "nom": "actu-2027-01-01-1-1b",
+   "reseau": "youtube",
+   "youtube": "_1jbl4ic5BU",
+   "heure": "2027-01-01T09:00:00+01:00"
+  },
+  {
+   "jour": "2027-01-01",
+   "nom": "actu-2027-01-01-2-4a",
+   "reseau": "tiktok",
+   "buffer": "6b36cf577dc5efb273e63b46",
+   "heure": "2027-01-01T10:30:00+01:00"
+  },
+  {
+   "jour": "2027-01-01",
+   "nom": "actu-2027-01-01-3-2a",
+   "reseau": "tiktok",
+   "buffer": "6b36cf5a392b2fb2d35f1faf",
+   "heure": "2027-01-01T14:00:00+01:00"
+  },
+  {
+   "jour": "2027-01-01",
+   "nom": "actu-2027-01-01-4-6a",
+   "reseau": "tiktok",
+   "buffer": "6b36cf5d7dc5efb273e63b59",
+   "heure": "2027-01-01T16:30:00+01:00"
+  },
+  {
+   "jour": "2027-01-01",
+   "nom": "actu-2027-01-01-4-6a",
+   "reseau": "youtube",
+   "youtube": "8t5Nxyp0MKU",
+   "heure": "2027-01-01T16:30:00+01:00"
+  },
+  {
+   "jour": "2027-01-01",
+   "nom": "actu-2027-01-01-5-5b",
+   "reseau": "tiktok",
+   "buffer": "6b36cf615871fb99d518c612",
+   "heure": "2027-01-01T18:00:00+01:00"
+  },
+  {
+   "jour": "2027-01-01",
+   "nom": "actu-2027-01-01-6-7b",
+   "reseau": "tiktok",
+   "buffer": "6b36cf642d966fc1e36b6b41",
+   "heure": "2027-01-01T19:30:00+01:00"
+  },
+  {
+   "jour": "2027-01-01",
+   "nom": "actu-2027-01-01-6-7b",
+   "reseau": "youtube",
+   "youtube": "kkQ9SmsL5z4",
+   "heure": "2027-01-01T19:30:00+01:00"
+  },
+  {
+   "jour": "2027-01-01",
+   "nom": "actu-2027-01-01-7-2b",
+   "reseau": "tiktok",
+   "buffer": "6b36cf681ce30ac4b7b475e4",
+   "heure": "2027-01-01T22:00:00+01:00"
   }
  ]
 }
