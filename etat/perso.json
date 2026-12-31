@@ -3598,203 +3598,13 @@
       "formule": "Enjeu",
       "id": "20261231-2100",
       "legende": "Te comparer à tes collègues détruit secrètement ton assurance au travail.\n\nNous tombons tous dans ce piège : évaluer notre propre valeur en regardant la réussite des autres. Au bureau ou sur Internet, nous comparons nos doutes intérieurs avec la façade parfaite qu'affichent nos collègues.\n\nPour préserver ton énergie et développer une vraie confiance, change de point de repère. Mesure ton évolution personnelle par rapport à la personne que tu étais il y a un an.\n\nTu as plutôt tendance à te comparer en réunion ou sur les réseaux ?\n\n#psychologie #confianceensoi #travail #vieprofessionnelle #developpementpersonnel",
+      "media_id": "17982937293155991",
+      "publie_le": "2026-12-31T20:02:13+00:00",
       "quand": "2026-12-31T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Enjeu",
-            "texte": "Te comparer à tes collègues détruit secrètement ton assurance au travail."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que regarder la réussite des autres te motive ? C'est l'inverse."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce reflexe quotidien au bureau te fait douter de tes vraies compétences."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "confianceensoi",
-          "travail",
-          "vieprofessionnelle",
-          "developpementpersonnel"
-        ],
-        "legende": "Te comparer à tes collègues détruit secrètement ton assurance au travail.\n\nNous tombons tous dans ce piège : évaluer notre propre valeur en regardant la réussite des autres. Au bureau ou sur Internet, nous comparons nos doutes intérieurs avec la façade parfaite qu'affichent nos collègues.\n\nPour préserver ton énergie et développer une vraie confiance, change de point de repère. Mesure ton évolution personnelle par rapport à la personne que tu étais il y a un an.\n\nTu as plutôt tendance à te comparer en réunion ou sur les réseaux ?",
-        "question": "Tu as plutôt tendance à te comparer en réunion ou sur les réseaux ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Te comparer à tes collègues détruit secrètement ton assurance au travail.",
-            "ecran": "Te comparer *détruit* ton assurance",
-            "emoji": "😱",
-            "recherche": "office worker stressed desk",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu le fais sûrement plusieurs fois par jour sans t'en rendre compte.",
-            "ecran": "Regarder *les autres*",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce piège psychologique s'appelle la comparaison sociale.",
-            "ecran": "La *comparaison sociale*",
-            "emoji": "🧠",
-            "recherche": "brain animation concept",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton cerveau cherche constamment à évaluer ta propre valeur par rapport aux personnes autour de toi.",
-            "ecran": "Mesurer ta *valeur*",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton collègue prend la parole en réunion avec une aisance incroyable, et tu te sens tout petit.",
-            "ecran": "La réunion *parfaite*",
-            "emoji": "💼",
-            "recherche": "business meeting presentation",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu vois la promotion d'un ancien camarade sur LinkedIn et tu as l'impression de stagner.",
-            "ecran": "La réussite *affichée*",
-            "emoji": "📱",
-            "recherche": "scrolling smartphone office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais attention, tu compares ton quotidien difficile avec ce que les autres montrent de meilleur.",
-            "ecran": "Une *illusion* totale",
-            "emoji": "🎭",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Tes doutes",
-            "b": "Leur succès",
-            "dit": "Tu mets tes doutes en face de leurs victoires. Le match est truqué d'avance.",
-            "ecran": "Le *piège* du cerveau",
-            "emoji": "⚖️",
-            "recherche": "thinking man window",
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Résultat, tu perds ton énergie à envier le parcours du voisin au lieu d'avancer.",
-            "ecran": "Perte d'*énergie*",
-            "emoji": "❌",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour sortir de ce cercle vicieux, tu dois changer de point de référence dès aujourd'hui.",
-            "ecran": "La vraie *solution*",
-            "emoji": "💡",
-            "recherche": "light bulb moment",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici trois étapes simples pour reprendre confiance en toi au travail.",
-            "ecran": "Méthode : 1. Recule | 2. Analyse | 3. Valide",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Quand tu te surprends à observer un collègue, ramène immédiatement ton attention sur tes tâches.",
-            "ecran": "Un : *Stoppe* le regard",
-            "emoji": "1️⃣",
-            "recherche": "person writing notebook",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Compare tes compétences actuelles à celles que tu avais il y a exactement un an.",
-            "ecran": "Deux : Regarde *derrière*",
-            "emoji": "2️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Note deux choses que tu réussis facilement aujourd'hui et qui te faisaient peur avant.",
-            "ecran": "Trois : *Mesure* tes progrès",
-            "emoji": "3️⃣",
-            "recherche": "successful worker smiling",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "La seule personne avec qui tu dois être en compétition, c'est celle que tu étais hier.",
-            "ecran": "Ton seul *adversaire*, c'est ton passé",
-            "emoji": "✨",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "La comparaison sociale"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "comparaison_sociale",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhoCYd-iaYk/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-25/20261231-2100.mp4"
     },
     {
@@ -9211,6 +9021,13 @@
       "media_id": "18188733835438614",
       "sujet": "fogg",
       "url": "https://www.instagram.com/reel/DhnxO4CoeP8/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-31",
+      "media_id": "17982937293155991",
+      "sujet": "comparaison_sociale",
+      "url": "https://www.instagram.com/reel/DhoCYd-iaYk/"
     }
   ]
 }
