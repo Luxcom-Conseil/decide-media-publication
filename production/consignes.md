@@ -215,3 +215,18 @@ contient le chiffre principal (pas un PDF seul), avec sa date.
 
 **Burkina** : la prudence de l'antenne passe avant toute cette section. L'analyse porte sur les prix, les délais, l'accès, les
 services et l'argent public tel que la source le chiffre. Ni armée, ni sécurité, ni accusation, ni critique des dirigeants.
+
+### 10. Les vœux des chefs d'État — toutes antennes, lots du 01/01/2027 au 03/01/2027
+
+Demande de Stéphane du 31/12/2026. Le discours du Nouvel An du chef de l'État du pays couvert est le premier sujet du lot du
+01/01/2027 (article 01, avec `voix_recit`). Afrique : 2 ou 3 discours du continent mis côte à côte, ou le plus commenté.
+- **Lire le discours entier** : le texte intégral publié par la présidence d'abord, sinon par un journal d'État ou une agence.
+  Un résumé de presse seul ne suffit pas pour citer. Texte introuvable : le dire dans `excluded`, prendre un autre sujet, et
+  y revenir au lot du soir. N'annonce jamais un discours qui n'a pas été prononcé, et ne reprends jamais celui d'une autre année.
+- **2 ou 3 citations mot pour mot**, avec la date et le lieu du discours.
+- **L'analyse** : ce qui est annoncé, chiffré et daté ; ce qui était promis l'an dernier et ce qui a été fait, avec une source lue ;
+  ce dont le discours ne parle pas alors que les gens l'attendaient (prix, emploi, eau, électricité, élections). « Il n'en parle
+  pas » ne s'écrit qu'après une recherche du mot dans le texte entier.
+- **La position** porte sur les engagements : lesquels ont une date, un montant, un responsable, et lesquels n'en ont pas.
+- **Burkina** : rendre compte du discours et de ses annonces pour la vie des gens, avec sa source officielle. Rien sur l'armée, la
+  sécurité ou les opérations, même si le discours en parle, et aucune critique du président ni du gouvernement.
