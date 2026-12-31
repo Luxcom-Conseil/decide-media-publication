@@ -3566,192 +3566,13 @@
       "formule": "Révélation",
       "id": "20261231-1230",
       "legende": "Demander un service au bureau va te faire adorer de tes collègues.\n\nOn pense souvent qu'il faut toujours rendre service pour se faire apprécier au travail. La psychologie montre pourtant que c'est l'inverse : solliciter une personne crée un attachement chez elle.\n\nQuand quelqu'un t'aide, son cerveau justifie cet effort en se disant qu'il t'apprécie. Pour l'utiliser, demande simplement un micro service de deux minutes, comme un avis ou un conseil rapide, puis remercie chaleureusement.\n\nAs-tu déjà remarqué qu'on s'attache plus à quelqu'un qu'on a aidé ?\n\n#psychologie #travail #relations #entreprise #conseil",
+      "media_id": "18097507643214781",
+      "publie_le": "2026-12-31T11:32:07+00:00",
       "quand": "2026-12-31T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Révélation",
-            "texte": "Demander un service au bureau va te faire adorer de tes collègues."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que rendre service te fait apprécier ? C'est l'inverse."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de tout faire seul au travail tant que tu n'as pas vu ça."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "relations",
-          "entreprise",
-          "conseil"
-        ],
-        "legende": "Demander un service au bureau va te faire adorer de tes collègues.\n\nOn pense souvent qu'il faut toujours rendre service pour se faire apprécier au travail. La psychologie montre pourtant que c'est l'inverse : solliciter une personne crée un attachement chez elle.\n\nQuand quelqu'un t'aide, son cerveau justifie cet effort en se disant qu'il t'apprécie. Pour l'utiliser, demande simplement un micro service de deux minutes, comme un avis ou un conseil rapide, puis remercie chaleureusement.\n\nAs-tu déjà remarqué qu'on s'attache plus à quelqu'un qu'on a aidé ?",
-        "question": "As-tu déjà remarqué qu'on s'attache plus à quelqu'un qu'on a aidé ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Demander un service au bureau va te faire adorer de tes collègues.",
-            "ecran": "Demander un *service* te fait *adorer*",
-            "emoji": "💼",
-            "recherche": "office worker asking colleague",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu penses sans doute qu'il faut toujours rendre service pour être aimé. Et le pire, c'est ce qui se passe après.",
-            "ecran": "Tu penses l'*inverse* ?",
-            "emoji": "😲",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce phénomène psychologique s'appelle l'effet Benjamin Franklin.",
-            "ecran": "L'*effet* Benjamin Franklin",
-            "emoji": "🧠",
-            "recherche": "man thinking office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au bureau, tu n'oses pas demander un stylo ou un avis sur un dossier par peur de déranger.",
-            "ecran": "Tu n'oses *rien* demander",
-            "emoji": "☕",
-            "recherche": "stressed worker desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourtant, quand une personne te rend un petit service, son cerveau cherche une explication logique.",
-            "ecran": "On aime *aider*",
-            "emoji": "🙋‍♂️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Si tu aides",
-            "b": "Si on t'aide",
-            "dit": "Son cerveau se dit : si je l'aide, c'est forcément parce que je l'apprécie.",
-            "ecran": "Qui t'*apprécie* le plus ?",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 2
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "C'est l'outil parfait pour briser la glace avec un nouveau collègue ou un manager distant.",
-            "ecran": "Créer un *lien* rapide",
-            "emoji": "🤝",
-            "recherche": "colleagues talking smiling",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici les trois étapes pour l'appliquer dès demain sans abuser.",
-            "ecran": "La méthode : 1. Petit service | 2. Merci | 3. Écoute",
-            "emoji": "📋",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Demande un micro service qui prend moins de deux minutes, comme un conseil rapide.",
-            "ecran": "Demande un *effort* minime",
-            "emoji": "1️⃣",
-            "recherche": "person holding coffee notebook",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Remercie sincèrement en montrant que son aide t'a vraiment été utile au travail.",
-            "ecran": "Remercie avec *sincérité*",
-            "emoji": "2️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Laisse l'autre venir vers toi la prochaine fois sans forcer les choses.",
-            "ecran": "Laisse la *porte* ouverte",
-            "emoji": "3️⃣",
-            "recherche": "business people shaking hands",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour te protéger, ne transforme pas cette astuce en habitude lourde ou tu obtiendras l'effet inverse.",
-            "ecran": "Attention à l'*excès*",
-            "emoji": "🛡️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Demander de l'aide crée plus de liens que d'en donner sans cesse.",
-            "ecran": "Demander de l'aide crée plus de *liens* que d'en donner sans cesse.",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Essaie cette semaine au bureau avec une personne avec qui tu veux mieux t'entendre.",
-            "ecran": "Applique ça *demain*",
-            "emoji": "🎯",
-            "recherche": "person smiling desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'effet Benjamin Franklin"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "benjamin_franklin",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhnIACgJqFM/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-24/20261231-1230.mp4"
     },
     {
@@ -8948,6 +8769,13 @@
       "media_id": "17999260017064851",
       "sujet": "sympathie",
       "url": "https://www.instagram.com/reel/Dhldl5xv0FH/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2026-12-31",
+      "media_id": "18097507643214781",
+      "sujet": "benjamin_franklin",
+      "url": "https://www.instagram.com/reel/DhnIACgJqFM/"
     }
   ]
 }
