@@ -50,6 +50,10 @@ AILLEURS = re.compile(r"dollar|snow|winter|christmas|seoul|korea|china|chinese|h
                       r"new york|manhattan|usa|united states|american|trump|canada|montreal|russia|austria|alpine|germany|hungar|budapest|portugal|italy|"
                       r"liverpool|london|dubai|turkey|istanbul|military|army|soldier|weapon|police|"
                       r"obama|biden|air force|ethiopia|addis|nigeria|lagos|kenya|nairobi|liberia|monrovia|morocco|marrakech|egypt|cairo|cape town|zanzibar", re.I)
+# une vue de lieu sans pays connu ferait passer une autoroute d'Europe pour le Burkina : seuls les gestes et les objets restent
+DECOR = re.compile(r"\b(road|roads|highway|motorway|freeway|street|traffic|car|cars|truck|city|cityscape|skyline|town|village|urban|building|buildings|apartments?|"
+                   r"house|houses|architecture|construction|crane|landscape|countryside|bridge|railway|train|station|airport|harbor|harbour|port|aerial|drone|"
+                   r"school|classroom|hospital|supermarket|mall|park|forest|mountains?|beach|stadium|crowd|people)\b", re.I)
 LOURDES = ("chiffre", "date", "comparaison", "versus", "liste", "citation", "question")
 
 
@@ -561,6 +565,9 @@ def verifier_matiere(cfg: dict, article: dict, phrases: list[dict], candidats: l
     """Chaque image est regardée avec sa phrase. Sans réponse, seules restent la photo de l'article et la banque, déjà vérifiées."""
     vus = []
     for c in candidats:
+        if c["source"] == "Pixabay" and article.get("country") != "France" and DECOR.search(c["legende"]):
+            c["raison"] = "décor d'un pays inconnu"
+            continue
         try:
             im = _image_de(c.get("apercu") or c["fichier"], min(2.0, (c.get("duree") or 4) / 3))
         except Exception:
@@ -767,7 +774,7 @@ def monter(article: dict, phrases: list[dict], plans: list[dict], captures: list
         dur = avance + voix + fin
         info = plan["info"]
         if k == 0:
-            info = {"type": "titre", "a": 0.0, "texte": _insecables(p["dit"] if len(p["dit"]) <= 95 else str(article.get("title")))}
+            info = {"type": "titre", "a": 0.0, "texte": _insecables(p["dit"] if len(p["dit"]) <= 70 else str(article.get("title")))}
         elif k == len(phrases) - 1 and p["dit"].endswith("?"):
             info = {"type": "question", "a": 0.1, "texte": _insecables(p["dit"])}
         if info and k:

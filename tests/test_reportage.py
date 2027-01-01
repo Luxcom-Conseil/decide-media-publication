@@ -94,3 +94,16 @@ def test_une_source_d_images_en_panne_a_une_seconde_chance(monkeypatch, tmp_path
     plan = {"banque": [], "video": "", "photo": "Hôtel de Matignon", "lieux": []}
     out = r.chercher_matiere({"title": "T", "country": "France", "body": ""}, None, [plan], tmp_path)
     assert len(essais) == 2 and out[-1]["requete"] == "Hôtel de Matignon" and out[-1]["pour"] == [0]
+
+
+def test_un_decor_sans_pays_n_illustre_jamais_un_sujet_africain(monkeypatch, tmp_path):
+    from PIL import Image
+    f = tmp_path / "a.jpg"
+    Image.new("RGB", (640, 640)).save(f)
+    c = [{"fichier": f, "video": False, "legende": t, "source": "Pixabay", "lieu_sur": False, "credit": "", "pour": [0], "requete": "q"}
+         for t in ("highway, cars, traffic", "hands, counting, documents")]
+    monkeypatch.setattr(r, "_demander", lambda *a, **k: {"images": [{"n": n, "ok": True, "personne": False, "x": 50, "note": 8, "phrases": [0], "raison": ""} for n in range(8)]})
+    ph = [{"dit": "Une phrase.", "chapitre": None}]
+    gardees = lambda pays: [x["legende"] for x in r.verifier_matiere({}, {**ARTICLE, "country": pays}, ph, [dict(x) for x in c], lambda *_: None)]  # noqa: E731
+    assert gardees("Burkina Faso") == ["hands, counting, documents"]
+    assert len(gardees("France")) == 2
