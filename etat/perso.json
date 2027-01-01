@@ -3614,203 +3614,13 @@
       "formule": "Liste",
       "id": "20270101-1230",
       "legende": "3 erreurs que tu fais en proposant des projets au bureau.\n\nQuand tu veux convaincre un collègue ou ton manager, tu as tendance à détailler la méthode et les fonctionnalités de ton idée. C'est une erreur classique.\n\nEn réalité, ton interlocuteur cherche une solution à son problème. Il ne veut pas la perceuse, il veut le trou dans le mur. Décris ce que son quotidien va gagner en adoptant ton idée.\n\nFocus sur le résultat final, pas sur les caractéristiques de ton travail.\n\nTu parles plus souvent du résultat ou des détails de ton projet ?\n\n#psychologie #travail #entreprise #persuasion #conseil",
+      "media_id": "18051434900835899",
+      "publie_le": "2027-01-01T11:31:59+00:00",
       "quand": "2027-01-01T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Liste",
-            "texte": "3 erreurs que tu fais en proposant des projets au bureau."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Vendre tes idées comme ça peut ruiner ta progression professionnelle."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu penses qu'expliquer tes outils convainc tes collègues ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "entreprise",
-          "persuasion",
-          "conseil"
-        ],
-        "legende": "3 erreurs que tu fais en proposant des projets au bureau.\n\nQuand tu veux convaincre un collègue ou ton manager, tu as tendance à détailler la méthode et les fonctionnalités de ton idée. C'est une erreur classique.\n\nEn réalité, ton interlocuteur cherche une solution à son problème. Il ne veut pas la perceuse, il veut le trou dans le mur. Décris ce que son quotidien va gagner en adoptant ton idée.\n\nFocus sur le résultat final, pas sur les caractéristiques de ton travail.\n\nTu parles plus souvent du résultat ou des détails de ton projet ?",
-        "question": "Tu parles plus souvent du résultat ou des détails de ton projet ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici trois erreurs que tu fais sans le savoir en proposant des projets au bureau.",
-            "ecran": "3 *erreurs* au bureau",
-            "emoji": "😱",
-            "recherche": "office worker meeting room presentation",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et la troisième bloque presque toutes tes idées auprès de ton manager.",
-            "ecran": "La *troisième* tout change",
-            "emoji": "🔥",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En psychologie, on s'appuie sur le principe du travail à accomplir.",
-            "ecran": "Le travail à *accomplir*",
-            "emoji": "🧠",
-            "recherche": "brain thought process office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand quelqu'un achète une perceuse, il ne veut pas la perceuse. Il veut un trou.",
-            "ecran": "L'exemple de la *perceuse*",
-            "emoji": "🛠️",
-            "recherche": "drill hole wall DIY",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au travail, c'est pareil. Tu décris souvent l'outil au lieu de montrer le trou.",
-            "ecran": "Tu *vends* la perceuse",
-            "emoji": "💼",
-            "recherche": "frustrated boss presentation",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Tu détailles les fonctionnalités techniques d'un nouvel outil en réunion.",
-            "ecran": "Un. Tes *caractéristiques*",
-            "emoji": "❌",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton collègue s'en fiche. Il veut juste savoir si son travail devient plus simple.",
-            "ecran": "Ton patron s'en *fiche*",
-            "emoji": "📊",
-            "recherche": "bored colleague computer",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Tu expliques tout le temps que tu as passé sur ce dossier.",
-            "ecran": "Deux. Ton *effort*",
-            "emoji": "❌",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais ton équipe cherche un résultat précis, pas le détail de tes heures.",
-            "ecran": "Seul le *résultat* compte",
-            "emoji": "⏳",
-            "recherche": "clock ticking desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Trois. Tu présentes ton projet selon tes besoins et pas selon ceux des autres.",
-            "ecran": "Trois. Parler de *soi*",
-            "emoji": "❌",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Leur cerveau refuse l'idée parce qu'il ne voit pas la valeur directe pour lui.",
-            "ecran": "Le cerveau *bloque*",
-            "emoji": "🤯",
-            "recherche": "thoughtful business man",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour convaincre tes collègues, applique ces consignes très simples au quotidien.",
-            "ecran": "Méthode : Identifier le trou | Parler du résultat | Embaucher la solution",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ne vends pas ton outil. Montre exactement le résultat que ton interlocuteur souhaite.",
-            "ecran": "Vend le *résultat* final",
-            "emoji": "🎯",
-            "recherche": "happy team handshake",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Méthode",
-            "b": "Résultat",
-            "dit": "Fais passer la valeur du résultat loin devant les détails de la méthode.",
-            "ecran": "Ce que tu *vends* au bureau",
-            "emoji": "⚖️",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "On n'achète pas un outil, on l'embauche pour réussir une tâche.",
-            "ecran": "On n'achète pas un outil, on l'embauche pour réussir une tâche.",
-            "emoji": "💬",
-            "recherche": "desk notepad quote",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Le travail à accomplir"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "jtbd",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhpsyRMsc3o/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-25/20270101-1230.mp4"
     },
     {
@@ -9028,6 +8838,13 @@
       "media_id": "17982937293155991",
       "sujet": "comparaison_sociale",
       "url": "https://www.instagram.com/reel/DhoCYd-iaYk/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2027-01-01",
+      "media_id": "18051434900835899",
+      "sujet": "jtbd",
+      "url": "https://www.instagram.com/reel/DhpsyRMsc3o/"
     }
   ]
 }
