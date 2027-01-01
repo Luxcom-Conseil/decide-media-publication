@@ -3646,203 +3646,13 @@
       "formule": "Démasquer",
       "id": "20270101-2100",
       "legende": "Ton patron utilise ce prix secret pour te vendre tes objectifs.\n\nAu travail, la présentation d'un chiffre change complètement la perception de tes collègues et de ta hiérarchie. Les prix ronds (comme 100 €) transmettent une image de haute qualité et de prestige, tout en étant faciles à lire.\n\nÀ l'inverse, un prix se terminant par 9 (comme 99 €) est immédiatement associé à une affaire économique ou une promotion.\n\nAdapte tes devis et tes propositions de budget selon l'image que tu veux renvoyer.\n\nTu utilises plutôt des prix ronds ou des prix en 9 au travail ?\n\n#psychologie #travail #negociation #entrepreneuriat #conseil",
+      "media_id": "18087745922409720",
+      "publie_le": "2027-01-01T20:02:15+00:00",
       "quand": "2027-01-01T21:00:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Démasquer",
-            "texte": "Ton patron utilise ce prix secret pour te vendre tes objectifs."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Fixer le mauvais prix au bureau peut détruire ton projet."
-          },
-          {
-            "formule": "Révélation",
-            "texte": "Ce détail sur ton devis te coûte des milliers d'euros."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "travail",
-          "negociation",
-          "entrepreneuriat",
-          "conseil"
-        ],
-        "legende": "Ton patron utilise ce prix secret pour te vendre tes objectifs.\n\nAu travail, la présentation d'un chiffre change complètement la perception de tes collègues et de ta hiérarchie. Les prix ronds (comme 100 €) transmettent une image de haute qualité et de prestige, tout en étant faciles à lire.\n\nÀ l'inverse, un prix se terminant par 9 (comme 99 €) est immédiatement associé à une affaire économique ou une promotion.\n\nAdapte tes devis et tes propositions de budget selon l'image que tu veux renvoyer.\n\nTu utilises plutôt des prix ronds ou des prix en 9 au travail ?",
-        "question": "Tu utilises plutôt des prix ronds ou des prix en 9 au travail ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton patron utilise ce prix secret pour te vendre tes objectifs au travail.",
-            "ecran": "Ton patron utilise ce *prix secret*",
-            "emoji": "😱",
-            "recherche": "business meeting negotiation office",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est ce que ça change sur ton propre salaire à la fin du mois.",
-            "ecran": "Le pire arrive *à la fin*",
-            "emoji": "🔥",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En psychologie, on appelle ça la perception du prix rond.",
-            "ecran": "L'effet du *prix rond*",
-            "emoji": "🧠",
-            "recherche": "thinking worker desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au bureau, quand ton manager te propose une formation prestigieuse à 100 euros.",
-            "ecran": "Un projet proposé à *100 €*",
-            "emoji": "💼",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et qu'un collègue te propose la même pour 99 euros, ton cerveau réagit.",
-            "ecran": "Un projet affiché à *99 €*",
-            "emoji": "📊",
-            "recherche": "office worker computer screen",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Prix rond 100€",
-            "b": "Prix en 9 99€",
-            "dit": "Le chiffre 100 évoque la qualité premium. Le chiffre 99 évoque la bonne affaire.",
-            "ecran": "Qualité vs *Bonne affaire*",
-            "emoji": "⚖️",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 2,
-            "valeur_b": 1
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pourquoi ? Parce que les chiffres ronds sont plus faciles à lire et rassurent.",
-            "ecran": "Pourquoi le cerveau *fait ça*",
-            "emoji": "💡",
-            "recherche": "close up brain illustration concept",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si tu rédiges un devis interne ou que tu négocies ton budget d'équipe, attention.",
-            "ecran": "Quand tu rédiges *tes devis*",
-            "emoji": "📄",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si tu veux vendre une prestation perçue comme haut de gamme, vise juste.",
-            "ecran": "Une offre *haut de gamme*",
-            "emoji": "🏷️",
-            "recherche": "luxury corporate presentation",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si tu veux montrer que ton projet est super accessible, change de méthode.",
-            "ecran": "Une prestation *économique*",
-            "emoji": "🛒",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Voici les deux règles à suivre absolument au travail.",
-            "ecran": "Comment fixer *tes tarifs* : 100€ qualité | 99€ affaire",
-            "emoji": "📋",
-            "recherche": "hand writing on notebook office",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Choisis un prix rond comme 100 euros pour inspirer la confiance et l'expertise.",
-            "ecran": "Un. *Prix rond*",
-            "emoji": "1️⃣",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Deux. Utilise un prix en 9 comme 99 euros pour montrer une opportunité économique.",
-            "ecran": "Deux. *Prix en 9*",
-            "emoji": "2️⃣",
-            "recherche": "calculator money desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et quand un prestataire te vend un service, repère tout de suite son intention.",
-            "ecran": "Ne te laisse plus *avoir*",
-            "emoji": "🛡️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Le prix rond vend la qualité, le prix en 9 vend la remise.",
-            "ecran": "Le prix rond vend *la qualité*, le prix en 9 vend la *remise*.",
-            "emoji": "🎯",
-            "recherche": "confident businessman smiling",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Le piège du prix rond au bureau"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "prix_rond",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhqnLSiMpuo/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-26/20270101-2100.mp4"
     },
     {
@@ -9268,6 +9078,13 @@
       "media_id": "18136279324847718",
       "sujet": "rappel_actif",
       "url": "https://www.instagram.com/reel/DhqWAXTug1P/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2027-01-01",
+      "media_id": "18087745922409720",
+      "sujet": "prix_rond",
+      "url": "https://www.instagram.com/reel/DhqnLSiMpuo/"
     }
   ]
 }
