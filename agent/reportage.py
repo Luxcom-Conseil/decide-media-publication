@@ -729,7 +729,7 @@ def monter(article: dict, phrases: list[dict], plans: list[dict], captures: list
         def score(m):
             rang = m["_phrases"].index(k) if k in m["_phrases"] else 9
             return (12 - 2 * min(rang, 3) if rang < 9 else 0) + (4 if k in m["_pour"] else 0) + m["_note"] * .7 + (2.0 if m["type"] == "video" else 0) + (3.5 if m["_lieu"] else 0) - 5 * usages.get(m["_n"], 0) \
-                - (9 if m["_source"] == "Pixabay" and rang == 9 else 0) + (4 if k == 0 and m["_lieu"] else 0) \
+                - (9 if m["_source"] == "Pixabay" and rang == 9 else 7 if m["_phrases"] and rang == 9 else 0) + (4 if k == 0 and m["_lieu"] else 0) \
                 + (20 if m["_perso"] and m["_n"] not in usages and re.search(rf"\b{re.escape(m['_perso'])}\b" + (r"|\ble président\b(?! d)" if seul else ""), _plat(phrases[k]["dit"]))
                    and not any(x["_perso"] for x in medias if dernier.get(x["_n"], -99) > k - 6) else 0)
         m = max(choix, key=score)
