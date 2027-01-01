@@ -273,7 +273,10 @@
   "https://www.20minutes.fr/economie/retraite/4272701-20261230-retraite-combien-allez-perdre-abattement-fiscal-plafonne-1-000-euros?at_medium=display&at_campaign=149",
   "https://www.lefigaro.fr/conjoncture/marches-le-petrole-bondit-avec-le-risque-de-nouvelles-frappes-en-iran-20261231",
   "https://www.franceinfo.fr/faits-divers/justice-proces/l-ex-maire-de-saint-etienne-gael-perdriau-condamne-a-quatre-ans-de-prison-ferme-pour-chantage-a-la-sextape-remis-en-liberte-sous-controle-judiciaire_8350040.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D",
-  "https://www.franceinfo.fr/economie/automobile/carburants-face-aux-dangers-du-gpl-les-pompistes-pretent-main-forte-aux-usagers-dans-certaines-stations_8351432.html#xtor=RSS-3-%5Beconomie%5D"
+  "https://www.franceinfo.fr/economie/automobile/carburants-face-aux-dangers-du-gpl-les-pompistes-pretent-main-forte-aux-usagers-dans-certaines-stations_8351432.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.franceinfo.fr/economie/pourquoi-un-vin-sans-alcool-peut-quand-meme-contenir-de-l-alcool_8351252.html#xtor=RSS-3-%5Beconomie%5D",
+  "https://www.lefigaro.fr/conjoncture/ce-jour-la-tout-le-monde-est-egal-a-paris-le-reveillon-chaleureux-des-residents-heberges-par-l-armee-du-salut-20270101",
+  "https://www.bfmtv.com/economie/entreprises/pour-solder-ses-accusations-dans-le-scandale-cambridge-analytica-meta-accepte-de-payer-150-millions-de-dollars-au-texas_AD-202701010335.html"
  ],
  "journal": [
   {
@@ -2193,6 +2196,27 @@
    "code": "2b",
    "nom": "actu-2027-01-01-7-2b",
    "url": "https://www.franceinfo.fr/economie/automobile/carburants-face-aux-dangers-du-gpl-les-pompistes-pretent-main-forte-aux-usagers-dans-certaines-stations_8351432.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2027-01-02",
+   "creneau": 0,
+   "code": "1c",
+   "nom": "actu-2027-01-02-0-1c",
+   "url": "https://www.franceinfo.fr/economie/pourquoi-un-vin-sans-alcool-peut-quand-meme-contenir-de-l-alcool_8351252.html#xtor=RSS-3-%5Beconomie%5D"
+  },
+  {
+   "jour": "2027-01-02",
+   "creneau": 3,
+   "code": "5c",
+   "nom": "actu-2027-01-02-3-5c",
+   "url": "https://www.lefigaro.fr/conjoncture/ce-jour-la-tout-le-monde-est-egal-a-paris-le-reveillon-chaleureux-des-residents-heberges-par-l-armee-du-salut-20270101"
+  },
+  {
+   "jour": "2027-01-02",
+   "creneau": 6,
+   "code": "3b",
+   "nom": "actu-2027-01-02-6-3b",
+   "url": "https://www.bfmtv.com/economie/entreprises/pour-solder-ses-accusations-dans-le-scandale-cambridge-analytica-meta-accepte-de-payer-150-millions-de-dollars-au-texas_AD-202701010335.html"
   }
  ],
  "programmes": [
@@ -3766,14 +3790,16 @@
    "nom": "actu-2027-01-01-0-1a",
    "reseau": "tiktok",
    "buffer": "6b36cf4f57624d7ef76b5b83",
-   "heure": "2027-01-01T07:30:00+01:00"
+   "heure": "2027-01-01T07:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2027-01-01",
    "nom": "actu-2027-01-01-1-1b",
    "reseau": "tiktok",
    "buffer": "6b36cf527dc5efb273e63af4",
-   "heure": "2027-01-01T09:00:00+01:00"
+   "heure": "2027-01-01T09:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2027-01-01",
@@ -3787,21 +3813,24 @@
    "nom": "actu-2027-01-01-2-4a",
    "reseau": "tiktok",
    "buffer": "6b36cf577dc5efb273e63b46",
-   "heure": "2027-01-01T10:30:00+01:00"
+   "heure": "2027-01-01T10:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2027-01-01",
    "nom": "actu-2027-01-01-3-2a",
    "reseau": "tiktok",
    "buffer": "6b36cf5a392b2fb2d35f1faf",
-   "heure": "2027-01-01T14:00:00+01:00"
+   "heure": "2027-01-01T14:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2027-01-01",
    "nom": "actu-2027-01-01-4-6a",
    "reseau": "tiktok",
    "buffer": "6b36cf5d7dc5efb273e63b59",
-   "heure": "2027-01-01T16:30:00+01:00"
+   "heure": "2027-01-01T16:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2027-01-01",
@@ -3815,14 +3844,16 @@
    "nom": "actu-2027-01-01-5-5b",
    "reseau": "tiktok",
    "buffer": "6b36cf615871fb99d518c612",
-   "heure": "2027-01-01T18:00:00+01:00"
+   "heure": "2027-01-01T18:00:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2027-01-01",
    "nom": "actu-2027-01-01-6-7b",
    "reseau": "tiktok",
    "buffer": "6b36cf642d966fc1e36b6b41",
-   "heure": "2027-01-01T19:30:00+01:00"
+   "heure": "2027-01-01T19:30:00+01:00",
+   "envoye": true
   },
   {
    "jour": "2027-01-01",
@@ -3836,7 +3867,50 @@
    "nom": "actu-2027-01-01-7-2b",
    "reseau": "tiktok",
    "buffer": "6b36cf681ce30ac4b7b475e4",
-   "heure": "2027-01-01T22:00:00+01:00"
+   "heure": "2027-01-01T22:00:00+01:00",
+   "envoye": true
+  },
+  {
+   "jour": "2027-01-02",
+   "nom": "actu-2027-01-02-0-1c",
+   "reseau": "tiktok",
+   "buffer": "6b381f874ded4d9c912c65e8",
+   "heure": "2027-01-02T07:30:00+01:00"
+  },
+  {
+   "jour": "2027-01-02",
+   "nom": "actu-2027-01-02-0-1c",
+   "reseau": "youtube",
+   "youtube": "priZIUTP9AQ",
+   "heure": "2027-01-02T07:30:00+01:00"
+  },
+  {
+   "jour": "2027-01-02",
+   "nom": "actu-2027-01-02-3-5c",
+   "reseau": "tiktok",
+   "buffer": "6b381f8ebb0f54f22daab792",
+   "heure": "2027-01-02T14:00:00+01:00"
+  },
+  {
+   "jour": "2027-01-02",
+   "nom": "actu-2027-01-02-3-5c",
+   "reseau": "youtube",
+   "youtube": "RL7w6si3JWk",
+   "heure": "2027-01-02T14:00:00+01:00"
+  },
+  {
+   "jour": "2027-01-02",
+   "nom": "actu-2027-01-02-6-3b",
+   "reseau": "tiktok",
+   "buffer": "6b381f945871fb99d5a58c21",
+   "heure": "2027-01-02T19:30:00+01:00"
+  },
+  {
+   "jour": "2027-01-02",
+   "nom": "actu-2027-01-02-6-3b",
+   "reseau": "youtube",
+   "youtube": "rIg2U45SuBk",
+   "heure": "2027-01-02T19:30:00+01:00"
   }
  ]
 }
