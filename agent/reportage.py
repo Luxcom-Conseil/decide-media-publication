@@ -903,6 +903,8 @@ def rendre(article: dict, image: Path, sortie: Path, journal=print, essai: bool 
         duree = props["total"] / FPS
         debit = int(min(4200, 78 * 8 * 1024 / duree))  # le fichier reste sous 80 Mo : GitHub refuse au-delà de 100
         npx = "npx.cmd" if shutil.which("npx.cmd") else "npx"
+        if not (MOTION / "node_modules").exists():  # machine neuve (GitHub : à chaque passage), comme scenario.rendre_video
+            subprocess.run([npx.replace("npx", "npm"), "ci", "--no-audit", "--no-fund"], cwd=MOTION, check=True, capture_output=True)
         with tempfile.TemporaryDirectory() as d:
             f = Path(d) / "props.json"
             f.write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")
