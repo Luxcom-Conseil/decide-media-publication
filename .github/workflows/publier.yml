@@ -66,6 +66,7 @@ jobs:
         env:
           SIMULATION: ${{ inputs.simulation }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GH_TOKEN: ${{ github.token }}  # extraits de discours (version brouillon)
           GITHUB_TOKEN: ${{ github.token }}
         run: python -m agent.controle_lot ${{ inputs.commande == 'controle-lot' && '--forcer' || '' }}
 
@@ -83,6 +84,7 @@ jobs:
         env:
           SIMULATION: ${{ inputs.simulation }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GH_TOKEN: ${{ github.token }}  # extraits de discours (version brouillon)
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           LINKEDIN_ORG_ID: ${{ secrets.LINKEDIN_ORG_ID }}
@@ -179,6 +181,7 @@ jobs:
         env:
           SIMULATION: ${{ inputs.simulation }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GH_TOKEN: ${{ github.token }}  # extraits de discours (version brouillon)
           BUFFER_API_KEY_BURKINA: ${{ secrets.BUFFER_API_KEY_BURKINA }}
           YOUTUBE_CLIENT_ID_BURKINA: ${{ secrets.YOUTUBE_CLIENT_ID_BURKINA }}
           YOUTUBE_CLIENT_SECRET_BURKINA: ${{ secrets.YOUTUBE_CLIENT_SECRET_BURKINA }}
@@ -234,6 +237,7 @@ jobs:
         env:
           SIMULATION: ${{ inputs.simulation }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GH_TOKEN: ${{ github.token }}  # extraits de discours (version brouillon)
           BUFFER_API_KEY_BURKINA: ${{ secrets.BUFFER_API_KEY_BURKINA }}   # TikTok Afrique : 3e chaîne du Buffer Burkina
           YOUTUBE_CLIENT_ID_AFRIQUE: ${{ secrets.YOUTUBE_CLIENT_ID_AFRIQUE }}
           YOUTUBE_CLIENT_SECRET_AFRIQUE: ${{ secrets.YOUTUBE_CLIENT_SECRET_AFRIQUE }}
@@ -289,6 +293,7 @@ jobs:
         env:
           SIMULATION: ${{ inputs.simulation }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GH_TOKEN: ${{ github.token }}  # extraits de discours (version brouillon)
           YOUTUBE_CLIENT_ID_BENIN: ${{ secrets.YOUTUBE_CLIENT_ID_BENIN }}
           YOUTUBE_CLIENT_SECRET_BENIN: ${{ secrets.YOUTUBE_CLIENT_SECRET_BENIN }}
           YOUTUBE_REFRESH_TOKEN_BENIN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_BENIN }}

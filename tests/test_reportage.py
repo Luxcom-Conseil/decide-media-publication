@@ -107,3 +107,31 @@ def test_un_decor_sans_pays_n_illustre_jamais_un_sujet_africain(monkeypatch, tmp
     gardees = lambda pays: [x["legende"] for x in r.verifier_matiere({}, {**ARTICLE, "country": pays}, ph, [dict(x) for x in c], lambda *_: None)]  # noqa: E731
     assert gardees("Burkina Faso") == ["hands, counting, documents"]
     assert len(gardees("France")) == 2
+
+
+MOTS = [[0.0, 0.4, " Certes,"], [0.5, 0.8, " les"], [0.8, 1.3, " élections"], [1.3, 1.9, " passeront,"], [2.2, 2.4, " le"], [2.4, 2.9, " Camus"],
+        [2.9, 3.0, " ne"], [3.0, 3.6, " restera."], [4.0, 4.5, " Merci."]]
+
+
+def test_la_phrase_du_discours_est_retrouvee_en_entier_ou_pas_du_tout():
+    from agent import discours as d
+    x = d.situer("Les élections passeront, le Cameroun restera.", MOTS)
+    assert (x["debut"], x["fin"]) == (0.5, 3.6)
+    assert d.situer("Les impôts baisseront dès le mois de janvier.", MOTS) is None
+    m = d.minuter("Les élections passeront, le Cameroun restera.", MOTS, 0.5, 3.6)
+    assert [w for w, _ in m] == "Les élections passeront, le Cameroun restera.".split()
+    assert [t for _, t in m] == sorted(t for _, t in m)
+
+
+def test_un_extrait_s_insere_apres_sa_phrase_et_jamais_au_dela_d_un_tiers(tmp_path, monkeypatch):
+    from agent import discours as d
+    v, a = tmp_path / "v.mp4", tmp_path / "a.wav"
+    v.write_bytes(b"x"), a.write_bytes(b"x")
+    sortie = tmp_path / "s"
+    sortie.mkdir()
+    x = {"apres": 0, "texte": "t", "auteur": "A", "source": "S", "video": str(v), "audio": str(a), "duree": 10.0, "mots": []}
+    pistes = {"s0": {"duree": 30.0}}
+    art = {"extraits": [x, x], "extraits_discours": [{"id": "inconnu", "apres": "ouverture"}]}
+    assert len(r._extraits(art, [], sortie, pistes, lambda *_: None)) == 1
+    monkeypatch.setattr(d, "catalogue", lambda: {"extraits": []})
+    assert d.demandes(art, [], sortie, lambda *_: None) == []

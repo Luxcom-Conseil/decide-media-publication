@@ -701,7 +701,7 @@ def _fonds(plans: list[dict], article: dict, dossier: Path, journal) -> dict[int
 
 
 def monter(article: dict, phrases: list[dict], plans: list[dict], captures: list[dict], medias: list[dict], pistes: dict, dossier: Path,
-           journal=print, marque: dict | None = None) -> dict:
+           journal=print, marque: dict | None = None, extraits: list[dict] | None = None) -> dict:
     """Les plans et leurs horaires, en images. Un plan de voix = une phrase ; une ouverture de chapitre se regarde sans voix."""
     from .gabarit_hf import minuter_mots
     from .gabarit_v3 import _insecables
@@ -755,6 +755,18 @@ def monter(article: dict, phrases: list[dict], plans: list[dict], captures: list
     scenes, t, chapitre, precedent, n_capt = [], 0, 0, None, 0
     images = lambda s: max(1, round(s * FPS))  # noqa: E731
     son = lambda nom, f: {"src": f"recit/sons/{nom}.wav", "f": round(f - SONS[nom][0] * FPS), "gain": SONS[nom][1]}  # noqa: E731
+    def inserer(k: int) -> int:
+        """Après la phrase k, la personne parle elle-même : son image, sa voix, sa phrase mot à mot."""
+        x0 = 0
+        for x in extraits or []:
+            if x["apres"] == k:
+                scenes.append({"debut": t + x0, "long": images(x["duree"]), "decors": [{"type": "video", "src": x["src"], "credit": f"Extrait : {x['source']}", "a": 0}],
+                               "info": None, "synthe": {"titre": x["auteur"], "detail": x.get("detail") or ""}, "chapitre": None,
+                               "mots": [[_insecables(w), d] for w, d in x["mots"]], "sous": True, "parole": True, "voix": {"src": x["son"], "f": t + x0}, "sons": []})
+                x0 += images(x["duree"])
+        return x0
+
+    t += inserer(-1)
     for k, p in enumerate(phrases):
         plan, piste = plans[k], pistes.get(f"s{k}")
         voix = piste["duree"] if piste else max(2.2, len(p["dit"]) / 15)
@@ -826,11 +838,14 @@ def monter(article: dict, phrases: list[dict], plans: list[dict], captures: list
                        "sous": not (info and info["type"] in ("question", "titre", "citation")),
                        "voix": {"src": piste["src"], "f": t + images(avance)} if piste else None, "sons": sons})
         t += coupe
+        ajout = inserer(k)
+        t, precedent = t + ajout, None if ajout else precedent
     fin = pistes.get("fin")
     scenes.append({"debut": t, "long": images(max(3.4, (fin or {}).get("duree", 0) + 0.9)), "decors": [], "mots": [], "sous": False,
                    "voix": {"src": fin["src"], "f": t + 8} if fin else None, "sons": []})
-    if scenes[0]["decors"] and scenes[0]["decors"][0].get("src") in {m["src"] for m in medias if m["_perso"]}:
-        scenes[0]["info"]["bas"] = True  # le titre ne cache pas le visage
+    une = next(x for x in scenes if (x.get("info") or {}).get("type") == "titre")
+    if une["decors"] and une["decors"][0].get("src") in {m["src"] for m in medias if m["_perso"]}:
+        une["info"]["bas"] = True  # le titre ne cache pas le visage
     utilises = [d for s in scenes for d in s["decors"]]
     fonds = {v[0]: {c: x for c, x in v[1].items() if not c.startswith("_")} for v in fonds_k.values()}
     genres = {g: sum(d["type"] == g for d in utilises) for g in ("video", "photo", "capture", "carte")}
@@ -844,6 +859,23 @@ def monter(article: dict, phrases: list[dict], plans: list[dict], captures: list
 
 
 # ------------------------------------------------------------------------------------------------ la voix et le rendu
+
+def _extraits(article: dict, phrases: list[dict], dossier: Path, pistes: dict, journal) -> list[dict]:
+    """Les extraits de discours préparés par agent/discours.py (`article["extraits"]`), dans la limite d'un tiers de la vidéo."""
+    from .discours import MAX_EXTRAIT, MAX_PART, demandes
+    place, out = MAX_PART * 1.5 * sum(p["duree"] for p in pistes.values()), []  # un tiers du tout = la moitié de la voix
+    for n, x in enumerate((article.get("extraits") or []) + demandes(article, phrases, dossier, journal)):
+        if not (Path(x["video"]).exists() and Path(x["audio"]).exists() and x.get("source") and x.get("auteur") and x["duree"] <= MAX_EXTRAIT + 1) or x["duree"] > place:
+            journal(f"      · extrait de discours écarté : {str(x.get('texte'))[:60]}")
+            continue
+        place -= x["duree"]
+        for c, suffixe in (("video", "mp4"), ("audio", "wav")):
+            shutil.copy(x[c], dossier / f"discours-{n}.{suffixe}")
+        out.append({**x, "src": f"{dossier.name}/discours-{n}.mp4", "son": f"{dossier.name}/discours-{n}.wav"})
+    if out:
+        journal(f"      🎙️ {len(out)} extrait(s) de discours, {sum(x['duree'] for x in out):.0f} s")
+    return out
+
 
 def dire(phrases: list[dict], dossier: Path, essai: bool, journal=print) -> dict:
     from .voix import Voix
@@ -905,7 +937,7 @@ def rendre(article: dict, image: Path, sortie: Path, journal=print, essai: bool 
         pistes = voix(phrases, dossier) if voix else dire(phrases, dossier, essai, journal)
         if not pistes:
             raise RuntimeError("voix indisponible")
-        props = monter(article, phrases, plans, captures, medias, pistes, dossier, journal, marque)
+        props = monter(article, phrases, plans, captures, medias, pistes, dossier, journal, marque, _extraits(article, phrases, dossier, pistes, journal))
         reglages = sons.habiller(cfg, son, [], cle=str(article.get("id")), journal=lambda *_: None)
         props.update({c: reglages.get(c) for c in ("musique", "volume_musique")})
         shutil.rmtree(dossier / "brut", ignore_errors=True)

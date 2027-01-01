@@ -3,9 +3,15 @@ name: Essai du reportage (rien n'est publié)
 # À la main seulement. Fabrique un reportage complet sur le serveur, sans voix payante et sans accès aux comptes.
 on:
   workflow_dispatch:
+    inputs:
+      antenne:
+        description: "cm ou bf"
+        default: cm
+        type: choice
+        options: [cm, bf]
 
 permissions:
-  contents: read
+  contents: write   # lire la version brouillon « discours »
 
 jobs:
   essai:
@@ -28,8 +34,10 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
           PYTHONUNBUFFERED: "1"
-        run: time python scripts/essai_reportage.py tests/essai_reportage_bf.json banque_photos_bf essai.mp4
+          QUI: ${{ inputs.antenne }}
+        run: time python scripts/essai_reportage.py "tests/essai_reportage_$QUI.json" "$([ "$QUI" = bf ] && echo banque_photos_bf || echo banque_photos)" essai.mp4
       - uses: actions/upload-artifact@v4
         with:
           name: essai

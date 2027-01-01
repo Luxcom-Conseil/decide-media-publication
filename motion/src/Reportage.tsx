@@ -20,7 +20,7 @@ export type DecorR = { a: number; type: "photo" | "video" | "capture" | "carte";
 export type InfoR = { type: "titre" | "chiffre" | "date" | "comparaison" | "versus" | "liste" | "citation" | "mots" | "question"; a: number; bas?: boolean;
   titre?: string; texte?: string; valeur?: string; unite?: string; detail?: string; auteur?: string; items?: { nom: string; texte?: string; n?: number }[] };
 export type SceneR = { debut: number; long: number; decors: DecorR[]; info?: InfoR | null; synthe?: { titre: string; detail?: string } | null; chapitre?: { n: number; titre: string } | null;
-  mots: [string, number][]; sous: boolean; voix?: { src: string; f: number } | null; sons?: { src: string; f: number; gain: number }[] };
+  mots: [string, number][]; sous: boolean; parole?: boolean; voix?: { src: string; f: number } | null; sons?: { src: string; f: number; gain: number }[] };
 export type ScriptReportage = { marque: { nom: string; logo?: string | null; accent: string; rubrique: string; appel: string }; fonds: Record<string, FondR>; scenes: SceneR[]; total: number;
   musique?: string | null; volume_musique?: number; sources?: string | null; credits?: string | null };
 export const dureeTotaleReportage = (p: ScriptReportage) => Math.max(30, p.total);
@@ -89,8 +89,8 @@ const Carte: React.FC<{ d: DecorR; f: FondR; t: number; dur: number; accent: str
 
 /* ---------- habillage : bandeaux et infographie ---------- */
 const Etiquette: React.FC<{ txt: string; k: number; accent: string; s?: number }> = ({ txt, k, accent, s = 40 }) => <div style={{ overflow: "hidden", display: "inline-block" }}><div style={{ transform: `translateX(${(k - 1) * 102}%)`, background: accent, color: "#fff", fontFamily: LABEL, fontWeight: 700, fontSize: s, lineHeight: 1.1, letterSpacing: 1.5, padding: "9px 22px 11px", textTransform: "uppercase", whiteSpace: "nowrap" }}>{txt}</div></div>;
-const Synthe: React.FC<{ t: number; dur: number; titre: string; detail?: string; accent: string }> = ({ t, dur, titre, detail, accent }) => {
-  const f = Math.min(dur, 4.6), k = r(t, 0.25, 0.8) * (1 - r(t, f - 0.4, f - 0.05)), s = tient(titre, 720, 54, 34);
+const Synthe: React.FC<{ t: number; dur: number; titre: string; detail?: string; accent: string; tenir?: boolean }> = ({ t, dur, titre, detail, accent, tenir }) => {
+  const f = tenir ? dur + 1 : Math.min(dur, 4.6), k = r(t, 0.25, 0.8) * (1 - r(t, f - 0.4, f - 0.05)), s = tient(titre, 720, 54, 34);
   return k <= 0 ? null : <div style={{ position: "absolute", left: GAUCHE, top: 1150, display: "flex", alignItems: "stretch", clipPath: `inset(0 ${(1 - k) * 100}% 0 0)` }}><div style={{ width: 12, background: accent }} />
     <div style={{ background: VITRE, padding: "16px 32px 18px 24px", maxWidth: 800 }}><div style={{ fontFamily: TITRE, fontWeight: 800, fontSize: s, lineHeight: 1.2, color: "#fff" }}>{titre}</div>{detail && <div style={{ fontFamily: LABEL, fontWeight: 600, fontSize: 36, lineHeight: 1.2, color: "#C6D0E4", marginTop: 4 }}>{detail}</div>}</div></div>;
 };
@@ -129,13 +129,13 @@ const Scene: React.FC<{ p: ScriptReportage; s: SceneR; n: number; f: number }> =
   return <AbsoluteFill>
     {s.decors.map((d, j) => { const fin = s.decors[j + 1]?.a ?? s.long; if (f < d.a || f >= fin) return null; const u = (f - d.a) / FPS, dd = (fin - d.a) / FPS, F = d.fond ? p.fonds[d.fond] : null;
       return <Sequence key={j} from={d.a} durationInFrames={fin - d.a} layout="none">{d.type === "capture" ? <Capture d={d} t={u} dur={dd} n={n + j} /> : d.type === "carte" && F ? <Carte d={d} f={F} t={u} dur={dd} accent={accent} /> : <Media d={d} t={u} dur={dd} n={n * 2 + j} voile={lourd ? 1 : 0} />}
-        <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(6,10,20,.6) 0%, rgba(6,10,20,.05) 17%, rgba(6,10,20,0) 48%, rgba(6,10,20,.5) 68%, rgba(6,10,20,.86) 88%)" }} />
+        <AbsoluteFill style={{ background: s.parole ? "linear-gradient(180deg, rgba(6,10,20,.35) 0%, rgba(6,10,20,0) 14%, rgba(6,10,20,0) 56%, rgba(6,10,20,.55) 72%, rgba(6,10,20,.8) 90%)" : "linear-gradient(180deg, rgba(6,10,20,.6) 0%, rgba(6,10,20,.05) 17%, rgba(6,10,20,0) 48%, rgba(6,10,20,.5) 68%, rgba(6,10,20,.86) 88%)" }} />
         {d.type !== "capture" && d.credit && <div style={{ position: "absolute", left: GAUCHE, top: 1552, width: 830, fontFamily: LABEL, fontWeight: 600, fontSize: 25, lineHeight: 1.2, color: "rgba(255,255,255,.72)" }}>{d.credit}</div>}
         {d.type === "capture" && <Synthe t={u} dur={99} titre={d.editeur || ""} detail={d.date} accent={accent} />}</Sequence>; })}
     {lourd && s.decors.some((d) => d.type === "carte") && <AbsoluteFill style={{ background: NUIT, opacity: 0.62 * r(t, 0, 0.4) }} />}
     {s.info?.type === "titre" && <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(6,10,20,0) 25%, rgba(6,10,20,.72) 60%)" }} />}
     {s.info && <Info i={s.info} t={t} dur={dur} accent={accent} rubrique={p.marque.rubrique} />}
-    {s.synthe && !lourd && s.info?.type !== "titre" && s.info?.type !== "mots" && s.decors[0]?.type !== "capture" && <Synthe t={t} dur={dur} titre={s.synthe.titre} detail={s.synthe.detail} accent={accent} />}
+    {s.synthe && !lourd && s.info?.type !== "titre" && s.info?.type !== "mots" && s.decors[0]?.type !== "capture" && <Synthe t={t} dur={dur} tenir={s.parole} titre={s.synthe.titre} detail={s.synthe.detail} accent={accent} />}
   </AbsoluteFill>;
 };
 const Fin: React.FC<{ p: ScriptReportage; t: number }> = ({ p, t }) => <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 36%, #26365C 0%, ${NUIT} 72%)` }}>

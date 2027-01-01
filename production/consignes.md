@@ -230,3 +230,23 @@ Demande de Stéphane du 31/12/2026. Le discours du Nouvel An du chef de l'État 
 - **La position** porte sur les engagements : lesquels ont une date, un montant, un responsable, et lesquels n'en ont pas.
 - **Burkina** : rendre compte du discours et de ses annonces pour la vie des gens, avec sa source officielle. Rien sur l'armée, la
   sécurité ou les opérations, même si le discours en parle, et aucune critique du président ni du gouvernement.
+
+### 11. On voit et on entend la personne — toutes antennes, à partir du 01/01/2027, sans date de fin
+
+Demande de Stéphane du 01/01/2027 : « un reportage s'appuie sur des extraits vidéo du discours ». Un reportage sur un discours fait
+entendre la vraie voix de son auteur, sur les vraies images, puis le commentaire répond.
+
+**La réserve** : `production/discours.json` liste les extraits prêts (numéro, pays, date, auteur, phrase exacte, durée). Lis-la avant
+d'écrire. Un extrait du pays et du sujet existe : prends-en 2 à 4, et construis le texte autour d'eux. Champ de l'article :
+`"extraits_discours": [{"id": "cm-2026-12-31-01", "apres": "ouverture"}, {"id": "cm-2026-12-31-03", "apres": "Le bilan officiel est de"}]`
+- `apres` : « ouverture » (la vidéo s'ouvre sur lui, le plus fort), ou les 4 à 8 premiers mots, recopiés, de la phrase de `voix_recit`
+  qui précède l'extrait.
+- La phrase d'avant amène l'extrait sans le répéter (« Et là, le président choisit des mots nets. »). Celle d'après y répond :
+  ce que ça veut dire, ce qui manque, la date, le chiffre. Jamais deux phrases de commentaire qui relisent ce qu'on vient d'entendre.
+- En ouverture, un extrait de 8 secondes au plus : le public doit vite savoir de quoi on parle.
+- Le titre et la première phrase se comprennent même si l'extrait manque : l'agent s'en passe quand il ne peut pas le charger.
+- Un extrait ne sert que le sujet dont il parle. Pas de phrase coupée de la réserve qui en change le sens : si la suite du discours la
+  nuance, le commentaire le dit.
+- La citation figure aussi dans le corps de l'article, mot pour mot, avec son auteur et sa date. Un tiers de la vidéo au plus.
+- Aucun extrait pour le sujet : n'écris pas le champ, cite la phrase dans le texte. N'invente jamais un numéro.
+- **Burkina** : seulement des annonces pour la vie des gens. Rien sur l'armée, la sécurité ou des adversaires.
