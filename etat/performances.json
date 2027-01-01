@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-31T08:58+00:00",
- "jour": "2026-12-31",
+ "maj": "2027-01-01T09:20+00:00",
+ "jour": "2027-01-01",
  "lecture": "Classement des 14 derniers jours. sujets_forts / sujets_faibles : vues cumulées de tous les réseaux par titre. top[].commentaires_du_public : ce que demande le public sous les vidéos TikTok les plus commentées ; facebook_commentees[].commentaires_du_public : la même chose sous les vidéos de la Page Facebook qui ont au moins 2 commentaires (texte brut des internautes : des questions à traiter avec des sources, jamais des faits).",
  "reseaux": {
   "x": {
@@ -34,87 +34,87 @@
   },
   "linkedin": {
    "depuis_le_debut": {
-    "publies": 521,
-    "vues": 3502,
+    "publies": 529,
+    "vues": 3520,
     "moyenne": 7,
     "mediane": 2,
-    "reactions": 62,
+    "reactions": 63,
     "commentaires": 45,
     "partages": 1
    },
    "7_derniers_jours": {
-    "publies": 22,
-    "vues": 150,
-    "moyenne": 7,
-    "mediane": 2,
-    "reactions": 3,
-    "commentaires": 2,
+    "publies": 23,
+    "vues": 27,
+    "moyenne": 1,
+    "mediane": 0,
+    "reactions": 2,
+    "commentaires": 0,
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 57,
-    "vues": 503,
-    "moyenne": 9,
-    "mediane": 4,
-    "reactions": 11,
-    "commentaires": 8,
+    "publies": 54,
+    "vues": 602,
+    "moyenne": 11,
+    "mediane": 6,
+    "reactions": 12,
+    "commentaires": 10,
     "partages": 0
    }
   },
   "tiktok": {
    "depuis_le_debut": {
-    "publies": 524,
-    "vues": 409894,
-    "moyenne": 782,
-    "mediane": 305,
-    "reactions": 16719,
-    "commentaires": 622,
-    "partages": 1880
+    "publies": 532,
+    "vues": 412871,
+    "moyenne": 776,
+    "mediane": 303,
+    "reactions": 16844,
+    "commentaires": 624,
+    "partages": 1896
    },
    "7_derniers_jours": {
-    "publies": 23,
-    "vues": 11411,
-    "moyenne": 496,
-    "mediane": 128,
-    "reactions": 334,
-    "commentaires": 4,
-    "partages": 97
+    "publies": 24,
+    "vues": 3386,
+    "moyenne": 141,
+    "mediane": 114,
+    "reactions": 168,
+    "commentaires": 1,
+    "partages": 9
    },
    "7_jours_avant": {
-    "publies": 58,
-    "vues": 36670,
-    "moyenne": 632,
-    "mediane": 339,
-    "reactions": 1306,
-    "commentaires": 21,
-    "partages": 164
+    "publies": 55,
+    "vues": 43797,
+    "moyenne": 796,
+    "mediane": 334,
+    "reactions": 1455,
+    "commentaires": 23,
+    "partages": 263
    }
   },
   "youtube": {
    "depuis_le_debut": {
-    "publies": 520,
-    "vues": 22537,
-    "moyenne": 43,
-    "mediane": 20,
-    "reactions": 113,
+    "publies": 524,
+    "vues": 23068,
+    "moyenne": 44,
+    "mediane": 21,
+    "reactions": 121,
     "commentaires": 13,
     "partages": 0
    },
    "7_derniers_jours": {
     "publies": 13,
-    "vues": 507,
-    "moyenne": 39,
-    "mediane": 25,
-    "reactions": 5,
+    "vues": 691,
+    "moyenne": 53,
+    "mediane": 50,
+    "reactions": 7,
     "commentaires": 0,
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 53,
-    "vues": 1772,
-    "moyenne": 33,
+    "publies": 48,
+    "vues": 1635,
+    "moyenne": 34,
     "mediane": 14,
-    "reactions": 15,
+    "reactions": 12,
     "commentaires": 0,
     "partages": 0
    }
@@ -122,7 +122,7 @@
   "facebook": {
    "depuis_le_debut": {
     "publies": 374,
-    "vues": 2036,
+    "vues": 2037,
     "moyenne": 5,
     "mediane": 0,
     "reactions": 73,
@@ -139,11 +139,11 @@
     "partages": 0
    },
    "7_jours_avant": {
-    "publies": 3,
-    "vues": 706,
-    "moyenne": 235,
-    "mediane": 216,
-    "reactions": 3,
+    "publies": 2,
+    "vues": 430,
+    "moyenne": 215,
+    "mediane": 215,
+    "reactions": 2,
     "commentaires": 0,
     "partages": 0
    }
@@ -154,10 +154,10 @@
    "titre": "Banque : 23 services restent gratuits",
    "date": "2026-12-20",
    "lien": "https://www.tiktok.com/@decide_media/video/7721281242607537416?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 9524,
-   "reactions": 350,
+   "vues": 9670,
+   "reactions": 354,
    "commentaires": 1,
-   "partages": 81,
+   "partages": 82,
    "visionnage_s": 16.75,
    "reseau": "tiktok"
   },
@@ -165,88 +165,88 @@
    "titre": "Comptes bancaires : le fisc fait l'inventaire #FICOBA #LoiDeFinances2027 #Fisc #ComptesBancaires…",
    "date": "2026-12-24",
    "lien": "https://www.tiktok.com/@decide_media/video/7722812122282855732?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 8825,
-   "reactions": 198,
+   "vues": 9207,
+   "reactions": 205,
    "commentaires": 4,
-   "partages": 93,
-   "visionnage_s": 23.3,
+   "partages": 100,
+   "visionnage_s": 23.23,
    "reseau": "tiktok"
   },
   {
    "titre": "Douane : des satellites contre la contrebande",
    "date": "2026-12-19",
    "lien": "https://www.tiktok.com/@decide_media/video/7721095811831975189?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 2284,
+   "vues": 2298,
    "reactions": 76,
    "commentaires": 4,
    "partages": 29,
-   "visionnage_s": 15.07,
+   "visionnage_s": 15.01,
    "reseau": "tiktok"
   },
   {
    "titre": "Gaz : 500 F de trop",
    "date": "2026-12-20",
    "lien": "https://www.tiktok.com/@decide_media/video/7721327760806776070?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1598,
+   "vues": 1602,
    "reactions": 61,
    "commentaires": 2,
    "partages": 1,
-   "visionnage_s": 12.62,
+   "visionnage_s": 12.54,
    "reseau": "tiktok"
   },
   {
    "titre": "Nord : 437 265 hectares en moins Dans la région du Nord, la superficie consacrée aux cultures…",
    "date": "2026-12-20",
    "lien": "https://www.tiktok.com/@decide_media/video/7721420574710304021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1299,
+   "vues": 1307,
    "reactions": 45,
    "commentaires": 1,
    "partages": 12,
-   "visionnage_s": 13.27,
+   "visionnage_s": 13.25,
    "reseau": "tiktok"
   },
   {
    "titre": "Communes : les marchés 2027 attendent",
    "date": "2026-12-20",
    "lien": "https://www.tiktok.com/@decide_media/video/7721443746495155457?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1287,
-   "reactions": 35,
+   "vues": 1293,
+   "reactions": 36,
    "commentaires": 1,
    "partages": 6,
-   "visionnage_s": 11.38,
+   "visionnage_s": 11.36,
    "reseau": "tiktok"
   },
   {
    "titre": "Maroua, Garoua : plus de vols internationaux",
    "date": "2026-12-19",
    "lien": "https://www.tiktok.com/@decide_media/video/7721049491029232948?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 1243,
-   "reactions": 30,
+   "vues": 1247,
+   "reactions": 31,
    "commentaires": 0,
    "partages": 11,
-   "visionnage_s": 15.51,
+   "visionnage_s": 15.46,
    "reseau": "tiktok"
   },
   {
    "titre": "Mfoundi : la liste du MRC rejetée",
    "date": "2026-12-19",
    "lien": "https://www.tiktok.com/@decide_media/video/7721084270386629940?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 879,
+   "vues": 890,
    "reactions": 25,
    "commentaires": 1,
    "partages": 5,
-   "visionnage_s": 10.71,
+   "visionnage_s": 10.66,
    "reseau": "tiktok"
   },
   {
    "titre": "Ordures : Hysacam renouvelle ses camions Hygiène et Salubrité du Cameroun (Hysacam) et le…",
    "date": "2026-12-20",
    "lien": "https://www.tiktok.com/@decide_media/video/7721304499406556437?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "vues": 843,
-   "reactions": 32,
+   "vues": 862,
+   "reactions": 33,
    "commentaires": 1,
    "partages": 0,
-   "visionnage_s": 15.15,
+   "visionnage_s": 14.88,
    "reseau": "tiktok"
   },
   {
@@ -257,7 +257,7 @@
    "reactions": 26,
    "commentaires": 0,
    "partages": 1,
-   "visionnage_s": 7.54,
+   "visionnage_s": 7.52,
    "reseau": "tiktok"
   }
  ],
@@ -265,96 +265,89 @@
  "sujets_forts": [
   {
    "titre": "Banque : 23 services restent gratuits",
-   "vues": 9561,
+   "vues": 9707,
    "reseaux": {
     "linkedin": 4,
-    "tiktok": 9524,
+    "tiktok": 9670,
     "youtube": 33
    }
   },
   {
    "titre": "Comptes bancaires : le fisc fait l'inventaire #FICOBA #LoiDeFinances2027 #Fisc #ComptesBancaires…",
-   "vues": 8825,
+   "vues": 9207,
    "reseaux": {
-    "tiktok": 8825
+    "tiktok": 9207
    }
   },
   {
    "titre": "Douane : des satellites contre la contrebande",
-   "vues": 2292,
+   "vues": 2306,
    "reseaux": {
     "linkedin": 2,
-    "tiktok": 2284,
+    "tiktok": 2298,
     "youtube": 6
    }
   },
   {
    "titre": "Gaz : 500 F de trop",
-   "vues": 1606,
+   "vues": 1611,
    "reseaux": {
     "linkedin": 2,
-    "tiktok": 1598,
-    "youtube": 6
+    "tiktok": 1602,
+    "youtube": 7
    }
   },
   {
    "titre": "Communes : les marchés 2027 attendent",
-   "vues": 1309,
+   "vues": 1315,
    "reseaux": {
     "linkedin": 6,
-    "tiktok": 1287,
+    "tiktok": 1293,
     "youtube": 16
    }
   },
   {
    "titre": "Nord : 437 265 hectares en moins Dans la région du Nord, la superficie consacrée aux cultures…",
-   "vues": 1299,
+   "vues": 1307,
    "reseaux": {
-    "tiktok": 1299
+    "tiktok": 1307
    }
   },
   {
    "titre": "Maroua, Garoua : plus de vols internationaux",
-   "vues": 1259,
+   "vues": 1277,
    "reseaux": {
     "linkedin": 2,
-    "tiktok": 1243,
+    "tiktok": 1247,
     "youtube": 14
    }
   },
   {
    "titre": "Contournement : 193 millions d'euros européens",
-   "vues": 1108,
+   "vues": 1110,
    "reseaux": {
     "linkedin": 6,
-    "tiktok": 653,
+    "tiktok": 655,
     "youtube": 449
    }
   },
   {
    "titre": "Mfoundi : la liste du MRC rejetée",
-   "vues": 879,
+   "vues": 890,
    "reseaux": {
     "linkedin": 0,
-    "tiktok": 879
+    "tiktok": 890
    }
   },
   {
    "titre": "Ordures : Hysacam renouvelle ses camions Hygiène et Salubrité du Cameroun (Hysacam) et le…",
-   "vues": 843,
+   "vues": 862,
    "reseaux": {
-    "tiktok": 843
+    "tiktok": 862
    }
   }
  ],
  "sujets_faibles": [
-  {
-   "titre": "BEAC : taux maintenu à 4,5 %",
-   "vues": 1,
-   "reseaux": {
-    "linkedin": 1
-   }
-  },
   {
    "titre": "Elecam appliquera les décisions de justice",
    "vues": 3,
@@ -424,6 +417,13 @@
    "reseaux": {
     "linkedin": 6,
     "youtube": 15
+   }
+  },
+  {
+   "titre": "Eau de Yaoundé : l'addition qui flotte",
+   "vues": 24,
+   "reseaux": {
+    "linkedin": 24
    }
   }
  ]
