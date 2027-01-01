@@ -609,6 +609,15 @@ SCHEMA_RECIT = {"type": "object", "properties": {
 MARQUE_RECIT = {"nom": "Histoires vraies d'argent", "logo": None, "accent": "#D62828", "rubrique": "Actu argent", "appel": "Abonne-toi"}
 
 
+_SEUIL = re.compile(r"au[- ]dessus d|au[- ]del[àa] d|à partir de \d|\bseuil|\bplafond|moins de \d|dépass", re.I)
+
+
+def generalise(ouverture: str, texte: str) -> bool:
+    """« Ton indemnité va être taxée » quand la suite dit que seules celles au-dessus d'un seuil le sont (essai du 01/01/2027)."""
+    return bool(_SEUIL.search(texte) and not _SEUIL.search(ouverture) and not re.search(r"\bsi (?:tu|ton|ta|tes)\b|plus de \d|certain|\d+ personnes", ouverture, re.I)
+                and re.search(r"\b(?:ton|ta|tes|tu|toutes?|tous)\b", ouverture, re.I))
+
+
 def ecrire_recit(cfg: dict, code: str, parties: list[dict], controle: str, journal=print) -> tuple[dict, list[dict]]:
     """Le texte du reportage : (script, phrases). Mêmes interdits que les scripts courts, contrôlés un par un."""
     from . import reportage
@@ -629,6 +638,8 @@ def ecrire_recit(cfg: dict, code: str, parties: list[dict], controle: str, journ
             remarques.append("la dernière phrase doit être une question")
         if phrases and len(phrases[0]["dit"]) > 130:
             remarques.append("la première phrase dépasse 130 caractères")
+        if phrases and generalise(phrases[0]["dit"], dits):
+            remarques.append("la première phrase laisse croire que tout le monde est concerné : dis-y le seuil ou qui est visé (« au-delà de … »)")
         if m := _CAMPAGNE.search(f"{dits} {script.get('legende', '')}"):
             remarques.append(f"ton de campagne interdit (« {m.group(0)} »)")
         if f.get("lfi") and not _ATTRIBUTION.search(dits):
