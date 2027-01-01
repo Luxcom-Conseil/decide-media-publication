@@ -135,3 +135,10 @@ def test_un_extrait_s_insere_apres_sa_phrase_et_jamais_au_dela_d_un_tiers(tmp_pa
     assert len(r._extraits(art, [], sortie, pistes, lambda *_: None)) == 1
     monkeypatch.setattr(d, "catalogue", lambda: {"extraits": []})
     assert d.demandes(art, [], sortie, lambda *_: None) == []
+
+
+def test_une_date_a_l_ecran_est_dite_dans_la_phrase():
+    a = {**ARTICLE, "body": "Le 31 décembre 2026, le budget 2027 est adopté. Le vote a lieu le 7 février 2027."}
+    dit = "Une mesure adoptée dans le budget 2027 qui concerne les sommes perçues dès 2026."
+    assert r.valider_info({"type": "date", "valeur": "31 décembre 2026", "detail": "Sommes perçues dès 2026"}, dit, a) is None
+    assert r.valider_info({"type": "date", "valeur": "7 février 2027", "detail": "Le vote"}, "Le vote a lieu le 7 février.", a)

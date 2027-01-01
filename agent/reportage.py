@@ -45,6 +45,8 @@ ENTETES = {"User-Agent": "reportage-images/1.0"}
 DRAME = re.compile(r"\b(morts?|blessés?|tuée?s?|drame|victimes?|décès|perdu la vie|noyée?s?|incendie|effondr\w+|bousculade|deuil)\b", re.I)
 LIEU_PRECIS = re.compile(r"\b(stade|stadium|hôpital|hospital|clinique|école|lycée|collège|université|marché|market|église|mosquée|immeuble|gare|pont|usine|prison)\b", re.I)
 COUPE = ("ville_habitat", "villes", "transport", "marche", "marches", "institutions", "pouvoirs", "travail")  # images d'ambiance du pays, entre deux plans précis
+# un nom qui trompe : l'avenue Matignon n'est pas l'hôtel de Matignon, les Champs-Élysées ne sont pas l'Élysée
+HOMONYMES = ("avenue matignon", "champs élysées", "champs elysees", "gabriel matignon", "christie")
 # étiquettes Pixabay d'un décor qui ne peut illustrer ni l'Afrique ni la France sans tromper
 AILLEURS = re.compile(r"dollar|snow|winter|christmas|seoul|korea|china|chinese|hong kong|shanghai|chongqing|japan|tokyo|taipei|taiwan|thailand|bangkok|vietnam|india\b|"
                       r"new york|manhattan|usa|united states|american|trump|canada|montreal|russia|austria|alpine|germany|hungar|budapest|portugal|italy|"
@@ -172,7 +174,11 @@ def valider_info(i: dict | None, dit: str, article: dict) -> dict | None:
             return None  # une fourchette reste une fourchette : « 3 000 à 5 000 » ne devient pas « 5 000 »
         return i if i.get("valeur") and _nombres(i["valeur"]) and _nombres(i["valeur"]) <= nombres_permis(dit) and len(i["valeur"]) <= 14 else None
     if t == "date":
-        return i if i.get("valeur") and re.search(r"\d", i["valeur"]) and len(i["valeur"]) <= 24 else None
+        v, d = re.findall(r"\w+", _plat(i.get("valeur"))), set(re.findall(r"\w+", _plat(dit)))
+        if not v or not any(re.search(r"\d", x) for x in v) or len(i["valeur"]) > 24:
+            return None
+        annee = [x for x in v if re.fullmatch(r"(19|20)\d\d", x)]
+        return i if all(x in d for x in (v if len(annee) == len(v) else [x for x in v if x not in annee])) else None  # jour et mois dits dans la phrase
     if t in ("comparaison", "versus"):
         v = [_valeur(x.get("texte") or "") for x in i.get("items") or []]
         if len(v) < 2 or None in v or len({u for _, u in v}) != 1 or (t == "versus" and len(v) != 2):
@@ -603,6 +609,10 @@ def verifier_matiere(cfg: dict, article: dict, phrases: list[dict], candidats: l
             v = {"x": (v or {}).get("x", 50), "note": 3, "phrases": [], "ok": True, "personne": False}  # plan de coupe du pays, sans phrase attitrée
             bons.append({**c, "x": v["x"], "note": 3, "phrases": [], "pour": []})
             continue
+        leg = re.sub(r"[-_]", " ", _plat(c["legende"]))
+        if any(x in leg and x not in corps.replace("-", " ") for x in HOMONYMES):
+            c["raison"] = "un autre lieu au nom proche"
+            continue
         if c["source"] in ("Commons", "Openverse") and _nomme(c.get("requete"), corps, c["legende"]) and not _portrait(c.get("requete"), corps, c["legende"]) \
                 and not LIEU_PRECIS.search(c["legende"]):
             c["raison"] = "une autre personne pourrait être prise pour celle dont on parle"
@@ -713,8 +723,15 @@ def monter(article: dict, phrases: list[dict], plans: list[dict], captures: list
 
     lieux_drame = {x for k, p in enumerate(phrases) if DRAME.search(p["dit"]) for q in phrases[max(0, k - 1):k + 2] for x in LIEU_PRECIS.findall(_plat(q["dit"]))}
 
+    def nomme(p: str, k: int) -> bool:
+        dit = _plat(phrases[k]["dit"]) + (" " + _plat(article.get("title")) if k == 0 else "")
+        return bool(re.search(rf"\b{re.escape(p)}\b" + (r"|\ble président\b(?! d)" if seul else ""), dit))
+
     def ailleurs(m: dict, k: int) -> bool:
-        """Un drame raconté n'est jamais illustré par un autre bâtiment du même genre (un autre stade, un autre hôpital)."""
+        """Un drame raconté n'est jamais illustré par un autre bâtiment du même genre (un autre stade, un autre hôpital), et le
+        portrait d'une personne ne paraît que sur la phrase qui la nomme (essai du 01/01/2027 : une sénatrice sur « Lecornu »)."""
+        if m["_perso"] and not nomme(m["_perso"], k):
+            return True
         if m["_source"] != "article" and lieux_drame & set(LIEU_PRECIS.findall(_plat(m["_legende"]))):
             return True
         return bool(m["_source"] != "article" and DRAME.search(" ".join(p["dit"] for p in phrases[max(0, k - 1):k + 2])) and LIEU_PRECIS.search(m["_legende"]))

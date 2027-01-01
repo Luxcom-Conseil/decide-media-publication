@@ -578,6 +578,8 @@ Ne calcule rien que la source ne donne pas. Garde les « environ », « jusqu'à
 - Estimations, accusations et opinions restent attribuées (« selon l'enquête », « pour le gouvernement »).
 - Ne nomme que les personnalités publiques, entreprises et institutions que l'article nomme. Une victime, un gagnant, un \
 témoin n'est jamais nommé.
+- Une mesure qui ne touche qu'une partie des gens (un seuil, un plafond, une date, un statut) le dit dès la première phrase et dans \
+le titre ou la légende. Écris « au-delà de 48 060 euros, ton indemnité sera taxée », jamais « tes indemnités vont être taxées ».
 - Présomption d'innocence : sans condamnation rapportée, « soupçonné », « mis en examen », jamais « coupable ».
 - Tout ce qui vient du programme de La France insoumise est attribué à LFI dans la même phrase, au conditionnel. Aucun appel au vote.
 - L'analyse porte sur les faits et les décisions, jamais sur les intentions d'une personne.
