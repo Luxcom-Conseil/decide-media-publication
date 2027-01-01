@@ -7300,6 +7300,601 @@
       "sujet": "mouvement",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-31/20270107-1830.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2027-01-01/20270107-2100.jpg",
+      "format": "long",
+      "formule": "Enjeu",
+      "id": "20270107-2100",
+      "legende": "Regarder ton téléphone au bureau peut détruire ta carrière.\n\nQuand tu ouvres une application au travail pour une petite pause, le défilement sans fin s'active. Sans interruption visuelle ou fin de page, ton cerveau ne reçoit aucun signal d'arrêt naturel et continue de consommer du contenu.\n\nPour garder ton énergie et ta productivité, définis ta propre limite avant même d'allumer ton écran : choisis un temps fixe comme 5 minutes ou un nombre précis de vidéos à regarder.\n\nCombien de temps tu penses perdre chaque jour à scroller au travail ?\n\n#productivite #travail #psychologie #concentration",
+      "quand": "2027-01-07T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Enjeu",
+            "texte": "Regarder ton téléphone au bureau peut détruire ta carrière."
+          },
+          {
+            "formule": "Ordre",
+            "texte": "Arrête de scroller au travail tant que tu n'as pas vu ça."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu penses ouvrir tes messages juste 2 minutes ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "productivite",
+          "travail",
+          "psychologie",
+          "concentration"
+        ],
+        "legende": "Regarder ton téléphone au bureau peut détruire ta carrière.\n\nQuand tu ouvres une application au travail pour une petite pause, le défilement sans fin s'active. Sans interruption visuelle ou fin de page, ton cerveau ne reçoit aucun signal d'arrêt naturel et continue de consommer du contenu.\n\nPour garder ton énergie et ta productivité, définis ta propre limite avant même d'allumer ton écran : choisis un temps fixe comme 5 minutes ou un nombre précis de vidéos à regarder.\n\nCombien de temps tu penses perdre chaque jour à scroller au travail ?",
+        "question": "Combien de temps tu penses perdre chaque jour à scroller au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Regarder ton téléphone au bureau peut détruire ta carrière sans que tu ne t'en rendes compte.",
+            "ecran": "Regarder ton *téléphone* détruit ta carrière",
+            "emoji": "😱",
+            "recherche": "stressed office worker phone",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce que ton cerveau fait quand tu penses juste faire une petite pause.",
+            "ecran": "Et le *pire* arrive après...",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce piège invisible au travail s'appelle le défilement sans fin sur tes applications.",
+            "ecran": "Le *défilement* sans fin",
+            "emoji": "🧠",
+            "recherche": "scrolling smartphone hands closeup",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu es devant ton ordinateur, tu ouvres ton fil d'actualité pour faire une pause de deux minutes.",
+            "ecran": "Juste *deux minutes* de pause ?",
+            "emoji": "💻",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un collègue passe à ton bureau et tu réalises que vingt minutes viennent de disparaître.",
+            "ecran": "*Vingt minutes* sont passées",
+            "emoji": "⏰",
+            "recherche": "clock time passing quickly",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu te retrouves bloqué dans les toilettes de l'entreprise à faire glisser des vidéos au lieu de travailler.",
+            "ecran": "Aux *toilettes* du bureau",
+            "emoji": "📱",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pourquoi tu n'arrives pas à t'arrêter ? Parce que le fil n'a pas de fin naturelle.",
+            "ecran": "Aucun *signal* d'arrêt",
+            "emoji": "🛑",
+            "recherche": "endless road illusion",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Sans fin naturelle, ton cerveau ne reçoit aucun signal d'arrêt et continue tout seul.",
+            "ecran": "Ton cerveau est *piégé*",
+            "emoji": "🤖",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Pause prévue",
+            "b": "Temps perdu",
+            "dit": "Résultat : ta concentration s'effondre et tes tâches importantes prennent deux fois plus de temps.",
+            "ecran": "Temps *perdu* au bureau",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Heureusement, tu peux reprendre le contrôle très facilement avec une méthode simple.",
+            "ecran": "Reprends le *contrôle*",
+            "emoji": "💡",
+            "recherche": "confident worker smiling desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici les étapes. Un : fixe-toi une limite claire avant d'ouvrir l'application.",
+            "ecran": "L'astuce : 1. Temps limite | 2. Nombre de vidéos | 3. Bloquer l'écran",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Décide par exemple de regarder ton téléphone pendant exactement cinq minutes, pas plus.",
+            "ecran": "Un *temps* précis",
+            "emoji": "⏳",
+            "recherche": "setting timer smartphone",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ou alors, compte trois vidéos maximum avant de reposer immédiatement ton téléphone.",
+            "ecran": "Un *nombre* fixe",
+            "emoji": "🔢",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En imposant cette règle à l'avance, tu donnes à ton cerveau le signal d'arrêt qu'il n'a pas.",
+            "ecran": "Crée ta *propre* fin",
+            "emoji": "✅",
+            "recherche": "person locking phone desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Décide de la fin avant de commencer à scroller.",
+            "ecran": "Décide de la fin avant de commencer à scroller.",
+            "emoji": "📌",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le défilement sans fin au travail"
+      },
+      "statut": "programme",
+      "sujet": "defilement",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2027-01-01/20270107-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2027-01-01/20270108-1230.jpg",
+      "format": "long",
+      "formule": "Liste",
+      "id": "20270108-1230",
+      "legende": "3 habitudes quotidiennes au travail qui changent discrètement toute ta carrière.\n\nOn pense souvent qu'il faut accomplir des exploits extraordinaires pour progresser au bureau. La réalité est bien plus simple : ce sont tes micro-actions répétées jour après jour qui font toute la différence.\n\nEn appliquant l'effet cumulé, une simple veille de 10 minutes ou un mot d'encouragement quotidien créent un impact massif au bout de quelques mois.\n\nQuelle petite habitude vas-tu tester au bureau dès demain ?\n\n#productivite #travail #carriere #habitudes #succes",
+      "quand": "2027-01-08T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Liste",
+            "texte": "3 habitudes quotidiennes au travail qui changent discrètement toute ta carrière."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que les grands succès s'obtiennent par de grands coups d'éclat ?"
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit effort quotidien de 5 minutes te rapporte une promotion."
+          }
+        ],
+        "hashtags": [
+          "productivite",
+          "travail",
+          "carriere",
+          "habitudes",
+          "succes"
+        ],
+        "legende": "3 habitudes quotidiennes au travail qui changent discrètement toute ta carrière.\n\nOn pense souvent qu'il faut accomplir des exploits extraordinaires pour progresser au bureau. La réalité est bien plus simple : ce sont tes micro-actions répétées jour après jour qui font toute la différence.\n\nEn appliquant l'effet cumulé, une simple veille de 10 minutes ou un mot d'encouragement quotidien créent un impact massif au bout de quelques mois.\n\nQuelle petite habitude vas-tu tester au bureau dès demain ?",
+        "question": "Quelle petite habitude vas-tu tester au bureau dès demain ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici 3 habitudes quotidiennes au travail qui changent discrètement toute ta carrière.",
+            "ecran": "3 *habitudes* qui changent ta *carrière*",
+            "emoji": "💼",
+            "recherche": "office worker coffee laptop",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et la troisième astuce est celle que presque tout le monde néglige au bureau.",
+            "ecran": "La *dernière* change tout",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce phénomène puissant au quotidien, c'est ce qu'on appelle l'effet cumulé.",
+            "ecran": "L'*effet cumulé* au travail",
+            "emoji": "🧠",
+            "recherche": "thinking man office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "On croit souvent qu'il faut faire un coup d'éclat géant pour se faire remarquer.",
+            "ecran": "Pas besoin de *héroïsme*",
+            "emoji": "🏢",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais s'épuiser sur un énorme projet une fois par an ne suffit pas du tout.",
+            "ecran": "Le *piège* des efforts violents",
+            "emoji": "⚡",
+            "recherche": "tired worker desk night",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Un gros coup",
+            "b": "Petits pas",
+            "dit": "De petits progrès très réguliers s'additionnent et créent de grands résultats.",
+            "ecran": "La *puissance* de la régularité",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau préfère les petites actions répétées sans stress que les gros rushs.",
+            "ecran": "Ton *cerveau* adore la routine",
+            "emoji": "⚙️",
+            "recherche": "brain animation abstract",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Lis une documentation ou un article pro 10 minutes chaque matin avant les mails.",
+            "ecran": "Un. *Apprends* 10 minutes",
+            "emoji": "1️⃣",
+            "recherche": "reading article laptop morning",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bout d'un an, tu accumules des dizaines d'heures d'expertise sur tes collègues.",
+            "ecran": "L'impact sur *un an*",
+            "emoji": "📈",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Envoie un petit message de gratitude sincère à un collègue par jour.",
+            "ecran": "Deux. *Remercie* un collègue",
+            "emoji": "2️⃣",
+            "recherche": "typing message phone smiling",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "En quelques mois, tu te construis un réseau interne ultra solide et bienveillant.",
+            "ecran": "Un *réseau* solide",
+            "emoji": "🤝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Fais ton suivi de dossiers 5 minutes tous les soirs sans exception.",
+            "ecran": "Trois. *Reste* constant",
+            "emoji": "3️⃣",
+            "recherche": "writing notes checklist planner",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Le secret c'est de commencer le plus tôt possible et de ne jamais lâcher.",
+            "ecran": "Le secret c'est le *temps*",
+            "emoji": "⏳",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Commence tôt, reste régulier et privilégie la durée à l'intensité.",
+            "ecran": "L'astuce : Commence tôt | Reste régulier | Vise la durée",
+            "emoji": "✅",
+            "recherche": "person walking steps up",
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un petit effort chaque jour bat un gros effort de temps en temps.",
+            "ecran": "Un petit effort chaque jour bat un gros effort de temps en temps.",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'effet cumulé au travail"
+      },
+      "statut": "programme",
+      "sujet": "interets_composes",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2027-01-01/20270108-1230.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2027-01-01/20270108-1830.jpg",
+      "format": "long",
+      "formule": "Ordre",
+      "id": "20270108-1830",
+      "legende": "Arrête d'adopter ces nouvelles méthodes au travail sans voir ça.\n\nOn a souvent tendance à sauter sur la dernière application ou la nouvelle méthode d'organisation à la mode. Pourtant, plus une habitude ou un outil a résisté au temps, plus il a de chances de rester efficace très longtemps : c'est l'effet Lindy.\n\nAvant d'épuiser ton équipe à tout réinventer, garde les bases solides qui ont déjà prouvé leur valeur au quotidien.\n\nQuelle ancienne méthode marche toujours mieux chez toi qu'une nouvelle application ?\n\n#productivite #travail #organisation #conseilscarriere #psychologie",
+      "quand": "2027-01-08T18:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Ordre",
+            "texte": "Arrête d'adopter ces nouvelles méthodes au travail sans voir ça."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Suivre chaque nouvelle mode au bureau peut détruire ton efficacité."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que le dernier outil digital sauvera ta productivité ?"
+          }
+        ],
+        "hashtags": [
+          "productivite",
+          "travail",
+          "organisation",
+          "conseilscarriere",
+          "psychologie"
+        ],
+        "legende": "Arrête d'adopter ces nouvelles méthodes au travail sans voir ça.\n\nOn a souvent tendance à sauter sur la dernière application ou la nouvelle méthode d'organisation à la mode. Pourtant, plus une habitude ou un outil a résisté au temps, plus il a de chances de rester efficace très longtemps : c'est l'effet Lindy.\n\nAvant d'épuiser ton équipe à tout réinventer, garde les bases solides qui ont déjà prouvé leur valeur au quotidien.\n\nQuelle ancienne méthode marche toujours mieux chez toi qu'une nouvelle application ?",
+        "question": "Quelle ancienne méthode marche toujours mieux chez toi qu'une nouvelle application ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Arrête d'adopter chaque nouvelle méthode au travail sans avoir vu cette règle essentielle.",
+            "ecran": "*Arrête* les nouvelles méthodes sans voir ça",
+            "emoji": "🛑",
+            "recherche": "stressed office worker laptop",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est de tout remplacer pour céder à la toute dernière mode du moment.",
+            "ecran": "Changer d'outil *tout* le temps",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce phénomène a un nom bien précis dans l'analyse du temps : l'effet Lindy.",
+            "ecran": "L'*effet* Lindy",
+            "emoji": "🧠",
+            "recherche": "old hourglass desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Plus une idée ou une méthode existe depuis longtemps, plus elle a de chances de durer.",
+            "ecran": "Le *temps* prouve la valeur",
+            "emoji": "⏳",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu le vois au bureau quand ton équipe change d'application de projet tous les six mois.",
+            "ecran": "Le *piège* des nouvelles applications",
+            "emoji": "💻",
+            "recherche": "business meeting software presentation",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au final, un simple cahier ou un tableau blanc reste souvent bien plus efficace au quotidien.",
+            "ecran": "L'ancien *marche* toujours mieux",
+            "emoji": "📑",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Nouveau",
+            "b": "Ancien",
+            "dit": "Les vieilles habitudes solides traversent les années, les nouveaux gadgets disparaissent vite.",
+            "ecran": "*Nouveau* logiciel vs *Vieille* méthode",
+            "emoji": "📊",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Notre cerveau adule la nouveauté et pense à tort que le récent est toujours supérieur.",
+            "ecran": "La nouveauté nous *attire*",
+            "emoji": "📱",
+            "recherche": "person scrolling phone confused",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Prendre son téléphone ou aller voir son collègue bat n'importe quel chat d'entreprise complexe.",
+            "ecran": "Parler *directement* aux collègues",
+            "emoji": "🤝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour éviter d'épuiser ton énergie et ton équipe avec chaque tendance, applique cette astuce.",
+            "ecran": "Comment ne plus *gaspiller* ton temps",
+            "emoji": "🎯",
+            "recherche": "focused worker writing",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Garde tes bases solides. Deux. Teste l'outil au lieu de tout remplacer d'un coup.",
+            "ecran": "Astuce : Garder l'existant | Tester petit | Valider le temps",
+            "emoji": "✅",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Si un manager veut tout changer d'un coup, demande d'abord ce qui marche déjà très bien.",
+            "ecran": "*Protéger* ton organisation",
+            "emoji": "🛡️",
+            "recherche": "colleagues talking coffee machine",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Avant de tout changer, garde les fondamentaux qui ont fait leurs preuves.",
+            "ecran": "Avant de tout changer, *garde* les fondamentaux qui ont fait leurs preuves.",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "L'effet Lindy"
+      },
+      "statut": "programme",
+      "sujet": "lindy",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2027-01-01/20270108-1830.mp4"
     }
   ],
   "publications": [
