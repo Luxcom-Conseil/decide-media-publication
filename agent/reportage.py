@@ -25,6 +25,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 from pathlib import Path
 
 import requests
@@ -267,7 +268,6 @@ def ecrire_plans(cfg: dict, article: dict, phrases: list[dict], journal=print) -
 
 def _demander(cfg: dict, parties: list[dict], systeme: str, schema: dict, consigne: str) -> dict:
     """Gemini, modèle suivant dès qu'un modèle est saturé ou muet : douze appels par vidéo, on n'attend pas 5 minutes un seul."""
-    import time
     modeles = (cfg.get("video") or {}).get("modeles_gemini") or ["gemini-3.5-flash", "gemini-flash-latest"]
     erreur = ""
     for tour in range(2):
@@ -367,7 +367,6 @@ def _portrait(requete: str | None, corps: str, legende: str) -> str:
 
 def _commons_photo(requete: str, dossier: Path, nom: str, deja: set[str], n: int = 5) -> list[dict]:
     """Photos libres de Wikimedia Commons. Sa recherche répond souvent « too busy » (vu le 31/12/2026) : on réessaie."""
-    import time
     from .medias_commons import API, LICENCES, MIMES, _mots, _texte, credit
     if not requete:
         return []
@@ -522,10 +521,15 @@ def chercher_matiere(article: dict, image: Path, plans: list[dict], dossier: Pat
         n, ((genre, q), ks) = n_cle
         r = []
         for f in ((_pixabay,) if genre == "video" else (_commons_photo, _openverse, _commons_video, _youtube_cc)):
-            try:
-                r += f(q, brut, f"{genre}{n}{f.__name__}", deja)
-            except Exception as e:
-                journal(f"      · {q} : {type(e).__name__}")
+            plus = {"n": 6} if f is _pixabay and not fonds else {}  # sans banque du pays (France), plus de choix
+            for essai in (1, 2):
+                try:
+                    r += f(q, brut, f"{genre}{n}{f.__name__}", deja, **plus)
+                    break
+                except Exception as e:  # Commons refuse les demandes trop rapprochées : une seconde chance
+                    if essai == 2:
+                        journal(f"      · {q} : {type(e).__name__}")
+                    time.sleep(5)
         return [{**c, "pour": ks, "requete": q} for c in r]
     with cf.ThreadPoolExecutor(6) as ex:
         for r in ex.map(une, enumerate(list(demandes.items())[:44])):

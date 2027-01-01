@@ -77,3 +77,20 @@ def test_une_fourchette_reste_une_fourchette():
     for v in ("3 000", "5 000"):
         assert r.valider_info({"type": "chiffre", "valeur": v, "unite": "km"}, dit, {**ARTICLE, "body": dit}) is None
     assert r.valider_info({"type": "chiffre", "valeur": "21", "unite": "communes"}, dit, {**ARTICLE, "body": dit})
+
+
+def test_une_source_d_images_en_panne_a_une_seconde_chance(monkeypatch, tmp_path):
+    essais = []
+
+    def photo(q, *a, **k):
+        essais.append(q)
+        if len(essais) == 1:
+            raise RuntimeError("429")
+        return [{"fichier": tmp_path / "x.jpg", "video": False, "legende": q, "source": "Commons", "lieu_sur": True, "credit": ""}]
+    monkeypatch.setattr(r, "_commons_photo", photo)
+    for f in ("_openverse", "_commons_video", "_youtube_cc"):
+        monkeypatch.setattr(r, f, lambda *a, **k: [])
+    monkeypatch.setattr(r.time, "sleep", lambda s: None)
+    plan = {"banque": [], "video": "", "photo": "Hôtel de Matignon", "lieux": []}
+    out = r.chercher_matiere({"title": "T", "country": "France", "body": ""}, None, [plan], tmp_path)
+    assert len(essais) == 2 and out[-1]["requete"] == "Hôtel de Matignon" and out[-1]["pour"] == [0]
