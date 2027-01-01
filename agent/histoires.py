@@ -21,7 +21,7 @@ import requests
 from .medias_commons import LICENCES, MIMES, _texte, credit
 from .perso import MOTION, RACINE, _nombres, _remotion
 
-ENTETES = {"User-Agent": "HistoiresVraiesArgent/0.1 (https://github.com/Luxcom-Conseil/decide-media-publication)"}
+ENTETES = {"User-Agent": "reportage-images/1.0"}
 COMMONS = "https://commons.wikimedia.org/w/api.php"
 NOM_SERIE = "Histoires vraies d'argent"
 COMPTE = "@histoires.vraies.argents"  # identifiant réel, le même sur TikTok et YouTube (06/11/2026)

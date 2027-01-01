@@ -12,3 +12,5 @@ imageio-ffmpeg>=0.5
 num2words>=0.5.13
 numpy>=2.0  # voix_conseil.py (découpage de la prise aux silences) depuis le 12/11/2026
 cryptography>=43
+playwright>=1.50   # captures des pages de sources (agent/captures.py), avec le Chrome déjà installé : aucun navigateur à télécharger
+rasterio>=1.4      # fonds de carte Sentinel-2 (agent/cartes.py)

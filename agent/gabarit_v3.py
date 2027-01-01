@@ -780,6 +780,15 @@ def rendre_production(article: dict, image: Path, sortie: Path, journal=print, e
     les passages."""
     from .config import charger_config
     from .gabarit_v2 import rendre_v2
+    if not est_serie(article) and not question_du_public(article):
+        try:  # style « reportage » depuis le 01/01/2027 (Stéphane) ; tout échec rend la main au Short habituel
+            cfg = charger_config(MOTION.parent / "config.yaml")
+            if (cfg.get("video") or {}).get("reportage"):
+                from . import reportage
+                return reportage.rendre(article, image, sortie, journal, essai=essai)
+        except Exception as e:
+            journal(f"    ↺ reportage impossible, Short habituel : {str(e)[:300]}")
+            sortie.unlink(missing_ok=True)
     ecrit = script_serie(article) if est_serie(article) else None
     if ecrit:
         journal(f"    serie {article.get('country')} : {sum(sc['type'] == 'breve' for sc in ecrit['scenes'])} brèves, script tiré du manifeste")

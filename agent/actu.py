@@ -565,6 +565,120 @@ def ecrire_script(cfg: dict, code: str, parties: list[dict], controle: str, jour
     raise RuntimeError("script refusé au contrôle : " + " ; ".join(remarques)[:400])
 
 
+# --------------------------------------------------------------------------- reportage (01/01/2027)
+# Demande de Stéphane : le style « reportage du journal de TF1 » (agent/reportage.py) et 2 à 5 minutes aussi sur ce compte,
+# avec un ton d'éditorial. Un article mince donne une vidéo d'une minute : on ne force pas la longueur.
+
+SYSTEME_RECIT = """Tu écris le commentaire d'un reportage vertical pour le compte « Histoires vraies d'argent » : l'actualité de \
+l'argent en France, racontée et analysée comme un éditorial de journal télévisé.
+
+EXACTITUDE (impératif) :
+- Tes seules sources sont les textes fournis entre balises. N'invente aucun fait, aucune date, aucun montant, aucune citation. \
+Ne calcule rien que la source ne donne pas. Garde les « environ », « jusqu'à », « près de ».
+- Estimations, accusations et opinions restent attribuées (« selon l'enquête », « pour le gouvernement »).
+- Ne nomme que les personnalités publiques, entreprises et institutions que l'article nomme. Une victime, un gagnant, un \
+témoin n'est jamais nommé.
+- Présomption d'innocence : sans condamnation rapportée, « soupçonné », « mis en examen », jamais « coupable ».
+- Tout ce qui vient du programme de La France insoumise est attribué à LFI dans la même phrase, au conditionnel. Aucun appel au vote.
+- L'analyse porte sur les faits et les décisions, jamais sur les intentions d'une personne.
+
+CONSTRUCTION, en chapitres :
+1. L'ouverture (« chapitre » vide, 2 ou 3 phrases) : le fait le plus fort, en action, sans date ni mise en place, puis ce qu'il change pour toi.
+2. Les faits : qui, quoi, combien, depuis quand.
+3. Le contexte ou le mécanisme : pourquoi c'est arrivé, à qui ça profite ou ça coûte, d'après la source.
+4. L'autre côté : ce que répond le camp d'en face, ou ce qui limite la mesure, si la source le dit.
+5. L'analyse : une position claire et argumentée par les faits cités, offensive sur le sujet, jamais vindicative.
+6. Ce que tu peux faire ou surveiller, puis la dernière phrase : une question courte à laquelle on répond en commentaire.
+
+STYLE : français oral, « tu », jamais « vous ». Des phrases qui s'enchaînent d'un même souffle (« mais », « or », « et pourtant »), de 60 à 150 \
+caractères chacune, avec peu de points. Pas de tiret long, pas d'émoji, pas de formule creuse. Mots interdits : « assurer », \
+« transformer », « parcours ». Titres de chapitre : 2 à 5 mots, sans numéro.
+
+LONGUEUR : elle suit la matière. Source riche : 2 000 à 3 200 caractères en tout, 4 ou 5 chapitres titrés. Source mince : 950 à 1 400 \
+caractères, 2 chapitres titrés. N'allonge jamais avec des généralités. Même courte, la vidéo garde deux phrases d'analyse où tu prends \
+position avec les faits de la source (« Le vrai problème, c'est… »), et une ouverture concrète, vécue, jamais administrative.
+
+« titre » : le sujet, 40 caractères au plus. « legende » : 2 à 4 lignes, l'accroche, une phrase qui donne envie, la question ; ni \
+hashtag ni lien. « hashtags » : 3 à 5, en français, sans #."""
+SCHEMA_RECIT = {"type": "object", "properties": {
+    "titre": h._TXT, "chapitres": {"type": "array", "items": {"type": "object", "properties": {
+        "chapitre": h._TXT, "phrases": {"type": "array", "items": h._TXT}}, "required": ["chapitre", "phrases"]}},
+    "legende": h._TXT, "hashtags": {"type": "array", "items": h._TXT}}, "required": ["titre", "chapitres", "legende", "hashtags"]}
+MARQUE_RECIT = {"nom": "Histoires vraies d'argent", "logo": None, "accent": "#D62828", "rubrique": "Actu argent", "appel": "Abonne-toi"}
+
+
+def ecrire_recit(cfg: dict, code: str, parties: list[dict], controle: str, journal=print) -> tuple[dict, list[dict]]:
+    """Le texte du reportage : (script, phrases). Mêmes interdits que les scripts courts, contrôlés un par un."""
+    from . import reportage
+    f, remarques = FORMATS[code], []
+    demande = parties + [{"text": f"ANGLE DEMANDÉ (adapte-le au reportage, oublie les scènes et les cartes) : {f['consigne']}"}]
+    for essai in range(4):
+        consigne = "Écris le reportage." + ("\n\nTa version précédente a été refusée, corrige :\n- " + "\n- ".join(remarques) if remarques else "")
+        script = reportage._demander(cfg, demande, SYSTEME_RECIT, SCHEMA_RECIT, consigne)
+        phrases = [{"dit": re.sub(r"\s+", " ", p.replace("—", ",")).strip(), "chapitre": (c.get("chapitre") or "").strip() or None if not k else None}
+                   for c in script.get("chapitres") or [] for k, p in enumerate(x for x in c.get("phrases") or [] if x.strip())]
+        if phrases:
+            phrases[0]["chapitre"] = None
+        dits = " ".join(p["dit"] for p in phrases)
+        remarques = reportage.controler(phrases, {"title": "", "body": controle})
+        if len(dits) > 3600:
+            remarques.append(f"texte trop long ({len(dits)} caractères, 3 200 au plus)")
+        if not phrases or not phrases[-1]["dit"].endswith("?"):
+            remarques.append("la dernière phrase doit être une question")
+        if phrases and len(phrases[0]["dit"]) > 130:
+            remarques.append("la première phrase dépasse 130 caractères")
+        if m := _CAMPAGNE.search(f"{dits} {script.get('legende', '')}"):
+            remarques.append(f"ton de campagne interdit (« {m.group(0)} »)")
+        if f.get("lfi") and not _ATTRIBUTION.search(dits):
+            remarques.append("la voix doit attribuer la mesure à LFI (« LFI propose », « selon LFI »)")
+        if code.startswith("7") and re.search(r"\bcoupable", dits, re.I) and not re.search(r"condamn", controle, re.I):
+            remarques.append("« coupable » interdit sans condamnation rapportée par l'article")
+        inventes = sorted(h._nombres(f"{script.get('titre')} {script.get('legende')}") - h._nombres(controle) - {str(n) for n in range(11)})
+        if inventes:
+            remarques.append("chiffres de la légende absents des sources : " + ", ".join(inventes))
+        if not remarques:
+            return script, phrases
+        journal(f"    ↺ reportage refusé ({essai + 1}/4) : " + " ; ".join(remarques)[:300])
+    raise RuntimeError("reportage refusé au contrôle : " + " ; ".join(remarques)[:300])
+
+
+def reportage_actu(cfg: dict, code: str, article: dict, parties: list[dict], controle: str, refs: dict, dossier_sortie: Path, nom: str,
+                   log=print) -> dict:
+    """La vidéo au style reportage ; renvoie la fiche (`meta`). Une exception rend la main à l'habillage « décryptage »."""
+    from . import reportage
+    from .voix_conseil import STYLE_CONTEUR_CHALEUREUX, narration
+    script, phrases = ecrire_recit(cfg, code, parties, controle, log)
+    log(f"    📝 « {script['titre']} », {len(phrases)} phrases, {sum(len(p['dit']) for p in phrases)} caractères dits")
+    srcs = [{"publisher": article["media"], "url": article["url"], "published_at": article["date"][:10]}]
+    if refs.get("fiche"):
+        srcs.append({"publisher": "Programme LFI 2027", "url": programme._url(refs["fiche"]["doc"])})
+    if refs.get("wikipedia"):
+        srcs.append({"publisher": "Wikipédia", "url": "https://fr.wikipedia.org/wiki/" + refs["wikipedia"]["titre"].replace(" ", "_")})
+    fiche = {"id": nom, "title": script["titre"], "country": "France", "body": controle, "sources": srcs}
+    credits: list[str] = []
+
+    def voix(ph: list[dict], dossier: Path) -> dict:
+        v = (cfg.get("programme") or {}).get("voix") or {}
+        textes = [{"cle": f"s{k}", "texte": p["dit"]} for k, p in enumerate(ph)]
+        return {x["cle"]: x for x in narration(cfg, textes, dossier, "voix", log, style=STYLE_CONTEUR_CHALEUREUX, voix=v.get("nom", "Algieba"),
+                                               demi_tons=v.get("demi_tons", 1), continu=True,
+                                               modeles=v.get("modeles") or ((cfg.get("histoires") or {}).get("voix") or {}).get("modeles"))}
+
+    def une(props: dict, dossier: Path) -> None:
+        decors = [d for sc in props["scenes"] for d in sc["decors"]]
+        credits.extend(dict.fromkeys(d["credit"] for d in decors if d["type"] in ("video", "photo") and d.get("credit")))
+        photo = next((d for d in decors if d["type"] == "photo"), None)
+        h._remotion("ActuCouverture", {"serie": h.NOM_SERIE, "accroche": script["titre"], "partie": FORMATS[code]["partie"], "label": FORMATS[code]["partie"],
+                                       "compte": h.COMPTE, "image": {"src": photo["src"], "credit": photo.get("credit") or ""} if photo else None},
+                    dossier_sortie / f"{nom}.jpg", still=True)
+    reportage.rendre(fiche, None, dossier_sortie / f"{nom}.mp4", log, phrases=phrases, voix=voix, une=une, son="histoires",
+                     marque={**MARQUE_RECIT, "rubrique": FORMATS[code]["partie"]})
+    script["question"], script["scenes"] = phrases[-1]["dit"], [{"dit": p["dit"]} for p in phrases]
+    images = [{"credit": c} for c in credits]
+    return {"format": code, "article": article, "fiche": (refs.get("fiche") or {}).get("id"), "wikipedia": (refs.get("wikipedia") or {}).get("titre"),
+            "legende": legende(script, refs, images, set(range(len(images)))), "script": script, "images": images, "style": "reportage"}
+
+
 def legende(script: dict, refs: dict, images: list[dict], utilisees: set[int]) -> str:
     texte = script["legende"].replace("—", ",").strip()
     tags = [re.sub(r"\W", "", t.lstrip("#")) for t in script.get("hashtags", [])[:5]]
@@ -610,6 +724,15 @@ def fabriquer(cfg: dict, choix: dict, articles: list[dict], jour: date, dossier_
         travail.mkdir(parents=True)
         try:
             parties, controle, refs = sources(choix, article, texte, jour)
+            if (cfg.get("actu") or {}).get("reportage"):
+                try:
+                    meta = reportage_actu(cfg, code, article, parties, controle, refs, dossier_sortie, nom, log)
+                    (dossier_sortie / f"{nom}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+                    log(f"    ✅ {nom}.mp4 (reportage)")
+                    return meta
+                except Exception as e:
+                    log(f"    ↺ reportage impossible, habillage habituel : {str(e)[:300]}")
+                    (dossier_sortie / f"{nom}.mp4").unlink(missing_ok=True)
             script = ecrire_script(cfg, code, parties, controle, log)
             parole = sum(len(s["dit"]) for s in script["scenes"])
             log(f"    📝 « {script['scenes'][0]['ecran']} », {len(script['scenes'])} scènes, {parole} caractères dits")
@@ -679,7 +802,8 @@ def produire(cfg: dict, log, jour: str, seulement: list[int] | None = None) -> l
     codes = grille(j)
     # deux passages pour un même jour (lancement à la main + passage planifié en retard) : pas de doublon
     deja = {v["creneau"] for v in faites} | {x["creneau"] for x in etat["journal"] if x.get("jour") == jour}
-    a_faire = [k for k in range(len(codes)) if k not in deja and (seulement is None or k in seulement)]
+    heures = (cfg.get("actu") or {}).get("heures") or HEURES
+    a_faire = [k for k in range(len(codes)) if HEURES[k] in heures and k not in deja and (seulement is None or k in seulement)]
     log(f"🗓️ {jour}, jour {(j - DEBUT_TEST).days % len(GRILLE) + 1} du cycle : "
         + ", ".join(f"{HEURES[k]} {codes[k]}" for k in a_faire))
     if not a_faire:

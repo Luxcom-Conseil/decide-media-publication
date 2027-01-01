@@ -8,6 +8,7 @@ import { GabaritV3, MiniatureV3, dureeTotaleV3, type MiniatureV3Props, type Scri
 import { PersoCouverture, PersoReel, dureeTotalePerso, type CouverturePerso, type ScriptPerso } from "./PersoReel";
 import { RecitCouverture, RecitReel, dureeTotaleRecit, type CouvertureRecit, type ScriptRecit } from "./RecitReel";
 import { ActuCouverture, ActuReel, dureeTotaleActu, type CouvertureActu, type ScriptActu } from "./ActuReel";
+import { Reportage, dureeTotaleReportage, type ScriptReportage } from "./Reportage";
 import { Bandeau, Filigrane, Profil } from "./Habillage";
 
 const exempleActu: ScriptActu = { serie: "Histoires vraies d'argent", titre: "Exemple", compte: "@histoires.vraies.argents", partie: "Arnaque en cours",
@@ -28,8 +29,21 @@ const exempleV3: ScriptV3 = { rubrique: "ANALYSE", titre: "Titre d'exemple", ima
 const exemplePerso: ScriptPerso = { rubrique: "Les pièges du cerveau", titre: "Exemple", nom: "Stéphane Nzesseu", compte: "@stephane_nzesseu",
   scenes: [{ type: "accroche", emoji: "😱", ecran: "Pourquoi tu *détestes* perdre ?", duree: 3 }, { type: "signature", duree: 3 }] };
 
+const exempleReportage: ScriptReportage = { marque: { nom: "DECIDE MEDIA", accent: "#FF6A00", rubrique: "GRAND FORMAT", appel: "Abonne-toi" }, fonds: {}, scenes: [], total: 30 };
+
 export const Root: React.FC = () => (
   <>
+    {/* reportage (01/01/2027) : agent/reportage.py */}
+    <Composition
+      id="Reportage"
+      component={Reportage}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={30}
+      defaultProps={exempleReportage}
+      calculateMetadata={({ props }) => ({ durationInFrames: dureeTotaleReportage(props as ScriptReportage) })}
+    />
     <Composition
       id="DecideShort"
       component={Explainer}

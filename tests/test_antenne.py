@@ -47,7 +47,7 @@ def test_creneaux_a_l_heure_de_ouagadougou(cfg):
     b = appliquer_antenne(cfg, "burkina")
     tot = datetime(2026, 11, 23, 0, 0, tzinfo=timezone.utc)
     h = creneaux(b, date(2026, 11, 23), 2, tot, [], "youtube_bf")
-    assert [x.astimezone(ZoneInfo("UTC")).strftime("%H:%M") for x in h] == ["08:00", "11:00"]  # UTC+0
+    assert [x.astimezone(ZoneInfo("UTC")).strftime("%H:%M") for x in h] == ["08:00", "12:30"]  # UTC+0
     t = creneaux(b, date(2026, 11, 23), 1, tot, [], "tiktok_buffer")
     assert t[0].astimezone(ZoneInfo("UTC")).strftime("%H:%M") == "08:15"
 

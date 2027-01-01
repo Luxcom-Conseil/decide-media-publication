@@ -48,6 +48,9 @@ video:
   # Montage du Cameroun : HyperFrames, comme le Burkina (demande de Stéphane, 25/12/2026) : vraies photos, carte satellite,
   # grands chiffres, sous-titres mot à mot. Repli Remotion automatique. Afrique et Bénin gardent Remotion (réglage à part).
   moteur: hyperframes
+  # Reportage (agent/reportage.py), 01/01/2027, Stéphane : « un style plus accompli, type reportage du journal de TF1 »,
+  # toutes antennes. 2 à 5 minutes avec voix_recit, une minute avec voix_short. false : retour au Short habituel.
+  reportage: true
   ia: gemini
   # dans l'ordre : le suivant sert si le précédent est surchargé (fréquent sur l'offre gratuite) ou trop lent.
   # Mesuré le 26/10 avec réflexion réduite : 3.6 et 3.5 en 6-10 s, 3.5-lite en 5 s, flash-latest en 55 s ; 3.8 souvent
@@ -103,13 +106,15 @@ lots:
   reseaux: [youtube, linkedin_buffer, tiktok_buffer]   # sans accès : ignoré
   # 22/12/2026 (Stéphane) : 4 Shorts YouTube par jour, matin et soir ensemble, pour laisser au quota de quoi envoyer
   # les 2 vidéos longues quotidiennes (≈ 1 600 unités par envoi, 10 000 par jour). TikTok reste à 10.
-  max_par_jour: {youtube: 4}
+  # 01/01/2027 (Stéphane, « moins, mais plus fortes ») : 3 reportages par jour, 2 du lot du matin et 1 du lot du soir ;
+  # environ 10 par jour pour les 4 antennes. Les articles qui portent voix_recit passent d'abord (agent/lots.py).
+  max_par_jour: {youtube: 3, tiktok_buffer: 3, linkedin_buffer: 3}
   max_par_lot:
-    youtube: 10                # limite d'envoi constatée le 21/10 : 10 vidéos/jour ; au-delà, réessai le lendemain
+    youtube: 2
     facebook_shorts: 10        # 5 actualités + 3 dossiers + réponses, 10 au plus (protocole 2.2)
-    tiktok_buffer: 10          # TikTok : 10 Shorts/jour (demande de Stéphane le 21/10)
+    tiktok_buffer: 2           # 10 par jour du 21/10 au 31/12/2026
     x_buffer: 10               # Buffer gratuit : 10 posts en file d'attente par chaîne
-    linkedin_buffer: 10
+    linkedin_buffer: 2
   # YouTube : un Short (visuel + voix off française) est fabriqué pour chaque article puis programmé
   # dans le planificateur YouTube (publication automatique, PC éteint ou non).
   # Facebook : dépôt dans son planificateur. LinkedIn (pas de planificateur dans l'API) : l'agent publie
@@ -128,12 +133,12 @@ lots:
   # Les 3 derniers (dans l'ordre de la liste, pas de l'heure) servent aux « dossiers » 06 à 08 du protocole 2.1
   # (décision de Stéphane du 07/11/2026) : les 5 articles d'actualité gardent leurs heures.
   # 09:30 et 21:15 : actualités de complément, pour 10 vidéos par jour (décision de Stéphane du 19/11/2026)
-  creneaux: ["08:00", "11:00", "14:00", "17:00", "20:00", "12:30", "15:30", "18:30", "09:30", "21:15"]
+  creneaux: ["08:00", "12:30", "18:30", "15:30", "20:00", "11:00", "14:00", "17:00", "09:30", "21:15"]
   # 2.2 : les réponses aux questions du public prennent les créneaux restants, en fin de liste (2 de plus pour TikTok
   # et les Shorts Facebook, seuls réseaux des réponses)
   creneaux_par_reseau:         # Shorts Facebook : 45 min après le visuel du même article
     facebook_shorts: ["08:45", "11:45", "14:45", "17:45", "20:45", "13:15", "16:15", "19:15", "10:15", "21:45"]
-    tiktok_buffer: ["08:15", "11:15", "14:15", "17:15", "20:15", "12:45", "15:45", "18:45", "09:45", "21:30"]
+    tiktok_buffer: ["08:15", "12:45", "18:45", "15:45", "20:15", "11:15", "14:15", "17:15", "09:45", "21:30"]
     # visuels du lot de rattrapage : 20 min après chaque visuel du lot du jour
     facebook_rattrapage: ["07:20", "08:50", "10:20", "11:50", "13:20", "14:50", "16:20", "17:50", "19:20", "20:50"]
     # lot du soir (AAAA-MM-JJ_soir, 1 à 3 articles produits l'après-midi) : dans les trous de 45 min du lot du matin
@@ -209,6 +214,10 @@ programme:
 # série des histoires : 10 vidéos par jour. Évaluation : vues à 48 h par format, on garde ceux à 2 fois la médiane.
 actu:
   actif: true
+  # 01/01/2027 (Stéphane) : le style reportage (agent/reportage.py) et 2 à 5 minutes aussi sur ce compte. Moins de vidéos, plus
+  # fortes : 3 par jour aux heures ci-dessous (8 avant). false : retour à l'habillage « décryptage » d'une minute.
+  reportage: true
+  heures: ["07:30", "14:00", "19:30"]
   # Volumes demandés par Stéphane le 24/11/2026 : TikTok 10 par jour (8 actu + 2 série), YouTube 5 par jour (3 actu
   # + 2 série). Les vidéos actu envoyées à YouTube sont réparties sur la journée.
   youtube_par_jour: 5
@@ -216,7 +225,7 @@ actu:
   # YouTube allows in a day (2) » du 20 au 23/11/2026). Les 2 places sont gardées pour la série. Ignoré quand
   # histoires.youtube_direct est vrai (API : 6 envois par jour au plus).
   youtube_plafond: 2
-  youtube_serie: 2            # Shorts YouTube de la série des histoires (12 h 30 et 20 h 30), prioritaires
+  youtube_serie: 0            # série arrêtée le 31/12/2026 ; avant 2 : Shorts YouTube de la série des histoires (12 h 30 et 20 h 30), prioritaires
 
 # Compte Instagram de Stéphane : Reels « conseils et astuces psychologiques » de 60 s et plus, sans visage filmé, un
 # sujet du catalogue agent/perso_sujets.py par Reel ; connexion Instagram directe ; public européen.
@@ -269,15 +278,15 @@ antennes:
     lots:
       dossier_drive: 1_RI9qx6aB70-NqSwMW5zij57mUb6dvlA   # « Burkina », sous-dossier de « Article DECIDE MEDIA - Quotidien »
       reseaux: [youtube_bf, tiktok_buffer]   # YouTube en direct par l'API depuis le 23/11/2026 (projet Google decide-media-burkina-youtube)
-      max_par_lot: {youtube_bf: 10, tiktok_buffer: 10}   # Buffer limitait YouTube à 2 posts par jour (refus du 22/11/2026)
+      max_par_lot: {youtube_bf: 2, tiktok_buffer: 2}   # Buffer limitait YouTube à 2 posts par jour (refus du 22/11/2026)
       # décision de Stéphane du 24/11/2026 : YouTube Burkina 5 vidéos par jour (matin et soir ensemble), TikTok 10
-      max_par_jour: {youtube_bf: 4, tiktok_buffer: 10}  # YouTube 4 Shorts/jour depuis le 22/12/2026 (place pour 2 vidéos longues) ; TikTok repassé à 10 par jour le 19/12/2026 (Stéphane) après la pause à 3 du 01/12
+      max_par_jour: {youtube_bf: 3, tiktok_buffer: 3}  # 3 reportages par jour depuis le 01/01/2027 ; avant : YouTube 4 Shorts/jour depuis le 22/12/2026 (place pour 2 vidéos longues) ; TikTok repassé à 10 par jour le 19/12/2026 (Stéphane) après la pause à 3 du 01/12
       rattrapage: {actif: false}
       fuseau_creneaux: Africa/Ouagadougou     # UTC+0 toute l'année (Buffer l'affiche « Abidjan »)
       # mêmes heures locales que le Cameroun, une heure plus tard à Paris
-      creneaux: ["08:00", "11:00", "14:00", "17:00", "20:00", "12:30", "15:30", "18:30", "09:30", "21:15"]
+      creneaux: ["08:00", "12:30", "18:30", "15:30", "20:00", "11:00", "14:00", "17:00", "09:30", "21:15"]
       creneaux_par_reseau:
-        tiktok_buffer: ["08:15", "11:15", "14:15", "17:15", "20:15", "12:45", "15:45", "18:45", "09:45", "21:30"]
+        tiktok_buffer: ["08:15", "12:45", "18:45", "15:45", "20:15", "11:15", "14:15", "17:15", "09:45", "21:30"]
     # montage HyperFrames (agent/gabarit_hf.py) à la place de Remotion : « Oui, branche-le » (Stéphane, 01/12/2026,
     # après le pilote du 30/11). Repli Remotion automatique en cas d'échec. Cameroun : video.moteur, plus haut. Afrique et Bénin : Remotion.
     video:
@@ -297,13 +306,13 @@ antennes:
       dossier_drive: 1TPiTLFrUdYSG1KlO23FHsfXRTNXy6E4U   # « Afrique », sous-dossier de « Article DECIDE MEDIA - Quotidien »
       # TikTok par le Buffer du Burkina ; YouTube en direct par l'API (youtube_af, secrets YOUTUBE_*_AFRIQUE, autorisé le 23/11/2026).
       reseaux: [youtube_af, tiktok_buffer]   # YouTube en direct depuis le 23/11/2026 (chaîne DECIDE MEDIA AFRIQUE)
-      max_par_lot: {youtube_af: 5, tiktok_buffer: 10}   # YouTube : 5 Shorts par jour, TikTok : 10 (Stéphane, 24/11/2026)
-      max_par_jour: {tiktok_buffer: 3}   # TikTok 3 par jour du 01/12 au 14/12/2026 (Stéphane, 30/11) : 0 vue à 10 par jour, compte à relancer
+      max_par_lot: {youtube_af: 2, tiktok_buffer: 2}   # 01/01/2027 : 3 reportages par jour ; avant : YouTube : 5 Shorts par jour, TikTok : 10 (Stéphane, 24/11/2026)
+      max_par_jour: {youtube_af: 3, tiktok_buffer: 3}   # TikTok 3 par jour du 01/12 au 14/12/2026 (Stéphane, 30/11) : 0 vue à 10 par jour, compte à relancer
       rattrapage: {actif: false}
       fuseau_creneaux: Africa/Lagos             # UTC+1 : Afrique centrale et Ouest anglophone, Paris en hiver
-      creneaux: ["08:00", "11:00", "14:00", "17:00", "20:00", "12:30", "15:30", "18:30", "09:30", "21:15"]
+      creneaux: ["08:00", "12:30", "18:30", "15:30", "20:00", "11:00", "14:00", "17:00", "09:30", "21:15"]
       creneaux_par_reseau:
-        tiktok_buffer: ["08:15", "11:15", "14:15", "17:15", "20:15", "12:45", "15:45", "18:45", "09:45", "21:30"]
+        tiktok_buffer: ["08:15", "12:45", "18:45", "15:45", "20:15", "11:15", "14:15", "17:15", "09:45", "21:30"]
   benin:                            # DECIDE MEDIA Bénin, préparé le 27/11/2026 : YouTube seulement (pas de TikTok, pas de Buffer)
     actif: true                     # activée le 27/11/2026 (lot test 2026-11-27_TEST2 relu, 10 articles ; « Oui, active-la »)
     banque_photos: banque_photos_bj
@@ -314,8 +323,8 @@ antennes:
       dossier_drive: 1l3I2bIFPtIiqd6WNLG01pVk8Z2hqa7cR   # « Benin », sous-dossier de « Article DECIDE MEDIA - Quotidien » (27/11/2026)
       # YouTube en direct par l'API (youtube_bj, projet Google decide-media-benin-youtube, secrets YOUTUBE_*_BENIN, autorisé le 27/11/2026)
       reseaux: [youtube_bj]
-      max_par_lot: {youtube_bj: 5}
-      max_par_jour: {youtube_bj: 5}   # quota du projet Google : environ 6 envois par jour ; même rythme que le Burkina
+      max_par_lot: {youtube_bj: 2}
+      max_par_jour: {youtube_bj: 2}   # 2 reportages par jour depuis le 01/01/2027 ; avant : 5, quota du projet Google : environ 6 envois par jour ; même rythme que le Burkina
       rattrapage: {actif: false}
       fuseau_creneaux: Africa/Porto-Novo      # UTC+1 toute l'année, comme Douala
-      creneaux: ["08:00", "11:00", "14:00", "17:00", "20:00", "12:30", "15:30", "18:30", "09:30", "21:15"]
+      creneaux: ["08:00", "12:30", "18:30", "15:30", "20:00", "11:00", "14:00", "17:00", "09:30", "21:15"]

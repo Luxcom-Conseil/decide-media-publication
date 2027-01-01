@@ -81,10 +81,10 @@ def test_dix_videos_le_meme_jour():
 
 
 def test_creneaux_dossiers_apres_les_actualites():
-    """config.yaml réel : les 5 actualités gardent 08:00…20:00, les dossiers prennent 12:30, 15:30, 18:30."""
+    """config.yaml réel (01/01/2027) : les reportages du matin prennent 08:00 et 12:30, puis 18:30."""
     cfg = charger_config(Path(__file__).resolve().parent.parent / "config.yaml")
     h = creneaux(cfg, datetime(2026, 10, 21).date(), 8, MATIN, [])
-    assert [x.strftime("%H:%M") for x in h] == ["08:00", "11:00", "14:00", "17:00", "20:00", "12:30", "15:30", "18:30"]
+    assert [x.strftime("%H:%M") for x in h] == ["08:00", "12:30", "18:30", "15:30", "20:00", "11:00", "14:00", "17:00"]
     assert len({x.date() for x in h}) == 1  # tout le même jour, aucun créneau la nuit
     for reseau in ("facebook_shorts", "tiktok_buffer"):
         h = creneaux(cfg, datetime(2026, 10, 21).date(), 8, MATIN, [], reseau)
@@ -412,7 +412,7 @@ def test_controle_lot_du_soir():
 def test_lot_du_soir_part_le_soir_sans_toucher_au_matin(tmp_path):
     fb, tk, j = FauxFacebook(), FauxFacebook(), Journal(tmp_path / "lots.json")
     reel = charger_config("config.yaml")  # créneaux réels du matin et du soir
-    cfg = {**reel, "lots": {**reel["lots"], "reseaux": ["facebook", "tiktok_buffer"]}}
+    cfg = {**reel, "lots": {**reel["lots"], "reseaux": ["facebook", "tiktok_buffer"], "max_par_jour": {}, "max_par_lot": {}}}
     traiter_lots(cfg, FauxDrive(manifeste()), {"facebook": fb, "tiktok_buffer": tk}, j, print, maintenant=MATIN)
     matin = {q for _, q in fb.programmes}
     assert len(fb.programmes) == 10
@@ -443,16 +443,14 @@ def test_lot_du_soir_passe_avant_le_matin(tmp_path):
 
 
 def test_plafond_par_jour_matin_et_soir_ensemble(tmp_path):
-    """YouTube Burkina : 5 vidéos par jour en tout (décision du 24/11/2026) ; TikTok garde ses 10, plus le soir."""
+    """3 reportages par jour (01/01/2027) : 2 du lot du matin, 1 du lot du soir, sur chaque réseau."""
     yt, tk = FauxFacebook(), FauxFacebook()
     reel = charger_config("config.yaml")
-    cfg = {**reel, "youtube": {**reel["youtube"], "modele_valide": True},
-           "lots": {**reel["lots"], "reseaux": ["youtube", "tiktok_buffer"], "max_par_jour": {"youtube": 5}}}
+    cfg = {**reel, "youtube": {**reel["youtube"], "modele_valide": True}, "lots": {**reel["lots"], "reseaux": ["youtube", "tiktok_buffer"]}}
     pubs = {"youtube": yt, "tiktok_buffer": tk}
     traiter_lots(cfg, FauxDrive(manifeste()), pubs, Journal(tmp_path / "l.json"), print, maintenant=MATIN)
-    assert len(yt.programmes) == 5 and len(tk.programmes) == 10
-    # l'après-midi : le lot du soir n'a plus de place sur YouTube, il part sur TikTok
+    assert len(yt.programmes) == 2 and len(tk.programmes) == 2
     traiter_lots(cfg, FauxDriveSoir(manifeste(), soir(2)), pubs, Journal(tmp_path / "l.json"), print,
                  maintenant=SOIR_PASSAGE)
-    assert len(yt.programmes) == 5 and len(tk.programmes) == 12
-    assert Journal(tmp_path / "l.json").programmes_du_jour("youtube", "2026-10-21") == 5
+    assert len(yt.programmes) == 3 and len(tk.programmes) == 3
+    assert Journal(tmp_path / "l.json").programmes_du_jour("youtube", "2026-10-21") == 3

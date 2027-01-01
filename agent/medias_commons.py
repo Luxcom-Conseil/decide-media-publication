@@ -18,7 +18,7 @@ import requests
 
 BANQUE = Path(__file__).parent.parent / "banque_photos"
 API ="https://commons.wikimedia.org/w/api.php"
-ENTETES = {"User-Agent": "DecideMediaPublication/1.0 (https://github.com/Luxcom-Conseil/decide-media-publication)"}
+ENTETES = {"User-Agent": "reportage-images/1.0"}
 LICENCES = re.compile(r"^(public domain|pd|cc0|cc by(-sa)?( \d\.\d)?|attribution)", re.I)
 MIMES = {"image/jpeg": ".jpg", "image/png": ".png", "image/svg+xml": ".png", "image/webp": ".jpg"}
 _MOTS_VIDES = {"logo", "de", "du", "des", "la", "le", "les", "et", "of", "the"}

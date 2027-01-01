@@ -239,6 +239,8 @@ def traiter_lots(cfg: dict, drive, publieurs: dict, journal: Journal, log, *, si
                 log(f"• {dossier.nom} : lot non publiable — {e}")
             return None, None
         prefixe = (cfg.get("antenne") or {}).get("prefixe_id")
+        # ligne 2027 : 2 ou 3 vidéos par jour, donc les articles écrits pour un reportage (voix_recit) passent d'abord
+        articles = sorted(articles, key=lambda a: (not a.get("voix_recit"), a.get("editorial_type") == "reponse"))
         for rang, a in enumerate(articles, 1):  # Buffer : les premiers articles partent en Short
             if prefixe and not str(a["id"]).startswith(prefixe):  # antenne : jamais l'identifiant d'un article Cameroun
                 a["id"] = prefixe + str(a["id"])

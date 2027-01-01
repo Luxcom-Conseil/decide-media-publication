@@ -1,0 +1,79 @@
+"""Reportage (agent/reportage.py) : ce qui protège l'antenne, sans réseau."""
+from pathlib import Path
+
+from agent import reportage as r
+
+ARTICLE = {"title": "Budget 2027", "country": "Cameroun", "body": "Le budget atteint 9 732,2 milliards de FCFA, contre 8 816,4 milliards. "
+           "« Cela est inacceptable », dit le président.", "voix_short": ["Une phrase."]}
+
+
+def test_recit_en_chapitres_ou_repli_sur_la_minute():
+    long = {**ARTICLE, "voix_recit": [{"chapitre": "", "phrases": ["a" * 150] * 6}, {"chapitre": "Les faits", "phrases": ["b" * 150] * 6}]}
+    p = r.phrases_du_recit(long)
+    assert len(p) == 12 and p[0]["chapitre"] is None and p[6]["chapitre"] == "Les faits" and p[7]["chapitre"] is None
+    assert r.phrases_du_recit({**ARTICLE, "voix_recit": [{"chapitre": "", "phrases": ["court"]}]}) == [{"dit": "Une phrase.", "chapitre": None}]
+
+
+def test_un_chiffre_invente_est_refuse():
+    bonnes = [{"dit": "Le budget atteint 9 732,2 milliards de FCFA et la question reste entière, qui va payer tout cela à la fin.", "chapitre": None}] * 10
+    assert r.controler(bonnes, ARTICLE) == []
+    assert any("chiffres absents" in x for x in r.controler(bonnes + [{"dit": "Et 777 routes.", "chapitre": None}], ARTICLE))
+
+
+def test_vous_admis_dans_une_citation_seulement():
+    base = [{"dit": "Le budget atteint 9 732,2 milliards de FCFA et la question reste entière, qui va payer tout cela à la fin.", "chapitre": None}] * 10
+    assert r.controler(base + [{"dit": "« Je vous remercie », dit-il au rendez-vous.", "chapitre": None}], ARTICLE) == []
+    assert any("vouvoiement" in x for x in r.controler(base + [{"dit": "Vous allez payer.", "chapitre": None}], ARTICLE))
+
+
+def test_infographie_retiree_au_moindre_doute():
+    dit = "Le budget atteint 9 732,2 milliards de FCFA."
+    assert r.valider_info({"type": "chiffre", "valeur": "9 732,2", "unite": "milliards de FCFA"}, dit, ARTICLE)
+    assert r.valider_info({"type": "chiffre", "valeur": "9 999", "unite": "milliards de FCFA"}, dit, ARTICLE) is None
+    assert r.valider_info({"type": "citation", "texte": "Cela est inacceptable", "auteur": "Le président"}, dit, ARTICLE)
+    assert r.valider_info({"type": "citation", "texte": "Tout va très bien ici", "auteur": "Le président"}, dit, ARTICLE) is None
+
+
+def test_la_banque_ne_montre_que_le_pays_de_l_article(monkeypatch):
+    from agent import medias_commons
+    monkeypatch.setattr(medias_commons, "BANQUE", Path(r.RACINE) / "banque_photos")
+    assert any(c["video"] for c in r.catalogue({"country": "Cameroun"})) and not r.catalogue({"country": "France"})
+    monkeypatch.setattr(medias_commons, "BANQUE", Path(r.RACINE) / "banque_photos_bf")
+    bf = r.catalogue({"country": "Burkina Faso"})
+    assert bf and not any(c["video"] for c in bf)
+
+
+def test_drame_et_decors_etrangers():
+    assert r.DRAME.search("21 morts et 31 blessés") and r.LIEU_PRECIS.search("stade Paul-Biya en construction")
+    assert r.AILLEURS.search("woman, cash, US dollar") and not r.AILLEURS.search("street market, vegetables")
+
+
+def test_un_portrait_ne_montre_que_la_personne_nommee():
+    corps = r._plat("Le président Paul Biya parle, au stade Paul-Biya comme à Yaoundé.")
+    assert r._portrait("Paul Biya vœux", corps, "File:Biya at Andrews Air Force Base 1 (cropped).JPEG Cameroon President") == "biya"
+    for titre in ("File:Bayero Fadil & Paul Biya.jpg", "File:Paul Biya with Obamas.jpg", "File:Paul Biya stadium.jpg", "File:CavayeYeguie3.jpg le président Paul Biya"):
+        assert r._portrait("Paul Biya", corps, titre) == ""
+
+
+def test_les_textes_a_l_ecran_ne_disent_que_la_phrase():
+    dit = "Sur les jeunes, le président parle de nombreux projets financés et de « milliers d'emplois »."
+    assert r.valider_info({"type": "mots", "texte": "Des *projets financés* par milliers"}, dit, ARTICLE) is None
+    assert r.valider_info({"type": "mots", "texte": "nombreux *projets financés*"}, dit, ARTICLE)
+    assert not r._fidele("Enquête gouvernementale ouverte", "Il demande au gouvernement de faire toute la lumière.")
+    assert r._fidele("Accord signé avec une raffinerie africaine", "Un important accord est signé avec une raffinerie africaine.")
+
+
+def test_sans_relecture_les_bandeaux_tombent(monkeypatch):
+    def panne(*a, **k):
+        raise RuntimeError("503")
+    monkeypatch.setattr(r, "_demander", panne)
+    plans = [{"synthe": {"titre": "Appel à la paix", "detail": ""}, "info": {"type": "chiffre", "valeur": "21"}}]
+    r.relire_ecran({}, ARTICLE, [{"dit": "21 morts."}], plans, lambda *_: None)
+    assert plans[0]["synthe"] is None and plans[0]["info"]
+
+
+def test_une_fourchette_reste_une_fourchette():
+    dit = "Le programme vise 3 000 à 5 000 kilomètres par an, pour 21 communes."
+    for v in ("3 000", "5 000"):
+        assert r.valider_info({"type": "chiffre", "valeur": v, "unite": "km"}, dit, {**ARTICLE, "body": dit}) is None
+    assert r.valider_info({"type": "chiffre", "valeur": "21", "unite": "communes"}, dit, {**ARTICLE, "body": dit})
