@@ -7515,6 +7515,396 @@
       "sujet": "lindy",
       "timbre": "conseil",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2027-01-01/20270108-1830.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2027-01-02/20270108-2100.jpg",
+      "format": "long",
+      "formule": "Démasquer",
+      "id": "20270108-2100",
+      "legende": "Ton cerveau te masque ces détails qui gâchent tes journées au travail.\n\nAu bureau, on retient souvent le mail agaçant, la réunion trop longue ou la machine à café en panne. Sans le vouloir, on laisse ces micro-stress gâcher notre soirée.\n\nPratiquer la gratitude aide à se sentir mieux et rend plus attentif aux bons côtés. Chaque soir, repense à une chose ou une personne qui t'a fait du bien au travail aujourd'hui. Et de temps en temps, dis-le-lui.\n\nQuelle est la dernière chose positive qui t'est arrivée au travail ?\n\n#psychologie #travail #bienetre #gratitude #entreprise",
+      "quand": "2027-01-08T21:00:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Démasquer",
+            "texte": "Ton cerveau te masque ces détails qui gâchent tes journées au travail."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce petit réflexe après le travail te coûte ton bien-être quotidien."
+          },
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que râler entre collègues libère la pression ? C'est l'inverse."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "bienetre",
+          "gratitude",
+          "entreprise"
+        ],
+        "legende": "Ton cerveau te masque ces détails qui gâchent tes journées au travail.\n\nAu bureau, on retient souvent le mail agaçant, la réunion trop longue ou la machine à café en panne. Sans le vouloir, on laisse ces micro-stress gâcher notre soirée.\n\nPratiquer la gratitude aide à se sentir mieux et rend plus attentif aux bons côtés. Chaque soir, repense à une chose ou une personne qui t'a fait du bien au travail aujourd'hui. Et de temps en temps, dis-le-lui.\n\nQuelle est la dernière chose positive qui t'est arrivée au travail ?",
+        "question": "Quelle est la dernière chose positive qui t'est arrivée au travail ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ton cerveau te masque ces détails qui gâchent tes journées au travail.",
+            "ecran": "Ton cerveau te *masque* ces détails",
+            "emoji": "😱",
+            "recherche": "stressed man office phone",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce que tu ramènes chez toi après dix-huit heures.",
+            "ecran": "Et le pire *arrive* le soir",
+            "emoji": "⏳",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce mécanisme simple pour rééquilibrer ton esprit, c'est la gratitude.",
+            "ecran": "Ce mécanisme : la *gratitude*",
+            "emoji": "🧠",
+            "recherche": "brain mental health light",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu retiens l'imprimante en panne et l'émail sec de ton manager.",
+            "ecran": "Tu retiens le *mauvais* café",
+            "emoji": "🏢",
+            "recherche": "office worker frustrated computer",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Mais tu oublies le collègue qui a gardé l'ascenseur ou la pause sympa.",
+            "ecran": "Tu oublies le *coup de main*",
+            "emoji": "🗣️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Négatif",
+            "b": "Positif",
+            "dit": "Ton esprit grossit le négatif et efface naturellement le positif.",
+            "ecran": "Ce que ton *esprit* retient",
+            "emoji": "⚖️",
+            "recherche": null,
+            "type": "comparaison",
+            "valeur_a": 3,
+            "valeur_b": 1
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Remarquer régulièrement ce qui va bien aide à se sentir mieux au quotidien.",
+            "ecran": "Remarquer ce qui *va bien*",
+            "emoji": "💡",
+            "recherche": "happy worker smiling desk",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Cela te rend beaucoup plus attentif aux bons côtés de ta vie pro.",
+            "ecran": "Rendre ton cerveau *attentif*",
+            "emoji": "🎯",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Pour inverser la tendance dès ce soir, applique cette astuce très simple.",
+            "ecran": "Voici comment *changer* ça",
+            "emoji": "🔥",
+            "recherche": "person writing notebook evening",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Chaque soir, pense à une chose ou une personne qui t'a fait du bien.",
+            "ecran": "Méthode : 1. Penser au soir | 2. Cibler une action | 3. Dire merci",
+            "emoji": "📝",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Trouve le détail. Deux. Dis-le-lui directement de temps en temps.",
+            "ecran": "Un simple *merci* au collègue",
+            "emoji": "💬",
+            "recherche": "colleagues thanking each other",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un simple message ou un merci oral transforme tes relations d'équipe.",
+            "ecran": "Changer l'*ambiance* d'équipe",
+            "emoji": "🤝",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand les autres râlent en boucle, concentre-toi sur tes réussites du jour.",
+            "ecran": "Se *protéger* de la négativité",
+            "emoji": "🛡️",
+            "recherche": "man calm open space",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce que tu nourris dans ta tête au travail finit par devenir ta journée.",
+            "ecran": "Ce que tu *nourris* grandit",
+            "emoji": "✨",
+            "recherche": null,
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "La gratitude au travail"
+      },
+      "statut": "programme",
+      "sujet": "gratitude",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2027-01-02/20270108-2100.mp4"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "cover_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2027-01-02/20270109-1230.jpg",
+      "format": "long",
+      "formule": "Contre-pied",
+      "id": "20270109-1230",
+      "legende": "Tu crois que dire oui à tout booste ta carrière ? C'est l'inverse.\n\nQuand tu te rends disponible en permanence au bureau, ton temps perd sa valeur aux yeux des autres. C'est le principe de la rareté et de l'urgence : ce qui est limité paraîtra toujours plus précieux.\n\nPour reprendre le contrôle, prends une minute avant d'accepter une demande de dernière minute. Pose tes vraies limites et fixe tes créneaux de travail.\n\nAs-tu déjà dit oui à une fausse urgence d'un collègue cette semaine ?\n\n#psychologie #travail #vieprofessionnelle #productivite #conseils",
+      "quand": "2027-01-09T12:30:00+01:00",
+      "script": {
+        "accroches": [
+          {
+            "formule": "Contre-pied",
+            "texte": "Tu crois que dire oui à tout booste ta carrière ? C'est l'inverse."
+          },
+          {
+            "formule": "Enjeu",
+            "texte": "Être toujours disponible au travail peut détruire ta carrière."
+          },
+          {
+            "formule": "Révélation",
+            "texte": "Ce réflexe au bureau te coûte ton respect et ton temps."
+          }
+        ],
+        "hashtags": [
+          "psychologie",
+          "travail",
+          "vieprofessionnelle",
+          "productivite",
+          "conseils"
+        ],
+        "legende": "Tu crois que dire oui à tout booste ta carrière ? C'est l'inverse.\n\nQuand tu te rends disponible en permanence au bureau, ton temps perd sa valeur aux yeux des autres. C'est le principe de la rareté et de l'urgence : ce qui est limité paraîtra toujours plus précieux.\n\nPour reprendre le contrôle, prends une minute avant d'accepter une demande de dernière minute. Pose tes vraies limites et fixe tes créneaux de travail.\n\nAs-tu déjà dit oui à une fausse urgence d'un collègue cette semaine ?",
+        "question": "As-tu déjà dit oui à une fausse urgence d'un collègue cette semaine ?",
+        "scenes": [
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu crois que dire oui à tout booste ta carrière ? C'est l'inverse.",
+            "ecran": "Dire *oui* détruit ta carrière",
+            "emoji": "😱",
+            "recherche": "office worker overwhelmed desk",
+            "type": "accroche",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et le pire, c'est ce qui se passe quand tu acceptes les urgences des autres.",
+            "ecran": "La *troisième* erreur fait mal",
+            "emoji": "🔥",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Psychologiquement, ce principe s'explique par la rareté et l'urgence.",
+            "ecran": "Le principe de *rareté*",
+            "emoji": "🧠",
+            "recherche": "mind brain psychology",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Au bureau, tu réponds aux messages dans la minute, même le soir.",
+            "ecran": "Toujours *joignable* au bureau",
+            "emoji": "📱",
+            "recherche": "person typing smartphone office",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Tu lâches tes dossiers pour aider un collègue qui s'y prend au dernier moment.",
+            "ecran": "Tu aides *tout le monde*",
+            "emoji": "📂",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": "Disponible",
+            "b": "Rare",
+            "dit": "Le cerveau humain associe immédiatement ce qui est rare à ce qui a de la valeur.",
+            "ecran": "La *valeur* perçue de ton temps",
+            "emoji": "📊",
+            "recherche": "businessman thinking wall",
+            "type": "comparaison",
+            "valeur_a": 1,
+            "valeur_b": 3
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Quand ton temps est illimité pour les autres, il perd son prix à leurs yeux.",
+            "ecran": "Trop *facile* d'accès",
+            "emoji": "⏳",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Chaque fausse urgence des autres devient alors ta propre priorité.",
+            "ecran": "L'urgence des *autres*",
+            "emoji": "❌",
+            "recherche": "stressed employee clock",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Voici la méthode concrète pour inverser la tendance au travail.",
+            "ecran": "Reprendre le *contrôle* : 1 min de pause | Poser un délai | Fixer ton créneau",
+            "emoji": "💡",
+            "recherche": null,
+            "type": "liste",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Un. Devant une demande urgente, prends une minute complète avant de répondre oui.",
+            "ecran": "Un. Prends *une minute*",
+            "emoji": "🎯",
+            "recherche": "man looking watch",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Deux. Annonce tes disponibilités réelles au lieu de tout lâcher tout de suite.",
+            "ecran": "Deux. Donne un *délai*",
+            "emoji": "🗓️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Trois. Si tu indiques une limite ou un délai, fais en sorte qu'ils soient réels.",
+            "ecran": "Trois. Reste *authentique*",
+            "emoji": "🤝",
+            "recherche": "professionals talking room",
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Et quand un collègue te met la pression avec une fausse urgence, ne cède pas.",
+            "ecran": "Se *protéger* des abus",
+            "emoji": "🛡️",
+            "recherche": null,
+            "type": "texte",
+            "valeur_a": null,
+            "valeur_b": null
+          },
+          {
+            "a": null,
+            "b": null,
+            "dit": "Ce qui est rare a toujours plus de valeur.",
+            "ecran": "Ce qui est *rare* a toujours plus de valeur",
+            "emoji": "📌",
+            "recherche": "confident businessman smiling",
+            "type": "citation",
+            "valeur_a": null,
+            "valeur_b": null
+          }
+        ],
+        "titre": "Le piège de la trop grande disponibilité"
+      },
+      "statut": "programme",
+      "sujet": "rarete",
+      "timbre": "conseil",
+      "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2027-01-02/20270109-1230.mp4"
     }
   ],
   "publications": [
