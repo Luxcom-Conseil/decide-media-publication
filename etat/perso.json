@@ -3662,203 +3662,13 @@
       "formule": "Contre-pied",
       "id": "20270102-1230",
       "legende": "Tu crois que tes collègues manquent de talent ? C'est faux.\n\nCe que tu attends de tes collaborateurs influence directement la qualité de leur travail. Si tu penses qu'une personne va échouer, ton comportement inconscient risque de la pousser vers l'erreur.\n\nPour inverser la tendance, montre à ton équipe que tu crois en leurs capacités en t'appuyant sur des réussites concrètes. Ton regard change leur perception d'eux-mêmes.\n\nAs-tu déjà vu un collègue se révéler dès qu'on lui a fait confiance ?\n\n#psychologie #management #travail #vieprofessionnelle #leadership",
+      "media_id": "18130795783900801",
+      "publie_le": "2027-01-02T11:32:11+00:00",
       "quand": "2027-01-02T12:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que tes collègues manquent de talent ? C'est faux."
-          },
-          {
-            "formule": "Enjeu",
-            "texte": "Ta façon d'évaluer tes collègues peut ruiner toute ton équipe."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de critiquer tes collègues tant que tu n'as pas vu ça."
-          }
-        ],
-        "hashtags": [
-          "psychologie",
-          "management",
-          "travail",
-          "vieprofessionnelle",
-          "leadership"
-        ],
-        "legende": "Tu crois que tes collègues manquent de talent ? C'est faux.\n\nCe que tu attends de tes collaborateurs influence directement la qualité de leur travail. Si tu penses qu'une personne va échouer, ton comportement inconscient risque de la pousser vers l'erreur.\n\nPour inverser la tendance, montre à ton équipe que tu crois en leurs capacités en t'appuyant sur des réussites concrètes. Ton regard change leur perception d'eux-mêmes.\n\nAs-tu déjà vu un collègue se révéler dès qu'on lui a fait confiance ?",
-        "question": "As-tu déjà vu un collègue se révéler dès qu'on lui a fait confiance ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tu crois que tes collègues manquent de talent ? C'est totalement faux.",
-            "ecran": "Tes collègues *manquent* de talent ?",
-            "emoji": "😱",
-            "recherche": "stressed office worker desk",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est la façon dont tu les regardes chaque matin.",
-            "ecran": "Le *piège* invisible",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce phénomène a un nom bien précis. Ça s'appelle l'effet Pygmalion.",
-            "ecran": "L'effet *Pygmalion*",
-            "emoji": "🧠",
-            "recherche": "man thinking office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au bureau, les attentes que tu as envers quelqu'un modifient ses résultats.",
-            "ecran": "L'impact sur tes *projets*",
-            "emoji": "💼",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si tu penses qu'un collègue est incompétent, tu vas lui donner moins de soutien.",
-            "ecran": "La *pause* café",
-            "emoji": "☕",
-            "recherche": "colleagues talking coffee break",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Inconsciemment, tu vas surveiller ses erreurs et valider ton jugement.",
-            "ecran": "Des *résultats* en baisse",
-            "emoji": "📉",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Résultat : il perd confiance, hésite et finit par rater son projet.",
-            "ecran": "Une *prophétie* réalisée",
-            "emoji": "🤝",
-            "recherche": "sad employee computer",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Défiance",
-            "b": "Confiance",
-            "dit": "Ton cerveau adapte son attitude selon la confiance accordée au départ.",
-            "ecran": "L'impact des *attentes*",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Mais l'inverse fonctionne exactement de la même manière.",
-            "ecran": "L'inverse est *vrai*",
-            "emoji": "🔄",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Quand tu crois sincèrement en quelqu'un, ses performances augmentent.",
-            "ecran": "Révéler le *potentiel*",
-            "emoji": "🚀",
-            "recherche": "smiling team working together",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Alors, comment l'utiliser au quotidien dans ton équipe ?",
-            "ecran": "Comment *changer* ça ?",
-            "emoji": "⚡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Rapelle-lui un succès passé. Deux. Demande son avis. Trois. Donne-lui de l'autonomie.",
-            "ecran": "Méthode : 1. Citer une réussite | 2. Poser des questions | 3. Laisser de l'autonomie",
-            "emoji": "💡",
-            "recherche": "business meeting advice",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Montre-lui que tu crois en ses capacités avec des faits précis.",
-            "ecran": "Des preuves *concrètes*",
-            "emoji": "🎯",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Si un collègue doute de toi, ne laisse pas son regard te définir.",
-            "ecran": "Se *protéger* du piège",
-            "emoji": "🛡️",
-            "recherche": "confident person office",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Tes attentes créent leurs résultats.",
-            "ecran": "Tes *attentes* créent leurs *résultats*.",
-            "emoji": "💬",
-            "recherche": null,
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "L'effet Pygmalion au travail"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "pygmalion",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/DhsRmM6hh7f/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-26/20270102-1230.mp4"
     },
     {
@@ -9085,6 +8895,13 @@
       "media_id": "18087745922409720",
       "sujet": "prix_rond",
       "url": "https://www.instagram.com/reel/DhqnLSiMpuo/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2027-01-02",
+      "media_id": "18130795783900801",
+      "sujet": "pygmalion",
+      "url": "https://www.instagram.com/reel/DhsRmM6hh7f/"
     }
   ]
 }
