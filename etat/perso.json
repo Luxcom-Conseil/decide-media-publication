@@ -3678,192 +3678,13 @@
       "formule": "Révélation",
       "id": "20270102-1830",
       "legende": "Ce compliment à ton collègue lui coûte plus cher que tu ne crois.\n\nDire à quelqu'un « tu es tellement intelligent » semble être une gentillesse. Mais en réalité, cela crée une pression invisible : la peur de ne plus paraître à la hauteur la fois suivante.\n\nPour encourager l'autonomie et la résilience en entreprise, concentre tes retours sur le travail accompli. Félicite la rigueur, l'organisation ou la persévérance face à un problème.\n\nTu as plutôt tendance à féliciter le résultat ou le travail fourni ?\n\n#management #psychologiedutravail #leadership #vieautravail #developpementpersonnel",
+      "media_id": "17908334010375015",
+      "publie_le": "2027-01-02T17:31:43+00:00",
       "quand": "2027-01-02T18:30:00+01:00",
-      "script": {
-        "accroches": [
-          {
-            "formule": "Révélation",
-            "texte": "Ce compliment à ton collègue lui coûte plus cher que tu ne crois."
-          },
-          {
-            "formule": "Ordre",
-            "texte": "Arrête de dire « tu es trop intelligent » à tes équipes."
-          },
-          {
-            "formule": "Contre-pied",
-            "texte": "Tu crois que féliciter le talent motive tes collègues ? C'est l'inverse."
-          }
-        ],
-        "hashtags": [
-          "management",
-          "psychologiedutravail",
-          "leadership",
-          "vieautravail",
-          "developpementpersonnel"
-        ],
-        "legende": "Ce compliment à ton collègue lui coûte plus cher que tu ne crois.\n\nDire à quelqu'un « tu es tellement intelligent » semble être une gentillesse. Mais en réalité, cela crée une pression invisible : la peur de ne plus paraître à la hauteur la fois suivante.\n\nPour encourager l'autonomie et la résilience en entreprise, concentre tes retours sur le travail accompli. Félicite la rigueur, l'organisation ou la persévérance face à un problème.\n\nTu as plutôt tendance à féliciter le résultat ou le travail fourni ?",
-        "question": "Tu as plutôt tendance à féliciter le résultat ou le travail fourni ?",
-        "scenes": [
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ce compliment à ton collègue lui coûte plus cher que tu ne crois.",
-            "ecran": "Ce compliment *détruit* tes collègues",
-            "emoji": "⚠️",
-            "recherche": "office colleagues conversation",
-            "type": "accroche",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et le pire, c'est que tu penses sincèrement lui faire plaisir en disant ça.",
-            "ecran": "Le piège des *compliments*",
-            "emoji": "👀",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En psychologie, on sait qu'il faut féliciter l'effort et non le talent.",
-            "ecran": "Féliciter *l'effort*",
-            "emoji": "🧠",
-            "recherche": "man thinking desk",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Au bureau, quand un collègue réussit un dossier, tu lui dis souvent : tu es trop intelligent.",
-            "ecran": "« Tu es un *génie* ! »",
-            "emoji": "💬",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "En entendant ça, son cerveau enregistre qu'il doit toujours paraître doué.",
-            "ecran": "La *peur* de l'échec",
-            "emoji": "😰",
-            "recherche": "stressed businessman computer",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Résultat ? La prochaine fois, il va éviter les projets complexes par peur d'échouer.",
-            "ecran": "Refus des *défis*",
-            "emoji": "🚫",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": "Féliciter le talent",
-            "b": "Féliciter l'effort",
-            "dit": "Louer le talent bloque la progression, alors que valoriser le travail pousse à persévérer.",
-            "ecran": "Impact de la *remarque*",
-            "emoji": "📊",
-            "recherche": null,
-            "type": "comparaison",
-            "valeur_a": 1,
-            "valeur_b": 3
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Ton objectif au travail, c'est de donner envie d'essayer encore plus fort.",
-            "ecran": "Changer de *posture*",
-            "emoji": "🎯",
-            "recherche": "team meeting success",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Pour ça, transforme tes félicitations dès aujourd'hui avec cette méthode simple.",
-            "ecran": "La bonne *méthode*",
-            "emoji": "💡",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Un. Remarque les heures passées. Deux. Félicite sa stratégie. Trois. Valide sa persévérance.",
-            "ecran": "Astuce : 1. Remarque le travail | 2. Félicite la méthode | 3. Valide le temps",
-            "emoji": "📋",
-            "recherche": "person typing laptop",
-            "type": "liste",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Dis-lui : tu as vraiment bien travaillé pour réussir ce projet difficile.",
-            "ecran": "Ce qu'il faut *dire*",
-            "emoji": "🗣️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Il comprendra que son succès vient de ses actes, pas d'une magie innée.",
-            "ecran": "Un mental de *croissance*",
-            "emoji": "📈",
-            "recherche": "happy worker presentation",
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Et si on te dit que tu es un génie, rappelle-toi que ce sont tes efforts qui ont payé.",
-            "ecran": "Se *protéger* soi-même",
-            "emoji": "🛡️",
-            "recherche": null,
-            "type": "texte",
-            "valeur_a": null,
-            "valeur_b": null
-          },
-          {
-            "a": null,
-            "b": null,
-            "dit": "Félicite l'effort, tu obtiendras la persévérance.",
-            "ecran": "Félicite *l'effort*, tu obtiendras la *persévérance*.",
-            "emoji": "💎",
-            "recherche": "professional shaking hands",
-            "type": "citation",
-            "valeur_a": null,
-            "valeur_b": null
-          }
-        ],
-        "titre": "Féliciter l'effort plutôt que le talent"
-      },
-      "statut": "programme",
+      "statut": "publie",
       "sujet": "feliciter_effort",
       "timbre": "conseil",
+      "url": "https://www.instagram.com/reel/Dhs6yQpBa6C/",
       "video_url": "https://luxcom-conseil.github.io/decide-media-publication/perso-2026-12-27/20270102-1830.mp4"
     },
     {
@@ -9292,6 +9113,13 @@
       "media_id": "18130795783900801",
       "sujet": "pygmalion",
       "url": "https://www.instagram.com/reel/DhsRmM6hh7f/"
+    },
+    {
+      "angle": "au travail et avec les collègues",
+      "jour": "2027-01-02",
+      "media_id": "17908334010375015",
+      "sujet": "feliciter_effort",
+      "url": "https://www.instagram.com/reel/Dhs6yQpBa6C/"
     }
   ]
 }
